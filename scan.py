@@ -272,10 +272,16 @@ FRANCE_TRAVAIL_PAGE_SIZE = 150
 # LinkedIn de recruteur (0 sur 6 formulations, basic comme advanced) ; au
 # Maroc, la recherche « advanced » en trouve. La source n'est donc activée
 # que pour les régions qui la listent dans ``local_sources`` (Maroc).
-# Budget : 4 requêtes × 2 crédits (advanced) × 2 créneaux = 16 crédits/jour.
+# Budget : 4 requêtes × 2 crédits (advanced) × 2 passages = 16 crédits/jour.
 LINKEDIN_POSTS_QUERY_BUDGET = 4
 LINKEDIN_POSTS_MAX_PAGES = 1
-LINKEDIN_POSTS_RUN_HOURS_UTC = (6, 18)
+# Les sources Tavily tournent au plus une fois toutes les 11 h, quel que soit
+# l'horaire du run. Mesuré du 26 au 28/11/2026 : GitHub n'a déclenché que 3
+# runs planifiés sur 32, à des heures décalées, et aucun n'est tombé sur les
+# anciens créneaux fixes (6 h et 18 h UTC) — les sources Tavily n'avaient
+# donc jamais tourné. Avec un cron limité à 6 h–21 h UTC, 11 h d'écart
+# donnent au plus 2 passages par jour : ~780 crédits/mois sur 1000.
+TAVILY_MIN_INTERVAL_HOURS = 11
 
 # Une source à couverture rotative n'interroge qu'un sous-ensemble du
 # catalogue par run : l'absence d'une offre au run suivant ne prouve jamais
@@ -1416,28 +1422,49 @@ def fetch_adzuna_all(region_id: str = DEFAULT_REGION_ID,
     return list(offers.values()), status
 
 
-def load_rotation_index(path: Path = LINKEDIN_POSTS_ROTATION_FILE) -> int:
-    """Curseur de rotation générique ; absent ou corrompu = repart à zéro."""
+def load_rotation_state(path: Path = LINKEDIN_POSTS_ROTATION_FILE) -> dict:
+    """État persisté d'une source rotative ; absent ou corrompu = vide."""
     if not path.exists():
-        return 0
+        return {}
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
-        return 0
-    if not isinstance(payload, dict):
-        return 0
+        return {}
+    return payload if isinstance(payload, dict) else {}
+
+
+def load_rotation_index(path: Path = LINKEDIN_POSTS_ROTATION_FILE) -> int:
+    """Curseur de rotation générique ; absent ou corrompu = repart à zéro."""
     try:
-        return max(0, int(payload.get("next_index", 0)))
+        return max(0, int(load_rotation_state(path).get("next_index", 0)))
     except (TypeError, ValueError):
         return 0
 
 
-def save_rotation_index(index: int, path: Path = LINKEDIN_POSTS_ROTATION_FILE) -> None:
+def save_rotation_index(index: int, path: Path = LINKEDIN_POSTS_ROTATION_FILE,
+                        ran_at: datetime | None = None) -> None:
+    """Enregistre le curseur, et l'heure du passage si des crédits ont été
+    dépensés (sinon l'heure précédente est conservée)."""
+    payload = {"next_index": max(0, int(index))}
+    last_run_at = (ran_at.astimezone(timezone.utc).isoformat(timespec="seconds")
+                   if ran_at else load_rotation_state(path).get("last_run_at"))
+    if last_run_at:
+        payload["last_run_at"] = last_run_at
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        json.dumps({"next_index": max(0, int(index))}, ensure_ascii=False, indent=1),
-        encoding="utf-8",
-    )
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def tavily_run_deferral(path: Path, now: datetime) -> str:
+    """Raison de différer une source Tavily, ou "" si elle peut tourner."""
+    last = _store_datetime(str(load_rotation_state(path).get("last_run_at") or ""))
+    if last is None:
+        return ""
+    next_at = last + timedelta(hours=TAVILY_MIN_INTERVAL_HOURS)
+    if now >= next_at:
+        return ""
+    return (f"prochain passage après le {next_at:%d/%m à %H:%M} UTC — "
+            f"au plus un passage toutes les {TAVILY_MIN_INTERVAL_HOURS} h "
+            "(quota gratuit Tavily, 1000 recherches/mois)")
 
 
 # ============================================================
@@ -1810,14 +1837,13 @@ def fetch_linkedin_posts_all(region_id: str = DEFAULT_REGION_ID,
     started = time.monotonic()
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
 
-    if now.hour not in LINKEDIN_POSTS_RUN_HOURS_UTC:
-        # Hors créneau : aucune requête, aucun crédit, rotation intacte.
-        # Le statut reste "error"-neutre (ni succès ni échec) pour ne jamais
-        # faire disparaître les offres des créneaux précédents.
-        hours = " et ".join(f"{h:02d}h" for h in LINKEDIN_POSTS_RUN_HOURS_UTC)
+    deferral = tavily_run_deferral(rotation_path, now)
+    if deferral:
+        # Trop tôt depuis le dernier passage : aucune requête, aucun crédit,
+        # rotation intacte. Le statut reste neutre pour ne jamais faire
+        # disparaître les offres des passages précédents.
         status.status = "deferred"
-        status.note = (f"créneaux {hours} UTC — quota gratuit Tavily "
-                       "préservé (1000 recherches/mois)")
+        status.note = deferral
         log_collection_summary(status)
         return [], status
 
@@ -1933,7 +1959,7 @@ def fetch_linkedin_posts_all(region_id: str = DEFAULT_REGION_ID,
     else:
         status.finalize()
     log_collection_summary(status)
-    save_rotation_index(next_index, rotation_path)
+    save_rotation_index(next_index, rotation_path, ran_at=now)
     return list(offers.values()), status
 
 
@@ -2298,7 +2324,7 @@ def fetch_maroc_sites_all(region_id: str = "maroc",
                           now: datetime | None = None) -> tuple[list[dict], SourceStatus]:
     """Offres de stage publiées sur Stagiaires.ma, ReKrute et Emploi.ma.
 
-    Même créneaux et même quota que LinkedIn Posts (Tavily gratuit) :
+    Même rythme et même quota que LinkedIn Posts (Tavily gratuit) :
     ``MAROC_SITES_QUERY_BUDGET`` requêtes rotatives par créneau.
     """
     regions = regions or REGIONS
@@ -2309,10 +2335,10 @@ def fetch_maroc_sites_all(region_id: str = "maroc",
     status = source_status("Sites Maroc", region_id, regions)
     started = time.monotonic()
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
-    if now.hour not in LINKEDIN_POSTS_RUN_HOURS_UTC:
-        hours = " et ".join(f"{h:02d}h" for h in LINKEDIN_POSTS_RUN_HOURS_UTC)
+    deferral = tavily_run_deferral(rotation_path, now)
+    if deferral:
         status.status = "deferred"
-        status.note = f"créneaux {hours} UTC — quota gratuit Tavily préservé"
+        status.note = deferral
         log_collection_summary(status)
         return [], status
     api_key = os.environ.get("TAVILY_API_KEY", "").strip()
@@ -2385,7 +2411,7 @@ def fetch_maroc_sites_all(region_id: str = "maroc",
     else:
         status.finalize()
     log_collection_summary(status)
-    save_rotation_index(next_index, rotation_path)
+    save_rotation_index(next_index, rotation_path, ran_at=now)
     return list(offers.values()), status
 
 

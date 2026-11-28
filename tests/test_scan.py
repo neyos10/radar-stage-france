@@ -1440,7 +1440,7 @@ class TestQueryRotation(unittest.TestCase):
 
 
 SCHEDULED_XRAY_HOUR = datetime.now(timezone.utc).replace(
-    hour=scan.LINKEDIN_POSTS_RUN_HOURS_UTC[0], minute=5, second=0, microsecond=0,
+    hour=6, minute=5, second=0, microsecond=0,
 )
 
 
@@ -1600,26 +1600,45 @@ class TestLinkedInPostsSource(unittest.TestCase):
         self.assertIn("crédits Exa épuisés", status.note)
         self.assertIn("crédits Exa épuisés", scan.status_label(status))
 
-    def test_off_schedule_run_is_deferred_without_any_network_call(self):
-        # 1000 crédits Tavily/mois : hors créneau, aucune requête, rotation
-        # intacte, et le statut "deferred" ne confirme jamais une absence.
+    def test_run_too_soon_after_previous_pass_is_deferred_without_network(self):
+        # 1000 crédits Tavily/mois : moins de TAVILY_MIN_INTERVAL_HOURS après
+        # le dernier passage, aucune requête, rotation intacte, et le statut
+        # "deferred" ne confirme jamais une absence.
         provider = FakeXRayProvider([[xray_result()]])
-        off_schedule = SCHEDULED_XRAY_HOUR.replace(hour=12)
-        self.assertNotIn(12, scan.LINKEDIN_POSTS_RUN_HOURS_UTC)
         with tempfile.TemporaryDirectory() as tmp:
             rotation_path = Path(tmp) / "rotation.json"
+            last = SCHEDULED_XRAY_HOUR - timedelta(hours=scan.TAVILY_MIN_INTERVAL_HOURS - 1)
+            scan.save_rotation_index(3, rotation_path, ran_at=last)
+            before = rotation_path.read_text()
             offers, status = scan.fetch_linkedin_posts_all(
                 "maroc",
                 domains=self.CATALOG, active_ids=list(self.CATALOG),
                 provider=provider, rotation_path=rotation_path,
-                now=off_schedule,
+                now=SCHEDULED_XRAY_HOUR,
             )
             self.assertEqual(offers, [])
             self.assertEqual(status.status, "deferred")
             self.assertEqual(provider.calls, [])
-            self.assertFalse(rotation_path.exists())
-        self.assertIn("créneaux", status.note)
+            self.assertEqual(rotation_path.read_text(), before)
+        self.assertIn("prochain passage", status.note)
         self.assertIn("différé", scan.chip_hint(status, 0))
+
+    def test_tavily_pass_runs_at_any_hour_once_interval_elapsed(self):
+        # Les runs planifiés GitHub arrivent à des heures imprévisibles :
+        # seule compte la durée écoulée depuis le dernier passage.
+        with tempfile.TemporaryDirectory() as tmp:
+            rotation_path = Path(tmp) / "rotation.json"
+            odd_hour = SCHEDULED_XRAY_HOUR.replace(hour=0, minute=29)
+            self.assertEqual(scan.tavily_run_deferral(rotation_path, odd_hour), "")
+            scan.save_rotation_index(1, rotation_path, ran_at=odd_hour)
+            later = odd_hour + timedelta(hours=scan.TAVILY_MIN_INTERVAL_HOURS)
+            self.assertNotEqual(scan.tavily_run_deferral(
+                rotation_path, later - timedelta(minutes=1)), "")
+            self.assertEqual(scan.tavily_run_deferral(rotation_path, later), "")
+            # Un curseur sans passage conserve l'heure précédente.
+            scan.save_rotation_index(2, rotation_path)
+            self.assertEqual(scan.load_rotation_state(rotation_path)["last_run_at"],
+                             odd_hour.isoformat(timespec="seconds"))
 
     def test_source_fresh_result_without_date_is_accepted_not_rejected(self):
         # Tavily applique time_range=day côté serveur : la fenêtre est
@@ -1733,7 +1752,7 @@ class TestLinkedInPostsSource(unittest.TestCase):
                 "maroc",
                 domains=self.CATALOG, active_ids=list(self.CATALOG),
                 provider=FakeXRayProvider([]), rotation_path=rotation_path,
-                now=SCHEDULED_XRAY_HOUR,
+                now=SCHEDULED_XRAY_HOUR + timedelta(hours=scan.TAVILY_MIN_INTERVAL_HOURS),
             )
             second_index = json.loads(rotation_path.read_text())["next_index"]
             self.assertNotEqual(first_index, second_index)
@@ -2126,7 +2145,7 @@ class TestDashboard(unittest.TestCase):
                   if not line.lstrip().startswith("#")]
         crons = [line.split("cron:", 1)[1].strip().strip('"')
                  for line in active if "cron:" in line]
-        self.assertEqual(crons, ["7 6-21 * * *"])
+        self.assertEqual(crons, ["41 6-21 * * *"])
         self.assertTrue(any("workflow_dispatch" in line for line in active))
         self.assertTrue(any("cancel-in-progress: false" in line for line in active))
         self.assertTrue(any("timeout-minutes:" in line for line in active))
@@ -2348,13 +2367,16 @@ class TestMoroccanLocalSources(unittest.TestCase):
             {"url": "https://www.dreamjob.ma/stage/", "title": "Stages"}))
 
     def test_maroc_sites_fetch_slot_budget_and_credentials(self):
-        off_slot = self.NOW.replace(hour=12)
-        _, status = scan.fetch_maroc_sites_all("maroc", now=off_slot)
-        self.assertEqual(status.status, "deferred")
-        slot = self.NOW.replace(hour=scan.LINKEDIN_POSTS_RUN_HOURS_UTC[0])
-        with mock.patch.dict(os.environ, {"TAVILY_API_KEY": ""}):
-            _, status = scan.fetch_maroc_sites_all("maroc", now=slot)
-        self.assertEqual(status.status, "disabled_missing_credentials")
+        slot = self.NOW
+        with tempfile.TemporaryDirectory() as tmp:
+            recent = Path(tmp) / "recent.json"
+            scan.save_rotation_index(0, recent, ran_at=slot - timedelta(hours=2))
+            _, status = scan.fetch_maroc_sites_all("maroc", now=slot, rotation_path=recent)
+            self.assertEqual(status.status, "deferred")
+            with mock.patch.dict(os.environ, {"TAVILY_API_KEY": ""}):
+                _, status = scan.fetch_maroc_sites_all(
+                    "maroc", now=slot, rotation_path=Path(tmp) / "none.json")
+            self.assertEqual(status.status, "disabled_missing_credentials")
         session = mock.Mock()
         session.post.return_value = mock.Mock(status_code=200, raise_for_status=lambda: None)
         session.post.return_value.json.return_value = {"results": [

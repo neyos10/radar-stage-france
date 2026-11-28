@@ -36,8 +36,8 @@ un radar personnel pour un stage PFE Data (début 2027, 4 à 6 mois).
     14 offres PFE data/IA/IT retenues sur 128 publiées en 7 jours.
   - **Sites Maroc** : pages d'offre de ReKrute, Emploi.ma et Dreamjob
     trouvées via l'index de l'API Tavily (jamais de crawl direct : ReKrute
-    l'interdit, Emploi.ma oppose un anti-bot). Mêmes créneaux que LinkedIn
-    Posts, 5 requêtes rotatives par créneau.
+    l'interdit, Emploi.ma oppose un anti-bot). Même rythme que LinkedIn
+    Posts, 5 requêtes rotatives par passage.
   - Ces deux sources publient des titres éditoriaux (« X recrute des
     stagiaires PFE en IT, data… ») : le mot « data » seul y compte comme
     positif, « recrute/recrutement » n'est pas pénalisé et un mot positif en
@@ -84,8 +84,8 @@ un radar personnel pour un stage PFE Data (début 2027, 4 à 6 mois).
 - **Store** : les offres rattachées uniquement à des domaines ou régions
   désactivés sont masquées à l'affichage (pas supprimées). Toute entrée
   qu'aucun run n'a revue depuis 14 jours est purgée.
-- **Planification** : un seul scan, `7 6-21 * * *` UTC, soit 7h07–22h07 à
-  Paris en hiver. En été, passer à `7 5-20 * * *` (détail dans
+- **Planification** : un seul scan, `41 6-21 * * *` UTC, soit 7h41–22h41 à
+  Paris en hiver. En été, passer à `41 5-20 * * *` (détail dans
   `.github/workflows/scan.yml`).
 
 Retour à la version multi-domaine : `git checkout v-multi-domaine`.
@@ -228,12 +228,16 @@ site ne demande et ne conserve aucun token GitHub.
   source, pour ne jamais confondre un blocage DuckDuckGo avec des crédits
   Exa/Tavily épuisés.
 
-  Pour préserver le quota gratuit Tavily, la source ne tourne que sur deux
-  créneaux par jour (`LINKEDIN_POSTS_RUN_HOURS_UTC`, 6h et 18h UTC) ; hors
-  créneau le statut est `deferred` et n'affecte aucune offre déjà collectée.
-  Budget par créneau : `LINKEDIN_POSTS_QUERY_BUDGET` (4 requêtes) × 2
-  régions ≈ 16 crédits/jour, soit ~480/mois sur les 1000 gratuits. Curseur de
-  rotation persisté dans `data/linkedin_posts_rotation.json`.
+  Pour préserver le quota gratuit Tavily, les sources Tavily (LinkedIn Posts
+  et Sites Maroc) tournent au plus une fois toutes les
+  `TAVILY_MIN_INTERVAL_HOURS` (11 h), quelle que soit l'heure du run : GitHub
+  déclenche les runs planifiés à des heures imprévisibles, et les anciens
+  créneaux fixes (6 h et 18 h UTC) n'étaient jamais atteints. Entre deux
+  passages, le statut est `deferred` et n'affecte aucune offre déjà
+  collectée. Budget : ~26 crédits/jour (posts « advanced » + Sites Maroc),
+  soit ~780/mois sur les 1000 gratuits. Curseur et heure du dernier passage
+  persistés dans `data/linkedin_posts_rotation.json` et
+  `data/maroc_sites_rotation.json`.
 
   Contrairement aux autres sources, LinkedIn Posts n'interroge qu'un
   sous-ensemble rotatif du catalogue par run : ne pas retrouver une offre à

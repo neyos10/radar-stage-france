@@ -176,3 +176,13 @@ retirées (`linkedin_extra_queries: []`).
   test contre 2-3 pour LinkedIn. Non scrapés, par choix : LinkedIn connecté
   (CGU, risque de bannissement du compte), APEC / The Muse / Emploi.ma
   (anti-bot), ReKrute (robots.txt l'interdit).
+
+### Mise à jour du 28/11/2026 — planification
+
+- Du 26 au 28/11, GitHub n'a déclenché que 3 runs planifiés sur 32 (minute
+  7), à des heures décalées ; aucun sur les créneaux Tavily fixes, donc Sites
+  Maroc et LinkedIn Posts n'avaient jamais tourné. Correctifs : cron à la
+  minute 41, sources Tavily au plus une fois toutes les 11 h quelle que soit
+  l'heure du run, `timeout-minutes: 45` (un run ralenti par des 429 LinkedIn
+  a duré 28 min).
+- Stagiaires.ma confirmé depuis GitHub Actions : 14 offres Maroc par run.
