@@ -50,7 +50,34 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
+ },
+ "0242022b9bae46b2": {
+  "id": "0242022b9bae46b2",
+  "title": "STAGE – Ingénieur Data Scientist Agentic AI H/F",
+  "company": "Hitachi Rail",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4494202961",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:52.312471+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.312471+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 6
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
   "active": true
  },
  "02d0ced38655f7af": {
@@ -77,8 +104,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "0318c15a65fecc23": {
   "id": "0318c15a65fecc23",
@@ -104,8 +131,35 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
+ },
+ "04702c73b24db8af": {
+  "id": "04702c73b24db8af",
+  "title": "STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F",
+  "company": "Hitachi Rail",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4494224105",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:35:18.849625+00:00",
+  "freshness_verified_at": "2026-11-28T14:35:18.849625+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "048afd050c193fb0": {
   "id": "048afd050c193fb0",
@@ -158,7 +212,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "07e3b1c387065717": {
@@ -212,8 +266,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "0913f3d2b2bd45a6": {
   "id": "0913f3d2b2bd45a6",
@@ -266,7 +320,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "0a650346d53593db": {
@@ -415,7 +469,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:37.501553+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:14.446010+00:00",
   "domains": [
    "data_ia"
   ],
@@ -427,8 +481,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "0d2122867f068be8": {
@@ -469,7 +523,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:39:44.233502+00:00",
-  "freshness_verified_at": "2026-11-27T16:39:44.233502+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.285866+00:00",
   "domains": [
    "data_ia"
   ],
@@ -481,7 +535,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-27T16:47:40+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
@@ -617,7 +671,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "10771e0ef048f846": {
@@ -671,7 +725,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "12a3e000e709abfb": {
@@ -739,7 +793,7 @@
   "date_known": true,
   "date_raw": "2026-11-27T13:21:39.652Z",
   "sort_date": "2026-11-27T13:21:39.652000+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:31.314696+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:12.724718+00:00",
   "domains": [
    "data_ia"
   ],
@@ -751,8 +805,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "15665c4442801f0c": {
@@ -779,7 +833,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "1607b5d160e9155e": {
@@ -887,7 +941,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "170d2c4e72697436": {
@@ -901,7 +955,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:54:34.228578+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.228578+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.352927+00:00",
   "domains": [
    "data_ia"
   ],
@@ -913,7 +967,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -968,7 +1022,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "18351d9aa417a170": {
@@ -1022,7 +1076,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "18673aae54480d63": {
@@ -1051,6 +1105,33 @@
   "last_seen_run": "2026-11-26T16:33:11+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "19d1e4e5ecc6d408": {
+  "id": "19d1e4e5ecc6d408",
+  "title": "Internship / AI & Automation Engineer – Innovation",
+  "company": "Egis en France",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4495831681",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:52.283529+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.283529+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "1a076242e3976396": {
   "id": "1a076242e3976396",
@@ -1103,7 +1184,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "1ab6bf6902942c55": {
@@ -1130,7 +1211,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "1ca217346e7ddd2b": {
@@ -1198,7 +1279,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:37.774808+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:14.278411+00:00",
   "domains": [
    "data_ia"
   ],
@@ -1210,8 +1291,35 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
+ },
+ "1e0574783a59b978": {
+  "id": "1e0574783a59b978",
+  "title": "Stagiaire HR Data Analyst",
+  "company": "Richemont",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4487327328",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:35:18.869047+00:00",
+  "freshness_verified_at": "2026-11-28T14:35:18.869047+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
   "active": true
  },
  "1e227a5321b23f1a": {
@@ -1292,8 +1400,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "2111583ca64cec29": {
   "id": "2111583ca64cec29",
@@ -1346,7 +1454,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "23e677289366b6f5": {
@@ -1373,7 +1481,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "249b22bb6e7afbc9": {
@@ -1399,8 +1507,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "250578c0520ca2b4": {
@@ -1427,8 +1535,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "2526b22ff1f50539": {
   "id": "2526b22ff1f50539",
@@ -1673,6 +1781,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "297bb18a2c630909": {
+  "id": "297bb18a2c630909",
+  "title": "STAGE CONCEPTION, ADMINISTRATION ET OPTIMISATION D’UNE BASE DE DONNEE ARCHIVE SURF CENTRALISEE F/H - 35_GIS_stg",
+  "company": "Saipem",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4480517067",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:11.988088+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:11.988088+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
  "2a0b69086ef65698": {
   "id": "2a0b69086ef65698",
   "title": "Consultante / Consultant Data & IA - Stage",
@@ -1805,7 +1940,34 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
+ },
+ "2c5074f39b1703d2": {
+  "id": "2c5074f39b1703d2",
+  "title": "Internship - Environmental Data Scientist (Tropical Cyclones)",
+  "company": "Africa Specialty Risks",
+  "location": "Maroc",
+  "url": "https://ma.indeed.com/viewjob?jk=a79cd4a15d4f4b0f",
+  "source": "Indeed",
+  "date": "2026-11-28",
+  "date_known": true,
+  "date_raw": "2026-11-28",
+  "sort_date": "2026-11-28T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:17.515823+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 5
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "2d0cd8c5014faa47": {
@@ -1819,7 +1981,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:45.222443+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:45.222443+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.289662+00:00",
   "domains": [
    "data_ia"
   ],
@@ -1827,11 +1989,11 @@
    "france"
   ],
   "domain_scores": {
-   "data_ia": 4
+   "data_ia": 3
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -1873,7 +2035,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:45.198107+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:45.198107+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.293809+00:00",
   "domains": [
    "data_ia"
   ],
@@ -1885,7 +2047,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -2102,8 +2264,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "32cd776a06454ee0": {
   "id": "32cd776a06454ee0",
@@ -2210,7 +2372,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "37dbaa3183859e4d": {
@@ -2224,7 +2386,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:40:25.371224+00:00",
-  "freshness_verified_at": "2026-11-27T16:40:25.371224+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.294898+00:00",
   "domains": [
    "data_ia"
   ],
@@ -2236,7 +2398,7 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-27T16:47:40+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
@@ -2318,7 +2480,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "3916476f708692ed": {
@@ -2372,7 +2534,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "3c8d9efa399a29f4": {
@@ -2426,7 +2588,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "3e2365358e3900d1": {
@@ -2453,8 +2615,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "3fd1599389013047": {
   "id": "3fd1599389013047",
@@ -2534,7 +2696,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "40e49037aae311ef": {
@@ -2588,7 +2750,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "412723af6acf141e": {
@@ -2615,7 +2777,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T15:32:00+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "41469bf19ab60781": {
@@ -2696,7 +2858,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "432057eb14ea609b": {
@@ -2749,8 +2911,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "446806987bcdd458": {
@@ -2804,7 +2966,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:21:15+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "46eb8f5cf05d1262": {
@@ -2831,7 +2993,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "472d7385b789f9e4": {
@@ -2912,7 +3074,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:21:15+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "478c964e2b580f7d": {
@@ -2939,7 +3101,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "47912586fb5c2709": {
@@ -3115,7 +3277,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:54:34.412213+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.412213+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.583479+00:00",
   "domains": [
    "data_ia"
   ],
@@ -3127,7 +3289,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -3182,8 +3344,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "500053914ae4a3ba": {
   "id": "500053914ae4a3ba",
@@ -3209,7 +3371,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T16:33:11+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "502f39abce75832c": {
@@ -3238,6 +3400,60 @@
   "last_seen_run": "2026-11-25T03:34:12+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "507c3fcb5f088bcf": {
+  "id": "507c3fcb5f088bcf",
+  "title": "Stage - Machine learning pour le diagnostic des défauts non francs dans les câbles-Saclay-H/F",
+  "company": "CEA",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4479368853",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:35:18.856759+00:00",
+  "freshness_verified_at": "2026-11-28T14:35:18.856759+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
+ "50d412a3fe3f0438": {
+  "id": "50d412a3fe3f0438",
+  "title": "Stage Ingénieur Data/IA - F/H",
+  "company": "Niji",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4486254416",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:52.280733+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.280733+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "50e463fe140ad173": {
   "id": "50e463fe140ad173",
@@ -3317,7 +3533,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "5444c510369ee18c": {
@@ -3344,7 +3560,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "54869143d0e1a742": {
@@ -3358,7 +3574,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:45.102457+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:45.102457+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.292629+00:00",
   "domains": [
    "data_ia"
   ],
@@ -3366,11 +3582,11 @@
    "france"
   ],
   "domain_scores": {
-   "data_ia": 7
+   "data_ia": 3
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -3400,6 +3616,33 @@
   "last_seen_run": "2026-11-25T03:34:12+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "557b97439d714f64": {
+  "id": "557b97439d714f64",
+  "title": "🔹 Stage PFE – Business Analyst en Data Analytics & IA appliquées au Pilotage Commercial et à l'Automatisation…",
+  "company": "Post LinkedIn",
+  "location": "Maroc",
+  "url": "https://www.linkedin.com/posts/alkhdma-maroc-8b3a29182_emploi-recrutement-offredemploi-activity-7531638757826170880-J69S",
+  "source": "LinkedIn Posts",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:31:13.866536+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:13.866536+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 1
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "55d503cd3f37efa3": {
   "id": "55d503cd3f37efa3",
@@ -3452,7 +3695,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "5699ee90da5e8eea": {
@@ -3506,7 +3749,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "56f67bcdc01bff85": {
@@ -3560,7 +3803,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "5817eed8df159168": {
@@ -3589,6 +3832,33 @@
   "last_seen_run": "2026-11-26T16:33:11+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "594ca62c2816f16d": {
+  "id": "594ca62c2816f16d",
+  "title": "Stage - Data Scientist Environnemental (Cyclones Tropicaux)",
+  "company": "Africa Specialty Risks",
+  "location": "Casablanca, Maroc",
+  "url": "https://www.stagiaires.ma/stage-emploi-maroc/8367-stage-data-scientist-environnemental-cyclones-tropicaux",
+  "source": "Stagiaires.ma",
+  "date": "2026-11-28",
+  "date_known": true,
+  "date_raw": "2026-11-28T06:11:39.758Z",
+  "sort_date": "2026-11-28T06:11:39.758000+00:00",
+  "freshness_verified_at": "",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 11
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
  },
  "59c9016655a5830e": {
   "id": "59c9016655a5830e",
@@ -3694,8 +3964,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "5be76329f66059da": {
@@ -3803,7 +4073,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "5f5b9202202e8418": {
@@ -3817,7 +4087,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:42.108145+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:15.780855+00:00",
   "domains": [
    "data_ia"
   ],
@@ -3829,8 +4099,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "5f9570d1adf8a3fb": {
@@ -3964,8 +4234,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "630f1c5b91649041": {
@@ -4006,7 +4276,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:45:43.744277+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.279445+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.403693+00:00",
   "domains": [
    "data_ia"
   ],
@@ -4014,11 +4284,11 @@
    "maroc"
   ],
   "domain_scores": {
-   "data_ia": 3
+   "data_ia": 4
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -4046,7 +4316,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "6449ebfc05f39db1": {
@@ -4127,8 +4397,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "664c4e558554d3d4": {
   "id": "664c4e558554d3d4",
@@ -4154,7 +4424,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "670d90e3bca60015": {
@@ -4207,8 +4477,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "67f176d4868bbb96": {
@@ -4235,7 +4505,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "68798370893845b7": {
@@ -4478,7 +4748,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "6eef119431d47b47": {
@@ -4532,7 +4802,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "7019fb4350a4c253": {
@@ -4613,7 +4883,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:34:12+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "721d76d686a7b065": {
@@ -4654,7 +4924,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:31.572356+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:11.557678+00:00",
   "domains": [
    "data_ia"
   ],
@@ -4666,8 +4936,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "7509bca4674ef3bf": {
@@ -4802,7 +5072,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "763cc11f939b990e": {
@@ -4829,7 +5099,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "76482b7353dc0478": {
@@ -4910,7 +5180,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "78e13869011aa063": {
@@ -4964,7 +5234,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:21:15+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "7a8080bfbc97bba1": {
@@ -5005,7 +5275,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:45:43.763080+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.303656+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.452162+00:00",
   "domains": [
    "data_ia"
   ],
@@ -5017,7 +5287,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -5032,7 +5302,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:40:25.363536+00:00",
-  "freshness_verified_at": "2026-11-27T16:40:25.363536+00:00",
+  "freshness_verified_at": "2026-11-28T14:35:18.855742+00:00",
   "domains": [
    "data_ia"
   ],
@@ -5044,7 +5314,7 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-27T16:47:40+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
@@ -5072,7 +5342,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "7bea62af6f0d2dba": {
@@ -5099,8 +5369,35 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
+ },
+ "7cb77a26d41429f9": {
+  "id": "7cb77a26d41429f9",
+  "title": "Stagiaire Data Science / IA - Prévision de la ressource en eau (H/F)",
+  "company": "SUEZ",
+  "location": "France",
+  "url": "https://fr.indeed.com/viewjob?jk=16eef1bad84661f2",
+  "source": "Indeed",
+  "date": "2026-11-27",
+  "date_known": true,
+  "date_raw": "2026-11-27",
+  "sort_date": "2026-11-27T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:11.712874+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 12
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
  },
  "7d579b0b37030368": {
   "id": "7d579b0b37030368",
@@ -5126,7 +5423,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "7e27bf1016e556ac": {
@@ -5140,7 +5437,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:44.449125+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.449125+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:11.846345+00:00",
   "domains": [
    "data_ia"
   ],
@@ -5152,7 +5449,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -5167,7 +5464,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:44.764642+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.764642+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.282576+00:00",
   "domains": [
    "data_ia"
   ],
@@ -5175,11 +5472,11 @@
    "france"
   ],
   "domain_scores": {
-   "data_ia": 12
+   "data_ia": 9
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -5275,7 +5572,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:54:34.325732+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.325732+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.473846+00:00",
   "domains": [
    "data_ia"
   ],
@@ -5287,7 +5584,7 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -5315,7 +5612,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "84452f1e6218891a": {
@@ -5342,7 +5639,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "85875d20b41b1227": {
@@ -5396,7 +5693,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "86c5a08fa34e95b3": {
@@ -5477,7 +5774,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "8818d6406213926b": {
@@ -5531,7 +5828,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "893eba1135456d1d": {
@@ -5545,7 +5842,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:45.064350+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:45.064350+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.285089+00:00",
   "domains": [
    "data_ia"
   ],
@@ -5557,7 +5854,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -5747,7 +6044,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "9082974986c93542": {
@@ -5774,7 +6071,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "90c27a9ee0223d33": {
@@ -5801,7 +6098,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "910f721f1cf42d4a": {
@@ -5828,8 +6125,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "9241f7c39c6e4fc1": {
   "id": "9241f7c39c6e4fc1",
@@ -5911,6 +6208,33 @@
   "last_seen_run": "2026-11-26T16:33:11+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "93fd8d9a5396a01a": {
+  "id": "93fd8d9a5396a01a",
+  "title": "STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F",
+  "company": "Hitachi Energy",
+  "location": "France",
+  "url": "https://fr.indeed.com/viewjob?jk=989437c0865f5479",
+  "source": "Indeed",
+  "date": "2026-11-27",
+  "date_known": true,
+  "date_raw": "2026-11-27",
+  "sort_date": "2026-11-27T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:14.227179+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 8
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
  },
  "940d32db4758a5cb": {
   "id": "940d32db4758a5cb",
@@ -6220,7 +6544,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:37:45.194603+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.505619+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:11.901530+00:00",
   "domains": [
    "data_ia"
   ],
@@ -6232,7 +6556,7 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
@@ -6340,8 +6664,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "9c5f3472e3db4664": {
@@ -6557,7 +6881,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "9faa595e51bbd866": {
@@ -6598,7 +6922,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:37.721737+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:14.595745+00:00",
   "domains": [
    "data_ia"
   ],
@@ -6610,8 +6934,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "a0d597ded50eb4e0": {
@@ -6638,7 +6962,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "a22f485275a7e3ce": {
@@ -6692,7 +7016,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "a2e69541149f07ea": {
@@ -6706,7 +7030,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:37:45.304034+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.661996+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:12.024459+00:00",
   "domains": [
    "data_ia"
   ],
@@ -6714,12 +7038,39 @@
    "france"
   ],
   "domain_scores": {
-   "data_ia": 3
+   "data_ia": 7
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
+  "active": true
+ },
+ "a3e755f7efb3475e": {
+  "id": "a3e755f7efb3475e",
+  "title": "Stage - Analyse de données multi-sources pour la maintenance prédictive de l'instrum nucléaire F/H",
+  "company": "EDF",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4496002829",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:11.975733+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:11.975733+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 4
+  },
+  "highlighted": true,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
   "active": true
  },
  "a3f47317ffadaa02": {
@@ -6749,6 +7100,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
+ "a54bcd2f3297880c": {
+  "id": "a54bcd2f3297880c",
+  "title": "Stage PFE – AI Engineer (Possibilité d'embauche)",
+  "company": "TRIGO",
+  "location": "Tanger, Maroc",
+  "url": "https://www.stagiaires.ma/stage-emploi-maroc/8335-stage-pfe-ai-engineer-possibilite-d-embauche",
+  "source": "Stagiaires.ma",
+  "date": "2026-11-28",
+  "date_known": true,
+  "date_raw": "2026-11-28T06:04:28.284Z",
+  "sort_date": "2026-11-28T06:04:28.284000+00:00",
+  "freshness_verified_at": "",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 10
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
+ },
  "a56894a6201cc126": {
   "id": "a56894a6201cc126",
   "title": "PFE DTX 2027",
@@ -6776,6 +7154,33 @@
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": false
  },
+ "a58b653e34bd9098": {
+  "id": "a58b653e34bd9098",
+  "title": "Stagiaire PFE Business Intelligence (H/F)",
+  "company": "Danone",
+  "location": "Maroc",
+  "url": "https://ma.indeed.com/viewjob?jk=aebbba16be1bbaa7",
+  "source": "Indeed",
+  "date": "2026-11-28",
+  "date_known": true,
+  "date_raw": "2026-11-28",
+  "sort_date": "2026-11-28T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:17.067260+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 7
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
+ },
  "a6063f4e2b6c38ea": {
   "id": "a6063f4e2b6c38ea",
   "title": "STAGE - Ingénieur Intelligence Artificielle - Automatisation des Processus Digitaux - F/H",
@@ -6800,7 +7205,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "a747df0734d0110d": {
@@ -6826,8 +7231,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "a7e26980b890ce51": {
@@ -6841,7 +7246,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:48:52.849624+00:00",
-  "freshness_verified_at": "2026-11-28T00:48:52.849624+00:00",
+  "freshness_verified_at": "2026-11-28T14:35:18.834025+00:00",
   "domains": [
    "data_ia"
   ],
@@ -6853,7 +7258,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -6881,7 +7286,34 @@
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
+ },
+ "a8de85b634c0ad1b": {
+  "id": "a8de85b634c0ad1b",
+  "title": "STAGE - DATA ANALYST H/F",
+  "company": "Air Liquide",
+  "location": "France",
+  "url": "https://fr.indeed.com/viewjob?jk=b41ed04de81e8d7f",
+  "source": "Indeed",
+  "date": "2026-11-27",
+  "date_known": true,
+  "date_raw": "2026-11-27",
+  "sort_date": "2026-11-27T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:11.581520+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 7
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "aa8d6da43ccf7503": {
@@ -6908,7 +7340,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "aa9cf6095e2dcd2c": {
@@ -6949,7 +7381,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:44.979116+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.979116+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.276588+00:00",
   "domains": [
    "data_ia"
   ],
@@ -6957,11 +7389,11 @@
    "france"
   ],
   "domain_scores": {
-   "data_ia": 20
+   "data_ia": 12
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -7003,7 +7435,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:28.123635+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:10.406327+00:00",
   "domains": [
    "data_ia"
   ],
@@ -7015,8 +7447,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "abc7e7e36599420f": {
@@ -7030,7 +7462,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:45:43.720118+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.161510+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.287281+00:00",
   "domains": [
    "data_ia"
   ],
@@ -7042,7 +7474,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -7127,6 +7559,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
+ "ae95daca2e110d4a": {
+  "id": "ae95daca2e110d4a",
+  "title": "Stagiaire PFE Business Intelligence (H/F)",
+  "company": "Centrale Danone",
+  "location": "Casablanca, Maroc",
+  "url": "https://www.stagiaires.ma/stage-emploi-maroc/8364-stagiaire-pfe-business-intelligence-h-f",
+  "source": "Stagiaires.ma",
+  "date": "2026-11-28",
+  "date_known": true,
+  "date_raw": "2026-11-28T06:11:04.184Z",
+  "sort_date": "2026-11-28T06:11:04.184000+00:00",
+  "freshness_verified_at": "",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 8
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
+ },
  "afa43b1f3a53f98d": {
   "id": "afa43b1f3a53f98d",
   "title": "Stage PFE – Business Analyst – Data Analytics & IA",
@@ -7151,7 +7610,34 @@
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
+ },
+ "b0188f7ebc041ae2": {
+  "id": "b0188f7ebc041ae2",
+  "title": "Élèves ingénieurs: Saham Bank recrute des stagiaires PFE en IT, data et risques",
+  "company": "Entreprise (voir l'annonce)",
+  "location": "Maroc",
+  "url": "https://www.dreamjob.ma/stage/eleves-ingenieurs-saham-bank-recrute-des-stagiaires-pfe-en-it-data-et-risques",
+  "source": "Sites Maroc",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:31:18.317858+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:18.317858+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 11
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
   "active": true
  },
  "b078a0b5abaa3a7f": {
@@ -7177,8 +7663,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "b1094811e9c75265": {
@@ -7205,7 +7691,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "b165e20a19484467": {
@@ -7232,7 +7718,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "b1cde65e6118227e": {
@@ -7259,7 +7745,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "b1fbe019bf9ba2b4": {
@@ -7367,7 +7853,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "b6e7083886bb2045": {
@@ -7474,8 +7960,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "b8e5d6630b570171": {
@@ -7529,7 +8015,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "bb20a16ffb20df45": {
@@ -7543,7 +8029,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:31.632675+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:12.302563+00:00",
   "domains": [
    "data_ia"
   ],
@@ -7555,8 +8041,35 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
+ },
+ "bb287d51ffb47e31": {
+  "id": "bb287d51ffb47e31",
+  "title": "Stage amélioration des processus transport par la digitalisation et l'IA Bac+5 (H/F)",
+  "company": "Volvo Group",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4495838566",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:35:18.850759+00:00",
+  "freshness_verified_at": "2026-11-28T14:35:18.850759+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
   "active": true
  },
  "bcf1d24c20d2dd80": {
@@ -7609,8 +8122,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "bfdd407a5c285fa0": {
@@ -7637,8 +8150,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "c0a80c3ce23ba80c": {
   "id": "c0a80c3ce23ba80c",
@@ -7651,7 +8164,7 @@
   "date_known": true,
   "date_raw": "2026-09-16",
   "sort_date": "2026-09-16T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-27T16:32:10.661358+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:15.079305+00:00",
   "domains": [
    "data_ia"
   ],
@@ -7663,9 +8176,9 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": false
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
  },
  "c1a22a16494b8baa": {
   "id": "c1a22a16494b8baa",
@@ -7678,7 +8191,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:31.701609+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:11.652010+00:00",
   "domains": [
    "data_ia"
   ],
@@ -7690,8 +8203,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "c1bbcd1d71b349a7": {
@@ -7746,6 +8259,33 @@
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
+  "active": true
+ },
+ "c39a8dfd71b36c5c": {
+  "id": "c39a8dfd71b36c5c",
+  "title": "2 offres de stage PFE en data chez Circet Morocco à Casablanca",
+  "company": "Entreprise (voir l'annonce)",
+  "location": "Casablanca, Maroc",
+  "url": "https://www.dreamjob.ma/stage/2-offres-de-stage-pfe-en-data-chez-circet-morocco-a-casablanca",
+  "source": "Sites Maroc",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:31:18.317858+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:18.317858+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 9
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
   "active": true
  },
  "c4130c9a8fd1e9ce": {
@@ -7826,7 +8366,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "c4ee3443da974801": {
@@ -7880,7 +8420,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "c5eb126f1b94156c": {
@@ -7934,8 +8474,35 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
+ },
+ "c6f98d24a5cfb8ed": {
+  "id": "c6f98d24a5cfb8ed",
+  "title": "Circet Morocco recrute 2 stagiaires PFE en data | Joblia Maroc",
+  "company": "Post LinkedIn",
+  "location": "Maroc",
+  "url": "https://www.linkedin.com/posts/joblia-maroc-134ab1430_circet-morocco-recrute-2-stagiaires-pfe-en-activity-7531826089732534272-0UDJ",
+  "source": "LinkedIn Posts",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:31:13.851760+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:13.851760+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 9
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "c771930abcdba37b": {
   "id": "c771930abcdba37b",
@@ -7991,6 +8558,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "c99c82b7f5748375": {
+  "id": "c99c82b7f5748375",
+  "title": "Stagiaire Chargé d'études Stratégiques, DATA et Intelligence Artificielle",
+  "company": "GRDF",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4495845634",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:52.295575+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.295575+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
  "c9c62de40dcbf1f7": {
   "id": "c9c62de40dcbf1f7",
   "title": "Stage - Intelligence Artificielle au service des métiers de l'Optimisation Énergétique F/H",
@@ -8015,8 +8609,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "ca0ad584169319b9": {
   "id": "ca0ad584169319b9",
@@ -8045,6 +8639,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "cc0de100b8ea5ea7": {
+  "id": "cc0de100b8ea5ea7",
+  "title": "Internship / AI &amp; Automation Engineer – Innovation",
+  "company": "L'Usine Nouvelle",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4494250257",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:52.291699+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.291699+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
  "cdb2a56b3d4683a2": {
   "id": "cdb2a56b3d4683a2",
   "title": "STAGE - Ingénieur en solution ML/IA pour la santé (F/H)",
@@ -8056,7 +8677,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:38:27.821842+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:45.025406+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.277459+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8064,11 +8685,11 @@
    "france"
   ],
   "domain_scores": {
-   "data_ia": 7
+   "data_ia": 3
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
@@ -8164,7 +8785,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:44.866187+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.866187+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.278410+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8172,11 +8793,11 @@
    "france"
   ],
   "domain_scores": {
-   "data_ia": 5
+   "data_ia": 3
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -8231,8 +8852,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "d46f34898f1fb2b1": {
   "id": "d46f34898f1fb2b1",
@@ -8257,8 +8878,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "d4abf91e0d05e16f": {
@@ -8299,7 +8920,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:54:34.366061+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.366061+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.513853+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8307,11 +8928,11 @@
    "maroc"
   ],
   "domain_scores": {
-   "data_ia": 3
+   "data_ia": 6
   },
   "highlighted": true,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -8326,7 +8947,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:54:34.193071+00:00",
-  "freshness_verified_at": "2026-11-28T00:54:34.193071+00:00",
+  "freshness_verified_at": "2026-11-28T14:39:55.318196+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8338,7 +8959,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-28T00:58:10+00:00",
   "active": true
  },
@@ -8365,8 +8986,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "d84377128c1c05b1": {
@@ -8420,7 +9041,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "d9e66443e049deea": {
@@ -8447,8 +9068,35 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
+ },
+ "db683ebad31d1448": {
+  "id": "db683ebad31d1448",
+  "title": "Stagiaire PFE – Systèmes Embarqués, Automobile & IA (H/F)",
+  "company": "CGI",
+  "location": "Casablanca, Maroc",
+  "url": "https://www.stagiaires.ma/stage-emploi-maroc/8351-stagiaire-pfe-systemes-embarques-automobile-ia-h-f",
+  "source": "Stagiaires.ma",
+  "date": "2026-11-28",
+  "date_known": true,
+  "date_raw": "2026-11-28T06:08:05.254Z",
+  "sort_date": "2026-11-28T06:08:05.254000+00:00",
+  "freshness_verified_at": "",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 6
+  },
+  "highlighted": true,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
  },
  "dc709afae6294773": {
   "id": "dc709afae6294773",
@@ -8488,7 +9136,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-27T16:37:45.217987+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.550689+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:11.932204+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8500,7 +9148,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
@@ -8558,6 +9206,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "df10ec3db843d6d1": {
+  "id": "df10ec3db843d6d1",
+  "title": "STAGE – Ingénieur Data Scientist Agentic AI H/F",
+  "company": "Hitachi Energy",
+  "location": "France",
+  "url": "https://fr.indeed.com/viewjob?jk=f6a1533594e129db",
+  "source": "Indeed",
+  "date": "2026-11-27",
+  "date_known": true,
+  "date_raw": "2026-11-27",
+  "sort_date": "2026-11-27T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:11.748446+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 12
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
+ },
  "df1562511324c66a": {
   "id": "df1562511324c66a",
   "title": "Product Data Analyst - Midcore & Puzzle Games - Internship",
@@ -8569,7 +9244,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:31.679490+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:11.692329+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8581,8 +9256,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "df9983f753b8116b": {
@@ -8905,8 +9580,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "e4bf772528a0ce6d": {
@@ -8990,6 +9665,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
+ "e923f2273bc21b9f": {
+  "id": "e923f2273bc21b9f",
+  "title": "Stagiaire PFE – Infrastructure IT, Cloud & Transformation Digitale (H/F)",
+  "company": "CGI",
+  "location": "Casablanca, Maroc",
+  "url": "https://www.stagiaires.ma/stage-emploi-maroc/8349-stagiaire-pfe-infrastructure-it-cloud-transformation-digitale-h-f",
+  "source": "Stagiaires.ma",
+  "date": "2026-11-28",
+  "date_known": true,
+  "date_raw": "2026-11-28T06:07:56.562Z",
+  "sort_date": "2026-11-28T06:07:56.562000+00:00",
+  "freshness_verified_at": "",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": true,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": true
+ },
  "e9f4d3d20ed2c600": {
   "id": "e9f4d3d20ed2c600",
   "title": "STAGE – Ingénieur Computer Vision H/F",
@@ -9014,8 +9716,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
-  "active": true
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
+  "active": false
  },
  "eacbadd22886abdf": {
   "id": "eacbadd22886abdf",
@@ -9257,8 +9959,35 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
+ },
+ "f17c366c3f92738e": {
+  "id": "f17c366c3f92738e",
+  "title": "Stage : Développement d'un EMC Digital Twin basé sur l'IA pour la prédiction des risque CEM véhicule",
+  "company": "Stellantis",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4494203792",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:33:52.279514+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:52.279514+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": true,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "f183c77e55642447": {
   "id": "f183c77e55642447",
@@ -9284,7 +10013,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "f18d109ac937e8f7": {
@@ -9338,7 +10067,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "f1a6a214e40fd460": {
@@ -9365,7 +10094,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "f23fc0070711a198": {
@@ -9419,7 +10148,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "f38ff91e4768d65a": {
@@ -9473,7 +10202,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "f4f3a30109d4c0e0": {
@@ -9527,7 +10256,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "f68f32d5928cbff3": {
@@ -9608,7 +10337,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "f71bb70cde71d396": {
@@ -9690,6 +10419,33 @@
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
+  "active": true
+ },
+ "f91c510d0ade1c36": {
+  "id": "f91c510d0ade1c36",
+  "title": "Stage - Data Management & IA appliquée aux référentiels de fonds H/F",
+  "company": "CACEIS",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4486242080",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-28T14:35:18.836480+00:00",
+  "freshness_verified_at": "2026-11-28T14:35:18.836480+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 6
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "",
   "active": true
  },
  "fa1cb69717dfda68": {
@@ -9824,7 +10580,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:21:15+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "fed2aa6eea46f55c": {
@@ -9838,7 +10594,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T00:47:44.418393+00:00",
-  "freshness_verified_at": "2026-11-28T00:47:44.418393+00:00",
+  "freshness_verified_at": "2026-11-28T14:33:11.815766+00:00",
   "domains": [
    "data_ia"
   ],
@@ -9850,7 +10606,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -9865,7 +10621,7 @@
   "date_known": true,
   "date_raw": "2026-11-27",
   "sort_date": "2026-11-27T00:00:00+00:00",
-  "freshness_verified_at": "2026-11-28T00:29:33.136744+00:00",
+  "freshness_verified_at": "2026-11-28T14:31:12.345733+00:00",
   "domains": [
    "data_ia"
   ],
@@ -9877,8 +10633,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
-  "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": true
  },
  "ff4211b9c49633ba": {
@@ -9905,7 +10661,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  },
  "ff9c3245064c6495": {
@@ -9932,7 +10688,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T00:58:10+00:00",
+  "last_seen_success": "2026-11-28T14:41:06+00:00",
   "active": false
  }
 }
