@@ -74,5 +74,13 @@
     "max_pages_per_company": 4,
     "cache_days": 21,
     "page_delay_s": 1.0
+  },
+  "application_check": {
+    "max_checks_per_run": 120,
+    "max_checks_per_host": 40,
+    "delay_s": 1.0,
+    "recheck_open_hours": 24,
+    "retry_base_hours": 12,
+    "retry_max_hours": 72
   }
 }

@@ -1324,3 +1324,48 @@ a.recruiter-name {
   }
 }
 
+/* ------------------------------------------------------------------
+   Ouverture des candidatures
+   ------------------------------------------------------------------ */
+.metrics {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.tag.unverified {
+  border: 1px dashed rgba(245, 189, 79, 0.55);
+  background: var(--amber-soft);
+  color: var(--warning);
+}
+
+.tag.closed {
+  background: rgba(251, 113, 133, 0.14);
+  color: var(--danger);
+}
+
+.date-item.app-status.open dd {
+  color: var(--success);
+  font-weight: 650;
+}
+
+.date-item.app-status.unknown dd {
+  color: var(--warning);
+}
+
+.date-item.app-status.closed dd {
+  color: var(--danger);
+}
+
+.date-item.app-status {
+  flex-basis: 100%;
+}
+
+.date-item.app-status dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.job[data-app-status="closed"] {
+  border-style: dashed;
+  border-color: rgba(251, 113, 133, 0.35);
+}
+

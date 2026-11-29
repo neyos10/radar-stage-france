@@ -14,6 +14,7 @@
 
   const STATUS_LABELS = {todo: "Pas encore postulé", applied: "Déjà postulé", all: "Toutes"};
   const CONTACT_LABELS = {"*": "Tous", todo: "Non contacté", done: "Contacté"};
+  const OPENING_LABELS = {active: "ouvertes ou non vérifiées", verified: "ouvertes vérifiées", closed: "fermées (archives)"};
   const AGE_LABELS = {"12": "12 h", "24": "24 h", "72": "3 jours", "168": "7 jours", "720": "30 jours"};
   const SORT_LABELS = {desc: "plus récentes d’abord", asc: "plus anciennes d’abord", score: "meilleur score"};
   const HOUR_MS = 60 * 60 * 1000;
@@ -24,7 +25,7 @@
 
   const DEFAULT_STATE = Object.freeze({
     source: "*", domain: "*", region: CONFIG.defaultRegion || "*",
-    status: "todo", contact: "*", age: "*", includeUnknown: false,
+    status: "todo", contact: "*", opening: "active", age: "*", includeUnknown: false,
     sort: "desc", highlight: false, search: ""
   });
   let state = {...DEFAULT_STATE};
@@ -173,12 +174,18 @@
     const contactMatches = ignore === "contact" || state.contact === "*" ||
       (state.contact === "done" ? people.some(id => contacted.has(id))
         : people.some(id => !contacted.has(id)));
+    // Ouverture des candidatures (source/ATS) : indépendante du suivi
+    // personnel « Déjà postulé ». Les offres fermées ne sortent qu'en archives.
+    const appStatus = job.dataset.appStatus || "unknown";
+    const openingMatches = ignore === "opening" ||
+      (state.opening === "closed" ? appStatus === "closed"
+        : state.opening === "verified" ? appStatus === "open" : appStatus !== "closed");
     const ageMatches = ignore === "age" || state.age === "*" ||
       inPublicationWindow(job, Number(state.age), now, state.includeUnknown);
     const highlightMatches = !state.highlight || job.dataset.highlight === "1";
     const searchMatches = !state.search || normalizeText(job.dataset.search).includes(state.search);
     return sourceMatches && domainMatches && regionMatches && statusMatches &&
-      contactMatches && ageMatches && highlightMatches && searchMatches;
+      contactMatches && openingMatches && ageMatches && highlightMatches && searchMatches;
   }
 
   function setCount(selector, value) {
@@ -198,6 +205,11 @@
     setCount("#contactAllCount", forContact.length);
     setCount("#contactTodoCount", withPeople.filter(job => recruiterIds(job).some(id => !contacted.has(id))).length);
     setCount("#contactDoneCount", withPeople.filter(job => recruiterIds(job).some(id => contacted.has(id))).length);
+
+    const forOpening = jobs.filter(job => matches(job, now, "opening"));
+    setCount("#openingActiveCount", forOpening.filter(job => job.dataset.appStatus !== "closed").length);
+    setCount("#openingVerifiedCount", forOpening.filter(job => job.dataset.appStatus === "open").length);
+    setCount("#openingClosedCount", forOpening.filter(job => job.dataset.appStatus === "closed").length);
 
     const forAge = jobs.filter(job => matches(job, now, "age"));
     $$("[data-age-count]").forEach(node => {
@@ -279,6 +291,7 @@
     const parts = [
       `Candidature : ${STATUS_LABELS[state.status]}`,
       `Recruteurs : ${CONTACT_LABELS[state.contact]}`,
+      `Offres : ${OPENING_LABELS[state.opening] || state.opening}`,
       `Publication : ${state.age === "*" ? "toutes" : AGE_LABELS[state.age]}`,
       `Pays : ${labelFor(CONFIG.regionLabels || {}, state.region, "Tous")}`,
       `Source : ${state.source === "*" ? "Toutes" : state.source}`,
@@ -306,6 +319,7 @@
     pick(".region-chip", "region", state.region);
     pick(".status-chip", "status", state.status);
     pick(".contact-chip", "contact", state.contact);
+    pick(".opening-chip", "opening", state.opening);
     pick(".age-chip", "age", state.age);
     pick(".sort-chip", "sort", state.sort);
     if (elements.highlightFilter) {
@@ -452,6 +466,7 @@
     if (chip.classList.contains("source-chip")) return setFilter("source", chip.dataset.src);
     if (chip.classList.contains("status-chip")) return setFilter("status", chip.dataset.status);
     if (chip.classList.contains("contact-chip")) return setFilter("contact", chip.dataset.contact);
+    if (chip.classList.contains("opening-chip")) return setFilter("opening", chip.dataset.opening);
     if (chip.classList.contains("domain-chip")) return setFilter("domain", chip.dataset.domain);
     if (chip.classList.contains("region-chip")) return setFilter("region", chip.dataset.region);
     if (chip.classList.contains("age-chip")) return setFilter("age", chip.dataset.age);

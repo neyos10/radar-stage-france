@@ -135,6 +135,26 @@ un radar personnel pour un stage PFE Data (début 2027, 4 à 6 mois).
   e-mail n'est inventé ; sans personne vérifiée, la carte affiche « Aucun
   recruteur vérifié trouvé » et le meilleur canal officiel. Budget :
   `config.json` → `recruiter_search` (2 recherches par scan, cache 21 jours).
+- **Ouverture des candidatures** (`application_status.py`, avant la recherche
+  de recruteurs) : chaque offre affichable reçoit `applicationStatus`
+  (open / closed / unknown), `applicationStatusReason`,
+  `applicationStatusSourceUrl`, `applicationStatusCheckedAt`,
+  `applicationDeadline` et `closedAt`. Fermée seulement sur preuve explicite :
+  date limite dépassée (validThrough ou texte de l'annonce), phrase de
+  fermeture explicite même en HTTP 200, statut inactif de l'API
+  SmartRecruiters, 404/410 ou page « offre non trouvée » confirmés par une
+  seconde requête, redirection vers une page de suppression. 401/403/429,
+  CAPTCHA, connexion, timeout, erreur serveur ou page JavaScript → « unknown »
+  (dernière vérification fiable conservée, nouvel essai à 12 h puis 24 h,
+  48 h, 72 h max). L'absence d'une offre dans une recherche ne la ferme pas.
+  LinkedIn et Indeed ne sont jamais lus (robots.txt / connexion) : une offre
+  listée par leur recherche au scan courant compte comme ouverte, sinon
+  « Ouverture non vérifiée ». Date limite sans heure : ouverte jusqu'à
+  23:59:59 dans le fuseau du pays (hypothèse enregistrée). Les offres fermées
+  quittent la liste et les compteurs actifs mais restent en archives
+  (filtre « Fermées (archives) », 120 jours) pour garder l'historique de
+  suivi. Budget : `config.json` → `application_check` (120 requêtes par
+  scan, 40 par domaine, revalidation des offres ouvertes toutes les 24 h).
 - **Suivi personnel** : ouvrir une annonce (titre ou « Ouvrir l'annonce »)
   la marque « Déjà postulé » ; ouvrir un profil recruteur le marque
   « Contacté » ; une notification permet d'annuler. Statuts dans le

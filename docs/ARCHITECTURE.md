@@ -226,3 +226,24 @@ retirées (`linkedin_extra_queries: []`).
   notification « Annuler ». Statuts : `localStorage` (clés historiques
   conservées) ; filtres : `sessionStorage` de l'onglet.
 
+### Mise à jour du 29/11/2026 — offres aux candidatures fermées
+
+- Module `application_status.py`, appelé dans `main()` après la
+  réconciliation du store et avant `enrich_recruiters` (les offres fermées ne
+  consomment aucun budget de recherche).
+- Calibrage sur pages réelles : le pied de page d'une annonce France Travail
+  ouverte contient « offre déjà pourvue » → seules des phrases complètes de
+  fermeture sont reconnues. Annonce France Travail clôturée : 404 + « n'est
+  plus en ligne (offre clôturée) ». Postule.ma : 404 + « Cette offre n'est
+  plus disponible ». Stagiaires.ma : HTTP 200 titré « Offre non trouvée ».
+  Indeed : 401 ; Welcome to the Jungle : 403.
+- Essai réel sur 953 offres (43 s, 50 pages) : 578 ouvertes, 1 fermée
+  (France Travail, vérifiée à la main), 374 non vérifiables (LinkedIn 270,
+  Indeed 104).
+- Store : une offre fermée échappe à la purge des 14 jours et reste en
+  archive 120 jours (`ARCHIVE_RETENTION_DAYS`) avec le même identifiant, pour
+  garder « Déjà postulé » et les contacts associés.
+- Correctif : `load_offer_store` / `save_offer_store` lisaient un chemin
+  par défaut figé à l'import ; un test du pipeline écrivait ainsi dans le
+  vrai `data/offers.json` (restauré, test désormais protégé).
+

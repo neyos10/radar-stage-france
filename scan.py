@@ -3239,8 +3239,9 @@ def save_seen(ids: set) -> None:
     SEEN_FILE.write_text(json.dumps(ordered[-SEEN_MAX_ENTRIES:], ensure_ascii=False, indent=1))
 
 
-def load_offer_store(path: Path = OFFERS_FILE) -> dict[str, dict]:
+def load_offer_store(path: Path | None = None) -> dict[str, dict]:
     """Charge le store complet ; son absence est une migration valide."""
+    path = path or OFFERS_FILE
     if not path.exists():
         return {}
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -3253,7 +3254,9 @@ def load_offer_store(path: Path = OFFERS_FILE) -> dict[str, dict]:
     }
 
 
-def save_offer_store(store: dict[str, dict], path: Path = OFFERS_FILE) -> None:
+def save_offer_store(store: dict[str, dict], path: Path | None = None) -> None:
+    # Chemin lu à l'appel (pas figé à l'import) : les tests le redirigent.
+    path = path or OFFERS_FILE
     path.parent.mkdir(parents=True, exist_ok=True)
     ordered = {offer_id_value: store[offer_id_value] for offer_id_value in sorted(store)}
     path.write_text(json.dumps(ordered, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -3369,9 +3372,37 @@ def reconcile_offer_store(found_offers: list[dict], statuses: list[SourceStatus]
         # confirmer absentes : région ou source désactivée, source rotative.
         last_sighting = last_seen_run or first_seen
         stale = last_sighting is not None and last_sighting < cutoff
+        if offer.get("applicationStatus") == "closed":
+            # Archive de l'historique de candidature : gardée après fermeture.
+            closed_at = _store_datetime(offer.get("closedAt", "")) or last_sighting
+            if closed_at is None or closed_at >= run_at - timedelta(days=ARCHIVE_RETENTION_DAYS):
+                continue
         if (first_seen and first_seen < cutoff and confirmed_absent) or stale:
             del merged[offer_id_value]
     return merged
+
+
+ARCHIVE_RETENTION_DAYS = 120
+
+
+def archived_offers_from_store(store: dict[str, dict], now: datetime,
+                               active_domain_ids: list[str] | None = None,
+                               active_region_ids: list[str] | None = None) -> list[dict]:
+    """Offres aux candidatures fermées, gardées pour l'historique."""
+    cutoff = now - timedelta(days=ARCHIVE_RETENTION_DAYS)
+    archived = []
+    for offer in store.values():
+        if offer.get("applicationStatus") != "closed":
+            continue
+        if active_domain_ids is not None and not set(offer.get("domains", [])) & set(active_domain_ids):
+            continue
+        if active_region_ids is not None and not (
+                set(offer.get("regions") or [DEFAULT_REGION_ID]) & set(active_region_ids)):
+            continue
+        closed_at = _store_datetime(offer.get("closedAt", ""))
+        if closed_at is None or closed_at >= cutoff:
+            archived.append(offer)
+    return archived
 
 
 # Sources dont la réponse est la liste complète des offres encore ouvertes
@@ -3698,7 +3729,12 @@ def render_dashboard(offers: list[dict], new_ids: set,
                      active_ids: list[str] | None = None,
                      regions: dict | None = None,
                      active_region_ids: list[str] | None = None,
-                     scan_state: dict | None = None) -> None:
+                     scan_state: dict | None = None,
+                     archived: list[dict] | None = None) -> None:
+    """``offers`` : offres ouvertes ou non vérifiables (liste principale et
+    compteurs) ; ``archived`` : offres aux candidatures fermées, gardées pour
+    l'historique de suivi et masquées par défaut."""
+    archived = archived or []
     domains = domains or DOMAINS
     config = config or APP_CONFIG
     regions = regions or REGIONS
@@ -3735,8 +3771,9 @@ def render_dashboard(offers: list[dict], new_ids: set,
 
     cards = []
     recruiter_total = 0
-    for o in sort_offers(offers):
-        is_new = o["id"] in new_ids
+    archived_ids = {o["id"] for o in archived}
+    for o in sort_offers(offers) + sort_offers(archived):
+        is_new = o["id"] in new_ids and o["id"] not in archived_ids
         published_at, precision = offer_publication(o)
         date_known = bool(published_at)
         oid = html.escape(str(o["id"]), quote=True)
@@ -3774,9 +3811,37 @@ def render_dashboard(offers: list[dict], new_ids: set,
                               f'<span class="precision">({PRECISION_LABELS[precision]})</span>')
         else:
             published_html = '<span class="unknown">Non communiquée par la source</span>'
-        deadline = o.get("deadline", "")
-        deadline_html = (f'<div class="date-item deadline"><dt>Date limite</dt>'
-                         f'<dd>{_time_html(deadline, "day")}</dd></div>' if deadline else "")
+        deadline = o.get("applicationDeadline") or o.get("deadline", "")
+        assumption = o.get("applicationDeadlineAssumption", "")
+        deadline_precision = "datetime" if deadline and not ("sans heure" in assumption
+                                                             or not o.get("applicationDeadline")) else "day"
+        deadline_html = (f'<div class="date-item deadline" title="{html.escape(assumption, quote=True)}">'
+                         f'<dt>Date limite</dt><dd>{_time_html(deadline, deadline_precision)}</dd></div>'
+                         if deadline else "")
+        app_status = "closed" if o["id"] in archived_ids else (
+            o.get("applicationStatus") if o.get("applicationStatus") in {"open", "unknown"} else "unknown")
+        app_reason = html.escape(o.get("applicationStatusReason")
+                                 or "pas encore vérifiée", quote=True)
+        checked = _time_html(o.get("applicationStatusCheckedAt", ""), "datetime")
+        if app_status == "open":
+            app_html = (f'<div class="date-item app-status open" title="{app_reason}"><dt>Candidatures</dt>'
+                        f'<dd>Ouvertes · vérifié {checked}</dd></div>')
+            app_tag = ""
+        elif app_status == "closed":
+            closed_at = _time_html(o.get("closedAt", ""), "datetime")
+            app_html = (f'<div class="date-item app-status closed" title="{app_reason}"><dt>Candidatures</dt>'
+                        f'<dd>Fermées{" le " + closed_at if closed_at else ""} — {app_reason}</dd></div>')
+            app_tag = '<span class="tag closed">Candidatures fermées</span>'
+        else:
+            last = o.get("applicationLastReliableCheck") or {}
+            last_html = (f' · dernière vérification fiable {_time_html(last.get("checked_at"), "datetime")}'
+                         if last.get("checked_at") else "")
+            short_reason = re.sub(r"^non vérifiable\s*:\s*", "", o.get("applicationStatusReason") or
+                                  "pas encore vérifiée", flags=re.I)
+            app_html = (f'<div class="date-item app-status unknown" title="{app_reason}"><dt>Candidatures</dt>'
+                        f'<dd>Non vérifiable — {html.escape(short_reason)}{last_html}</dd></div>')
+            app_tag = f'<span class="tag unverified" title="{app_reason}">Ouverture non vérifiée</span>'
+
         recruiters_html, recruiter_ids = render_recruiters(o)
         recruiter_total += len(recruiter_ids)
         url = safe_url(o["url"])
@@ -3792,7 +3857,8 @@ def render_dashboard(offers: list[dict], new_ids: set,
                data-highlight="{'1' if highlighted else '0'}" data-search="{search_attr}"
                data-published="{_iso_attr(published_at)}" data-precision="{precision}"
                data-first-seen="{_iso_attr(first_seen)}" data-last-seen="{_iso_attr(last_seen)}"
-               data-score="{score}" data-recruiters="{html.escape(','.join(recruiter_ids), quote=True)}">
+               data-score="{score}" data-recruiters="{html.escape(','.join(recruiter_ids), quote=True)}"
+               data-app-status="{app_status}">
         <div class="job-top">
           <div class="job-content">
             <div class="job-heading">
@@ -3805,6 +3871,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
               <div class="date-item"><dt>Détectée</dt><dd>{_time_html(first_seen, "datetime")}</dd></div>
               <div class="date-item"><dt>Revue</dt><dd>{_time_html(last_seen, "datetime")}</dd></div>
               {deadline_html}
+              {app_html}
             </dl>
           </div>
           <div class="job-side">
@@ -3816,7 +3883,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
         <div class="tags" translate="no">{'<span class="tag new">NOUVEAU</span>' if is_new else ''}
           {f'<span class="tag highlight">✓ {html.escape(config["highlight_label"])}</span>' if highlighted else ''}
           {'<span class="tag date-unknown">date inconnue</span>' if not date_known else ''}
-          {tech_tags}{domain_tags}{region_tags}<span class="tag src">{source}</span></div>
+          {app_tag}{tech_tags}{domain_tags}{region_tags}<span class="tag src">{source}</span></div>
         {recruiters_html}
       </article>""")
 
@@ -3945,6 +4012,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
 <section class="metrics" aria-label="Indicateurs du dernier scan" data-live="metrics">
   <article class="metric"><span class="metric-label">Offres actives</span><strong class="metric-value">{len(offers)}</strong><span class="metric-note">sur les {days_window} derniers jours</span></article>
   <article class="metric"><span class="metric-label">Nouvelles</span><strong class="metric-value">{new_offer_count}</strong><span class="metric-note">depuis le scan précédent</span></article>
+  <article class="metric"><span class="metric-label">Offres fermées écartées</span><strong class="metric-value">{len(archived)}</strong><span class="metric-note">candidatures closes, gardées en archives</span></article>
   <article class="metric"><span class="metric-label">Recruteurs vérifiés</span><strong class="metric-value">{recruiter_total}</strong><span class="metric-note">sur {len(active_region_ids)} marchés</span></article>
   <article class="metric"><span class="metric-label">Durée du scan</span><strong class="metric-value">{human_duration(scan_duration_s)}</strong><span class="metric-note">collecte et classement</span></article>
 </section>
@@ -3975,6 +4043,11 @@ def render_dashboard(offers: list[dict], new_ids: set,
     <button class="fchip status-chip on" data-status="todo" aria-pressed="true">Pas encore postulé <b id="todoCount"></b></button>
     <button class="fchip status-chip" data-status="applied" aria-pressed="false">Déjà postulé <b id="appliedCount"></b></button>
     <button class="fchip status-chip" data-status="all" aria-pressed="false">Toutes <b id="allStatusCount"></b></button>
+  </div>
+  <div class="filter-group"><span class="filter-label">Ouverture</span>
+    <button class="fchip opening-chip on" data-opening="active" aria-pressed="true">Ouvertes ou non vérifiées <b id="openingActiveCount"></b></button>
+    <button class="fchip opening-chip" data-opening="verified" aria-pressed="false">Ouvertes vérifiées uniquement <b id="openingVerifiedCount"></b></button>
+    <button class="fchip opening-chip" data-opening="closed" aria-pressed="false">Fermées (archives) <b id="openingClosedCount"></b></button>
   </div>
   <div class="filter-group"><span class="filter-label">Recruteurs</span>
     <button class="fchip contact-chip on" data-contact="*" aria-pressed="true">Tous <b id="contactAllCount"></b></button>
@@ -4116,15 +4189,22 @@ def main() -> None:
     offer_store = reconcile_offer_store(
         list(all_offers.values()), statuses, run_at=run_at
     )
-    dashboard_offers = dashboard_offers_from_store(
+    window_offers = dashboard_offers_from_store(
         offer_store, run_at,
         active_domain_ids=active_ids, active_region_ids=active_region_ids,
     )
+    # Ouverture des candidatures AVANT les recruteurs : aucun budget dépensé
+    # sur une offre fermée.
+    application_check = verify_application_status(window_offers, new_ids, run_at)
+    dashboard_offers = [o for o in window_offers if o.get("applicationStatus") != "closed"]
+    archived = archived_offers_from_store(offer_store, run_at, active_ids, active_region_ids)
     enrichment = enrich_recruiters(dashboard_offers, new_ids, run_at)
     print(f"Dashboard persistant : {len(dashboard_offers)} offres actives · "
-          f"store={len(offer_store)} entrées")
+          f"{len(archived)} fermées en archives · store={len(offer_store)} entrées")
 
     dashboard_url = os.environ.get("DASHBOARD_URL", "")
+    closed_ids = {o["id"] for o in archived}
+    new_offers = [o for o in new_offers if o["id"] not in closed_ids]
     if new_offers:
         if os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASS"):
             try:
@@ -4139,13 +4219,34 @@ def main() -> None:
         validity, validity_message, at=run_at,
         data_version=run_at.strftime("%Y%m%dT%H%M%SZ"),
         extra={"offers": len(dashboard_offers), "new_offers": len(new_offers),
+               "closed_offers": len(archived), "application_status": application_check,
                "recruiters": enrichment})
     save_offer_store(offer_store)
     render_dashboard(dashboard_offers, new_ids, statuses, scan_duration,
                      DOMAINS, APP_CONFIG, active_ids, REGIONS, active_region_ids,
-                     scan_state=state)
+                     scan_state=state, archived=archived)
     save_seen(seen | set(all_offers.keys()))
     save_scan_state(state)
+
+
+def verify_application_status(offers: list[dict], new_ids: set, now: datetime) -> dict:
+    """applicationStatus des offres affichables ; un échec ne bloque pas le scan."""
+    try:
+        import application_status
+        stats = application_status.verify_offers(
+            offers, run_iso=now.isoformat(timespec="seconds"), descriptions=RUN_DESCRIPTIONS,
+            settings=APP_CONFIG.get("application_check", {}), now=now, priority_ids=new_ids)
+    except Exception as exc:
+        print(f"[WARN] vérification des candidatures : {safe_error(exc)}", file=sys.stderr)
+        return {"error": safe_error(exc)[:200]}
+    summary = {"open": stats.open, "closed": stats.closed, "unknown": stats.unknown,
+               "newly_closed": stats.newly_closed, "pages_checked": stats.checked_pages,
+               "skipped_budget": stats.skipped_budget,
+               "reasons": dict(sorted(stats.by_reason.items(), key=lambda kv: -kv[1])[:12])}
+    print(f"Candidatures : {stats.open} ouvertes · {stats.closed} fermées "
+          f"({stats.newly_closed} nouvelles) · {stats.unknown} non vérifiables · "
+          f"{stats.checked_pages} pages vérifiées · {stats.skipped_budget} reportées (budget)")
+    return summary
 
 
 def enrich_recruiters(offers: list[dict], new_ids: set, now: datetime) -> dict:
