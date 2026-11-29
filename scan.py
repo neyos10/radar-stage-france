@@ -40,6 +40,7 @@ Sorties :
   - data/source_status.json : diagnostic détaillé du dernier scan
 """
 
+import gzip
 import hashlib
 import html
 import json
@@ -189,6 +190,7 @@ DEFAULT_REGION_ID = "france"
 SOURCE_NAMES = [
     "LinkedIn", "Indeed", "APEC", "Adzuna", "The Muse",
     "France Travail", "LinkedIn Posts", "Dreamjob", "Stagiaires.ma", "Sites Maroc",
+    "Postule.ma", "Welcome to the Jungle", "SmartRecruiters",
 ]
 
 
@@ -845,7 +847,8 @@ def make_offer(title, company, location, url, source, date="",
                freshness_verified: bool = False,
                reject_missing_date: bool = False,
                max_age_hours: int = OFFER_WINDOW_HOURS,
-               scoring: dict | None = None) -> tuple[dict | None, str | None]:
+               scoring: dict | None = None,
+               log_unknown_date: bool = True) -> tuple[dict | None, str | None]:
     """Normalise une offre. Retourne (offre, None) ou (None, raison_du_rejet)."""
     regions = regions or REGIONS
     if region_id not in regions:
@@ -872,7 +875,7 @@ def make_offer(title, company, location, url, source, date="",
         # preuve vérifiable de fraîcheur, l'offre est rejetée plutôt que
         # conservée par précaution (contrairement au comportement par défaut).
         return None, REASON_UNVERIFIABLE_RECENT_DATE
-    if published_at is None:
+    if published_at is None and log_unknown_date:
         safe_title = re.sub(r"[\r\n\t]+", " ", title)[:100]
         raw = re.sub(r"[\r\n\t]+", " ", clean_text(date))[:100]
         print(
@@ -2155,10 +2158,18 @@ def parse_jobposting(page_html: str) -> dict | None:
                 location = location[0] if location else {}
             address = (location.get("address") or {}) if isinstance(location, dict) else {}
             description = re.sub(r"<[^>]+>", " ", html.unescape(str(item.get("description") or "")))
+            employment = item.get("employmentType") or ""
+            if isinstance(employment, list):
+                employment = " ".join(str(value) for value in employment)
+            country = address.get("addressCountry") or ""
+            if isinstance(country, dict):
+                country = country.get("name") or ""
             return {
                 "title": clean_text(item.get("title")),
                 "company": clean_text(organization.get("name") if isinstance(organization, dict) else ""),
                 "city": clean_text(address.get("addressLocality")),
+                "country": clean_text(str(country)),
+                "employment_type": clean_text(str(employment)),
                 "date": clean_text(item.get("datePosted")),
                 "valid_through": clean_text(item.get("validThrough")),
                 "description": " ".join(description.split())[:4000],
@@ -2419,6 +2430,571 @@ def fetch_maroc_sites_all(region_id: str = "maroc",
 # ORCHESTRATION
 # ============================================================
 
+# ============================================================
+# SITES CARRIÈRE LUS EN DIRECT : Postule.ma, Welcome to the Jungle,
+# SmartRecruiters
+# ============================================================
+
+def load_json_cache(path: Path) -> dict:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def write_json_cache(path: Path, data: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True),
+                    encoding="utf-8")
+
+
+SITEMAP_ENTRY_RE = re.compile(
+    r"<loc>\s*([^<\s]+)\s*</loc>(?:\s*<lastmod>\s*([^<\s]*)\s*</lastmod>)?", re.S)
+
+
+def parse_sitemap_entries(xml_text: str) -> list[tuple[str, str]]:
+    """(loc, lastmod) d'un sitemap ou d'un index de sitemaps.
+
+    Expression régulière plutôt qu'ElementTree : les sitemaps WTTJ pèsent
+    3,5 Mo chacun et leur format est fixé par le protocole sitemaps.org.
+    """
+    return [(html.unescape(loc), lastmod or "")
+            for loc, lastmod in SITEMAP_ENTRY_RE.findall(xml_text)]
+
+
+def sitemap_text(response) -> str:
+    body = response.content
+    if body[:2] == b"\x1f\x8b":
+        body = gzip.decompress(body)
+    return body.decode("utf-8", errors="replace")
+
+
+def slug_words(slug: str) -> str:
+    return " ".join(part for part in slug.split("-") if part)
+
+
+# Postule.ma, lu directement dans le respect de son robots.txt (« User-agent:
+# * » interdit seulement /job/apply/ et /api/docs|schema/). Ses sitemaps
+# « offres des 72 dernières heures » et « des 7 derniers jours » servent la
+# découverte ; le titre figurant dans l'URL, seules les annonces de stage ou
+# du domaine sont ouvertes (110 sur 729 mesurées le 29/11/2026), une page
+# toutes les POSTULE_DELAY_S secondes, avec cache des pages déjà lues.
+# Chaque page porte un JobPosting schema.org (datePosted = date affichée
+# « Publié le … » sur le site).
+POSTULE_SITEMAP_INDEX = "https://www.postule.ma/api/v1/backend-sitemap-index.xml"
+POSTULE_RECENT_SITEMAP_RE = re.compile(r"/backend-sitemap-jobs-(?:72h|7d)\.xml(?:\?p=\d+)?$")
+POSTULE_OFFER_RE = re.compile(r"^https://www\.postule\.ma/job/(?P<slug>[a-z0-9-]+)$")
+POSTULE_SLUG_ID_RE = re.compile(r"-[a-z0-9]{8}$")
+POSTULE_CACHE_FILE = Path("data/postule_cache.json")
+POSTULE_DELAY_S = 1.1
+POSTULE_MAX_FETCH = 150
+POSTULE_SCORING = STAGIAIRES_SCORING
+MOROCCO_COUNTRY_VALUES = {"ma", "maroc", "morocco"}
+
+
+def postule_slug_title(url: str) -> str:
+    match = POSTULE_OFFER_RE.match(url)
+    if not match:
+        return ""
+    return slug_words(POSTULE_SLUG_ID_RE.sub("", match.group("slug")))
+
+
+def postule_candidate(url: str, domains: dict, active_ids: list[str] | None) -> bool:
+    """Annonce à ouvrir : stage dans le titre, ou titre du domaine (une offre
+    « Data Analyst » peut être un stage déclaré par son seul employmentType)."""
+    title = postule_slug_title(url)
+    if not title:
+        return False
+    if TITLE_MUST_MATCH.search(title):
+        return True
+    matched, _scores = score_offer_domains(title, "", domains=domains,
+                                           active_ids=active_ids, overrides=POSTULE_SCORING)
+    return bool(matched)
+
+
+def fetch_postule_all(region_id: str = "maroc",
+                      region_config: dict | None = None,
+                      regions: dict | None = None,
+                      domains: dict | None = None,
+                      active_ids: list[str] | None = None,
+                      session=None,
+                      cache_path: Path = POSTULE_CACHE_FILE,
+                      now: datetime | None = None,
+                      sleep=time.sleep) -> tuple[list[dict], SourceStatus]:
+    regions = regions or REGIONS
+    domains = domains or DOMAINS
+    region_config = region_config or regions[region_id]
+    skipped = local_source_status("Postule.ma", region_id, region_config, regions)
+    if skipped:
+        return [], skipped
+    status = source_status("Postule.ma", region_id, regions)
+    started = time.monotonic()
+    now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    window_start = now - timedelta(days=MAX_OFFER_AGE_DAYS)
+    session = session or requests.Session()
+    headers = {"User-Agent": RADAR_USER_AGENT}
+    entries: dict[str, str] = {}
+    try:
+        index = session.get(POSTULE_SITEMAP_INDEX, headers=headers, timeout=REQUEST_TIMEOUT)
+        index.raise_for_status()
+        status.pages_fetched += 1
+        sitemaps = [loc for loc, _ in parse_sitemap_entries(sitemap_text(index))
+                    if POSTULE_RECENT_SITEMAP_RE.search(loc)]
+        for sitemap_url in sitemaps:
+            resp = session.get(sitemap_url, headers=headers, timeout=REQUEST_TIMEOUT)
+            resp.raise_for_status()
+            status.pages_fetched += 1
+            for loc, lastmod in parse_sitemap_entries(sitemap_text(resp)):
+                if POSTULE_OFFER_RE.match(loc):
+                    entries[loc] = max(entries.get(loc, ""), lastmod)
+    except Exception as exc:
+        code = block_code(exc)
+        status.status = "blocked" if code else "error"
+        status.http_error = f"HTTP {code}" if code else safe_error(exc)[:200]
+        status.duration_s = round(time.monotonic() - started, 1)
+        print(f"[WARN] Postule.ma sitemap a échoué : {safe_error(exc)}", file=sys.stderr)
+        log_collection_summary(status)
+        return [], status
+
+    recent = sorted(((url, lastmod) for url, lastmod in entries.items()
+                     if (_store_datetime(lastmod) or now) >= window_start),
+                    key=lambda entry: entry[1], reverse=True)
+    status.raw_count = len(recent)
+    cache = load_json_cache(cache_path)
+    fresh_cache: dict[str, dict] = {}
+    offers: dict[str, dict] = {}
+    fetched = consecutive_blocks = 0
+    for url, lastmod in recent:
+        if not postule_candidate(url, domains, active_ids):
+            status.add_reject(REASON_NOT_INTERNSHIP)
+            continue
+        cached = cache.get(url)
+        posting = cached.get("posting") if cached and cached.get("lastmod") == lastmod else None
+        if posting is None:
+            if consecutive_blocks >= MAX_CONSECUTIVE_BLOCKS:
+                status.note = "circuit breaker : pages restantes ignorées"
+                continue
+            if fetched >= POSTULE_MAX_FETCH:
+                status.note = f"plafond de {POSTULE_MAX_FETCH} pages atteint, suite au run suivant"
+                continue
+            if fetched:
+                sleep(POSTULE_DELAY_S)
+            fetched += 1
+            try:
+                page = session.get(url, headers=headers, timeout=REQUEST_TIMEOUT)
+                page.raise_for_status()
+                posting = parse_jobposting(page.text)
+                consecutive_blocks = 0
+            except Exception as exc:
+                code = block_code(exc)
+                consecutive_blocks += 1 if code else 0
+                status.http_error = f"HTTP {code}" if code else safe_error(exc)[:200]
+                print(f"[WARN] Postule.ma {url} a échoué : {safe_error(exc)}", file=sys.stderr)
+                continue
+            status.pages_fetched += 1
+            if posting is None:
+                status.add_reject("page sans JobPosting")
+                continue
+        fresh_cache[url] = {"lastmod": lastmod, "posting": posting}
+        country = normalize_for_match(posting.get("country", ""))
+        if country and country not in MOROCCO_COUNTRY_VALUES:
+            status.add_reject("hors Maroc")
+            continue
+        valid_through = _store_datetime(posting.get("valid_through", ""))
+        if valid_through and valid_through < now:
+            status.add_reject("offre expirée")
+            continue
+        city = posting.get("city")
+        offer, reason = make_offer(
+            posting["title"], posting["company"] or "Entreprise (voir l'annonce)",
+            f"{city}, Maroc" if city else "Maroc", url, "Postule.ma",
+            posting.get("date") or lastmod,
+            confirmed_internship="INTERN" in posting.get("employment_type", "").upper(),
+            description=posting["description"], domains=domains, active_ids=active_ids,
+            region_id=region_id, regions=regions, now=now,
+            max_age_hours=MAX_OFFER_AGE_DAYS * 24, scoring=POSTULE_SCORING,
+        )
+        register_offer(status, offers, offer, reason)
+
+    write_json_cache(cache_path, fresh_cache)
+    status.duration_s = round(time.monotonic() - started, 1)
+    if recent and consecutive_blocks >= MAX_CONSECUTIVE_BLOCKS and not offers:
+        status.status = "blocked"
+    else:
+        status.finalize()
+    log_collection_summary(status)
+    return list(offers.values()), status
+
+
+# Welcome to the Jungle refuse ses pages d'offre aux robots (HTTP 403 mesuré
+# le 29/11/2026 avec l'user-agent du radar) : jamais contourné. Son robots.txt
+# publie en revanche les sitemaps des offres (job-listings.N.xml.gz, ~90 000
+# URL), dont l'URL porte le titre, l'entreprise et la ville :
+#   /fr/companies/thales/jobs/stage-ingenieur-data-science-h-f_bordeaux
+# Le radar s'en tient à ces sitemaps. ``lastmod`` y est une date de mise à
+# jour (64 % des offres « modifiées » dans la semaine) : il sert à écarter les
+# annonces dormantes, jamais à afficher une date de publication.
+WTTJ_SITEMAP_INDEX = "https://www.welcometothejungle.com/sitemaps/index.xml.gz"
+WTTJ_JOB_SITEMAP_RE = re.compile(r"/sitemaps/job-listings\.\d+\.xml\.gz$")
+WTTJ_JOB_URL_RE = re.compile(
+    r"^https://www\.welcometothejungle\.com/(?:fr|en)/companies/(?P<company>[a-z0-9-]+)"
+    r"/jobs/(?P<slug>[a-z0-9-]+)_(?P<city>[a-z0-9-]+)(?:_[A-Za-z0-9_-]+)?$")
+WTTJ_GENDER_SUFFIX_RE = re.compile(
+    r"(?:-(?:h|f|m|w|x|nb|d|e|all|genders?)){2,4}$")
+# Un titre français désigne une offre en France (ou au Maroc par sa ville) ;
+# un titre seulement anglais (« Data Analyst Intern ») doit venir d'une ville
+# française connue : WTTJ publie aussi New York, Londres, San Francisco…
+WTTJ_FRENCH_TITLE_RE = re.compile(
+    r"\b(stages?|stagiaires?|pfe|pfa|fin d etudes?)\b")
+WTTJ_FOREIGN_CITIES = {
+    "us", "gb", "ca", "ie", "de", "es", "it", "nl", "be", "ch", "lu", "pt", "uk",
+    "london", "new-york", "san-francisco", "berlin", "austin", "mountain-view-ca",
+    "toronto", "chicago", "boston", "los-angeles", "san-mateo-ca", "denver",
+    "sunnyvale", "barcelona", "amsterdam", "santa-clara-ca", "palo-alto",
+    "montreal", "san-jose", "cambridge", "somerville", "madrid", "el-segundo",
+    "vancouver", "ottawa", "munich", "milan", "dublin", "lisbon", "lisboa",
+    "brussels", "bruxelles", "geneve", "geneva", "zurich", "lausanne",
+    "luxembourg", "singapore", "tokyo", "seattle", "warsaw", "prague", "vienna",
+    "stockholm", "copenhagen", "hamburg", "rotterdam", "antwerp", "ghent",
+    "dubai", "hong-kong", "sydney", "melbourne", "new-york-city", "atlanta",
+    "miami", "dallas", "houston", "washington", "philadelphia", "montreal-qc",
+}
+WTTJ_FRENCH_CITIES = {
+    "fr", "paris", "toulouse", "lyon", "bordeaux", "nantes", "nanterre", "lille",
+    "courbevoie", "marseille", "puteaux", "grenoble", "montrouge",
+    "velizy-villacoublay", "strasbourg", "neuilly-sur-seine", "issy-les-moulineaux",
+    "aix-en-provence", "rennes", "montpellier", "boulogne-billancourt",
+    "le-plessis-robinson", "pantin", "brest", "levallois-perret", "rouen",
+    "gennevilliers", "massy", "villeurbanne", "saint-denis", "tours", "nice",
+    "elancourt", "metz", "la-defense", "angers", "orleans", "caen",
+    "bois-colombes", "dijon", "amiens", "cergy", "cannes", "colomiers",
+    "marcq-en-baroeul", "villeneuve-d-ascq", "clichy", "saint-ouen",
+    "saint-ouen-sur-seine", "ivry-sur-seine", "rueil-malmaison", "suresnes",
+    "sophia-antipolis", "valbonne", "biot", "palaiseau", "saclay", "guyancourt",
+    "saint-cloud", "montreuil", "vincennes", "clermont-ferrand", "reims",
+    "le-mans", "nancy", "limoges", "poitiers", "pau", "toulon", "perpignan",
+    "annecy", "la-plaine-saint-denis", "saint-herblain", "blagnac", "merignac",
+    "sophia-antipolis-valbonne", "noisy-le-grand", "chatillon", "malakoff",
+    "arcueil", "vanves", "meudon", "sevres", "saint-quentin-en-yvelines",
+}
+WTTJ_MOROCCAN_CITIES = {normalize_for_match(city).replace(" ", "-")
+                        for city in MOROCCAN_CITIES}
+WTTJ_SMALL_WORDS = {"en", "de", "des", "du", "sur", "sous", "les", "la", "le",
+                    "d", "l", "aux", "et", "a"}
+_WTTJ_ENTRIES_MEMO: dict[str, list[tuple[str, str]]] = {}
+
+
+def wttj_city_label(city_slug: str) -> str:
+    parts = city_slug.split("-")
+    return "-".join(part if index and part in WTTJ_SMALL_WORDS else part.capitalize()
+                    for index, part in enumerate(parts))
+
+
+def wttj_company_label(company_slug: str) -> str:
+    return " ".join(part.capitalize()
+                    for part in re.sub(r"-\d+$", "", company_slug).split("-"))
+
+
+# Le slug perd accents et majuscules : rétablis pour les mots fréquents des
+# titres de stage (affichage seulement ; le scoring ignore déjà les accents).
+WTTJ_ACRONYMS = {"ai", "ia", "ml", "bi", "rh", "it", "si", "sql", "etl", "llm", "rag",
+                 "ui", "ux", "pfe", "pfa", "kpi", "erp", "crm", "api", "nlp", "mlops",
+                 "devops", "saas", "esg", "rse", "b2b", "aws", "gcp", "sap", "cdp"}
+WTTJ_ACCENTS = {
+    "etudes": "études", "etude": "étude", "ingenieur": "ingénieur",
+    "ingenieure": "ingénieure", "ingenierie": "ingénierie", "donnees": "données",
+    "donnee": "donnée", "developpement": "développement", "developpeur": "développeur",
+    "developpeuse": "développeuse", "systeme": "système", "systemes": "systèmes",
+    "strategie": "stratégie", "securite": "sécurité", "generative": "générative",
+    "qualite": "qualité", "methodes": "méthodes", "modele": "modèle",
+    "modeles": "modèles", "reseau": "réseau", "reseaux": "réseaux",
+    "detection": "détection", "prevision": "prévision",
+    "charge": "chargé", "chargee": "chargée", "equipe": "équipe",
+    "energie": "énergie", "electrique": "électrique", "elements": "éléments",
+    "operationnelle": "opérationnelle", "operations": "opérations",
+    "intelligence": "intelligence", "deploiement": "déploiement",
+    "amelioration": "amélioration", "conformite": "conformité", "gestion": "gestion",
+    "analyse": "analyse", "integration": "intégration", "entrepot": "entrepôt",
+    "financiere": "financière", "fiabilite": "fiabilité", "credit": "crédit",
+    "societe": "société", "experience": "expérience", "metier": "métier",
+    "metiers": "métiers", "pre": "pré",
+}
+
+
+def wttj_title(slug: str, city_slug: str = "") -> str:
+    slug = WTTJ_GENDER_SUFFIX_RE.sub("", slug)
+    if city_slug and slug.endswith("-" + city_slug):
+        slug = slug[: -len(city_slug) - 1]
+    words = slug_words(slug).split()
+    # « h f », « f h », « f h nb » au milieu du titre (avant la ville, etc.)
+    cleaned: list[str] = []
+    index = 0
+    while index < len(words):
+        pair = " ".join(words[index:index + 2])
+        if pair in {"h f", "f h", "m f", "f m", "w m", "m w"}:
+            index += 2
+            while index < len(words) and words[index] in {"x", "nb", "d"}:
+                index += 1
+            continue
+        cleaned.append(words[index])
+        index += 1
+    rendered = [word.upper() if word in WTTJ_ACRONYMS else WTTJ_ACCENTS.get(word, word)
+                for word in cleaned]
+    title = re.sub(r"\b[rR] [dD]\b", "R&D", " ".join(rendered))
+    title = re.sub(r"(?<![&\w])([dlDL]) (?=[aeiouyhéèêàâîôûAEIOUYH])", r"\1'", title)
+    return title[:1].upper() + title[1:]
+
+
+def wttj_region(city_slug: str, title: str) -> str | None:
+    if city_slug in WTTJ_MOROCCAN_CITIES:
+        return "maroc"
+    if city_slug in WTTJ_FOREIGN_CITIES:
+        return None
+    if WTTJ_FRENCH_TITLE_RE.search(normalize_for_match(title)) or city_slug in WTTJ_FRENCH_CITIES:
+        return "france"
+    return None
+
+
+def wttj_listing_entries(session, headers: dict, status: SourceStatus,
+                         now: datetime) -> list[tuple[str, str]]:
+    """Toutes les offres des sitemaps WTTJ, téléchargées une fois par run
+    (France et Maroc partagent la même liste)."""
+    memo_key = now.strftime("%Y-%m-%dT%H")
+    if memo_key in _WTTJ_ENTRIES_MEMO:
+        return _WTTJ_ENTRIES_MEMO[memo_key]
+    index = session.get(WTTJ_SITEMAP_INDEX, headers=headers, timeout=REQUEST_TIMEOUT)
+    index.raise_for_status()
+    status.pages_fetched += 1
+    entries: list[tuple[str, str]] = []
+    for sitemap_url, _ in parse_sitemap_entries(sitemap_text(index)):
+        if not WTTJ_JOB_SITEMAP_RE.search(sitemap_url):
+            continue
+        resp = session.get(sitemap_url, headers=headers, timeout=REQUEST_TIMEOUT * 2)
+        resp.raise_for_status()
+        status.pages_fetched += 1
+        entries.extend(parse_sitemap_entries(sitemap_text(resp)))
+    _WTTJ_ENTRIES_MEMO.clear()
+    _WTTJ_ENTRIES_MEMO[memo_key] = entries
+    return entries
+
+
+def fetch_wttj_all(region_id: str = "france",
+                   region_config: dict | None = None,
+                   regions: dict | None = None,
+                   domains: dict | None = None,
+                   active_ids: list[str] | None = None,
+                   session=None,
+                   now: datetime | None = None) -> tuple[list[dict], SourceStatus]:
+    regions = regions or REGIONS
+    region_config = region_config or regions[region_id]
+    skipped = local_source_status("Welcome to the Jungle", region_id, region_config, regions)
+    if skipped:
+        return [], skipped
+    status = source_status("Welcome to the Jungle", region_id, regions)
+    started = time.monotonic()
+    now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    window_start = now - timedelta(days=MAX_OFFER_AGE_DAYS)
+    session = session or requests.Session()
+    try:
+        entries = wttj_listing_entries(session, {"User-Agent": RADAR_USER_AGENT}, status, now)
+    except Exception as exc:
+        code = block_code(exc)
+        status.status = "blocked" if code else "error"
+        status.http_error = f"HTTP {code}" if code else safe_error(exc)[:200]
+        status.duration_s = round(time.monotonic() - started, 1)
+        print(f"[WARN] Welcome to the Jungle sitemap a échoué : {safe_error(exc)}",
+              file=sys.stderr)
+        log_collection_summary(status)
+        return [], status
+
+    offers: dict[str, dict] = {}
+    for url, lastmod in entries:
+        match = WTTJ_JOB_URL_RE.match(url)
+        if not match:
+            continue
+        updated = _store_datetime(lastmod)
+        if updated is not None and updated < window_start:
+            continue
+        title = wttj_title(match.group("slug"), match.group("city"))
+        if not TITLE_MUST_MATCH.search(title):
+            continue    # ~90 % des annonces : CDI, CDD… hors périmètre, non comptées
+        if wttj_region(match.group("city"), title) != region_id:
+            continue    # autre région active, ou ville à l'étranger
+        status.raw_count += 1
+        city = wttj_city_label(match.group("city"))
+        location = (city if region_id == "france" or city.lower() == "maroc"
+                    else f"{city}, {region_config['label']}")
+        offer, reason = make_offer(
+            title, wttj_company_label(match.group("company")), location, url,
+            "Welcome to the Jungle", "", domains=domains, active_ids=active_ids,
+            region_id=region_id, regions=regions, now=now,
+            # Présente dans le sitemap et mise à jour dans la fenêtre : offre
+            # en ligne vérifiée à ce run, date de publication inconnue (jamais
+            # journalisée : ~5 000 titres de stage par run).
+            freshness_verified=True, log_unknown_date=False,
+        )
+        register_offer(status, offers, offer, reason)
+    status.duration_s = round(time.monotonic() - started, 1)
+    status.finalize()
+    log_collection_summary(status)
+    return list(offers.values()), status
+
+
+# SmartRecruiters : API publique « Posting API » documentée, sans clé, qui
+# liste les offres en ligne d'une entreprise cliente (pas de recherche
+# globale). Les entreprises suivies sont dans config.json
+# (``smartrecruiters_companies`` : identifiant de l'URL jobs.smartrecruiters.com
+# /<Identifiant>/…). Une annonce listée est en ligne : elle reste affichée
+# tant que l'entreprise la publie, jusqu'à SMARTRECRUITERS_MAX_AGE_DAYS après
+# sa date de publication (un PFE se recrute sur plusieurs semaines).
+SMARTRECRUITERS_API = "https://api.smartrecruiters.com/v1/companies/{company}/postings"
+SMARTRECRUITERS_DEFAULT_COMPANIES = ["Coface"]
+SMARTRECRUITERS_COUNTRIES = {"france": "fr", "maroc": "ma", "belgique": "be",
+                             "luxembourg": "lu"}
+SMARTRECRUITERS_PAGE_SIZE = 100
+SMARTRECRUITERS_MAX_PAGES = 5
+SMARTRECRUITERS_MAX_AGE_DAYS = 45
+SMARTRECRUITERS_DETAIL_DELAY_S = 0.3
+SMARTRECRUITERS_CACHE_FILE = Path("data/smartrecruiters_cache.json")
+SMARTRECRUITERS_CACHE_DAYS = 60
+
+
+def smartrecruiters_is_internship(posting: dict) -> bool:
+    level = (posting.get("experienceLevel") or {}).get("id", "")
+    employment = (posting.get("typeOfEmployment") or {}).get("id", "")
+    return (bool(TITLE_MUST_MATCH.search(posting.get("name", "")))
+            or level == "internship" or employment == "intern")
+
+
+def smartrecruiters_description(detail: dict) -> str:
+    sections = ((detail.get("jobAd") or {}).get("sections") or {})
+    parts = [str((sections.get(key) or {}).get("text") or "")
+             for key in ("jobDescription", "qualifications")]
+    text = re.sub(r"<[^>]+>", " ", html.unescape(" ".join(parts)))
+    return " ".join(text.split())[:4000]
+
+
+def fetch_smartrecruiters_all(region_id: str = "france",
+                              region_config: dict | None = None,
+                              regions: dict | None = None,
+                              domains: dict | None = None,
+                              active_ids: list[str] | None = None,
+                              companies: list[str] | None = None,
+                              session=None,
+                              cache_path: Path = SMARTRECRUITERS_CACHE_FILE,
+                              now: datetime | None = None,
+                              sleep=time.sleep) -> tuple[list[dict], SourceStatus]:
+    regions = regions or REGIONS
+    region_config = region_config or regions[region_id]
+    skipped = local_source_status("SmartRecruiters", region_id, region_config, regions)
+    if skipped:
+        return [], skipped
+    status = source_status("SmartRecruiters", region_id, regions)
+    started = time.monotonic()
+    now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    oldest = now - timedelta(days=SMARTRECRUITERS_MAX_AGE_DAYS)
+    country = SMARTRECRUITERS_COUNTRIES.get(region_id)
+    companies = companies if companies is not None else APP_CONFIG.get(
+        "smartrecruiters_companies", SMARTRECRUITERS_DEFAULT_COMPANIES)
+    if not country or not companies:
+        status.status = "not_applicable_region"
+        status.note = "aucune entreprise SmartRecruiters suivie pour cette région"
+        log_collection_summary(status)
+        return [], status
+    session = session or requests.Session()
+    headers = {"User-Agent": RADAR_USER_AGENT, "Accept": "application/json"}
+    cache = load_json_cache(cache_path)
+    offers: dict[str, dict] = {}
+    consecutive_blocks = failures = details_fetched = 0
+    for company in companies:
+        if consecutive_blocks >= MAX_CONSECUTIVE_BLOCKS:
+            status.note = "circuit breaker : entreprises restantes ignorées"
+            break
+        postings: list[dict] = []
+        try:
+            for page in range(SMARTRECRUITERS_MAX_PAGES):
+                resp = session.get(
+                    SMARTRECRUITERS_API.format(company=company), headers=headers,
+                    params={"country": country, "limit": SMARTRECRUITERS_PAGE_SIZE,
+                            "offset": page * SMARTRECRUITERS_PAGE_SIZE},
+                    timeout=REQUEST_TIMEOUT)
+                resp.raise_for_status()
+                payload = resp.json()
+                status.pages_fetched += 1
+                content = payload.get("content") or []
+                postings.extend(content)
+                if (len(content) < SMARTRECRUITERS_PAGE_SIZE or
+                        (page + 1) * SMARTRECRUITERS_PAGE_SIZE >= int(payload.get("totalFound") or 0)):
+                    break
+            consecutive_blocks = 0
+        except Exception as exc:
+            code = block_code(exc)
+            consecutive_blocks += 1 if code else 0
+            failures += 1
+            status.http_error = f"{company} : " + (f"HTTP {code}" if code else safe_error(exc)[:160])
+            print(f"[WARN] SmartRecruiters {company} a échoué : {safe_error(exc)}", file=sys.stderr)
+            continue
+        for posting in postings:
+            status.raw_count += 1
+            if not smartrecruiters_is_internship(posting):
+                status.add_reject(REASON_NOT_INTERNSHIP)
+                continue
+            released = _store_datetime(posting.get("releasedDate", ""))
+            if released is not None and released < oldest:
+                status.add_reject(f"plus de {SMARTRECRUITERS_MAX_AGE_DAYS} jours")
+                continue
+            posting_id = str(posting.get("id", ""))
+            cached = cache.get(posting_id) or {}
+            if cached.get("released") == posting.get("releasedDate") and "description" in cached:
+                description = cached["description"]
+            else:
+                description = ""
+                try:
+                    if details_fetched:
+                        sleep(SMARTRECRUITERS_DETAIL_DELAY_S)
+                    details_fetched += 1
+                    detail = session.get(
+                        f"{SMARTRECRUITERS_API.format(company=company)}/{posting_id}",
+                        headers=headers, timeout=REQUEST_TIMEOUT)
+                    detail.raise_for_status()
+                    status.pages_fetched += 1
+                    description = smartrecruiters_description(detail.json())
+                    cache[posting_id] = {"released": posting.get("releasedDate"),
+                                         "description": description}
+                except Exception as exc:
+                    print(f"[WARN] SmartRecruiters détail {company}/{posting_id} : "
+                          f"{safe_error(exc)}", file=sys.stderr)
+            if posting_id in cache:
+                cache[posting_id]["seen_at"] = now.isoformat()
+            location = posting.get("location") or {}
+            city = clean_text(location.get("city"))
+            company_name = clean_text((posting.get("company") or {}).get("name"), company)
+            offer, reason = make_offer(
+                posting.get("name", ""), company_name,
+                f"{city}, {region_config['label']}" if city else region_config["label"],
+                f"https://jobs.smartrecruiters.com/{company}/{posting_id}",
+                "SmartRecruiters", posting.get("releasedDate", ""),
+                confirmed_internship=True, description=description,
+                domains=domains, active_ids=active_ids,
+                region_id=region_id, regions=regions, now=now,
+                freshness_verified=True,
+            )
+            register_offer(status, offers, offer, reason)
+
+    keep_after = now - timedelta(days=SMARTRECRUITERS_CACHE_DAYS)
+    write_json_cache(cache_path, {
+        key: value for key, value in cache.items()
+        if (_store_datetime(value.get("seen_at", "")) or now) >= keep_after})
+    status.duration_s = round(time.monotonic() - started, 1)
+    if failures and failures == len(companies):
+        status.status = "blocked" if consecutive_blocks else "error"
+    else:
+        status.finalize()
+    log_collection_summary(status)
+    return list(offers.values()), status
+
+
 def run_source_across_regions(source_name: str, fetcher,
                               selected_regions: dict[str, dict]) -> tuple[list[dict], list[SourceStatus]]:
     """Exécute une source séquentiellement par région et fusionne ses doublons."""
@@ -2488,6 +3064,12 @@ def run_all_sources(domains: dict | None = None,
         "Stagiaires.ma": lambda region_id, region_config: fetch_stagiaires_all(
             region_id, region_config, regions, domains, active_domain_ids),
         "Sites Maroc": lambda region_id, region_config: fetch_maroc_sites_all(
+            region_id, region_config, regions, domains, active_domain_ids),
+        "Postule.ma": lambda region_id, region_config: fetch_postule_all(
+            region_id, region_config, regions, domains, active_domain_ids),
+        "Welcome to the Jungle": lambda region_id, region_config: fetch_wttj_all(
+            region_id, region_config, regions, domains, active_domain_ids),
+        "SmartRecruiters": lambda region_id, region_config: fetch_smartrecruiters_all(
             region_id, region_config, regions, domains, active_domain_ids),
     }
     source_names = active_source_names()
@@ -2750,6 +3332,11 @@ def dashboard_offers_from_store(store: dict[str, dict],
     return visible
 
 
+# Une nouvelle source (ex. Welcome to the Jungle, ~500 offres au premier
+# passage) ne doit pas produire un email illisible : le dashboard a la suite.
+EMAIL_MAX_OFFERS_PER_SOURCE = 25
+
+
 def send_email(new_offers: list[dict], dashboard_url: str,
                domains: dict | None = None, config: dict | None = None,
                regions: dict | None = None) -> None:
@@ -2771,7 +3358,7 @@ def send_email(new_offers: list[dict], dashboard_url: str,
     parts = [f"<h2>{n} nouvelle{'s' if n>1 else ''} offre{'s' if n>1 else ''}</h2>"]
     for src, lst in sorted(by_source.items()):
         parts.append(f"<h3>{html.escape(src)} ({len(lst)})</h3>")
-        for o in lst:
+        for o in lst[:EMAIL_MAX_OFFERS_PER_SOURCE]:
             badge = (f" ✅ <b>{html.escape(config['highlight_label'])}</b>"
                      if shows_highlight(o, config) else "")
             labels = [domains[domain_id]["label"] for domain_id in o.get("domains", [])
@@ -2789,6 +3376,10 @@ def send_email(new_offers: list[dict], dashboard_url: str,
                 f"{html.escape(o['company'])} · {html.escape(o['location'])}{badge}"
                 f"{domain_line}</p>"
             )
+        hidden = len(lst) - EMAIL_MAX_OFFERS_PER_SOURCE
+        if hidden > 0:
+            parts.append(f"<p><i>… et {hidden} autre{'s' if hidden > 1 else ''} "
+                         f"sur le dashboard.</i></p>")
     parts.append(f"<hr><p><a href='{html.escape(dashboard_url, quote=True)}'>📊 Ouvrir le dashboard complet</a></p>")
     parts.append(f"<p style='color:#888;font-size:12px'>{html.escape(config['tagline'])}</p>")
 
@@ -2861,7 +3452,9 @@ def render_dashboard(offers: list[dict], new_ids: set,
             published = datetime.fromisoformat(o["date"]).strftime("%d/%m/%Y")
             published_line = f"Publiée {publication_age(o['date'])} · {published}"
         else:
-            published_line = "Date de publication inconnue · conservée par précaution"
+            published_line = ("Date de publication non communiquée · annonce en ligne au dernier scan"
+                              if o.get("freshness_verified_at") else
+                              "Date de publication inconnue · conservée par précaution")
         oid = html.escape(str(o["id"]), quote=True)
         title = html.escape(o["title"])
         company = html.escape(o["company"])
@@ -2886,13 +3479,19 @@ def render_dashboard(offers: list[dict], new_ids: set,
             for region_id in offer_regions
         )
         highlighted = shows_highlight(o, config)
+        # Date de tri et de filtre : publication si connue, sinon première
+        # détection par le radar (même référence que la fenêtre de 7 jours).
+        reference_date = (o.get("sort_date") or o.get("date") or "") if date_known else (
+            o.get("first_seen") or o.get("sort_date") or "")
+        date_attr = html.escape(str(reference_date), quote=True)
         url = safe_url(o["url"])
         link = (f'<a href="{url}" target="_blank" rel="noopener noreferrer">{title}</a>'
                 if url else title)
         cards.append(f"""
       <article class="job {'is-new' if is_new else ''}" data-id="{oid}"
                data-src="{source}" data-domains="{domain_attr}" data-regions="{region_attr}"
-               data-highlight="{'1' if highlighted else '0'}" data-search="{search_attr}">
+               data-highlight="{'1' if highlighted else '0'}" data-search="{search_attr}"
+               data-date="{date_attr}" data-date-known="{'1' if date_known else '0'}">
         <div class="job-top"><div class="job-content">
           <h3>{link}</h3>
           <div class="meta">{company} · {location}</div>
@@ -3010,7 +3609,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
     <div class="scan-meta">
       <span>Dernier scan <strong>{now}</strong></span>
       <span>Fenêtre <strong>{days_window} jours</strong></span>
-      <span>Tri <strong>plus récent d’abord</strong></span>
+      <span>Tri <strong id="sortLabel">plus récentes d’abord</strong></span>
     </div>
   </div>
   <div class="hero-actions">
@@ -3062,6 +3661,17 @@ def render_dashboard(offers: list[dict], new_ids: set,
   </div>
   <div class="filter-group{single_region_class}" translate="no"><span class="filter-label">Région</span>
     <button class="fchip region-chip{" on" if default_region_id == "*" else ""}" data-region="*" aria-pressed="{"true" if default_region_id == "*" else "false"}">Toutes</button>{region_chips}
+  </div>
+  <div class="filter-group" translate="no"><span class="filter-label">Publiée</span>
+    <button class="fchip age-chip on" data-age="*" aria-pressed="true">Toutes dates</button>
+    <button class="fchip age-chip" data-age="1" aria-pressed="false">Dernières 24 h</button>
+    <button class="fchip age-chip" data-age="3" aria-pressed="false">3 derniers jours</button>
+    <button class="fchip age-chip" data-age="7" aria-pressed="false">7 derniers jours</button>
+    <button id="knownDateFilter" class="fchip" aria-pressed="false">Date connue uniquement</button>
+  </div>
+  <div class="filter-group" translate="no"><span class="filter-label">Trier</span>
+    <button class="fchip sort-chip on" data-sort="desc" aria-pressed="true">↓ Plus récentes d’abord</button>
+    <button class="fchip sort-chip" data-sort="asc" aria-pressed="false">↑ Plus anciennes d’abord</button>
   </div>
   <div class="filter-group" translate="no"><span class="filter-label">Options</span>
     <button id="highlightFilter" class="fchip" aria-pressed="false">✓ {highlight_label}</button>

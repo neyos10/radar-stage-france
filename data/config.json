@@ -57,5 +57,15 @@
     "The Muse": "anti-bot Cloudflare (HTTP 403) depuis novembre 2026, y compris depuis GitHub Actions",
     "Adzuna": "clé API à renouveler",
     "Dreamjob": "flux RSS filtré depuis GitHub Actions (pare-feu) ; ses annonces arrivent via Sites Maroc"
-  }
+  },
+  "smartrecruiters_companies": [
+    "Coface",
+    "Ubisoft2",
+    "Lesaffre",
+    "Mazars",
+    "Devoteam",
+    "BoschGroup",
+    "Accor",
+    "SGS"
+  ]
 }

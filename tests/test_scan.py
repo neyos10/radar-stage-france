@@ -1010,14 +1010,14 @@ class TestRetiredNoiseSources(unittest.TestCase):
             scan.SOURCE_NAMES,
             ["LinkedIn", "Indeed", "APEC", "Adzuna", "The Muse",
              "France Travail", "LinkedIn Posts", "Dreamjob", "Stagiaires.ma",
-             "Sites Maroc"],
+             "Sites Maroc", "Postule.ma", "Welcome to the Jungle", "SmartRecruiters"],
         )
         # APEC et The Muse (anti-bot) et Adzuna (clé) restent dans le code
         # mais ne sont ni interrogés ni affichés.
         self.assertEqual(
             scan.active_source_names(),
             ["LinkedIn", "Indeed", "France Travail", "LinkedIn Posts", "Stagiaires.ma",
-             "Sites Maroc"],
+             "Sites Maroc", "Postule.ma", "Welcome to the Jungle", "SmartRecruiters"],
         )
 
     def test_run_all_sources_never_threads_glassdoor_or_google(self):
@@ -1039,7 +1039,15 @@ class TestRetiredNoiseSources(unittest.TestCase):
              mock.patch.object(scan, "fetch_linkedin_posts_all",
                                return_value=([], scan.SourceStatus(source="LinkedIn Posts"))), \
              mock.patch.object(scan, "fetch_france_travail_all",
-                               return_value=([], scan.SourceStatus(source="France Travail"))):
+                               return_value=([], scan.SourceStatus(source="France Travail"))), \
+             mock.patch.object(scan, "fetch_wttj_all",
+                               return_value=([], scan.SourceStatus(source="Welcome to the Jungle"))), \
+             mock.patch.object(scan, "fetch_smartrecruiters_all",
+                               return_value=([], scan.SourceStatus(source="SmartRecruiters"))), \
+             mock.patch.object(scan, "fetch_postule_all",
+                               return_value=([], scan.SourceStatus(source="Postule.ma"))), \
+             mock.patch.object(scan, "fetch_stagiaires_all",
+                               return_value=([], scan.SourceStatus(source="Stagiaires.ma"))):
             fetch_mock.return_value = ([], scan.SourceStatus(source="LinkedIn"))
             scan.run_all_sources(
                 domains=catalog, active_domain_ids=["data"],

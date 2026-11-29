@@ -43,6 +43,29 @@ un radar personnel pour un stage PFE Data (début 2027, 4 à 6 mois).
     positif, « recrute/recrutement » n'est pas pénalisé et un mot positif en
     résumé suffit (`MAROC_LOCAL_SCORING`). Activées par région via
     `regions.json` → `local_sources`.
+- **Sites carrière lus en direct (29/11/2026)** :
+  - **Postule.ma** (Maroc) : robots.txt respecté (seuls `/job/apply/` et la
+    doc d'API sont interdits). Sitemaps « 72 h » et « 7 jours », ouverture des
+    seules annonces de stage ou du domaine (titre dans l'URL), 1 page / 1,1 s,
+    cache `data/postule_cache.json`. Vraie date de publication (`datePosted`).
+    Premier test : 20 offres PFE data/IA (Danone, CGI, Expleo, Trigo…).
+  - **Welcome to the Jungle** (France, et Maroc par la ville) : les pages
+    d'offre répondent 403 aux robots, jamais contourné ; le radar lit
+    uniquement les sitemaps publiés dans son robots.txt (titre, entreprise et
+    ville sont dans l'URL). Titres sans accents d'origine (rétablis pour les
+    mots courants), date de publication inconnue : annonce affichée tant
+    qu'elle reste en ligne. Premier test : ~495 stages data/IA en France.
+  - **SmartRecruiters** (France et Maroc) : API publique « Posting API »,
+    sans clé, entreprise par entreprise (`config.json` →
+    `smartrecruiters_companies` : Coface, Ubisoft, Lesaffre, Forvis Mazars,
+    Devoteam, Bosch, Accor, SGS — l'identifiant est celui de l'URL
+    jobs.smartrecruiters.com/<Identifiant>/…). Annonces en ligne publiées il
+    y a moins de 45 jours, cache des descriptions
+    `data/smartrecruiters_cache.json`.
+- **Dashboard — dates** : filtre « Publiée » (24 h, 3 jours, 7 jours, date
+  connue uniquement) et tri « plus récentes / plus anciennes d'abord ». Date
+  de référence : la publication si elle est connue, sinon la première
+  détection par le radar.
 - **Sources désactivées** (`config.json` → `disabled_sources`, code conservé) :
   APEC et The Muse (anti-bot HTTP 403, y compris depuis GitHub Actions),
   Adzuna (clé à renouveler). Elles ne sont ni appelées ni affichées.

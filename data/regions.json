@@ -6,7 +6,10 @@
     "apec_available": true,
     "france_travail_available": true,
     "enabled": true,
-    "local_sources": []
+    "local_sources": [
+      "Welcome to the Jungle",
+      "SmartRecruiters"
+    ]
   },
   "belgique": {
     "label": "Belgique",
@@ -37,8 +40,11 @@
     "local_sources": [
       "Dreamjob",
       "Stagiaires.ma",
+      "Postule.ma",
       "Sites Maroc",
-      "LinkedIn Posts"
+      "LinkedIn Posts",
+      "Welcome to the Jungle",
+      "SmartRecruiters"
     ]
   }
 }

@@ -186,3 +186,20 @@ retirées (`linkedin_extra_queries: []`).
   l'heure du run, `timeout-minutes: 45` (un run ralenti par des 429 LinkedIn
   a duré 28 min).
 - Stagiaires.ma confirmé depuis GitHub Actions : 14 offres Maroc par run.
+
+### Mise à jour du 29/11/2026 — sites carrière et tri par date
+
+- Nouvelles sources, toutes sans clé et dans le respect des robots.txt :
+  Postule.ma (sitemaps + JobPosting, cache), Welcome to the Jungle
+  (sitemaps seuls : pages d'offre en 403 aux robots, jamais contourné) et
+  SmartRecruiters (Posting API publique, liste d'entreprises dans
+  `config.json`, dont Coface). Premier test local : Postule.ma 20 offres
+  Maroc, WTTJ ~495 offres France, SmartRecruiters 9 France + 2 Maroc.
+- WTTJ : `lastmod` du sitemap est une date de mise à jour (64 % des offres
+  « modifiées » dans la semaine) ; il sert seulement à écarter les annonces
+  dormantes. Pays déduit de la ville et de la langue du titre.
+- SmartRecruiters : une annonce listée par l'API est en ligne ; elle reste
+  visible jusqu'à 45 jours après publication (`freshness_verified`).
+- Dashboard : filtre par ancienneté de publication et tri croissant /
+  décroissant côté navigateur (`data-date` sur chaque carte).
+
