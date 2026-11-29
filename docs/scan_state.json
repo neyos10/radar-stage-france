@@ -1,27 +1,46 @@
 {
  "schema": 1,
- "last_attempt_at": "2026-11-29T20:20:36+00:00",
+ "last_attempt_at": "2026-11-29T22:21:55+00:00",
  "last_attempt_status": "partial",
  "last_attempt_message": "10 connecteurs opérationnels, 1 bloqués ou en erreur",
- "last_success_at": "2026-11-29T20:20:36+00:00",
- "data_version": "20261129T202036Z",
+ "last_success_at": "2026-11-29T22:21:55+00:00",
+ "data_version": "20261129T222155Z",
  "schedule_cron": "17 */12 * * *",
  "schedule_label": "toutes les 12 h",
  "next_run_estimate": "2026-11-30T00:17:00+00:00",
  "next_run_is_estimate": true,
- "offers": 953,
- "new_offers": 9,
+ "offers": 956,
+ "new_offers": 4,
+ "closed_offers": 1,
+ "application_status": {
+  "open": 582,
+  "closed": 1,
+  "unknown": 374,
+  "newly_closed": 1,
+  "pages_checked": 50,
+  "skipped_budget": 0,
+  "reasons": {
+   "présente dans le sitemap des offres en ligne de Welcome to t": 495,
+   "non vérifiable": 374,
+   "page de l'annonce accessible, aucune mention de fermeture, d": 37,
+   "listée comme active par la recherche LinkedIn au scan du 29/": 22,
+   "page de l'annonce accessible, aucune mention de fermeture": 12,
+   "listée comme active par l'API SmartRecruiters de l'employeur": 11,
+   "listée comme active par la recherche Indeed au scan du 29/11": 4,
+   "HTTP 404 sur le lien direct": 1,
+   "listée comme active par l'API France Travail au scan du 29/1": 1
+  }
+ },
  "recruiters": {
   "offers_with_people": 0,
   "people_from_offers": 0,
   "companies_searched": 1,
   "searches_used": 2,
   "pages_read": 4,
-  "pages_skipped_robots": 2,
+  "pages_skipped_robots": 1,
   "cache_hits": 0,
   "errors": [
-   "page rocketreach.co : HTTPError",
-   "page ma.trabajo.org : HTTPError"
+   "page www.welcometothejungle.com : HTTPError"
   ],
   "notes": [
    "LinkedIn non consulté (robots.txt : lecture automatique interdite)."

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T20:20:36+00:00",
- "scan_duration_s": 490.4,
+ "generated_at": "2026-11-29T22:21:55+00:00",
+ "scan_duration_s": 647.1,
  "active_domains": [
   "data_ia"
  ],
@@ -20,19 +20,19 @@
    "region_id": "france",
    "region_label": "France",
    "status": "blocked",
-   "raw_count": 100,
-   "accepted_count": 18,
-   "rejected_count": 82,
+   "raw_count": 130,
+   "accepted_count": 22,
+   "rejected_count": 108,
    "reject_reasons": {
-    "aucun domaine": 55,
-    "pas un stage": 14,
-    "doublon": 13
+    "aucun domaine": 79,
+    "pas un stage": 12,
+    "doublon": 17
    },
-   "unknown_date_count": 4,
+   "unknown_date_count": 6,
    "too_old_count": 0,
-   "duplicate_count": 13,
-   "pages_fetched": 5,
-   "duration_s": 311.3,
+   "duplicate_count": 17,
+   "pages_fetched": 6,
+   "duration_s": 440.5,
    "http_error": "HTTP 429",
    "note": "circuit breaker : requêtes restantes ignorées après 2 blocages consécutifs",
    "query_yield": {
@@ -41,12 +41,12 @@
      "accepted": 14
     },
     "stage data engineering PFE": {
-     "raw": 10,
-     "accepted": 0
+     "raw": 40,
+     "accepted": 6
     },
     "stage big data": {
      "raw": 40,
-     "accepted": 4
+     "accepted": 2
     }
    },
    "label": "Bloqué temporairement — circuit breaker : requêtes restantes ignorées après 2 blocages consécutifs"
@@ -56,19 +56,19 @@
    "region_id": "maroc",
    "region_label": "Maroc",
    "status": "empty",
-   "raw_count": 29,
+   "raw_count": 21,
    "accepted_count": 0,
-   "rejected_count": 29,
+   "rejected_count": 21,
    "reject_reasons": {
-    "pas un stage": 28,
+    "pas un stage": 20,
     "aucun domaine": 1
    },
    "unknown_date_count": 0,
    "too_old_count": 0,
    "duplicate_count": 0,
    "pages_fetched": 9,
-   "duration_s": 179.2,
-   "http_error": "",
+   "duration_s": 206.6,
+   "http_error": "HTTP 429",
    "note": "",
    "query_yield": {
     "stage data engineer": {
@@ -79,20 +79,16 @@
      "raw": 1,
      "accepted": 0
     },
-    "stage big data": {
-     "raw": 5,
-     "accepted": 0
-    },
     "stage ETL": {
      "raw": 1,
      "accepted": 0
     },
     "stage data analyst": {
-     "raw": 2,
+     "raw": 1,
      "accepted": 0
     },
     "stage business intelligence": {
-     "raw": 4,
+     "raw": 3,
      "accepted": 0
     },
     "stage data scientist": {
@@ -104,11 +100,11 @@
      "accepted": 0
     },
     "stage ingénieur données": {
-     "raw": 4,
+     "raw": 3,
      "accepted": 0
     }
    },
-   "label": "0 accepté / 29 reçus"
+   "label": "0 accepté / 21 reçus"
   },
   {
    "source": "Indeed",
@@ -119,15 +115,15 @@
    "accepted_count": 2,
    "rejected_count": 9,
    "reject_reasons": {
-    "aucun domaine": 5,
     "pas un stage": 3,
-    "doublon": 1
+    "doublon": 1,
+    "aucun domaine": 5
    },
    "unknown_date_count": 0,
    "too_old_count": 0,
    "duplicate_count": 1,
    "pages_fetched": 9,
-   "duration_s": 4.7,
+   "duration_s": 4.0,
    "http_error": "",
    "note": "",
    "query_yield": {
@@ -148,7 +144,7 @@
      "accepted": 0
     },
     "stage data analyst": {
-     "raw": 1,
+     "raw": 0,
      "accepted": 0
     },
     "stage business intelligence": {
@@ -160,7 +156,7 @@
      "accepted": 0
     },
     "stage machine learning": {
-     "raw": 7,
+     "raw": 8,
      "accepted": 1
     },
     "stage ingénieur données": {
@@ -185,7 +181,7 @@
    "too_old_count": 0,
    "duplicate_count": 1,
    "pages_fetched": 9,
-   "duration_s": 3.6,
+   "duration_s": 2.6,
    "http_error": "",
    "note": "",
    "query_yield": {
@@ -241,7 +237,7 @@
    "too_old_count": 0,
    "duplicate_count": 0,
    "pages_fetched": 9,
-   "duration_s": 5.9,
+   "duration_s": 6.2,
    "http_error": "",
    "note": "",
    "query_yield": {},
@@ -338,7 +334,7 @@
    "too_old_count": 0,
    "duplicate_count": 0,
    "pages_fetched": 1,
-   "duration_s": 4.0,
+   "duration_s": 3.4,
    "http_error": "",
    "note": "",
    "query_yield": {},
@@ -406,19 +402,19 @@
    "region_id": "maroc",
    "region_label": "Maroc",
    "status": "success",
-   "raw_count": 1095,
+   "raw_count": 1096,
    "accepted_count": 26,
-   "rejected_count": 1069,
+   "rejected_count": 1070,
    "reject_reasons": {
-    "pas un stage": 894,
+    "pas un stage": 895,
     "aucun domaine": 160,
     "plus de 7 jours": 15
    },
    "unknown_date_count": 0,
    "too_old_count": 15,
    "duplicate_count": 0,
-   "pages_fetched": 101,
-   "duration_s": 166.0,
+   "pages_fetched": 3,
+   "duration_s": 6.9,
    "http_error": "",
    "note": "",
    "query_yield": {},
@@ -429,17 +425,17 @@
    "region_id": "france",
    "region_label": "France",
    "status": "success",
-   "raw_count": 5437,
+   "raw_count": 5411,
    "accepted_count": 495,
-   "rejected_count": 4942,
+   "rejected_count": 4916,
    "reject_reasons": {
-    "aucun domaine": 4942
+    "aucun domaine": 4916
    },
    "unknown_date_count": 495,
    "too_old_count": 0,
    "duplicate_count": 0,
    "pages_fetched": 10,
-   "duration_s": 8.0,
+   "duration_s": 8.8,
    "http_error": "",
    "note": "",
    "query_yield": {},
@@ -483,7 +479,7 @@
    "too_old_count": 71,
    "duplicate_count": 0,
    "pages_fetched": 16,
-   "duration_s": 5.5,
+   "duration_s": 6.0,
    "http_error": "",
    "note": "",
    "query_yield": {},
@@ -505,7 +501,7 @@
    "too_old_count": 0,
    "duplicate_count": 0,
    "pages_fetched": 8,
-   "duration_s": 2.0,
+   "duration_s": 2.5,
    "http_error": "",
    "note": "",
    "query_yield": {},
