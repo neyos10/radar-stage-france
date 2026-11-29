@@ -1,6 +1,6 @@
 # 🎯 Radar Stage France
 
-Pipeline autonome qui collecte toutes les heures des offres de stage dans
+Pipeline autonome qui collecte toutes les 12 heures des offres de stage dans
 les régions activées, les classe dans un ou plusieurs domaines, détecte les
 nouveautés, envoie une alerte email optionnelle et publie un dashboard sur
 GitHub Pages.
@@ -99,7 +99,9 @@ un radar personnel pour un stage PFE Data (début 2027, 4 à 6 mois).
   carte, groupe Domaine masqué (un seul domaine). Le badge
   « Visa-friendly probable » n'apparaît que sur les offres en France
   (`config.json` → `highlight_regions`).
-- **Fenêtre** : la collecte reste limitée aux 24 dernières heures ; le
+- **Fenêtre** : la collecte couvre les 36 dernières heures (trois intervalles
+  de scan, pour qu'un run retardé ou manqué ne laisse pas de trou ; les
+  doublons du chevauchement sont fusionnés par identifiant stable) ; le
   dashboard affiche les offres publiées (ou vues pour la première fois) dans
   les 7 derniers jours (`days_window`). Seules APEC et The Muse, qui
   renvoient la liste complète des offres ouvertes, peuvent masquer une offre
@@ -107,9 +109,38 @@ un radar personnel pour un stage PFE Data (début 2027, 4 à 6 mois).
 - **Store** : les offres rattachées uniquement à des domaines ou régions
   désactivés sont masquées à l'affichage (pas supprimées). Toute entrée
   qu'aucun run n'a revue depuis 14 jours est purgée.
-- **Planification** : un seul scan, `41 6-21 * * *` UTC, soit 7h41–22h41 à
-  Paris en hiver. En été, passer à `41 5-20 * * *` (détail dans
-  `.github/workflows/scan.yml`).
+- **Planification** : deux scans par jour, `17 */12 * * *` UTC (00:17 et
+  12:17 UTC), plus le bouton « Run workflow ». GitHub peut retarder ou sauter
+  un run planifié : l'heure du prochain scan affichée est une estimation.
+  Un run où aucun connecteur ne répond n'est pas publié (store, mémoire et
+  dashboard précédents conservés) ; `python scan.py --validate-output`
+  bloque la publication si les fichiers générés sont incohérents, et un
+  échec du workflow publie seulement `docs/scan_state.json`
+  (`python scan.py --record-failure`).
+- **État du scan** (`docs/scan_state.json`) : dernier scan réussi, état du
+  dernier essai, fréquence, prochain scan estimé, version des données. Le
+  dashboard ouvert le relit toutes les 5 minutes et recharge les cartes à
+  chaud si une nouvelle version est publiée, sans perdre filtres ni statuts.
+- **Dates** : chaque offre distingue `published_at` (publication selon la
+  source, avec sa précision : « date et heure » ou « jour seul »),
+  `first_seen` (première détection) et `last_seen_run` (dernière détection).
+  Les filtres 12 h / 24 h n'incluent que les dates à l'heure près ; les dates
+  inconnues n'entrent dans une fenêtre que si « Inclure les dates inconnues »
+  est activé. L'heure du scan n'est jamais affichée comme date de publication.
+- **Recruteurs** (`recruiters.py`, cache `data/recruiters_cache.json`) : dans
+  l'ordre, personne citée dans l'annonce (ou créatrice de l'annonce dans
+  SmartRecruiters), LinkedIn (jamais consulté : robots.txt l'interdit et une
+  connexion est exigée), recherche Web Tavily (pages réellement lues,
+  robots.txt respecté), site Carrières officiel. Aucun nom, titre, profil ou
+  e-mail n'est inventé ; sans personne vérifiée, la carte affiche « Aucun
+  recruteur vérifié trouvé » et le meilleur canal officiel. Budget :
+  `config.json` → `recruiter_search` (2 recherches par scan, cache 21 jours).
+- **Suivi personnel** : ouvrir une annonce (titre ou « Ouvrir l'annonce »)
+  la marque « Déjà postulé » ; ouvrir un profil recruteur le marque
+  « Contacté » ; une notification permet d'annuler. Statuts dans le
+  navigateur (`localStorage`, clés `stage-radar-applied-v1` et
+  `stage-radar-contacted-v1`), jamais envoyés. Aucune candidature, aucun
+  message ni aucune invitation n'est envoyé.
 
 Retour à la version multi-domaine : `git checkout v-multi-domaine`.
 
@@ -205,9 +236,9 @@ Sans identifiants optionnels, leur source apparaît « non configurée » et le
 reste du scan continue normalement. The Muse fonctionne même sans clé
 (500 requêtes/heure, largement suffisant pour un run).
 
-Le scan tourne automatiquement chaque heure de 7 h à 22 h (Paris). Pour un run immédiat, utiliser
+Le scan tourne automatiquement toutes les 12 heures (00:17 et 12:17 UTC). Pour un run immédiat, utiliser
 **Run workflow** dans l'onglet GitHub Actions du dépôt. Le bouton
-**Actualiser les offres** recharge uniquement le dernier dashboard publié ; le
+**Actualiser les offres** relit le dernier dashboard publié ; le
 site ne demande et ne conserve aucun token GitHub.
 
 ## Fraîcheur et robustesse

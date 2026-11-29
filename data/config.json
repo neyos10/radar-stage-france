@@ -67,5 +67,12 @@
     "BoschGroup",
     "Accor",
     "SGS"
-  ]
+  ],
+  "recruiter_search": {
+    "max_searches_per_run": 2,
+    "queries_per_company": 2,
+    "max_pages_per_company": 4,
+    "cache_days": 21,
+    "page_delay_s": 1.0
+  }
 }

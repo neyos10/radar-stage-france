@@ -203,3 +203,26 @@ retirées (`linkedin_extra_queries: []`).
 - Dashboard : filtre par ancienneté de publication et tri croissant /
   décroissant côté navigateur (`data-date` sur chaque carte).
 
+### Mise à jour du 29/11/2026 — suivi, recruteurs, scan toutes les 12 h
+
+- Planification : `17 */12 * * *`, fenêtre de collecte portée à 36 h
+  (`OFFER_WINDOW_HOURS`) pour couvrir un run planifié retardé ou abandonné
+  (mesuré du 26 au 29/11 : 1 à 2 runs déclenchés par jour sur 16 prévus).
+- Publication sûre : run sans aucun connecteur sain → rien n'est écrit sauf
+  `docs/scan_state.json` (état « échec ») ; `--validate-output` avant le
+  commit ; étape `--record-failure` si le workflow échoue ou expire.
+- Dates : `published_at` + `published_precision` (« datetime » / « day »)
+  calculés dans `make_offer`, recalculés au rendu pour les entrées plus
+  anciennes ; `first_seen` / `last_seen_run` affichés séparément.
+- Recruteurs : module `recruiters.py`, appelé après la réconciliation du
+  store sur les offres affichées ; toute exception y est absorbée. Premier
+  essai réel (944 offres, 51 descriptions en cache, 3 recherches Tavily,
+  5 pages lues) : aucune personne vérifiable. Les noms n'apparaissent que sur
+  des profils LinkedIn, illisibles par robots.txt ; les cartes affichent donc
+  surtout le canal officiel.
+- Dashboard : JavaScript à délégation d'événements (cartes remplaçables à
+  chaud), filtres « Date de publication » / « Recruteurs », tri par score,
+  statut automatique à l'ouverture d'une annonce ou d'un profil avec
+  notification « Annuler ». Statuts : `localStorage` (clés historiques
+  conservées) ; filtres : `sessionStorage` de l'onglet.
+

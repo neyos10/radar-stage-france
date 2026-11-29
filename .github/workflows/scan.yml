@@ -1,24 +1,17 @@
 name: Radar Stage France
 
 on:
-  # Un seul scan (pas de profils fast/full : ils n'existent que sur la
-  # branche non fusionnée agent/fast-full-profiles), toutes les heures de
-  # 7 h à 22 h heure de Paris, à la minute 41 : GitHub retarde ou abandonne
-  # les runs planifiés aux heures chargées (début d'heure). Mesuré du 26 au
-  # 28/11/2026 avec la minute 7 : 3 runs déclenchés sur 32.
-  # Le cron GitHub est en UTC et ignore l'heure d'été :
-  #   - hiver (CET = UTC+1, fin octobre → fin mars) : "41 6-21 * * *"
-  #     → 7h41 … 22h41 à Paris, et à la même heure au Maroc (UTC+1 toute
-  #       l'année hors ramadan, où il passe à UTC+0)
-  #   - été (CEST = UTC+2, fin mars → fin octobre)  : "41 5-20 * * *"
-  #     → 7h41 … 22h41 à Paris, 6h41 … 21h41 au Maroc
-  # Valeur hiver retenue : la recherche du PFE (début 2027) se joue
-  # d'ici fin mars. À basculer sur la valeur été le 29/03/2027.
-  # Rappel billing : le dépôt est privé (2 000 min gratuites/mois). 16 runs
-  # × ~10 min ≈ 4 800 min/mois : prévoir de rendre le dépôt public ou
-  # d'espacer les runs, sinon les crons échouent comme en juillet 2026.
+  # Deux scans par jour espacés de 12 h : 00:17 et 12:17 UTC (01:17 / 13:17
+  # à Paris en hiver, 02:17 / 14:17 en été). Minute 17 : GitHub retarde ou
+  # abandonne les runs planifiés en début d'heure (mesuré du 26 au 29/11/2026 :
+  # 1 à 2 runs déclenchés par jour sur 16 prévus). La fenêtre de collecte
+  # (36 h, scan.py → OFFER_WINDOW_HOURS) couvre un run manqué ; les doublons
+  # du chevauchement sont fusionnés par identifiant stable.
+  # Dépôt public : minutes GitHub Actions gratuites sur les runners standard.
+  # GitHub désactive les crons d'un dépôt public sans activité pendant 60
+  # jours (les commits du bot comptent comme activité).
   schedule:
-    - cron: "41 6-21 * * *"
+    - cron: "17 */12 * * *"
   workflow_dispatch: {}       # bouton "Run workflow" pour lancer à la main
 
 permissions:
@@ -56,6 +49,7 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Scan multi-sources
+        id: scan
         env:
           # — optionnels : le scan tourne même sans (JobSpy n'a besoin de rien)
           FT_CLIENT_ID: ${{ secrets.FT_CLIENT_ID }}
@@ -75,6 +69,11 @@ jobs:
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python scan.py
 
+      # Publication uniquement si les fichiers générés sont cohérents ; sinon
+      # le job échoue et le dernier jeu de données valide reste en ligne.
+      - name: Validation avant publication
+        run: python scan.py --validate-output
+
       - name: Commit résultats (mémoire + dashboard + statut)
         run: |
           if [ "$GITHUB_REF_NAME" != "main" ]; then
@@ -83,10 +82,10 @@ jobs:
           fi
           git config user.name "radar-stage-bot"
           git config user.email "actions@github.com"
-          git add data/seen_offers.json data/offers.json data/source_status.json docs/index.html
+          git add data/seen_offers.json data/offers.json data/source_status.json docs/index.html docs/scan_state.json
           # linkedin_posts_rotation.json n'existe que si la source a
           # réellement tourné : ajout défensif, jamais requis.
-          for rotation in data/linkedin_posts_rotation.json data/maroc_sites_rotation.json data/stagiaires_cache.json data/postule_cache.json data/smartrecruiters_cache.json; do
+          for rotation in data/linkedin_posts_rotation.json data/maroc_sites_rotation.json data/stagiaires_cache.json data/postule_cache.json data/smartrecruiters_cache.json data/recruiters_cache.json; do
             if [ -e "$rotation" ]; then
               git add "$rotation"
             fi
@@ -123,3 +122,20 @@ jobs:
           done
           echo "Échec du push après 3 tentatives."
           exit 1
+
+      # Échec du scan, de la validation ou du push : seul l'état du scan est
+      # publié (« Échec — données précédentes conservées »), jamais de données.
+      - name: Enregistrer l'échec du scan
+        if: (failure() || cancelled()) && github.ref_name == 'main'
+        run: |
+          git reset --hard HEAD
+          git fetch origin main
+          git checkout -B main origin/main
+          python scan.py --record-failure "le workflow a échoué (étape en erreur, voir GitHub Actions)"
+          git config user.name "radar-stage-bot"
+          git config user.email "actions@github.com"
+          git add docs/scan_state.json
+          if git diff --quiet --cached; then exit 0; fi
+          git commit -m "État du scan : échec $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push origin main || echo "Push de l'état d'échec refusé — rien d'autre à faire."
+

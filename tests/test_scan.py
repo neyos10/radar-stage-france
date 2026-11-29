@@ -543,10 +543,11 @@ class TestMakeOffer(unittest.TestCase):
 
     def test_sliding_24_hour_boundaries_and_utc_normalization(self):
         now = datetime(2026, 7, 15, 12, 0, tzinfo=timezone.utc)
+        window = scan.OFFER_WINDOW_HOURS
         cases = [
-            (now - timedelta(hours=23, minutes=59), True),
-            (now - timedelta(hours=24), True),
-            (now - timedelta(hours=24, minutes=1), False),
+            (now - timedelta(hours=window - 1, minutes=59), True),
+            (now - timedelta(hours=window), True),
+            (now - timedelta(hours=window, minutes=1), False),
         ]
         for index, (published, accepted) in enumerate(cases):
             candidate, reason = offer(
@@ -967,8 +968,8 @@ class TestJobspyAccounting(unittest.TestCase):
         scan.fetch_jobspy_site("indeed", "Indeed", scrape_fn=make_fake("indeed"))
         self.assertEqual(seen["linkedin"]["results_wanted"], 1000)
         self.assertEqual(seen["indeed"]["results_wanted"], 1000)
-        self.assertEqual(seen["linkedin"]["hours_old"], 24)
-        self.assertEqual(seen["indeed"]["hours_old"], 24)
+        self.assertEqual(seen["linkedin"]["hours_old"], scan.OFFER_WINDOW_HOURS)
+        self.assertEqual(seen["indeed"]["hours_old"], scan.OFFER_WINDOW_HOURS)
         self.assertEqual(seen["indeed"]["country_indeed"], "France")
         self.assertNotIn("job_type", seen["linkedin"])
         self.assertNotIn("job_type", seen["indeed"])
@@ -1961,7 +1962,7 @@ class TestOfferStore(unittest.TestCase):
         self.assertEqual(len(scan.dashboard_offers_from_store(store, checked_at)), 1)
         self.assertEqual(
             scan.dashboard_offers_from_store(
-                store, checked_at + timedelta(hours=24, minutes=1)
+                store, checked_at + timedelta(hours=scan.OFFER_WINDOW_HOURS, minutes=1)
             ),
             [],
         )
@@ -2107,15 +2108,15 @@ class TestDashboard(unittest.TestCase):
         self.assertNotIn("api.github.com", page)
         self.assertNotIn("onclick=", page)
         self.assertIn('elements.refreshButton.addEventListener("click"', javascript)
-        self.assertIn('$$(".source-chip").forEach', javascript)
-        self.assertIn('$$(".status-chip").forEach', javascript)
+        # Délégation d'événements : les puces et cartes rechargées à chaud
+        # restent actives sans réabonnement.
+        for chip in ("source-chip", "status-chip", "contact-chip", "domain-chip",
+                     "region-chip", "age-chip", "sort-chip", "apply-btn", "contact-btn"):
+            self.assertIn(f'chip.classList.contains("{chip}")', javascript)
         self.assertIn('elements.highlightFilter.addEventListener("click"', javascript)
-        self.assertIn('$$(".domain-chip").forEach', javascript)
         self.assertIn('data-domain="data_ia"', page)
-        self.assertIn('$$(".region-chip").forEach', javascript)
         self.assertIn('data-region="france"', page)
         self.assertIn('data-regions="france"', page)
-        self.assertIn('$$(".apply-btn").forEach', javascript)
         # le bouton reset est toujours visible, désactivé par défaut
         self.assertIn("Réinitialiser les filtres", page)
         self.assertIn('id="resetBtn" class="fchip reset-btn" disabled', page)
@@ -2142,10 +2143,12 @@ class TestDashboard(unittest.TestCase):
             self.assertNotIn(removed, page)
             self.assertNotIn(removed, javascript)
         self.assertNotIn("api.github.com", javascript)
-        self.assertNotIn("sessionStorage", javascript)
+        # sessionStorage ne mémorise que les filtres de l'onglet, jamais un jeton.
+        self.assertNotIn("token", javascript.lower())
+        self.assertIn("FILTERS_SESSION_KEY", javascript)
         self.assertIn("window.location.reload()", javascript)
 
-    def test_workflow_runs_hourly_daytime_and_keeps_manual_github_dispatch(self):
+    def test_workflow_runs_every_12_hours_and_keeps_manual_github_dispatch(self):
         workflow = (Path(scan.__file__).resolve().parent
                     / ".github/workflows/scan.yml").read_text(encoding="utf-8")
         # Lignes actives seulement : l'ancien test passait sur un cron commenté.
@@ -2153,8 +2156,13 @@ class TestDashboard(unittest.TestCase):
                   if not line.lstrip().startswith("#")]
         crons = [line.split("cron:", 1)[1].strip().strip('"')
                  for line in active if "cron:" in line]
-        self.assertEqual(crons, ["41 6-21 * * *"])
+        self.assertEqual(crons, ["17 */12 * * *"])
+        self.assertEqual(crons[0], scan.SCAN_CRON)
         self.assertTrue(any("workflow_dispatch" in line for line in active))
+        self.assertTrue(any("contents: write" in line for line in active))
+        self.assertTrue(any("scan.py --validate-output" in line for line in active))
+        self.assertTrue(any("scan.py --record-failure" in line for line in active))
+        self.assertIn("docs/scan_state.json", workflow)
         self.assertTrue(any("cancel-in-progress: false" in line for line in active))
         self.assertTrue(any("timeout-minutes:" in line for line in active))
         self.assertIn("data/offers.json", workflow)
@@ -2167,7 +2175,7 @@ class TestDashboard(unittest.TestCase):
         javascript = self.dashboard_javascript()
         self.assertIn('id="searchInput" type="search"', page)
         self.assertIn('data-search="Stage Data Engineer ACME Analytics Lyon"', page)
-        self.assertIn("normalizeText(job.dataset.search).includes(searchTerm)", javascript)
+        self.assertIn("normalizeText(job.dataset.search).includes(state.search)", javascript)
 
     def test_offers_sorted_newest_first(self):
         older, _ = offer(title="Stage ETL B", date=RECENT_2H, url="https://e.com/b")
@@ -2179,8 +2187,9 @@ class TestDashboard(unittest.TestCase):
         o, reason = offer(date=None)
         self.assertIsNone(reason)
         page = self.render([o])
-        self.assertIn("Date de publication inconnue", page)
+        self.assertIn("Non communiquée par la source", page)
         self.assertIn("date inconnue", page)
+        self.assertIn('data-published="" data-precision=""', page)
 
     def test_region_filter_defaults_to_all_and_combines_client_side(self):
         france, _ = offer(url="https://e.com/france")
@@ -2198,11 +2207,11 @@ class TestDashboard(unittest.TestCase):
         self.assertIn('<span class="tag region">Maroc</span>', page)
         javascript = self.dashboard_javascript()
         self.assertIn(
-            'const regionMatches = activeRegion === "*" || regions.includes(activeRegion);',
+            'const regionMatches = state.region === "*" || regions.includes(state.region);',
             javascript,
         )
         self.assertIn(
-            "const show = sourceMatches && domainMatches && regionMatches && statusMatches &&",
+            "return sourceMatches && domainMatches && regionMatches && statusMatches &&",
             javascript,
         )
 

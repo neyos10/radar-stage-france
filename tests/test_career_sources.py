@@ -304,7 +304,7 @@ class TestAlertEmailCap(unittest.TestCase):
 
 
 class TestDashboardDateControls(unittest.TestCase):
-    def test_cards_expose_reference_date_and_controls_exist(self):
+    def test_cards_expose_publication_detection_and_controls(self):
         known, _ = scan.make_offer("Stage Data Engineer", "ACME", "Paris",
                                    "https://example.com/1", "LinkedIn", NOW.date().isoformat())
         unknown, _ = scan.make_offer("Stage Data Analyst", "ACME", "Paris",
@@ -315,10 +315,12 @@ class TestDashboardDateControls(unittest.TestCase):
             with mock.patch.object(scan, "DOCS_INDEX", target):
                 scan.render_dashboard([known, unknown], set())
             page = target.read_text(encoding="utf-8")
-        self.assertIn('data-date="2026-11-20T08:00:00+00:00" data-date-known="0"', page)
-        self.assertRegex(page, r'data-date="[^"]+" data-date-known="1"')
-        for marker in ('data-sort="asc"', 'data-sort="desc"', 'data-age="1"', 'data-age="7"',
-                       'id="knownDateFilter"', 'id="sortLabel"'):
+        self.assertIn('data-published="" data-precision=""', page)
+        self.assertIn('data-first-seen="2026-11-20T08:00:00+00:00"', page)
+        self.assertRegex(page, r'data-published="[^"]+T00:00:00\+00:00" data-precision="day"')
+        for marker in ('data-sort="asc"', 'data-sort="desc"', 'data-age="12"', 'data-age="24"',
+                       'data-age="72"', 'data-age="168"', 'data-age="720"', 'data-age="*"',
+                       'id="unknownDateToggle"', 'data-contact="todo"', 'data-contact="done"'):
             self.assertIn(marker, page)
 
 

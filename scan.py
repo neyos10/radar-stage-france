@@ -210,11 +210,17 @@ TITLE_MUST_MATCH = re.compile(
     re.I,
 )
 
-# Fenêtre métier de collecte : exactement 24 heures glissantes en UTC. La
-# configuration en jours reste utilisée par l'interface et la rétention ; elle
-# n'intervient plus dans la sélection des résultats du scan courant.
+# Fenêtre de collecte glissante en UTC. Le scan tourne toutes les
+# SCAN_INTERVAL_HOURS heures ; la fenêtre couvre trois intervalles pour
+# qu'un run retardé ou manqué par GitHub ne laisse pas de trou (les
+# doublons du chevauchement sont fusionnés par identifiant stable). La
+# configuration en jours reste utilisée par l'interface et la rétention.
 MAX_OFFER_AGE_DAYS = int(APP_CONFIG["days_window"])
-OFFER_WINDOW_HOURS = 24
+SCAN_INTERVAL_HOURS = 12
+SCAN_CRON = "17 */12 * * *"
+SCAN_CRON_MINUTE = 17
+SCAN_CRON_HOURS_UTC = (0, 12)
+OFFER_WINDOW_HOURS = 36
 
 # Calibration multi-label. Le seuil 2 conserve la dominance du titre (+3)
 # face à un seul signal négatif de description (-1) et permet aux intitulés
@@ -838,6 +844,66 @@ def _log_old_date_rejection(source: str, title: str, raw_date, parsed: datetime)
     )
 
 
+# Précision d'une date de publication : « datetime » (heure connue),
+# « day » (jour seul : impossible de confirmer une fenêtre de 12 h ou 24 h),
+# « » (inconnue). Une heure 00:00:00 exacte est traitée comme un jour seul :
+# c'est la valeur par défaut des sites qui ne publient que la date.
+DATE_TIME_RE = re.compile(r"\d{1,2}:\d{2}")
+RELATIVE_TIME_RE = re.compile(
+    r"\b(\d+\s*(min(ute)?s?|h(eure)?s?|hours?)\b|minutes?\s+ago|hours?\s+ago|"
+    r"à l'instant|a l'instant|just (posted|now)|quelques heures|a few hours)", re.I)
+
+
+def date_precision(raw: str, published_at: datetime | None) -> str:
+    if published_at is None:
+        return ""
+    text = clean_text(raw).replace("’", "'")
+    if RELATIVE_TIME_RE.search(text):
+        return "datetime"
+    if DATE_TIME_RE.search(text):
+        midnight = published_at.astimezone(timezone.utc)
+        local_midnight = re.search(r"[T ]00:00(:00(\.0+)?)?(Z|[+-]00:?00)?$", text)
+        if local_midnight and (midnight.hour, midnight.minute, midnight.second) == (0, 0, 0):
+            return "day"
+        return "datetime"
+    return "day"
+
+
+# Technologies affichées sur les cartes (titre + description lus pendant le
+# run). Mot entier, insensible aux accents et à la casse.
+TECHNOLOGY_KEYWORDS = (
+    "Python", "SQL", "PySpark", "Spark", "Scala", "Java", "Power BI", "Tableau",
+    "Looker", "Qlik", "Excel", "Azure", "AWS", "GCP", "Google Cloud", "Databricks",
+    "Snowflake", "BigQuery", "Redshift", "Synapse", "Data Factory", "Airflow", "dbt",
+    "Kafka", "Hadoop", "Hive", "Docker", "Kubernetes", "Terraform", "Git", "Linux",
+    "TensorFlow", "PyTorch", "scikit-learn", "Pandas", "NumPy", "MLflow", "LLM",
+    "NLP", "RAG", "LangChain", "Computer Vision", "Deep Learning", "Machine Learning",
+    "Talend", "Informatica", "SSIS", "Power Platform", "Power Apps", "SAP",
+    "MongoDB", "PostgreSQL", "MySQL", "Oracle", "NoSQL", "Elasticsearch", "ETL",
+    "FastAPI", "Flask", "Neo4j",
+)
+MAX_TECHNOLOGIES = 8
+
+
+def extract_technologies(text: str) -> list[str]:
+    found: list[str] = []
+    for keyword in TECHNOLOGY_KEYWORDS:
+        if keyword_matches(text, keyword):
+            if keyword == "Spark" and "PySpark" in found:
+                continue
+            found.append(keyword)
+        if len(found) >= MAX_TECHNOLOGIES:
+            break
+    return found
+
+
+# Description et indices recruteur lus pendant le run, par identifiant
+# d'offre : utilisés par l'enrichissement recruteurs, jamais persistés tels
+# quels dans le store (taille, droits des sites).
+RUN_DESCRIPTIONS: dict[str, str] = {}
+RUN_RECRUITER_HINTS: dict[str, list[dict]] = {}
+
+
 def make_offer(title, company, location, url, source, date="",
                confirmed_internship=False, description="", domains: dict | None = None,
                active_ids: list[str] | None = None,
@@ -892,8 +958,11 @@ def make_offer(title, company, location, url, source, date="",
     company = clean_text(company, "Entreprise non précisée")
     location = clean_text(location, regions[region_id]["label"])
     url = clean_text(url)
+    identifier = offer_id(url, title, company)
+    if description:
+        RUN_DESCRIPTIONS[identifier] = description[:6000]
     return {
-        "id": offer_id(url, title, company),
+        "id": identifier,
         "title": title,
         "company": company,
         "location": location,
@@ -902,6 +971,10 @@ def make_offer(title, company, location, url, source, date="",
         "date": published_at.date().isoformat() if published_at else "",
         "date_known": published_at is not None,
         "date_raw": clean_text(date),
+        # publishedAt selon la source et sa précision ; jamais l'heure du scan.
+        "published_at": published_at.isoformat() if published_at else "",
+        "published_precision": date_precision(date, published_at),
+        "technologies": extract_technologies(f"{title} {description}"),
         # Une date inconnue conserve le comportement historique : classement
         # au moment du scan, sans prétendre qu'il s'agit de sa publication.
         "sort_date": (published_at or now).isoformat(),
@@ -2177,6 +2250,13 @@ def parse_jobposting(page_html: str) -> dict | None:
     return None
 
 
+def set_offer_deadline(offer: dict | None, valid_through: str) -> None:
+    """Date limite publiée par l'annonce (JobPosting.validThrough)."""
+    deadline = _store_datetime(valid_through or "")
+    if offer is not None and deadline is not None:
+        offer["deadline"] = deadline.isoformat()
+
+
 def load_stagiaires_cache(path: Path) -> dict:
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -2269,6 +2349,7 @@ def fetch_stagiaires_all(region_id: str = "maroc",
             region_id=region_id, regions=regions, now=now,
             max_age_hours=MAX_OFFER_AGE_DAYS * 24, scoring=STAGIAIRES_SCORING,
         )
+        set_offer_deadline(offer, posting.get("valid_through", ""))
         register_offer(status, offers, offer, reason)
 
     cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -2615,6 +2696,7 @@ def fetch_postule_all(region_id: str = "maroc",
             region_id=region_id, regions=regions, now=now,
             max_age_hours=MAX_OFFER_AGE_DAYS * 24, scoring=POSTULE_SCORING,
         )
+        set_offer_deadline(offer, posting.get("valid_through", ""))
         register_offer(status, offers, offer, reason)
 
     write_json_cache(cache_path, fresh_cache)
@@ -2948,8 +3030,9 @@ def fetch_smartrecruiters_all(region_id: str = "france",
             cached = cache.get(posting_id) or {}
             if cached.get("released") == posting.get("releasedDate") and "description" in cached:
                 description = cached["description"]
+                creator = cached.get("creator", "")
             else:
-                description = ""
+                description = creator = ""
                 try:
                     if details_fetched:
                         sleep(SMARTRECRUITERS_DETAIL_DELAY_S)
@@ -2959,9 +3042,11 @@ def fetch_smartrecruiters_all(region_id: str = "france",
                         headers=headers, timeout=REQUEST_TIMEOUT)
                     detail.raise_for_status()
                     status.pages_fetched += 1
-                    description = smartrecruiters_description(detail.json())
+                    payload_detail = detail.json()
+                    description = smartrecruiters_description(payload_detail)
+                    creator = clean_text(((payload_detail.get("creator") or {}).get("name")) or "")
                     cache[posting_id] = {"released": posting.get("releasedDate"),
-                                         "description": description}
+                                         "description": description, "creator": creator}
                 except Exception as exc:
                     print(f"[WARN] SmartRecruiters détail {company}/{posting_id} : "
                           f"{safe_error(exc)}", file=sys.stderr)
@@ -2980,6 +3065,16 @@ def fetch_smartrecruiters_all(region_id: str = "france",
                 region_id=region_id, regions=regions, now=now,
                 freshness_verified=True,
             )
+            if offer is not None and creator:
+                # Personne déclarée « créatrice » de l'annonce dans l'ATS de
+                # l'employeur (champ public de la Posting API) : preuve lue.
+                RUN_RECRUITER_HINTS[offer["id"]] = [{
+                    "name": creator, "title": "",
+                    "source_type": "annonce",
+                    "evidence_url": f"{SMARTRECRUITERS_API.format(company=company)}/{posting_id}",
+                    "justification": "Indiquée comme créatrice de l'annonce dans SmartRecruiters "
+                                     "(API publique de l'employeur).",
+                }]
             register_offer(status, offers, offer, reason)
 
     keep_after = now - timedelta(days=SMARTRECRUITERS_CACHE_DAYS)
@@ -3407,6 +3502,194 @@ STATUS_CSS = {
 }
 
 
+# ------------------------------------------------------------------
+# État du scan publié avec le dashboard (docs/scan_state.json)
+# ------------------------------------------------------------------
+SCAN_STATE_FILE = Path("docs/scan_state.json")
+SCAN_STATE_LABELS = {"success": "Réussi", "partial": "Réussi partiellement",
+                     "failed": "Échec — données précédentes conservées"}
+
+
+def next_scheduled_run(after: datetime) -> datetime:
+    """Prochaine occurrence théorique du cron (estimation : GitHub retarde
+    parfois les exécutions planifiées, voire en abandonne)."""
+    after = after.astimezone(timezone.utc)
+    day = after.replace(hour=0, minute=0, second=0, microsecond=0)
+    for offset in range(3):
+        for hour in SCAN_CRON_HOURS_UTC:
+            candidate = day + timedelta(days=offset, hours=hour, minutes=SCAN_CRON_MINUTE)
+            if candidate > after:
+                return candidate
+    return after + timedelta(hours=SCAN_INTERVAL_HOURS)
+
+
+def load_scan_state(path: Path | None = None) -> dict:
+    path = path or SCAN_STATE_FILE
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def make_scan_state(status: str, message: str, *, at: datetime | None = None,
+                    data_version: str | None = None, extra: dict | None = None,
+                    path: Path | None = None) -> dict:
+    path = path or SCAN_STATE_FILE
+    at = (at or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    previous = load_scan_state(path)
+    state = {
+        "schema": 1,
+        "last_attempt_at": at.isoformat(timespec="seconds"),
+        "last_attempt_status": status,
+        "last_attempt_message": message,
+        "last_success_at": (at.isoformat(timespec="seconds") if status != "failed"
+                            else previous.get("last_success_at", "")),
+        "data_version": data_version or previous.get("data_version", ""),
+        "schedule_cron": SCAN_CRON,
+        "schedule_label": f"toutes les {SCAN_INTERVAL_HOURS} h",
+        "next_run_estimate": next_scheduled_run(at).isoformat(timespec="seconds"),
+        "next_run_is_estimate": True,
+    }
+    state.update(extra or {})
+    return state
+
+
+def save_scan_state(state: dict, path: Path | None = None) -> None:
+    path = path or SCAN_STATE_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def write_scan_state(status: str, message: str, **kwargs) -> dict:
+    path = kwargs.get("path")
+    state = make_scan_state(status, message, **kwargs)
+    save_scan_state(state, path)
+    return state
+
+
+def run_validity(statuses: list[SourceStatus]) -> tuple[str, str]:
+    """(« success » | « partial » | « failed », message). Un run n'est publié
+    que si au moins un connecteur a répondu sainement ; sinon le dernier jeu
+    de données valide reste en ligne."""
+    healthy = [st for st in statuses if st.status in {"success", "empty"}]
+    degraded = [st for st in statuses if st.status in {"blocked", "error"}]
+    if not healthy:
+        return "failed", (f"aucun connecteur n'a répondu sainement "
+                          f"({len(degraded)} bloqués ou en erreur)")
+    if degraded:
+        return "partial", (f"{len(healthy)} connecteurs opérationnels, "
+                           f"{len(degraded)} bloqués ou en erreur")
+    return "success", f"{len(healthy)} connecteurs opérationnels"
+
+
+PRECISION_LABELS = {"datetime": "date et heure", "day": "jour seul"}
+CONFIDENCE_CSS = {"high": "high", "medium": "medium", "low": "low"}
+SOURCE_TYPE_LABELS = {
+    "annonce": "Annonce",
+    "web": "Recherche Web",
+    "site_carrieres": "Site Carrières",
+    "linkedin": "LinkedIn",
+}
+
+
+def _iso_attr(value) -> str:
+    parsed = _store_datetime(str(value or ""))
+    return html.escape(parsed.isoformat(timespec="seconds"), quote=True) if parsed else ""
+
+
+def _time_html(value, precision: str, css: str = "js-date") -> str:
+    """<time> lisible sans JavaScript (UTC), reformaté dans le fuseau du
+    navigateur par dashboard.js. Un jour seul n'affiche jamais d'heure."""
+    parsed = _store_datetime(str(value or ""))
+    if parsed is None:
+        return ""
+    if precision == "day":
+        fallback = parsed.strftime("%d/%m/%Y")
+    else:
+        fallback = parsed.strftime("%d/%m/%Y %H:%M UTC")
+    return (f'<time class="{css}" datetime="{_iso_attr(parsed)}" '
+            f'data-precision="{html.escape(precision or "datetime", quote=True)}">{fallback}</time>')
+
+
+def offer_publication(o: dict) -> tuple[str, str]:
+    """(publishedAt ISO, précision) selon la source ; jamais l'heure du scan.
+
+    Les entrées antérieures au champ ``published_at`` sont relues depuis
+    ``date_raw`` (même règle que :func:`make_offer`)."""
+    if not o.get("date_known", bool(o.get("date"))):
+        return "", ""
+    precision = o.get("published_precision")
+    published = o.get("published_at")
+    if not published or not precision:
+        raw = o.get("date_raw") or o.get("date") or ""
+        parsed = parse_offer_date(raw, _store_datetime(o.get("first_seen", "")) or None)
+        if parsed is None and o.get("date"):
+            parsed = _store_datetime(o["date"])
+        precision = date_precision(raw, parsed) if parsed else ""
+        published = parsed.isoformat() if parsed else ""
+    if precision == "day" and o.get("date"):
+        published = f"{o['date']}T00:00:00+00:00"
+    return published, precision
+
+
+def offer_score(o: dict, active_ids: list[str]) -> int:
+    scores = [int(v) for k, v in (o.get("domain_scores") or {}).items() if k in active_ids]
+    return max(scores) if scores else 0
+
+
+def render_recruiters(o: dict) -> tuple[str, list[str]]:
+    people = o.get("recruiters") or []
+    ids = [str(p.get("id", "")) for p in people if p.get("id")]
+    items = []
+    for p in people:
+        rid = html.escape(str(p.get("id", "")), quote=True)
+        name = html.escape(p.get("name", ""))
+        profile = safe_url(p.get("profile_url", ""))
+        evidence = safe_url(p.get("evidence_url", ""))
+        confidence = CONFIDENCE_CSS.get(p.get("confidence"), "low")
+        confidence_label = {"high": "élevée", "medium": "moyenne", "low": "faible"}[confidence]
+        title = html.escape(p.get("title") or "Titre non indiqué")
+        company = html.escape(p.get("company") or o.get("company", ""))
+        source = html.escape(SOURCE_TYPE_LABELS.get(p.get("source_type"), p.get("source_type") or "—"))
+        name_html = (f'<a class="profile-link recruiter-name" href="{profile}" target="_blank" '
+                     f'rel="noopener noreferrer" data-recruiter-id="{rid}">{name}</a>'
+                     if profile else f'<strong class="recruiter-name">{name}</strong>')
+        profile_action = (f'<a class="profile-link link-btn" href="{profile}" target="_blank" '
+                          f'rel="noopener noreferrer" data-recruiter-id="{rid}">Voir le profil ↗</a>'
+                          if profile else "")
+        evidence_action = (f'<a class="evidence-link link-btn ghost" href="{evidence}" target="_blank" '
+                           f'rel="noopener noreferrer">Voir la preuve ↗</a>' if evidence else "")
+        verified = _time_html(p.get("verified_at", ""), "datetime")
+        items.append(f"""
+          <li class="recruiter" data-recruiter-id="{rid}">
+            <div class="recruiter-head">{name_html}
+              <span class="confidence c-{confidence}">Confiance {confidence_label}</span>
+              <span class="contact-state" data-role="contact-state">Non contacté</span></div>
+            <p class="recruiter-title">{title} · {company}</p>
+            <p class="recruiter-why">{html.escape(p.get("justification", ""))}</p>
+            <p class="recruiter-meta">Source : {source}{" · vérifié " + verified if verified else ""}</p>
+            <div class="recruiter-actions">{profile_action}{evidence_action}
+              <button class="contact-btn" type="button" data-recruiter-id="{rid}">Marquer contacté</button></div>
+          </li>""")
+    if items:
+        body = f'<ul class="recruiter-list">{"".join(items)}</ul>'
+        summary = (f'Recruteurs <span class="rec-count">{len(items)} vérifié{"s" if len(items) > 1 else ""}</span>'
+                   f'<span class="rec-contacted" data-role="contacted-count"></span>')
+    else:
+        channel = o.get("recruiter_channel") or {}
+        channel_url = safe_url(channel.get("url", "") or o.get("url", ""))
+        channel_label = html.escape(channel.get("label") or "Candidater via l'annonce")
+        channel_html = (f'<a class="channel-link" href="{channel_url}" target="_blank" '
+                        f'rel="noopener noreferrer">{channel_label} ↗</a>' if channel_url
+                        else channel_label)
+        body = (f'<p class="no-recruiter">Aucun recruteur vérifié trouvé.</p>'
+                f'<p class="channel">Meilleur canal officiel : {channel_html}</p>')
+        summary = 'Recruteurs <span class="rec-count muted">aucun vérifié</span>'
+    return (f'<details class="recruiters"><summary>{summary}</summary>'
+            f'<div class="recruiters-body">{body}</div></details>'), ids
+
+
 def render_dashboard(offers: list[dict], new_ids: set,
                      statuses: list[SourceStatus] | None = None,
                      scan_duration_s: float = 0.0,
@@ -3414,7 +3697,8 @@ def render_dashboard(offers: list[dict], new_ids: set,
                      config: dict | None = None,
                      active_ids: list[str] | None = None,
                      regions: dict | None = None,
-                     active_region_ids: list[str] | None = None) -> None:
+                     active_region_ids: list[str] | None = None,
+                     scan_state: dict | None = None) -> None:
     domains = domains or DOMAINS
     config = config or APP_CONFIG
     regions = regions or REGIONS
@@ -3423,8 +3707,13 @@ def render_dashboard(offers: list[dict], new_ids: set,
     days_window = int(config["days_window"])
     DOCS_INDEX.parent.mkdir(parents=True, exist_ok=True)
     generated_at = datetime.now(timezone.utc)
-    now = generated_at.strftime("%d/%m/%Y %H:%M UTC")
-    generated_at_iso = generated_at.isoformat()
+    generated_at_iso = generated_at.isoformat(timespec="seconds")
+    scan_state = scan_state or {
+        "data_version": generated_at.strftime("%Y%m%dT%H%M%SZ"),
+        "last_attempt_status": "success", "last_attempt_at": generated_at_iso,
+        "last_success_at": generated_at_iso,
+        "next_run_estimate": next_scheduled_run(generated_at).isoformat(timespec="seconds"),
+    }
     source_names = active_source_names(config)
     statuses = [st for st in statuses or [] if st.source in source_names] or [
         source_status(name, active_region_ids[0], regions) for name in source_names]
@@ -3445,16 +3734,11 @@ def render_dashboard(offers: list[dict], new_ids: set,
                 region_counts[region_id] += 1
 
     cards = []
+    recruiter_total = 0
     for o in sort_offers(offers):
         is_new = o["id"] in new_ids
-        date_known = o.get("date_known", bool(o.get("date")))
-        if date_known and o.get("date"):
-            published = datetime.fromisoformat(o["date"]).strftime("%d/%m/%Y")
-            published_line = f"Publiée {publication_age(o['date'])} · {published}"
-        else:
-            published_line = ("Date de publication non communiquée · annonce en ligne au dernier scan"
-                              if o.get("freshness_verified_at") else
-                              "Date de publication inconnue · conservée par précaution")
+        published_at, precision = offer_publication(o)
+        date_known = bool(published_at)
         oid = html.escape(str(o["id"]), quote=True)
         title = html.escape(o["title"])
         company = html.escape(o["company"])
@@ -3478,30 +3762,62 @@ def render_dashboard(offers: list[dict], new_ids: set,
             f'<span class="tag region">{html.escape(regions[region_id]["label"])}</span>'
             for region_id in offer_regions
         )
+        technologies = o.get("technologies") or extract_technologies(o["title"])
+        tech_tags = "".join(f'<span class="tag tech">{html.escape(t)}</span>'
+                            for t in technologies[:MAX_TECHNOLOGIES])
         highlighted = shows_highlight(o, config)
-        # Date de tri et de filtre : publication si connue, sinon première
-        # détection par le radar (même référence que la fenêtre de 7 jours).
-        reference_date = (o.get("sort_date") or o.get("date") or "") if date_known else (
-            o.get("first_seen") or o.get("sort_date") or "")
-        date_attr = html.escape(str(reference_date), quote=True)
+        score = offer_score(o, active_ids)
+        first_seen = o.get("first_seen") or o.get("sort_date") or ""
+        last_seen = o.get("last_seen_run") or first_seen
+        if date_known:
+            published_html = (f'{_time_html(published_at, precision)}'
+                              f'<span class="precision">({PRECISION_LABELS[precision]})</span>')
+        else:
+            published_html = '<span class="unknown">Non communiquée par la source</span>'
+        deadline = o.get("deadline", "")
+        deadline_html = (f'<div class="date-item deadline"><dt>Date limite</dt>'
+                         f'<dd>{_time_html(deadline, "day")}</dd></div>' if deadline else "")
+        recruiters_html, recruiter_ids = render_recruiters(o)
+        recruiter_total += len(recruiter_ids)
         url = safe_url(o["url"])
-        link = (f'<a href="{url}" target="_blank" rel="noopener noreferrer">{title}</a>'
-                if url else title)
+        title_html = (f'<a class="offer-link" href="{url}" target="_blank" '
+                      f'rel="noopener noreferrer" data-offer-id="{oid}">{title}</a>'
+                      if url else title)
+        open_html = (f'<a class="offer-link button-link" href="{url}" target="_blank" '
+                     f'rel="noopener noreferrer" data-offer-id="{oid}">Ouvrir l’annonce ↗</a>'
+                     if url else "")
         cards.append(f"""
-      <article class="job {'is-new' if is_new else ''}" data-id="{oid}"
+      <article class="job{' is-new' if is_new else ''}" data-id="{oid}"
                data-src="{source}" data-domains="{domain_attr}" data-regions="{region_attr}"
                data-highlight="{'1' if highlighted else '0'}" data-search="{search_attr}"
-               data-date="{date_attr}" data-date-known="{'1' if date_known else '0'}">
-        <div class="job-top"><div class="job-content">
-          <h3>{link}</h3>
-          <div class="meta">{company} · {location}</div>
-          <div class="published">{published_line}</div>
+               data-published="{_iso_attr(published_at)}" data-precision="{precision}"
+               data-first-seen="{_iso_attr(first_seen)}" data-last-seen="{_iso_attr(last_seen)}"
+               data-score="{score}" data-recruiters="{html.escape(','.join(recruiter_ids), quote=True)}">
+        <div class="job-top">
+          <div class="job-content">
+            <div class="job-heading">
+              <h3 class="job-title">{title_html}</h3>
+              <span class="score-pill" title="Score de pertinence du domaine (titre +3, description +1 par mot-clé)">Score <b>{score}</b></span>
+            </div>
+            <p class="job-company"><span class="company">{company}</span><span class="sep" aria-hidden="true">·</span><span class="city">{location}</span></p>
+            <dl class="job-dates">
+              <div class="date-item published"><dt>Publiée</dt><dd>{published_html}</dd></div>
+              <div class="date-item"><dt>Détectée</dt><dd>{_time_html(first_seen, "datetime")}</dd></div>
+              <div class="date-item"><dt>Revue</dt><dd>{_time_html(last_seen, "datetime")}</dd></div>
+              {deadline_html}
+            </dl>
+          </div>
+          <div class="job-side">
+            <span class="apply-state" data-role="apply-state">Pas encore postulé</span>
+            {open_html}
+            <button class="apply-btn" type="button" data-offer-id="{oid}">✓ Marquer comme postulé</button>
+          </div>
         </div>
-        <button class="apply-btn" type="button" data-offer-id="{oid}">✓ Marquer comme postulé</button></div>
         <div class="tags" translate="no">{'<span class="tag new">NOUVEAU</span>' if is_new else ''}
           {f'<span class="tag highlight">✓ {html.escape(config["highlight_label"])}</span>' if highlighted else ''}
           {'<span class="tag date-unknown">date inconnue</span>' if not date_known else ''}
-          {domain_tags}{region_tags}<span class="tag src">{source}</span></div>
+          {tech_tags}{domain_tags}{region_tags}<span class="tag src">{source}</span></div>
+        {recruiters_html}
       </article>""")
 
     multiple_regions = len(active_region_ids) > 1
@@ -3523,8 +3839,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
             related = [source_status(source_name, active_region_ids[0], regions)]
         # Une source nationale (APEC, France Travail…) est not_applicable
         # hors France : ce non-statut ne doit jamais masquer le résultat réel
-        # de la région où elle a tourné (« non applicable » affiché alors que
-        # la source était en succès en France, constaté en production).
+        # de la région où elle a tourné.
         applicable = [st for st in related if st.status != "not_applicable_region"]
         representative = min(applicable or related,
                              key=lambda st: status_priority.get(st.status, 9))
@@ -3535,10 +3850,8 @@ def render_dashboard(offers: list[dict], new_ids: set,
             # (différé, bloqué…) reste lisible dans « État des connecteurs ».
             continue
         hint = html.escape(chip_hint(representative, count))
-        note_attr = ("" if count else
-                     f' data-note="{html.escape(status_label(representative, count), quote=True)}"')
         source_chips.append(
-            f'<button class="fchip source-chip" data-src="{name}"{note_attr} '
+            f'<button class="fchip source-chip" data-src="{name}" '
             f'aria-pressed="false">{name} <b>{hint}</b></button>'
         )
     filter_btns = "".join(source_chips)
@@ -3550,9 +3863,8 @@ def render_dashboard(offers: list[dict], new_ids: set,
         for domain_id in active_ids
     )
     single_domain_class = " single-domain" if len(active_ids) == 1 else ""
-    # Plusieurs marchés actifs : tous visibles d'emblée (« Toutes »), le badge
-    # région de chaque carte suffit à les distinguer. Une seule région : son
-    # chip reste actif, le groupe étant masqué.
+    # Plusieurs marchés actifs : tous visibles d'emblée (« Toutes »). Une
+    # seule région : son chip reste actif, le groupe étant masqué.
     default_region_id = "*" if len(active_region_ids) > 1 else active_region_ids[0]
     region_chips = "".join(
         f'<button class="fchip region-chip{(" on" if region_id == default_region_id else "")}" '
@@ -3570,6 +3882,9 @@ def render_dashboard(offers: list[dict], new_ids: set,
     degraded_statuses = sum(
         1 for status in statuses if status.status in {"blocked", "error"}
     )
+    data_version = str(scan_state.get("data_version") or generated_at_iso)
+    state_status = scan_state.get("last_attempt_status", "success")
+    state_label = SCAN_STATE_LABELS.get(state_status, state_status)
     dashboard_config_json = json.dumps({
         "highlightLabel": str(config["highlight_label"]),
         "domainLabels": {
@@ -3579,6 +3894,11 @@ def render_dashboard(offers: list[dict], new_ids: set,
             region_id: regions[region_id]["label"] for region_id in active_region_ids
         },
         "defaultRegion": default_region_id,
+        "dataVersion": data_version,
+        "schedule": {"minute": SCAN_CRON_MINUTE, "hoursUtc": list(SCAN_CRON_HOURS_UTC),
+                     "intervalHours": SCAN_INTERVAL_HOURS},
+        "stateLabels": SCAN_STATE_LABELS,
+        "pollMinutes": 5,
     }, ensure_ascii=False).replace("</", "<\\/")
 
     html_page = f"""<!DOCTYPE html>
@@ -3586,6 +3906,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google" content="notranslate">
 <meta name="radar-generated-at" content="{html.escape(generated_at_iso, quote=True)}">
+<meta name="radar-data-version" content="{html.escape(data_version, quote=True)}">
 <meta name="theme-color" content="#07111f">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
 <title>{app_name} — Dashboard</title>
@@ -3598,7 +3919,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
     <span class="brand-mark" aria-hidden="true">◎</span>
     <span>{app_name}</span>
   </a>
-  <div class="automation-status"><span class="live-dot" aria-hidden="true"></span><span>Scan automatique · toutes les heures, 7 h–22 h (Paris)</span></div>
+  <div class="automation-status"><span class="live-dot" aria-hidden="true"></span><span>Scan automatique · toutes les {SCAN_INTERVAL_HOURS} h</span></div>
 </header>
 <main id="top">
 <section class="hero" aria-labelledby="pageTitle">
@@ -3606,11 +3927,13 @@ def render_dashboard(offers: list[dict], new_ids: set,
     <p class="eyebrow">Radar de stages multi-sources</p>
     <h1 id="pageTitle">Trouvez les offres qui méritent votre candidature.</h1>
     <p class="hero-copy">{tagline}. Les résultats récents sont consolidés, dédupliqués et classés automatiquement.</p>
-    <div class="scan-meta">
-      <span>Dernier scan <strong>{now}</strong></span>
-      <span>Fenêtre <strong>{days_window} jours</strong></span>
-      <span>Tri <strong id="sortLabel">plus récentes d’abord</strong></span>
+    <div id="scanStatus" class="scan-status" data-live="scan-status" data-state="{html.escape(state_status, quote=True)}">
+      <div class="scan-cell"><span>Dernier scan réussi</span><strong data-role="last-success">{_time_html(scan_state.get("last_success_at"), "datetime") or "—"}</strong></div>
+      <div class="scan-cell"><span>État du dernier scan</span><strong data-role="last-state" class="state state-{html.escape(state_status, quote=True)}">{html.escape(state_label)}</strong></div>
+      <div class="scan-cell"><span>Fréquence prévue</span><strong>Toutes les {SCAN_INTERVAL_HOURS} h</strong></div>
+      <div class="scan-cell"><span>Prochain scan (estimation)</span><strong data-role="next-run">{_time_html(scan_state.get("next_run_estimate"), "datetime") or "—"}</strong></div>
     </div>
+    <p class="scan-note">Horaires planifiés à titre indicatif : GitHub Actions peut retarder une exécution. Fenêtre d’affichage : {days_window} jours.</p>
   </div>
   <div class="hero-actions">
     <button id="refreshBtn" class="button button-secondary" type="button">
@@ -3619,19 +3942,19 @@ def render_dashboard(offers: list[dict], new_ids: set,
   </div>
 </section>
 
-<section class="metrics" aria-label="Indicateurs du dernier scan">
+<section class="metrics" aria-label="Indicateurs du dernier scan" data-live="metrics">
   <article class="metric"><span class="metric-label">Offres actives</span><strong class="metric-value">{len(offers)}</strong><span class="metric-note">sur les {days_window} derniers jours</span></article>
   <article class="metric"><span class="metric-label">Nouvelles</span><strong class="metric-value">{new_offer_count}</strong><span class="metric-note">depuis le scan précédent</span></article>
-  <article class="metric"><span class="metric-label">Marchés</span><strong class="metric-value">{len(active_region_ids)}</strong><span class="metric-note">régions analysées</span></article>
+  <article class="metric"><span class="metric-label">Recruteurs vérifiés</span><strong class="metric-value">{recruiter_total}</strong><span class="metric-note">sur {len(active_region_ids)} marchés</span></article>
   <article class="metric"><span class="metric-label">Durée du scan</span><strong class="metric-value">{human_duration(scan_duration_s)}</strong><span class="metric-note">collecte et classement</span></article>
 </section>
 
-<div class="catalog-summary">
+<div class="catalog-summary" data-live="catalog">
   <span class="catalog-icon" aria-hidden="true">⌁</span>
   <span><strong>{plural(len(active_ids), "domaine")}</strong> et <strong>{plural(len(active_region_ids), "région")}</strong> analysés : {html.escape(' · '.join(active_domain_labels + active_region_labels))}</span>
 </div>
 
-<details class="source-health">
+<details class="source-health" data-live="source-health">
   <summary>
     <span class="source-health-title"><span class="live-dot" aria-hidden="true"></span>État des connecteurs</span>
     <span class="source-health-copy">{successful_statuses} opérationnels · {degraded_statuses} bloqués ou en erreur · afficher le détail</span>
@@ -3648,30 +3971,38 @@ def render_dashboard(offers: list[dict], new_ids: set,
   </label>
 </div>
 <div class="filter-panel" aria-label="Filtres des offres">
-  <div class="filter-group"><span class="filter-label">Statut</span>
-    <button class="fchip status-chip on" data-status="todo" aria-pressed="true">À postuler <b id="todoCount"></b></button>
+  <div class="filter-group"><span class="filter-label">Candidature</span>
+    <button class="fchip status-chip on" data-status="todo" aria-pressed="true">Pas encore postulé <b id="todoCount"></b></button>
     <button class="fchip status-chip" data-status="applied" aria-pressed="false">Déjà postulé <b id="appliedCount"></b></button>
-    <button class="fchip status-chip" data-status="all" aria-pressed="false">Tous</button>
+    <button class="fchip status-chip" data-status="all" aria-pressed="false">Toutes <b id="allStatusCount"></b></button>
   </div>
-  <div class="filter-group" translate="no"><span class="filter-label">Source</span>
+  <div class="filter-group"><span class="filter-label">Recruteurs</span>
+    <button class="fchip contact-chip on" data-contact="*" aria-pressed="true">Tous <b id="contactAllCount"></b></button>
+    <button class="fchip contact-chip" data-contact="todo" aria-pressed="false">Non contacté <b id="contactTodoCount"></b></button>
+    <button class="fchip contact-chip" data-contact="done" aria-pressed="false">Contacté <b id="contactDoneCount"></b></button>
+  </div>
+  <div class="filter-group" translate="no"><span class="filter-label">Date de publication</span>
+    <button class="fchip age-chip" data-age="12" aria-pressed="false">Dernières 12 h <b data-age-count="12"></b></button>
+    <button class="fchip age-chip" data-age="24" aria-pressed="false">Dernières 24 h <b data-age-count="24"></b></button>
+    <button class="fchip age-chip" data-age="72" aria-pressed="false">3 derniers jours <b data-age-count="72"></b></button>
+    <button class="fchip age-chip" data-age="168" aria-pressed="false">7 derniers jours <b data-age-count="168"></b></button>
+    <button class="fchip age-chip" data-age="720" aria-pressed="false">30 derniers jours <b data-age-count="720"></b></button>
+    <button class="fchip age-chip on" data-age="*" aria-pressed="true">Toutes</button>
+    <button id="unknownDateToggle" class="fchip toggle-chip" aria-pressed="false" disabled>Inclure les dates inconnues</button>
+  </div>
+  <div class="filter-group{single_region_class}" translate="no" data-live="region-filters"><span class="filter-label">Pays</span>
+    <button class="fchip region-chip{" on" if default_region_id == "*" else ""}" data-region="*" aria-pressed="{"true" if default_region_id == "*" else "false"}">Toutes</button>{region_chips}
+  </div>
+  <div class="filter-group" translate="no" data-live="source-filters"><span class="filter-label">Source</span>
     <button class="fchip source-chip on" data-src="*" aria-pressed="true">Toutes</button>{filter_btns}
   </div>
   <div class="filter-group{single_domain_class}" translate="no"><span class="filter-label">Domaine</span>
     <button class="fchip domain-chip on" data-domain="*" aria-pressed="true">Tous</button>{domain_chips}
   </div>
-  <div class="filter-group{single_region_class}" translate="no"><span class="filter-label">Région</span>
-    <button class="fchip region-chip{" on" if default_region_id == "*" else ""}" data-region="*" aria-pressed="{"true" if default_region_id == "*" else "false"}">Toutes</button>{region_chips}
-  </div>
-  <div class="filter-group" translate="no"><span class="filter-label">Publiée</span>
-    <button class="fchip age-chip on" data-age="*" aria-pressed="true">Toutes dates</button>
-    <button class="fchip age-chip" data-age="1" aria-pressed="false">Dernières 24 h</button>
-    <button class="fchip age-chip" data-age="3" aria-pressed="false">3 derniers jours</button>
-    <button class="fchip age-chip" data-age="7" aria-pressed="false">7 derniers jours</button>
-    <button id="knownDateFilter" class="fchip" aria-pressed="false">Date connue uniquement</button>
-  </div>
   <div class="filter-group" translate="no"><span class="filter-label">Trier</span>
-    <button class="fchip sort-chip on" data-sort="desc" aria-pressed="true">↓ Plus récentes d’abord</button>
-    <button class="fchip sort-chip" data-sort="asc" aria-pressed="false">↑ Plus anciennes d’abord</button>
+    <button class="fchip sort-chip on" data-sort="desc" aria-pressed="true">↓ Plus récentes</button>
+    <button class="fchip sort-chip" data-sort="asc" aria-pressed="false">↑ Plus anciennes</button>
+    <button class="fchip sort-chip" data-sort="score" aria-pressed="false">★ Meilleur score</button>
   </div>
   <div class="filter-group" translate="no"><span class="filter-label">Options</span>
     <button id="highlightFilter" class="fchip" aria-pressed="false">✓ {highlight_label}</button>
@@ -3680,13 +4011,19 @@ def render_dashboard(offers: list[dict], new_ids: set,
     <span id="activeFilters" class="active-filters" translate="no"></span>
     <button id="resetBtn" class="fchip reset-btn" disabled>✕ Réinitialiser les filtres</button>
   </div>
+  <p class="tracking-help">L’ouverture d’une annonce ou d’un profil met automatiquement à jour votre suivi. Vous pouvez annuler ce statut.</p>
 </div>
 <div class="list-head"><h3 class="list-title">Offres recommandées</h3><span id="visibleCount" class="visible-count" aria-live="polite"></span></div>
 <p id="emptyState" class="empty" hidden>Aucune offre ne correspond à ces filtres.</p>
-<div id="jobs">{"".join(cards)}</div>
+<div id="jobs" data-live="jobs">{"".join(cards)}</div>
 </section>
-<p class="footer-note">Le statut de candidature reste uniquement dans ce navigateur et n’est jamais envoyé au dépôt.</p>
+<p class="footer-note">Suivi personnel uniquement : les statuts restent dans ce navigateur, aucune candidature, aucun message ni aucune invitation n’est envoyé.</p>
 </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden>
+  <span id="toastMessage"></span>
+  <button id="toastUndo" class="toast-undo" type="button">Annuler</button>
+  <button id="toastClose" class="toast-close" type="button" aria-label="Fermer la notification">✕</button>
 </div>
 <script id="radarConfig" type="application/json">{dashboard_config_json}</script>
 <script src="assets/dashboard.js" defer></script>
@@ -3727,18 +4064,11 @@ def main() -> None:
         budget=budget,
     )
     scan_duration = time.monotonic() - started
-
+    run_at = datetime.now(timezone.utc)
+    validity, validity_message = run_validity(statuses)
     seen = load_seen()
     new_offers = [o for oid, o in all_offers.items() if oid not in seen]
     new_ids = {o["id"] for o in new_offers}
-    run_at = datetime.now(timezone.utc)
-    offer_store = reconcile_offer_store(
-        list(all_offers.values()), statuses, run_at=run_at
-    )
-    dashboard_offers = dashboard_offers_from_store(
-        offer_store, run_at,
-        active_domain_ids=active_ids, active_region_ids=active_region_ids,
-    )
 
     final_counts = {name: 0 for name in active_source_names()}
     for o in all_offers.values():
@@ -3755,8 +4085,6 @@ def main() -> None:
 
     print(f"\nTotal : {len(all_offers)} offres · Nouvelles : {len(new_offers)} · "
           f"Durée : {human_duration(scan_duration)}")
-    print(f"Dashboard persistant : {len(dashboard_offers)} offres actives · "
-          f"store={len(offer_store)} entrées")
     for st in statuses:
         reasons = ", ".join(
             f"{k} ×{v}" for k, v in sorted(st.reject_reasons.items(), key=lambda kv: -kv[1])
@@ -3777,6 +4105,24 @@ def main() -> None:
         print(f"  - région {region_id}: {count} offres")
 
     save_status_json(statuses, scan_duration, active_ids, active_region_ids, budget)
+    if validity == "failed":
+        # Rien n'est publié : store, mémoire et dashboard restent ceux du
+        # dernier run valide ; seul l'état du scan signale l'échec.
+        write_scan_state("failed", validity_message, at=run_at)
+        print(f"[ERREUR] scan non publié : {validity_message} — données précédentes conservées",
+              file=sys.stderr)
+        return
+
+    offer_store = reconcile_offer_store(
+        list(all_offers.values()), statuses, run_at=run_at
+    )
+    dashboard_offers = dashboard_offers_from_store(
+        offer_store, run_at,
+        active_domain_ids=active_ids, active_region_ids=active_region_ids,
+    )
+    enrichment = enrich_recruiters(dashboard_offers, new_ids, run_at)
+    print(f"Dashboard persistant : {len(dashboard_offers)} offres actives · "
+          f"store={len(offer_store)} entrées")
 
     dashboard_url = os.environ.get("DASHBOARD_URL", "")
     if new_offers:
@@ -3789,11 +4135,86 @@ def main() -> None:
         else:
             print("[INFO] SMTP non configuré (SMTP_USER/SMTP_PASS absents) — pas d'email envoyé.")
 
+    state = make_scan_state(
+        validity, validity_message, at=run_at,
+        data_version=run_at.strftime("%Y%m%dT%H%M%SZ"),
+        extra={"offers": len(dashboard_offers), "new_offers": len(new_offers),
+               "recruiters": enrichment})
     save_offer_store(offer_store)
     render_dashboard(dashboard_offers, new_ids, statuses, scan_duration,
-                     DOMAINS, APP_CONFIG, active_ids, REGIONS, active_region_ids)
+                     DOMAINS, APP_CONFIG, active_ids, REGIONS, active_region_ids,
+                     scan_state=state)
     save_seen(seen | set(all_offers.keys()))
+    save_scan_state(state)
+
+
+def enrich_recruiters(offers: list[dict], new_ids: set, now: datetime) -> dict:
+    """Recruteurs des offres affichées ; un échec n'interrompt jamais le scan."""
+    try:
+        import recruiters
+        stats = recruiters.enrich_offers(
+            offers, descriptions=RUN_DESCRIPTIONS, hints=RUN_RECRUITER_HINTS,
+            settings=APP_CONFIG.get("recruiter_search", {}),
+            api_key=os.environ.get("TAVILY_API_KEY", "").strip(),
+            region_labels={rid: REGIONS[rid]["label"] for rid in REGIONS},
+            now=now, priority_ids=new_ids,
+        )
+    except Exception as exc:
+        print(f"[WARN] recruteurs : {safe_error(exc)}", file=sys.stderr)
+        return {"error": safe_error(exc)[:200]}
+    summary = {
+        "offers_with_people": stats.offers_with_people,
+        "people_from_offers": stats.people_from_offers,
+        "companies_searched": stats.companies_searched,
+        "searches_used": stats.searches_used,
+        "pages_read": stats.pages_read,
+        "pages_skipped_robots": stats.pages_skipped_robots,
+        "cache_hits": stats.cache_hits,
+        "errors": [safe_error(RuntimeError(e))[:160] for e in stats.errors[:10]],
+        "notes": stats.notes,
+    }
+    print(f"Recruteurs : {stats.offers_with_people} offres avec recruteur vérifié · "
+          f"{stats.people_from_offers} cités dans les annonces · "
+          f"{stats.companies_searched} entreprises recherchées "
+          f"({stats.searches_used} recherches, {stats.pages_read} pages lues, "
+          f"{stats.pages_skipped_robots} refusées par robots.txt, "
+          f"{stats.cache_hits} en cache) · erreurs={len(stats.errors)}")
+    return summary
+
+
+def validate_published_output() -> list[str]:
+    """Contrôles avant publication : JSON lisibles, dashboard cohérent avec
+    l'état du scan. Retourne la liste des problèmes (vide = publiable)."""
+    problems: list[str] = []
+    try:
+        load_offer_store()
+    except Exception as exc:
+        problems.append(f"data/offers.json illisible : {exc}")
+    state = load_scan_state()
+    if not state:
+        problems.append("docs/scan_state.json absent ou illisible")
+    try:
+        page = DOCS_INDEX.read_text(encoding="utf-8")
+    except OSError as exc:
+        return problems + [f"docs/index.html absent : {exc}"]
+    if 'id="jobs"' not in page or "assets/dashboard.js" not in page:
+        problems.append("docs/index.html incomplet")
+    version = re.search(r'<meta name="radar-data-version" content="([^"]*)"', page)
+    if state and state.get("last_attempt_status") != "failed" and (
+            not version or version.group(1) != state.get("data_version")):
+        problems.append("version du dashboard différente de scan_state.json")
+    return problems
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) >= 2 and sys.argv[1] == "--record-failure":
+        message = " ".join(sys.argv[2:]) or "le workflow a échoué avant publication"
+        write_scan_state("failed", message)
+        print(f"État du scan : échec enregistré ({message})")
+    elif len(sys.argv) >= 2 and sys.argv[1] == "--validate-output":
+        issues = validate_published_output()
+        for issue in issues:
+            print(f"[ERREUR] {issue}", file=sys.stderr)
+        sys.exit(1 if issues else 0)
+    else:
+        main()
