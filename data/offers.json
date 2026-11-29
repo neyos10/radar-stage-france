@@ -50,7 +50,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "0242022b9bae46b2": {
@@ -131,7 +131,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "0318c15a65fecc23": {
@@ -158,7 +158,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "04702c73b24db8af": {
@@ -239,8 +239,35 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
+ },
+ "05e75fc5168e1880": {
+  "id": "05e75fc5168e1880",
+  "title": "STAGE - Intégration de l’IA dans les méthodes de travail de l’ingénierie système - F / H",
+  "company": "Thales",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4480540215",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:52:12.026056+00:00",
+  "freshness_verified_at": "2026-11-29T15:52:12.026056+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 5
+  },
+  "highlighted": true,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "07e3b1c387065717": {
   "id": "07e3b1c387065717",
@@ -293,7 +320,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "0913f3d2b2bd45a6": {
@@ -347,7 +374,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "0a650346d53593db": {
@@ -374,7 +401,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "0a8fa114dfd6fed1": {
@@ -536,7 +563,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "0d2122867f068be8": {
@@ -725,7 +752,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "10771e0ef048f846": {
@@ -779,7 +806,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "12a3e000e709abfb": {
@@ -860,8 +887,8 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "15665c4442801f0c": {
   "id": "15665c4442801f0c",
@@ -887,7 +914,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "1607b5d160e9155e": {
@@ -995,7 +1022,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "170d2c4e72697436": {
@@ -1022,7 +1049,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "176df852f89b3cd3": {
@@ -1076,7 +1103,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "18351d9aa417a170": {
@@ -1130,7 +1157,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "18673aae54480d63": {
@@ -1238,7 +1265,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "1ab6bf6902942c55": {
@@ -1265,7 +1292,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "1ca217346e7ddd2b": {
@@ -1373,7 +1400,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "1e0574783a59b978": {
@@ -1430,6 +1457,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "1ed54a71662a92ba": {
+  "id": "1ed54a71662a92ba",
+  "title": "🎓 Stages PFE 2027 au Maroc 🇲🇦 | Software Testing, QA & Test Automation 🚀 📢 Étudiants en dernière année…",
+  "company": "Post LinkedIn",
+  "location": "Maroc",
+  "url": "https://www.linkedin.com/posts/dr-badr-el-khalyly-49b992129_pfe2027-stagepfe-softwaretesting-activity-7530678982426570752-frCE",
+  "source": "LinkedIn Posts",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:50:38.548918+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:38.548918+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 1
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
  "1f119c9a9e3515e7": {
   "id": "1f119c9a9e3515e7",
   "title": "Data Science - Bac+5 - Stage (H/F)",
@@ -1481,7 +1535,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "2111583ca64cec29": {
@@ -1535,7 +1589,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "23e677289366b6f5": {
@@ -1562,7 +1616,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "249b22bb6e7afbc9": {
@@ -1588,8 +1642,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "250578c0520ca2b4": {
@@ -1616,7 +1670,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "2526b22ff1f50539": {
@@ -2021,7 +2075,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "2c5074f39b1703d2": {
@@ -2048,8 +2102,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "2d0cd8c5014faa47": {
   "id": "2d0cd8c5014faa47",
@@ -2291,8 +2345,8 @@
   "highlighted": true,
   "first_seen": "2026-11-28T22:03:12+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "31fed8988a92f4f1": {
   "id": "31fed8988a92f4f1",
@@ -2372,7 +2426,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "32cd776a06454ee0": {
@@ -2480,7 +2534,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "37dbaa3183859e4d": {
@@ -2588,7 +2642,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "3916476f708692ed": {
@@ -2642,7 +2696,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "3c8d9efa399a29f4": {
@@ -2696,7 +2750,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "3e2365358e3900d1": {
@@ -2723,7 +2777,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "3fd1599389013047": {
@@ -2804,7 +2858,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "40e49037aae311ef": {
@@ -2858,7 +2912,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "412723af6acf141e": {
@@ -2885,7 +2939,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T15:32:00+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "41469bf19ab60781": {
@@ -2966,7 +3020,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "432057eb14ea609b": {
@@ -3019,8 +3073,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "446806987bcdd458": {
@@ -3074,7 +3128,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:21:15+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "46eb8f5cf05d1262": {
@@ -3101,7 +3155,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "472d7385b789f9e4": {
@@ -3182,7 +3236,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:21:15+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "478c964e2b580f7d": {
@@ -3209,7 +3263,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "47912586fb5c2709": {
@@ -3398,7 +3452,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "4f94020d92257ea1": {
@@ -3452,7 +3506,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "500053914ae4a3ba": {
@@ -3479,7 +3533,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T16:33:11+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "502f39abce75832c": {
@@ -3617,6 +3671,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
+ "515237687ee0c638": {
+  "id": "515237687ee0c638",
+  "title": "Internship - Environmental Data Scientist (Tropical Cyclones)",
+  "company": "Africa Specialty Risks",
+  "location": "Maroc",
+  "url": "https://ma.indeed.com/viewjob?jk=99533ab858b8fcf4",
+  "source": "Indeed",
+  "date": "2026-11-29",
+  "date_known": true,
+  "date_raw": "2026-11-29",
+  "sort_date": "2026-11-29T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:36.809171+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 5
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": true
+ },
  "5340a0a3b996a352": {
   "id": "5340a0a3b996a352",
   "title": "STAGE - Ingénieur Logiciel/IA F/H",
@@ -3641,7 +3722,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "5444c510369ee18c": {
@@ -3668,7 +3749,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "54869143d0e1a742": {
@@ -3803,7 +3884,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "5699ee90da5e8eea": {
@@ -3857,7 +3938,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "56f67bcdc01bff85": {
@@ -3911,7 +3992,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "5817eed8df159168": {
@@ -3964,8 +4045,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "59c9016655a5830e": {
@@ -4072,8 +4153,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "5be76329f66059da": {
@@ -4181,7 +4262,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "5f5b9202202e8418": {
@@ -4208,8 +4289,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "5f9570d1adf8a3fb": {
   "id": "5f9570d1adf8a3fb",
@@ -4342,8 +4423,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "630f1c5b91649041": {
@@ -4397,7 +4478,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "6444fedfbf7cbf0f": {
@@ -4424,7 +4505,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "6449ebfc05f39db1": {
@@ -4478,7 +4559,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T16:33:11+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "653c4d47ac7f2465": {
@@ -4505,7 +4586,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "664c4e558554d3d4": {
@@ -4532,7 +4613,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "6672c795c6304cdc": {
@@ -4559,8 +4640,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T22:03:12+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "670d90e3bca60015": {
   "id": "670d90e3bca60015",
@@ -4612,8 +4693,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "67f176d4868bbb96": {
@@ -4640,8 +4721,35 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
+ },
+ "68689b8d0a08a47c": {
+  "id": "68689b8d0a08a47c",
+  "title": "Merci à Expleo Maroc pour cette belle initiative et ces opportunités offertes aux futurs ingénieurs ! 🚀…",
+  "company": "Post LinkedIn",
+  "location": "Maroc",
+  "url": "https://www.linkedin.com/posts/nidal-sabbar-67320521a_expleomaroc-pfe2027-stagepfe-activity-7530938033005666304-xmvz",
+  "source": "LinkedIn Posts",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:50:46.969678+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:46.969678+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 1
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "68798370893845b7": {
   "id": "68798370893845b7",
@@ -4721,7 +4829,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "6a7f881d2f9c6f8a": {
@@ -4805,6 +4913,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "6dcf97235d574db1": {
+  "id": "6dcf97235d574db1",
+  "title": "Stagiaire en Prompt Engineering & Intelligence Artificielle",
+  "company": "Orchid Island Real Estate",
+  "location": "Marrakech, Maroc",
+  "url": "https://www.stagiaires.ma/stage-emploi-maroc/8373-stagiaire-en-prompt-engineering-intelligence-artificielle",
+  "source": "Stagiaires.ma",
+  "date": "2026-11-29",
+  "date_known": true,
+  "date_raw": "2026-11-29T06:04:39.757Z",
+  "sort_date": "2026-11-29T06:04:39.757000+00:00",
+  "freshness_verified_at": "",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 7
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": true
+ },
  "6ddf51a63f43097c": {
   "id": "6ddf51a63f43097c",
   "title": "STAGE - Continuous Risk Assessment & AI for Cyber – H/F",
@@ -4883,7 +5018,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "6eef119431d47b47": {
@@ -4937,7 +5072,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "7019fb4350a4c253": {
@@ -5018,7 +5153,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:34:12+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "721d76d686a7b065": {
@@ -5072,8 +5207,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "7509bca4674ef3bf": {
   "id": "7509bca4674ef3bf",
@@ -5207,7 +5342,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "763cc11f939b990e": {
@@ -5234,7 +5369,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "76482b7353dc0478": {
@@ -5315,7 +5450,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "78e13869011aa063": {
@@ -5369,7 +5504,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:21:15+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "7a8080bfbc97bba1": {
@@ -5423,7 +5558,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "7b95d6ea31de2451": {
@@ -5477,7 +5612,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "7bea62af6f0d2dba": {
@@ -5504,7 +5639,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "7cb77a26d41429f9": {
@@ -5531,8 +5666,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "7d579b0b37030368": {
   "id": "7d579b0b37030368",
@@ -5558,7 +5693,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "7deb10d6a42c8232": {
@@ -5720,7 +5855,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "82f903fb84455366": {
@@ -5747,8 +5882,35 @@
   "highlighted": true,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
+ },
+ "83e3a9a8cd861cff": {
+  "id": "83e3a9a8cd861cff",
+  "title": "Stage - Data analyst H/F - Rueil Malmaison (92)",
+  "company": "The HEINEKEN Company",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4470327080",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:52:12.087669+00:00",
+  "freshness_verified_at": "2026-11-29T15:52:12.087669+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 5
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "83e86020b4abfee1": {
   "id": "83e86020b4abfee1",
@@ -5774,7 +5936,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "84452f1e6218891a": {
@@ -5801,7 +5963,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "85875d20b41b1227": {
@@ -5855,7 +6017,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "86c5a08fa34e95b3": {
@@ -5936,7 +6098,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "8818d6406213926b": {
@@ -5990,7 +6152,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "893eba1135456d1d": {
@@ -6182,6 +6344,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "8f8211326bda7de8": {
+  "id": "8f8211326bda7de8",
+  "title": "WE ARE HIRING | AI & PROMPT ENGINEERING INTERN",
+  "company": "Orchid Island Real Estate",
+  "location": "Maroc",
+  "url": "https://ma.indeed.com/viewjob?jk=e5c49070529add9c",
+  "source": "Indeed",
+  "date": "2026-11-29",
+  "date_known": true,
+  "date_raw": "2026-11-29",
+  "sort_date": "2026-11-29T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:35.400698+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 8
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": true
+ },
  "900bdf2dee8feaa9": {
   "id": "900bdf2dee8feaa9",
   "title": "Data Analyst, Revenue Operations Intern (M/F/X)",
@@ -6206,7 +6395,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "9082974986c93542": {
@@ -6233,7 +6422,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "90c27a9ee0223d33": {
@@ -6260,7 +6449,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "910f721f1cf42d4a": {
@@ -6287,7 +6476,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "9241f7c39c6e4fc1": {
@@ -6395,8 +6584,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "940d32db4758a5cb": {
   "id": "940d32db4758a5cb",
@@ -6826,8 +7015,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "9c5f3472e3db4664": {
@@ -7043,7 +7232,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "9faa595e51bbd866": {
@@ -7097,7 +7286,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "a0d597ded50eb4e0": {
@@ -7124,7 +7313,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "a22f485275a7e3ce": {
@@ -7178,7 +7367,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "a2e69541149f07ea": {
@@ -7285,8 +7474,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "a56894a6201cc126": {
@@ -7313,7 +7502,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "a58b653e34bd9098": {
@@ -7340,8 +7529,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "a6063f4e2b6c38ea": {
   "id": "a6063f4e2b6c38ea",
@@ -7367,7 +7556,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "a747df0734d0110d": {
@@ -7393,8 +7582,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "a7e26980b890ce51": {
@@ -7448,7 +7637,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "a8de85b634c0ad1b": {
@@ -7475,7 +7664,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "aa8d6da43ccf7503": {
@@ -7502,7 +7691,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "aa9cf6095e2dcd2c": {
@@ -7610,7 +7799,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "abc7e7e36599420f": {
@@ -7637,7 +7826,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "ad0fbd2f50cefbd5": {
@@ -7721,6 +7910,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
+ "ae630f052caefdc8": {
+  "id": "ae630f052caefdc8",
+  "title": "Data Business Analyste Confirmé (F/H)",
+  "company": "Entreprise non précisée",
+  "location": "92 - Nanterre",
+  "url": "https://candidat.francetravail.fr/offres/recherche/detail/9324770",
+  "source": "France Travail",
+  "date": "2026-11-29",
+  "date_known": true,
+  "date_raw": "2026-11-29T11:59:18.706Z",
+  "sort_date": "2026-11-29T11:59:18.706000+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:36.513138+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": true
+ },
  "ae95daca2e110d4a": {
   "id": "ae95daca2e110d4a",
   "title": "Stagiaire PFE Business Intelligence (H/F)",
@@ -7744,8 +7960,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "afa43b1f3a53f98d": {
@@ -7772,7 +7988,7 @@
   "highlighted": true,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "b0188f7ebc041ae2": {
@@ -7786,7 +8002,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T14:31:18.317858+00:00",
-  "freshness_verified_at": "2026-11-28T14:31:18.317858+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:38.196665+00:00",
   "domains": [
    "data_ia"
   ],
@@ -7798,7 +8014,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -7825,8 +8041,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "b1094811e9c75265": {
@@ -7853,7 +8069,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "b165e20a19484467": {
@@ -7880,7 +8096,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "b1cde65e6118227e": {
@@ -7907,7 +8123,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "b1fbe019bf9ba2b4": {
@@ -8015,7 +8231,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "b6e7083886bb2045": {
@@ -8122,8 +8338,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "b8e5d6630b570171": {
@@ -8177,7 +8393,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "bb20a16ffb20df45": {
@@ -8204,7 +8420,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "bb287d51ffb47e31": {
@@ -8284,8 +8500,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "bfdd407a5c285fa0": {
@@ -8312,8 +8528,35 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
+ },
+ "c05c9096ac901d8c": {
+  "id": "c05c9096ac901d8c",
+  "title": "Stage - Data Scientist Environnemental (Cyclones Tropicaux)",
+  "company": "Africa Specialty Risks",
+  "location": "Casablanca, Maroc",
+  "url": "https://www.stagiaires.ma/stage-emploi-maroc/8391-stage-data-scientist-environnemental-cyclones-tropicaux",
+  "source": "Stagiaires.ma",
+  "date": "2026-11-29",
+  "date_known": true,
+  "date_raw": "2026-11-29T06:18:01.387Z",
+  "sort_date": "2026-11-29T06:18:01.387000+00:00",
+  "freshness_verified_at": "",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 11
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": true
  },
  "c0a80c3ce23ba80c": {
   "id": "c0a80c3ce23ba80c",
@@ -8339,7 +8582,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "c19682fe9bf183d3": {
@@ -8393,7 +8636,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "c1bbcd1d71b349a7": {
@@ -8461,7 +8704,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T14:31:18.317858+00:00",
-  "freshness_verified_at": "2026-11-28T14:31:18.317858+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:38.196665+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8473,7 +8716,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -8555,7 +8798,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "c4ee3443da974801": {
@@ -8609,7 +8852,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "c5eb126f1b94156c": {
@@ -8663,7 +8906,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "c6f98d24a5cfb8ed": {
@@ -8677,7 +8920,7 @@
   "date_known": false,
   "date_raw": "",
   "sort_date": "2026-11-28T14:31:13.851760+00:00",
-  "freshness_verified_at": "2026-11-28T14:31:13.851760+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:38.541416+00:00",
   "domains": [
    "data_ia"
   ],
@@ -8689,7 +8932,7 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T14:41:06+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
   "last_seen_success": "",
   "active": true
  },
@@ -8798,8 +9041,35 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
+ },
+ "c9fb5c67d484337d": {
+  "id": "c9fb5c67d484337d",
+  "title": "Ingénieure / Ingénieur en analyse de schémas industriels par IA pour jumeau numérique - Stage",
+  "company": "Capgemini",
+  "location": "France",
+  "url": "https://fr.indeed.com/viewjob?jk=696988a0acbd10dc",
+  "source": "Indeed",
+  "date": "2026-11-29",
+  "date_known": true,
+  "date_raw": "2026-11-29",
+  "sort_date": "2026-11-29T00:00:00+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:34.083792+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 5
+  },
+  "highlighted": true,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": true
  },
  "ca0ad584169319b9": {
   "id": "ca0ad584169319b9",
@@ -8827,6 +9097,33 @@
   "last_seen_run": "2026-11-25T03:34:12+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "caa567650e986b81": {
+  "id": "caa567650e986b81",
+  "title": "STAGE – Ingénieur·e R&D en IA agentique (F/H)",
+  "company": "Dassault Systèmes",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4480535303",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:52:27.848763+00:00",
+  "freshness_verified_at": "2026-11-29T15:52:27.848763+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "cc0de100b8ea5ea7": {
   "id": "cc0de100b8ea5ea7",
@@ -9068,7 +9365,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "d46f34898f1fb2b1": {
@@ -9094,8 +9391,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "d4abf91e0d05e16f": {
@@ -9125,6 +9422,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
+ "d50884ad293929c0": {
+  "id": "d50884ad293929c0",
+  "title": "Stage Traitement d'Images : Détection et Reconnaissance d'objets par IA  F/H",
+  "company": "MBDA",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4472018830",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:52:27.856363+00:00",
+  "freshness_verified_at": "2026-11-29T15:52:27.856363+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
  "d6565e0832121864": {
   "id": "d6565e0832121864",
   "title": "Stagiaire PFE – Systèmes Embarqués, Automobile & IA (H/F)",
@@ -9149,7 +9473,7 @@
   "highlighted": true,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "d6a7bba2c8cb065a": {
@@ -9176,7 +9500,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "d6c1b0eee76e444c": {
@@ -9202,8 +9526,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "d84377128c1c05b1": {
@@ -9257,7 +9581,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "d9e66443e049deea": {
@@ -9284,7 +9608,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "db683ebad31d1448": {
@@ -9310,8 +9634,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "dc709afae6294773": {
@@ -9446,8 +9770,8 @@
   "highlighted": false,
   "first_seen": "2026-11-28T14:41:06+00:00",
   "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
-  "active": true
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
+  "active": false
  },
  "df1562511324c66a": {
   "id": "df1562511324c66a",
@@ -9473,7 +9797,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "df9983f753b8116b": {
@@ -9583,6 +9907,33 @@
   "last_seen_run": "2026-11-25T03:34:12+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "e24877cc10020b3a": {
+  "id": "e24877cc10020b3a",
+  "title": "Stage - Digital Media AI Strategist",
+  "company": "Numberly",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4425551901",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:53:24.985206+00:00",
+  "freshness_verified_at": "2026-11-29T15:53:24.985206+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "e2846770735c3b1a": {
   "id": "e2846770735c3b1a",
@@ -9796,8 +10147,8 @@
   },
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "e4bf772528a0ce6d": {
@@ -9881,6 +10232,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": true
  },
+ "e8762dde46fd95ce": {
+  "id": "e8762dde46fd95ce",
+  "title": "Stage Logiciel : IA générative pour la validation de logiciels embarqués F/H",
+  "company": "MBDA",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4472020506",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:54:25.995134+00:00",
+  "freshness_verified_at": "2026-11-29T15:54:25.995134+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
  "e923f2273bc21b9f": {
   "id": "e923f2273bc21b9f",
   "title": "Stagiaire PFE – Infrastructure IT, Cloud & Transformation Digitale (H/F)",
@@ -9904,8 +10282,8 @@
   },
   "highlighted": true,
   "first_seen": "2026-11-28T14:41:06+00:00",
-  "last_seen_run": "2026-11-28T22:03:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": true
  },
  "e9f4d3d20ed2c600": {
@@ -9932,7 +10310,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T16:47:40+00:00",
   "last_seen_run": "2026-11-28T00:58:10+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "eacbadd22886abdf": {
@@ -10043,6 +10421,33 @@
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
  },
+ "ec92c971ec5cb519": {
+  "id": "ec92c971ec5cb519",
+  "title": "STAGE de 6 mois - Ingénieur(e) Études et Développement vers l'IA (H/F)",
+  "company": "Extia",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4477210126",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:52:12.046361+00:00",
+  "freshness_verified_at": "2026-11-29T15:52:12.046361+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 6
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
+ },
  "ee0ea13c855e1db3": {
   "id": "ee0ea13c855e1db3",
   "title": "STAGE - Modélisation PSS assistée par IA pour la vérification SoC F/H",
@@ -10069,6 +10474,33 @@
   "last_seen_run": "2026-11-26T16:33:11+00:00",
   "last_seen_success": "2026-11-27T16:47:40+00:00",
   "active": false
+ },
+ "ee6b250a34a7f644": {
+  "id": "ee6b250a34a7f644",
+  "title": "STAGE – Ingénieur IA – Génération Agentique Multimodale (F/H)",
+  "company": "Dassault Systèmes",
+  "location": "France",
+  "url": "https://www.linkedin.com/jobs/view/4488464405",
+  "source": "LinkedIn",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:52:27.847142+00:00",
+  "freshness_verified_at": "2026-11-29T15:52:27.847142+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "france"
+  ],
+  "domain_scores": {
+   "data_ia": 3
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "eeb61bf9d8c477c7": {
   "id": "eeb61bf9d8c477c7",
@@ -10175,8 +10607,35 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-26T16:33:11+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
+ },
+ "f1302062814e6b13": {
+  "id": "f1302062814e6b13",
+  "title": "We are hiring | Stage PFE – Data Tu termines tes études et tu veux un PFE qui ait un vrai impact ? CIRCET…",
+  "company": "CIRCET MOROCCO",
+  "location": "Maroc",
+  "url": "https://www.linkedin.com/posts/circet-morocco_pfe-stagepfe-data-activity-7531063859319578625-hEAZ",
+  "source": "LinkedIn Posts",
+  "date": "",
+  "date_known": false,
+  "date_raw": "",
+  "sort_date": "2026-11-29T15:50:51.698871+00:00",
+  "freshness_verified_at": "2026-11-29T15:50:51.698871+00:00",
+  "domains": [
+   "data_ia"
+  ],
+  "regions": [
+   "maroc"
+  ],
+  "domain_scores": {
+   "data_ia": 1
+  },
+  "highlighted": false,
+  "first_seen": "2026-11-29T15:56:18+00:00",
+  "last_seen_run": "2026-11-29T15:56:18+00:00",
+  "last_seen_success": "",
+  "active": true
  },
  "f17c366c3f92738e": {
   "id": "f17c366c3f92738e",
@@ -10229,7 +10688,7 @@
   "highlighted": false,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "f18d109ac937e8f7": {
@@ -10283,7 +10742,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "f1a6a214e40fd460": {
@@ -10310,7 +10769,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "f23fc0070711a198": {
@@ -10364,7 +10823,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "f38ff91e4768d65a": {
@@ -10418,7 +10877,7 @@
   "highlighted": false,
   "first_seen": "2026-11-27T00:41:53+00:00",
   "last_seen_run": "2026-11-27T16:47:40+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "f4f3a30109d4c0e0": {
@@ -10472,7 +10931,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "f68f32d5928cbff3": {
@@ -10553,7 +11012,7 @@
   "highlighted": true,
   "first_seen": "2026-11-26T15:32:00+00:00",
   "last_seen_run": "2026-11-27T00:41:53+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "f71bb70cde71d396": {
@@ -10796,7 +11255,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:21:15+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "fed2aa6eea46f55c": {
@@ -10850,7 +11309,7 @@
   "highlighted": false,
   "first_seen": "2026-11-28T00:58:10+00:00",
   "last_seen_run": "2026-11-28T14:41:06+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "ff4211b9c49633ba": {
@@ -10877,7 +11336,7 @@
   "highlighted": true,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  },
  "ff9c3245064c6495": {
@@ -10904,7 +11363,7 @@
   "highlighted": false,
   "first_seen": "2026-11-25T03:01:21+00:00",
   "last_seen_run": "2026-11-25T03:34:12+00:00",
-  "last_seen_success": "2026-11-28T22:03:12+00:00",
+  "last_seen_success": "2026-11-29T15:56:18+00:00",
   "active": false
  }
 }
