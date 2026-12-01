@@ -281,9 +281,13 @@ class TestHistoryAndPipeline(unittest.TestCase):
     def test_verification_runs_before_recruiters_and_skips_closed(self):
         calls = []
         healthy = [scan.SourceStatus(source="Postule.ma", region_id="maroc", status="success")]
+        # main() lit l'heure réelle : l'offre est datée de l'instant présent,
+        # sinon le test échoue dès que NOW sort de la fenêtre de collecte
+        # (constaté sur le scan planifié du 01/12/2026).
         found, _ = scan.make_offer("Stage PFE Data Engineer", "Danone", "Casablanca",
-                                   "https://www.postule.ma/job/y", "Postule.ma", NOW.date().isoformat(),
-                                   region_id="maroc")
+                                   "https://www.postule.ma/job/y", "Postule.ma",
+                                   datetime.now(timezone.utc).isoformat(), region_id="maroc")
+        self.assertIsNotNone(found)
 
         def fake_verify(offers, new_ids, now):
             calls.append("verify")
