@@ -1,50 +1,12 @@
 {
  "schema": 1,
- "last_attempt_at": "2026-11-30T08:14:08+00:00",
- "last_attempt_status": "partial",
- "last_attempt_message": "12 connecteurs opérationnels, 1 bloqués ou en erreur",
+ "last_attempt_at": "2026-12-01T01:54:34+00:00",
+ "last_attempt_status": "failed",
+ "last_attempt_message": "le workflow a échoué (étape en erreur, voir GitHub Actions)",
  "last_success_at": "2026-11-30T08:14:08+00:00",
  "data_version": "20261130T081408Z",
  "schedule_cron": "17 */12 * * *",
  "schedule_label": "toutes les 12 h",
- "next_run_estimate": "2026-11-30T12:17:00+00:00",
- "next_run_is_estimate": true,
- "offers": 963,
- "new_offers": 16,
- "closed_offers": 1,
- "application_status": {
-  "open": 580,
-  "closed": 1,
-  "unknown": 383,
-  "newly_closed": 0,
-  "pages_checked": 4,
-  "skipped_budget": 0,
-  "reasons": {
-   "présente dans le sitemap des offres en ligne de Welcome to t": 500,
-   "non vérifiable": 383,
-   "page de l'annonce accessible, aucune mention de fermeture, d": 41,
-   "listée comme active par la recherche LinkedIn au scan du 30/": 13,
-   "page de l'annonce accessible, aucune mention de fermeture": 11,
-   "listée comme active par l'API SmartRecruiters de l'employeur": 11,
-   "listée comme active par la recherche Indeed au scan du 30/11": 3,
-   "listée comme active par l'API France Travail au scan du 30/1": 1
-  }
- },
- "recruiters": {
-  "offers_with_people": 0,
-  "people_from_offers": 0,
-  "companies_searched": 1,
-  "searches_used": 2,
-  "pages_read": 4,
-  "pages_skipped_robots": 2,
-  "cache_hits": 0,
-  "errors": [
-   "page www.engagement-jeunes.com : HTTPError",
-   "page www.safran-group.com : HTTPError",
-   "page www.engagement-jeunes.com : HTTPError"
-  ],
-  "notes": [
-   "LinkedIn non consulté (robots.txt : lecture automatique interdite)."
-  ]
- }
+ "next_run_estimate": "2026-12-01T12:17:00+00:00",
+ "next_run_is_estimate": true
 }
