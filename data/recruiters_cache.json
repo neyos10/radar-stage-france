@@ -1,62 +1,222 @@
 {
  "companies": {
+  "eos|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://fr.eos-solutions.com/careers",
+    "verified_at": "2026-12-02T16:02:07+00:00"
+   },
+   "checked_at": "2026-12-02T16:02:07+00:00",
+   "company": "EOS France",
+   "country": "France",
+   "last_attempt_at": "2026-12-02T16:02:07+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-23T16:02:07+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "EOS France",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://fr.eos-solutions.com/careers",
+     "excerpt": "Déborah Cohen Hadad · Responsable recrutement",
+     "id": "bcaac4629fc0",
+     "justification": "Recrutement de l'entité confirmé par une page officielle.",
+     "name": "Déborah Cohen Hadad",
+     "profile_url": "https://www.linkedin.com/in/d%C3%A9borah-cohen-hadad-65236023/",
+     "source_type": "site_officiel",
+     "title": "Responsable recrutement",
+     "verified_at": "2026-12-02T16:02:07+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "EOS France",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://fr.eos-solutions.com/careers",
+     "excerpt": "Kiara Mosca · Chargée de recrutement",
+     "id": "f658d9d9f5b4",
+     "justification": "Recrutement de l'entité confirmé par une page officielle.",
+     "name": "Kiara Mosca",
+     "profile_url": "https://www.linkedin.com/in/kiara-mosca-585308198/",
+     "source_type": "site_officiel",
+     "title": "Chargée de recrutement",
+     "verified_at": "2026-12-02T16:02:07+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "EOS France",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://fr.eos-solutions.com/careers",
+     "excerpt": "Robin Hosti · Chargé de recrutement",
+     "id": "063e5107ff3b",
+     "justification": "Recrutement de l'entité confirmé par une page officielle.",
+     "name": "Robin Hosti",
+     "profile_url": "https://www.linkedin.com/in/robinhosti/",
+     "source_type": "site_officiel",
+     "title": "Chargé de recrutement",
+     "verified_at": "2026-12-02T16:02:07+00:00"
+    }
+   ],
+   "queries": [
+    "EOS France recrutement stage France",
+    "EOS France talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "high",
+      "excerpt": "Déborah Cohen Hadad · Responsable recrutement",
+      "name": "Déborah Cohen Hadad",
+      "title": "Responsable recrutement",
+      "url": "https://fr.eos-solutions.com/careers"
+     },
+     {
+      "confidence": "high",
+      "excerpt": "Kiara Mosca · Chargée de recrutement",
+      "name": "Kiara Mosca",
+      "title": "Chargée de recrutement",
+      "url": "https://fr.eos-solutions.com/careers"
+     },
+     {
+      "confidence": "high",
+      "excerpt": "Robin Hosti · Chargé de recrutement",
+      "name": "Robin Hosti",
+      "title": "Chargé de recrutement",
+      "url": "https://fr.eos-solutions.com/careers"
+     }
+    ],
+    "company": "EOS France",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://espace-emploi.agefiph.fr/Emploi-Eos-France"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.emploi-environnement.com/recrutement/eos-wind-france/9396"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/eos_france_"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.eos-solutions.com/careers"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/eosfrancecarrieres"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.eos-solutions.com/en/careers"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.smartrecruiters.com/EOSFrance/744000154706333-juriste-contentieux-recouvrement-h-f"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.remoterocketship.com/fr/entreprise/eos-france"
+     }
+    ],
+    "queries": [
+     {
+      "query": "EOS France recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "EOS France talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "expleo|maroc": {
+   "attempts": 0,
    "career_site": {
     "label": "Site Carrières officiel",
     "url": "https://careers.expleo.com/en",
     "verified_at": "2026-11-29T20:20:36+00:00"
    },
    "checked_at": "2026-11-29T20:20:36+00:00",
+   "last_attempt_at": "2026-11-29T20:20:36+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique et les pages exigent une connexion",
+   "next_check_at": "2026-12-04T20:20:36+00:00",
    "people": [],
    "queries": [
     "Expleo Group talent acquisition Maroc",
     "Expleo Group recrutement stage"
-   ]
+   ],
+   "status": "empty"
   },
   "saegus|france": {
+   "attempts": 0,
    "career_site": {
     "label": "Site Carrières officiel",
     "url": "https://careers.saegus.com",
     "verified_at": "2026-12-02T10:52:45+00:00"
    },
    "checked_at": "2026-12-02T10:52:45+00:00",
+   "last_attempt_at": "2026-12-02T10:52:45+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique et les pages exigent une connexion",
+   "next_check_at": "2026-12-07T10:52:45+00:00",
    "people": [],
    "queries": [
     "Saegus talent acquisition France",
     "Saegus recrutement stage"
-   ]
+   ],
+   "status": "empty"
   },
   "safran|france": {
+   "attempts": 0,
    "career_site": null,
    "checked_at": "2026-11-30T08:14:08+00:00",
+   "last_attempt_at": "2026-11-30T08:14:08+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique et les pages exigent une connexion",
+   "next_check_at": "2026-12-05T08:14:08+00:00",
    "people": [],
    "queries": [
     "Safran talent acquisition France",
     "Safran recrutement stage"
-   ]
+   ],
+   "status": "empty"
   },
   "thales|france": {
+   "attempts": 0,
    "career_site": null,
    "checked_at": "2026-11-29T22:21:55+00:00",
+   "last_attempt_at": "2026-11-29T22:21:55+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique et les pages exigent une connexion",
+   "next_check_at": "2026-12-04T22:21:55+00:00",
    "people": [],
    "queries": [
     "Thales talent acquisition France",
     "Thales recrutement stage"
-   ]
+   ],
+   "status": "empty"
   },
   "wavestone|france": {
+   "attempts": 0,
    "career_site": null,
    "checked_at": "2026-12-01T17:18:41+00:00",
+   "last_attempt_at": "2026-12-01T17:18:41+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique et les pages exigent une connexion",
+   "next_check_at": "2026-12-06T17:18:41+00:00",
    "people": [],
    "queries": [
     "Wavestone talent acquisition France",
     "Wavestone recrutement stage"
-   ]
+   ],
+   "status": "empty"
   }
- }
+ },
+ "updated_at": "2026-12-02T16:02:07+00:00"
 }
