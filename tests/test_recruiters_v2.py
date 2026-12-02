@@ -38,7 +38,7 @@ class TestExtractionFormats(unittest.TestCase):
         self.assertEqual(by_name["Youssef Amrani"]["profile_url"], "")       # jamais emprunté au voisin
         self.assertEqual(by_name["Sara Benali"]["confidence"], "high")      # page officielle
         self.assertEqual(by_name["Sara Benali"]["association"], "entreprise")
-        self.assertIn("rattachement à cette offre non confirmé", by_name["Sara Benali"]["justification"])
+        self.assertEqual(by_name["Sara Benali"]["association"], "entreprise")   # affiché « rattachement non confirmé »
 
     def test_two_lines_title_before_name_and_tables(self):
         page = """<html><body><p>Coface Maroc recrute ses stagiaires PFE.</p>

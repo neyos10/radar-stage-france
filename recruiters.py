@@ -523,7 +523,7 @@ def extract_people(page_html: str, page_url: str, company: str, verified_at: str
             name=name, title=title, company=company, profile_url=candidate.get("profile_url", ""),
             evidence_url=page_url, source_type="site_officiel" if official else "web",
             verified_at=verified_at, confidence=confidence,
-            justification=f"{justification} {COMPANY_ASSOCIATION}.", excerpt=candidate["excerpt"],
+            justification=justification, excerpt=candidate["excerpt"],
             entity=entity, association="entreprise")
         previous = accepted.get(normalize(name))
         order = {"high": 0, "medium": 1, "low": 2}
@@ -891,8 +891,11 @@ def enrich_offers(offers: list[dict], *, descriptions: dict[str, str],
                         name=hint["name"], title=hint.get("title", ""),
                         company=offer.get("company", ""), evidence_url=hint["evidence_url"],
                         source_type=hint.get("source_type", "annonce"),
-                        verified_at=verified_at, confidence="high",
-                        justification=hint["justification"]))
+                        verified_at=verified_at,
+                        # Auteur d'annonce ≠ recruteur : rôle exact conservé.
+                        confidence=hint.get("confidence", "medium"),
+                        justification=hint["justification"],
+                        association=hint.get("association", "auteur")))
             if description or hints.get(offer["id"]):
                 offer["offer_recruiters"] = own
                 stats.people_from_offers += len(own)

@@ -3094,8 +3094,9 @@ def fetch_smartrecruiters_all(region_id: str = "france",
                     "name": creator, "title": "",
                     "source_type": "annonce",
                     "evidence_url": f"{SMARTRECRUITERS_API.format(company=company)}/{posting_id}",
-                    "justification": "Indiquée comme créatrice de l'annonce dans SmartRecruiters "
-                                     "(API publique de l'employeur).",
+                    "justification": "Créatrice de l'annonce selon l'API publique SmartRecruiters "
+                                     "de l'employeur ; rôle de recruteur non confirmé.",
+                    "association": "auteur", "confidence": "medium",
                 }]
             register_offer(status, offers, offer, reason)
 
@@ -3731,6 +3732,13 @@ def offer_score(o: dict, active_ids: list[str]) -> int:
     return max(scores) if scores else 0
 
 
+RECRUITER_SCOPES = {
+    "offre": '<p class="recruiter-scope offer">Cité dans l’annonce</p>',
+    "auteur": '<p class="recruiter-scope">Auteur de l’annonce ; rôle de recruteur non confirmé</p>',
+    "entreprise": '<p class="recruiter-scope">Contact de l’entreprise ; rattachement à cette offre non confirmé</p>',
+}
+
+
 def render_recruiters(o: dict) -> tuple[str, list[str]]:
     people = o.get("recruiters") or []
     ids = [str(p.get("id", "")) for p in people if p.get("id")]
@@ -3760,7 +3768,7 @@ def render_recruiters(o: dict) -> tuple[str, list[str]]:
               <span class="confidence c-{confidence}">Confiance {confidence_label}</span>
               <span class="contact-state" data-role="contact-state">Non contacté</span></div>
             <p class="recruiter-title">{title} · {company}{" · " + html.escape(p.get("entity", "").capitalize()) if p.get("entity") else ""}</p>
-            {'<p class="recruiter-scope">Contact de l’entreprise ; rattachement à cette offre non confirmé</p>' if p.get("association") == "entreprise" else '<p class="recruiter-scope offer">Cité dans l’annonce</p>'}
+            {RECRUITER_SCOPES.get(p.get("association", "offre"), RECRUITER_SCOPES["offre"])}
             <p class="recruiter-why">{html.escape(p.get("justification", ""))}</p>
             {f'<blockquote class="recruiter-excerpt">« {html.escape(p.get("excerpt", ""))} »</blockquote>' if p.get("excerpt") else ""}
             <p class="recruiter-meta">Source : {source}{" · vérifié " + verified if verified else ""}</p>
@@ -3965,7 +3973,8 @@ def render_dashboard(offers: list[dict], new_ids: set,
         else:
             last = o.get("applicationLastReliableCheck") or {}
             last_html = (f' · dernière vérification fiable {_time_html(last.get("checked_at"), "datetime")}'
-                         if last.get("checked_at") else "")
+                         if last.get("checked_at") and "dernière vérification fiable"
+                         not in (o.get("applicationStatusReason") or "") else "")
             short_reason = re.sub(r"^non vérifiable\s*:\s*", "", o.get("applicationStatusReason") or
                                   "pas encore vérifiée", flags=re.I)
             app_html = (f'<div class="date-item app-status unknown" title="{app_reason}"><dt>Candidatures</dt>'

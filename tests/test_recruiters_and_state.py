@@ -237,7 +237,7 @@ class TestEnrichment(unittest.TestCase):
                 search=lambda *_a: called.append(1) or [])
             self.assertEqual(called, [])
 
-    def test_smartrecruiters_creator_hint_is_high_confidence(self):
+    def test_smartrecruiters_creator_is_kept_as_author_not_recruiter(self):
         offer = make(url="https://jobs.smartrecruiters.com/Coface/9", source="SmartRecruiters")
         hints = {offer["id"]: [{"name": "Imane Alaoui", "title": "", "source_type": "annonce",
                                 "evidence_url": "https://api.smartrecruiters.com/v1/companies/Coface/postings/9",
@@ -246,7 +246,8 @@ class TestEnrichment(unittest.TestCase):
             recruiters.enrich_offers([offer], descriptions={}, hints=hints,
                                      cache_path=Path(tmp) / "c.json", now=NOW)
         self.assertEqual(offer["recruiters"][0]["name"], "Imane Alaoui")
-        self.assertEqual(offer["recruiters"][0]["confidence"], "high")
+        self.assertEqual(offer["recruiters"][0]["confidence"], "medium")
+        self.assertEqual(offer["recruiters"][0]["association"], "auteur")
         self.assertEqual(offer["recruiter_channel"]["url"], "https://jobs.smartrecruiters.com/Coface")
 
 
