@@ -247,3 +247,20 @@ retirées (`linkedin_extra_queries: []`).
   par défaut figé à l'import ; un test du pipeline écrivait ainsi dans le
   vrai `data/offers.json` (restauré, test désormais protégé).
 
+### Mise à jour du 02/12/2026 — doublons, note personnalisée, recruteurs
+
+- Statuts « Déjà postulé » qui « revenaient » chaque jour : les offres gardent
+  un identifiant stable (3 liens seulement ont changé d'identifiant en
+  11 scans) ; la cause est la même annonce présente sous plusieurs
+  identifiants (LinkedIn + WTTJ + Indeed, republications). Le suivi est
+  désormais lié à une empreinte entreprise + intitulé (+ ville).
+- `matching.py` : note 0-100 explicable ; `data/profile.json` porte les
+  compétences et préférences, sans identité.
+- `recruiters.py` réécrit (budget partagé calculé, caches à statuts, file
+  d'attente par note, extraction structurée, trace). Les pages déjà lues par
+  la vérification des candidatures alimentent la recherche des contacts cités
+  dans l'annonce (`application_status.READ_PAGES`), sans requête de plus.
+- Constat vérifié : hors LinkedIn (interdit) et courtiers en données
+  (exclus), les pages publiques ne nomment pas les recruteurs ; le module le
+  dit au lieu d'inventer.
+

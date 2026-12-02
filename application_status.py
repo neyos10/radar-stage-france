@@ -35,6 +35,9 @@ import requests
 import recruiters
 
 OPEN, CLOSED, UNKNOWN = "open", "closed", "unknown"
+# Pages d'annonce lues pendant ce run (identifiant d'offre → HTML) : la
+# recherche de recruteurs y lit les contacts cités, sans nouvelle requête.
+READ_PAGES: dict[str, str] = {}
 REQUEST_TIMEOUT = 15
 
 DEFAULT_SETTINGS = {
@@ -131,6 +134,7 @@ class CheckResult:
     deadline: datetime | None = None
     deadline_assumption: str = ""
     reliable: bool = True          # False : échec technique, à réessayer
+    page_html: str = ""            # page lue (réutilisée pour les recruteurs, jamais stockée)
 
 
 @dataclass
@@ -394,6 +398,8 @@ def check_url(url: str, offer: dict, fetcher: Fetcher, now: datetime, region_id:
     else:
         result = classify_page(response.status_code, response.text or "", response.url or url,
                                bool(getattr(response, "history", None)), offer, now, region_id)
+        if response.status_code == 200:
+            result.page_html = (response.text or "")[:400000]
         if result.status == OPEN and fetcher.budget_left(url):
             official = official_link(response.text or "", response.url or url)
             if official and fetcher.robots.allowed(official):
@@ -547,4 +553,7 @@ def _verify_one(offer, run_iso, descriptions, settings, fetcher, now, region_id,
         offer.setdefault("applicationStatusReason", "vérification programmée au prochain scan (budget atteint)")
         return
     stats.checked_pages += 1
-    record(offer, check_url(url, offer, fetcher, now, region_id), now, settings)
+    result = check_url(url, offer, fetcher, now, region_id)
+    if result.page_html:
+        READ_PAGES[offer["id"]] = result.page_html
+    record(offer, result, now, settings)

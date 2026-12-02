@@ -9,6 +9,9 @@
   const NAMESPACE = new URLSearchParams(window.location.search).get("storageNamespace") || "";
   const storageKey = name => (NAMESPACE ? `${NAMESPACE}:${name}` : name);
   const APPLIED_STORAGE_KEY = storageKey("stage-radar-applied-v1");
+  // Empreintes « entreprise + intitulé » → villes : le statut suit le même
+  // stage publié sur plusieurs sites ou republié avec un nouveau lien.
+  const APPLIED_FP_STORAGE_KEY = storageKey("stage-radar-applied-fp-v1");
   const CONTACTED_STORAGE_KEY = storageKey("stage-radar-contacted-v1");
   const FILTERS_SESSION_KEY = storageKey("stage-radar-filters-v1");
 
@@ -16,7 +19,8 @@
   const CONTACT_LABELS = {"*": "Tous", todo: "Non contacté", done: "Contacté"};
   const OPENING_LABELS = {active: "ouvertes ou non vérifiées", verified: "ouvertes vérifiées", closed: "fermées (archives)"};
   const AGE_LABELS = {"12": "12 h", "24": "24 h", "72": "3 jours", "168": "7 jours", "720": "30 jours"};
-  const SORT_LABELS = {desc: "plus récentes d’abord", asc: "plus anciennes d’abord", score: "meilleur score"};
+  const SORT_LABELS = {desc: "plus récentes d’abord", asc: "plus anciennes d’abord", score: "meilleure note d’abord"};
+  const VIEW_LABELS = {all: "toutes les opportunités compatibles", best: "meilleures correspondances"};
   const HOUR_MS = 60 * 60 * 1000;
   const DAY_MS = 24 * HOUR_MS;
   // Fenêtres strictes : une date sans heure ne permet pas de confirmer
@@ -25,7 +29,7 @@
 
   const DEFAULT_STATE = Object.freeze({
     source: "*", domain: "*", region: CONFIG.defaultRegion || "*",
-    status: "todo", contact: "*", opening: "active", age: "*", includeUnknown: false,
+    view: "all", status: "todo", contact: "*", opening: "active", age: "*", includeUnknown: false,
     sort: "desc", highlight: false, search: ""
   });
   let state = {...DEFAULT_STATE};
@@ -68,8 +72,70 @@
     }
   }
 
+  function readMap(key) {
+    try {
+      const value = JSON.parse(localStorage.getItem(key) || "{}");
+      return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+    } catch (_error) {
+      return {};
+    }
+  }
+
+  function writeMap(key, map) {
+    try {
+      localStorage.setItem(key, JSON.stringify(map));
+      return true;
+    } catch (_error) {
+      return false;
+    }
+  }
+
+  function storageWorks() {
+    try {
+      const probe = storageKey("stage-radar-probe");
+      localStorage.setItem(probe, "1");
+      localStorage.removeItem(probe);
+      return true;
+    } catch (_error) {
+      return false;
+    }
+  }
+
   let applied = readSet(APPLIED_STORAGE_KEY);
+  let appliedFp = readMap(APPLIED_FP_STORAGE_KEY);
   let contacted = readSet(CONTACTED_STORAGE_KEY);
+
+  // Même stage : même empreinte, et même ville quand les deux la précisent.
+  function fpMatches(job) {
+    const cities = appliedFp[job.dataset.fp || ""];
+    if (!Array.isArray(cities)) return false;
+    const city = job.dataset.city || "";
+    return city === "" || cities.includes("") || cities.includes(city);
+  }
+
+  function isApplied(job) {
+    return applied.has(job.dataset.id) || fpMatches(job);
+  }
+
+  function rememberFingerprint(job) {
+    const fp = job.dataset.fp;
+    if (!fp) return;
+    const city = job.dataset.city || "";
+    const cities = Array.isArray(appliedFp[fp]) ? appliedFp[fp] : [];
+    if (!cities.includes(city)) appliedFp[fp] = [...cities, city];
+  }
+
+  // Statuts enregistrés avant les empreintes : propagés aux doublons connus.
+  function migrateLegacyStatuses() {
+    let changed = false;
+    $$("#jobs .job").forEach(job => {
+      if (applied.has(job.dataset.id) && job.dataset.fp && !fpMatches(job)) {
+        rememberFingerprint(job);
+        changed = true;
+      }
+    });
+    if (changed) writeMap(APPLIED_FP_STORAGE_KEY, appliedFp);
+  }
 
   function saveFilters() {
     try {
@@ -92,8 +158,9 @@
   // Un autre onglet modifie le suivi : on suit sans recharger.
   window.addEventListener("storage", event => {
     if (event.key === APPLIED_STORAGE_KEY) applied = readSet(APPLIED_STORAGE_KEY);
+    if (event.key === APPLIED_FP_STORAGE_KEY) appliedFp = readMap(APPLIED_FP_STORAGE_KEY);
     if (event.key === CONTACTED_STORAGE_KEY) contacted = readSet(CONTACTED_STORAGE_KEY);
-    if (event.key === APPLIED_STORAGE_KEY || event.key === CONTACTED_STORAGE_KEY) refreshOffers();
+    if ([APPLIED_STORAGE_KEY, APPLIED_FP_STORAGE_KEY, CONTACTED_STORAGE_KEY].includes(event.key)) refreshOffers();
   });
 
   // ---------------------------------------------------------------- dates
@@ -162,7 +229,7 @@
   }
 
   function matches(job, now, ignore = "") {
-    const isApplied = applied.has(job.dataset.id);
+    const isAppliedJob = isApplied(job);
     const domains = (job.dataset.domains || "").split(",").filter(Boolean);
     const regions = (job.dataset.regions || "").split(",").filter(Boolean);
     const people = recruiterIds(job);
@@ -170,7 +237,7 @@
     const domainMatches = state.domain === "*" || domains.includes(state.domain);
     const regionMatches = state.region === "*" || regions.includes(state.region);
     const statusMatches = ignore === "status" || state.status === "all" ||
-      (state.status === "applied" ? isApplied : !isApplied);
+      (state.status === "applied" ? isAppliedJob : !isAppliedJob);
     const contactMatches = ignore === "contact" || state.contact === "*" ||
       (state.contact === "done" ? people.some(id => contacted.has(id))
         : people.some(id => !contacted.has(id)));
@@ -183,9 +250,10 @@
     const ageMatches = ignore === "age" || state.age === "*" ||
       inPublicationWindow(job, Number(state.age), now, state.includeUnknown);
     const highlightMatches = !state.highlight || job.dataset.highlight === "1";
+    const viewMatches = ignore === "view" || state.view === "all" || job.dataset.best === "1";
     const searchMatches = !state.search || normalizeText(job.dataset.search).includes(state.search);
     return sourceMatches && domainMatches && regionMatches && statusMatches &&
-      contactMatches && openingMatches && ageMatches && highlightMatches && searchMatches;
+      contactMatches && openingMatches && ageMatches && highlightMatches && searchMatches && viewMatches;
   }
 
   function setCount(selector, value) {
@@ -195,7 +263,7 @@
 
   function updateCounters(jobs, now) {
     const forStatus = jobs.filter(job => matches(job, now, "status"));
-    const appliedCount = forStatus.filter(job => applied.has(job.dataset.id)).length;
+    const appliedCount = forStatus.filter(isApplied).length;
     setCount("#todoCount", forStatus.length - appliedCount);
     setCount("#appliedCount", appliedCount);
     setCount("#allStatusCount", forStatus.length);
@@ -205,6 +273,10 @@
     setCount("#contactAllCount", forContact.length);
     setCount("#contactTodoCount", withPeople.filter(job => recruiterIds(job).some(id => !contacted.has(id))).length);
     setCount("#contactDoneCount", withPeople.filter(job => recruiterIds(job).some(id => contacted.has(id))).length);
+
+    const forView = jobs.filter(job => matches(job, now, "view"));
+    setCount("#viewAllCount", forView.length);
+    setCount("#viewBestCount", forView.filter(job => job.dataset.best === "1").length);
 
     const forOpening = jobs.filter(job => matches(job, now, "opening"));
     setCount("#openingActiveCount", forOpening.filter(job => job.dataset.appStatus !== "closed").length);
@@ -219,18 +291,18 @@
   }
 
   function updateCardState(job) {
-    const isApplied = applied.has(job.dataset.id);
-    job.classList.toggle("applied", isApplied);
+    const appliedNow = isApplied(job);
+    job.classList.toggle("applied", appliedNow);
     const action = $(".apply-btn", job);
     if (action) {
-      action.textContent = isApplied ? "↩ Remettre en « Pas encore postulé »" : "✓ Marquer comme postulé";
-      action.classList.toggle("undo", isApplied);
-      action.setAttribute("aria-pressed", isApplied ? "true" : "false");
+      action.textContent = appliedNow ? "↩ Remettre en « Pas encore postulé »" : "✓ Marquer comme postulé";
+      action.classList.toggle("undo", appliedNow);
+      action.setAttribute("aria-pressed", appliedNow ? "true" : "false");
     }
     const badge = $("[data-role='apply-state']", job);
     if (badge) {
-      badge.textContent = isApplied ? "Déjà postulé" : "Pas encore postulé";
-      badge.classList.toggle("done", isApplied);
+      badge.textContent = appliedNow ? "Déjà postulé" : "Pas encore postulé";
+      badge.classList.toggle("done", appliedNow);
     }
     let contactedHere = 0;
     $$(".recruiter", job).forEach(item => {
@@ -289,6 +361,7 @@
 
   function updateActiveFilters() {
     const parts = [
+      `Vue : ${VIEW_LABELS[state.view] || state.view}`,
       `Candidature : ${STATUS_LABELS[state.status]}`,
       `Recruteurs : ${CONTACT_LABELS[state.contact]}`,
       `Offres : ${OPENING_LABELS[state.opening] || state.opening}`,
@@ -320,6 +393,7 @@
     pick(".status-chip", "status", state.status);
     pick(".contact-chip", "contact", state.contact);
     pick(".opening-chip", "opening", state.opening);
+    pick(".view-chip", "view", state.view);
     pick(".age-chip", "age", state.age);
     pick(".sort-chip", "sort", state.sort);
     if (elements.highlightFilter) {
@@ -401,15 +475,51 @@
     toastTimer = setTimeout(hideToast, 8000);
   }
 
+  function jobsById(id) {
+    return $$(`.job[data-id="${CSS.escape(id)}"]`);
+  }
+
+  function warnStorage(ok) {
+    if (!ok) {
+      showToast("Votre navigateur n’enregistre pas le suivi (navigation privée ou stockage bloqué) : "
+        + "il sera perdu à la fermeture. Utilisez « Exporter mon suivi » pour le sauvegarder.");
+    }
+    return ok;
+  }
+
+  // Renvoie le nombre d'autres exemplaires (autres sites, republications)
+  // dont le statut change avec celui-ci.
   function setApplied(id, value) {
-    value ? applied.add(id) : applied.delete(id);
-    writeSet(APPLIED_STORAGE_KEY, applied);
+    const cards = jobsById(id);
+    if (value) {
+      applied.add(id);
+      cards.forEach(rememberFingerprint);
+    } else {
+      // Retour à « Pas encore postulé » : toutes les copies du même stage
+      // (une ville générique, « France », est compatible avec toutes).
+      const compatible = (a, b) => a === "" || b === "" || a === b;
+      $$("#jobs .job").forEach(job => {
+        const sameStage = cards.some(card => card.dataset.fp && card.dataset.fp === job.dataset.fp
+          && compatible(card.dataset.city || "", job.dataset.city || ""));
+        if (sameStage || job.dataset.id === id) applied.delete(job.dataset.id);
+      });
+      cards.forEach(job => {
+        const cities = appliedFp[job.dataset.fp];
+        if (!Array.isArray(cities)) return;
+        const city = job.dataset.city || "";
+        const rest = city === "" ? [] : cities.filter(c => c !== city && c !== "");
+        if (rest.length) appliedFp[job.dataset.fp] = rest; else delete appliedFp[job.dataset.fp];
+      });
+    }
+    warnStorage(writeSet(APPLIED_STORAGE_KEY, applied) && writeMap(APPLIED_FP_STORAGE_KEY, appliedFp));
     refreshOffers();
+    const fp = cards[0] && cards[0].dataset.fp;
+    return fp ? $$("#jobs .job").filter(job => job.dataset.fp === fp && job.dataset.id !== id && isApplied(job)).length : 0;
   }
 
   function setContacted(id, value) {
     value ? contacted.add(id) : contacted.delete(id);
-    writeSet(CONTACTED_STORAGE_KEY, contacted);
+    warnStorage(writeSet(CONTACTED_STORAGE_KEY, contacted));
     refreshOffers();
   }
 
@@ -428,9 +538,11 @@
   // Ouverture d'une annonce : le lien s'ouvre normalement (nouvel onglet,
   // clic molette, Ctrl/Cmd+clic, clavier) et le suivi est mis à jour.
   function onOfferOpened(id) {
-    if (applied.has(id)) return;
-    setApplied(id, true);
-    showToast(`« ${offerTitle(id)} » marquée comme « Déjà postulé ».`, () => setApplied(id, false));
+    const card = jobsById(id)[0];
+    if (card ? isApplied(card) : applied.has(id)) return;
+    const copies = setApplied(id, true);
+    const extra = copies ? ` (et ${copies} autre${copies > 1 ? "s" : ""} exemplaire${copies > 1 ? "s" : ""} du même stage)` : "";
+    showToast(`« ${offerTitle(id)} » marquée comme « Déjà postulé »${extra}.`, () => setApplied(id, false));
   }
 
   function onProfileOpened(id) {
@@ -467,13 +579,16 @@
     if (chip.classList.contains("status-chip")) return setFilter("status", chip.dataset.status);
     if (chip.classList.contains("contact-chip")) return setFilter("contact", chip.dataset.contact);
     if (chip.classList.contains("opening-chip")) return setFilter("opening", chip.dataset.opening);
+    if (chip.classList.contains("view-chip")) return setFilter("view", chip.dataset.view);
     if (chip.classList.contains("domain-chip")) return setFilter("domain", chip.dataset.domain);
     if (chip.classList.contains("region-chip")) return setFilter("region", chip.dataset.region);
     if (chip.classList.contains("age-chip")) return setFilter("age", chip.dataset.age);
     if (chip.classList.contains("sort-chip")) return setFilter("sort", chip.dataset.sort);
     if (chip.classList.contains("apply-btn")) {
       const id = chip.dataset.offerId;
-      return setApplied(id, !applied.has(id));
+      const card = jobsById(id)[0];
+      setApplied(id, !(card ? isApplied(card) : applied.has(id)));
+      return;
     }
     if (chip.classList.contains("contact-btn")) {
       const id = chip.dataset.recruiterId;
@@ -492,6 +607,50 @@
     elements.searchInput.addEventListener("input", event => setFilter("search", normalizeText(event.target.value)));
   }
   if (elements.resetButton) elements.resetButton.addEventListener("click", resetFilters);
+
+  const exportButton = $("#exportTracking");
+  const importInput = $("#importTracking");
+  if (exportButton) {
+    exportButton.addEventListener("click", () => {
+      const payload = {format: "radar-stage-suivi", version: 1, exportedAt: new Date().toISOString(),
+        applied: [...applied], appliedFingerprints: appliedFp, contacted: [...contacted]};
+      const blob = new Blob([JSON.stringify(payload, null, 1)], {type: "application/json"});
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = `suivi-radar-stage-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(link);
+      link.click();
+      setTimeout(() => { URL.revokeObjectURL(link.href); link.remove(); }, 0);
+      showToast("Suivi exporté : gardez ce fichier pour le restaurer sur un autre navigateur.");
+    });
+  }
+  if (importInput) {
+    importInput.addEventListener("change", () => {
+      const file = importInput.files && importInput.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(String(reader.result));
+          if (data.format !== "radar-stage-suivi") throw new Error("format");
+          (data.applied || []).forEach(id => applied.add(String(id)));
+          (data.contacted || []).forEach(id => contacted.add(String(id)));
+          Object.entries(data.appliedFingerprints || {}).forEach(([fp, cities]) => {
+            const merged = new Set([...(appliedFp[fp] || []), ...(Array.isArray(cities) ? cities : [])]);
+            appliedFp[fp] = [...merged];
+          });
+          warnStorage(writeSet(APPLIED_STORAGE_KEY, applied) && writeMap(APPLIED_FP_STORAGE_KEY, appliedFp)
+            && writeSet(CONTACTED_STORAGE_KEY, contacted));
+          refreshOffers();
+          showToast("Suivi importé et fusionné avec le suivi existant.");
+        } catch (_error) {
+          showToast("Fichier non reconnu : choisissez un export « suivi-radar-stage-….json ».");
+        }
+        importInput.value = "";
+      };
+      reader.readAsText(file);
+    });
+  }
   if (elements.refreshButton) elements.refreshButton.addEventListener("click", () => checkForUpdates({manual: true}));
   if (elements.toastUndo) {
     elements.toastUndo.addEventListener("click", () => {
@@ -563,6 +722,7 @@
     const meta = $("meta[name='radar-data-version']");
     if (freshVersion && meta) meta.setAttribute("content", freshVersion.getAttribute("content"));
     formatDates();
+    migrateLegacyStatuses();
     applyState();
     return $$("#jobs .job").length;
   }
@@ -595,12 +755,17 @@
 
   restoreFilters();
   formatDates();
+  migrateLegacyStatuses();
   applyState();
+  if (!storageWorks()) {
+    const warning = $("#storageWarning");
+    if (warning) warning.hidden = false;
+  }
   setTime("next-run", new Date(nextScheduledRun(Date.now())).toISOString());
   const pollMs = Math.max(1, Number(CONFIG.pollMinutes || 5)) * 60 * 1000;
   setInterval(() => { if (!document.hidden) checkForUpdates(); }, pollMs);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) checkForUpdates(); });
   setInterval(() => formatDates(), 60 * 1000);
 
-  window.radarDashboard = {checkForUpdates, storageKeys: {applied: APPLIED_STORAGE_KEY, contacted: CONTACTED_STORAGE_KEY}};
+  window.radarDashboard = {checkForUpdates, storageKeys: {applied: APPLIED_STORAGE_KEY, appliedFingerprints: APPLIED_FP_STORAGE_KEY, contacted: CONTACTED_STORAGE_KEY}};
 })();

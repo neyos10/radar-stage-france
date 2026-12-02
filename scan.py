@@ -614,10 +614,31 @@ def linkedin_queries(domains: dict | None = None,
     return plan
 
 
+def extended_queries(domains: dict | None = None,
+                     active_ids: list[str] | None = None) -> list[str]:
+    """Variantes FR/EN des métiers pour les sources rapides uniquement.
+
+    LinkedIn n'en reçoit pas : ses 9 requêtes de base prennent déjà ~21 min
+    par scan avec la fenêtre de 36 h (mesuré le 01/12/2026, limite 45 min).
+    """
+    selected = active_domains(domains, active_ids)
+    base = set(active_queries(domains, active_ids))
+    return list(dict.fromkeys(
+        query.strip()
+        for domain in selected.values()
+        for query in domain.get("extended_queries", [])
+        if query.strip() and query.strip() not in base
+    ))
+
+
 def source_queries(site: str, domains: dict | None = None,
                    active_ids: list[str] | None = None) -> list[str]:
-    return (linkedin_queries(domains, active_ids) if site == "linkedin"
-            else active_queries(domains, active_ids))
+    if site == "linkedin":
+        return linkedin_queries(domains, active_ids)
+    queries = active_queries(domains, active_ids)
+    if site == "indeed":
+        queries = queries + extended_queries(domains, active_ids)
+    return queries
 
 
 def source_keywords(query: str) -> str:
@@ -1723,7 +1744,8 @@ def fetch_france_travail_all(region_id: str = DEFAULT_REGION_ID,
     remote_seen: set[str] = set()
     consecutive_blocks = attempted = failed = 0
     queries = list(dict.fromkeys(
-        source_keywords(query) for query in active_queries(domains, active_ids)
+        source_keywords(query) for query in
+        active_queries(domains, active_ids) + extended_queries(domains, active_ids)
     ))
     for query in queries:
         if consecutive_blocks >= MAX_CONSECUTIVE_BLOCKS:
@@ -3615,6 +3637,17 @@ def run_validity(statuses: list[SourceStatus]) -> tuple[str, str]:
 
 
 PRECISION_LABELS = {"datetime": "date et heure", "day": "jour seul"}
+
+
+def _best_match_threshold() -> int:
+    try:
+        import matching
+        return int(matching.load_profile().get("best_match_threshold", 70))
+    except Exception:
+        return 70
+
+
+BEST_MATCH_THRESHOLD = _best_match_threshold()
 CONFIDENCE_CSS = {"high": "high", "medium": "medium", "low": "low"}
 SOURCE_TYPE_LABELS = {
     "annonce": "Annonce",
@@ -3664,6 +3697,35 @@ def offer_publication(o: dict) -> tuple[str, str]:
     return published, precision
 
 
+# Empreinte d'un stage, indépendante de la source et du lien : la même
+# annonce publiée sur LinkedIn, Indeed et Welcome to the Jungle, ou republiée
+# avec un nouveau lien, partage le statut « Déjà postulé » (mesuré du 27/11 au
+# 02/12/2026 : 126 stages sur 1 059 présents sous plusieurs identifiants).
+GENDER_MARK_RE = re.compile(r"\(?\b[hfmwx]\s*/\s*[hfmwx](?:\s*/\s*[a-z]{1,2})?\b\)?", re.I)
+GENERIC_PLACES = {"", "france", "maroc", "morocco", "remote", "teletravail", "ile de france",
+                  "idf", "europe", "hybride", "hybrid"}
+
+
+def _norm_words(text: str) -> str:
+    text = unicodedata.normalize("NFKD", str(text or ""))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch)).lower()
+    text = GENDER_MARK_RE.sub(" ", text)
+    text = re.sub(r"\b(?:h|f|m|x)\s+(?:h|f|m|x)\b", " ", text)
+    return re.sub(r"[^a-z0-9]+", " ", text).strip()
+
+
+def offer_fingerprint(o: dict) -> tuple[str, str]:
+    """(empreinte entreprise+intitulé, ville normalisée ou « » si générique)."""
+    import recruiters
+    company = recruiters.company_key(o.get("company", "")) or _norm_words(o.get("company", ""))
+    title = _norm_words(o.get("title", "")).replace(" ", "")   # « E-commerce » = « ecommerce »
+    base = f"{company.replace(' ', '')}|{title}"
+    first = _norm_words((o.get("location") or "").split(",")[0])
+    first = re.sub(r"^\d+\s+", "", first)            # « 92 - Nanterre » → « nanterre »
+    city = "" if first in GENERIC_PLACES else first
+    return hashlib.sha1(base.encode()).hexdigest()[:16], city
+
+
 def offer_score(o: dict, active_ids: list[str]) -> int:
     scores = [int(v) for k, v in (o.get("domain_scores") or {}).items() if k in active_ids]
     return max(scores) if scores else 0
@@ -3697,8 +3759,10 @@ def render_recruiters(o: dict) -> tuple[str, list[str]]:
             <div class="recruiter-head">{name_html}
               <span class="confidence c-{confidence}">Confiance {confidence_label}</span>
               <span class="contact-state" data-role="contact-state">Non contacté</span></div>
-            <p class="recruiter-title">{title} · {company}</p>
+            <p class="recruiter-title">{title} · {company}{" · " + html.escape(p.get("entity", "").capitalize()) if p.get("entity") else ""}</p>
+            {'<p class="recruiter-scope">Contact de l’entreprise ; rattachement à cette offre non confirmé</p>' if p.get("association") == "entreprise" else '<p class="recruiter-scope offer">Cité dans l’annonce</p>'}
             <p class="recruiter-why">{html.escape(p.get("justification", ""))}</p>
+            {f'<blockquote class="recruiter-excerpt">« {html.escape(p.get("excerpt", ""))} »</blockquote>' if p.get("excerpt") else ""}
             <p class="recruiter-meta">Source : {source}{" · vérifié " + verified if verified else ""}</p>
             <div class="recruiter-actions">{profile_action}{evidence_action}
               <button class="contact-btn" type="button" data-recruiter-id="{rid}">Marquer contacté</button></div>
@@ -3714,11 +3778,68 @@ def render_recruiters(o: dict) -> tuple[str, list[str]]:
         channel_html = (f'<a class="channel-link" href="{channel_url}" target="_blank" '
                         f'rel="noopener noreferrer">{channel_label} ↗</a>' if channel_url
                         else channel_label)
+        status = o.get("recruiter_status") or "pending"
+        checked = _time_html(o.get("recruiters_checked_at", ""), "datetime")
+        attempt = _time_html(o.get("recruiter_last_attempt_at", ""), "datetime")
+        retry = _time_html(o.get("recruiter_next_check_at", ""), "datetime")
+        detail = {
+            "pending": "Recherche en attente : l’entreprise n’a pas encore été recherchée (file d’attente, "
+                       "meilleures offres d’abord).",
+            "none": f"Recherche effectuée{' le ' + checked if checked else ''} sans contact vérifiable"
+                    f"{' ; nouvelle recherche après le ' + retry if retry else ''}.",
+            "blocked": f"Sources bloquées lors de la dernière tentative{' (' + attempt + ')' if attempt else ''} ; "
+                       f"aucune vérification effectuée{' ; nouvel essai après le ' + retry if retry else ''}.",
+            "error": f"Erreur de recherche{' (' + attempt + ')' if attempt else ''} ; "
+                     f"aucune vérification effectuée{' ; nouvel essai après le ' + retry if retry else ''}.",
+        }.get(status, "Recherche en attente.")
+        label = {"pending": "recherche en attente", "none": "aucun contact vérifiable",
+                 "blocked": "sources bloquées", "error": "erreur de recherche"}.get(status, "en attente")
+        manual = "".join(
+            f'<a class="manual-link link-btn ghost" href="{safe_url(link["url"])}" target="_blank" '
+            f'rel="noopener noreferrer">{html.escape(link["label"])} ↗</a>'
+            for link in (o.get("recruiter_manual_searches") or []) if safe_url(link.get("url", "")))
+        manual_html = (f'<p class="manual-search">Chercher vous-même sur LinkedIn (connecté, dans votre '
+                       f'navigateur ; le radar ne lit pas LinkedIn) :</p><div class="recruiter-actions">{manual}</div>'
+                       if manual else "")
         body = (f'<p class="no-recruiter">Aucun recruteur vérifié trouvé.</p>'
-                f'<p class="channel">Meilleur canal officiel : {channel_html}</p>')
-        summary = 'Recruteurs <span class="rec-count muted">aucun vérifié</span>'
+                f'<p class="recruiter-status st-{html.escape(status, quote=True)}">{detail}</p>'
+                f'<p class="channel">Meilleur canal officiel : {channel_html}</p>{manual_html}')
+        summary = f'Recruteurs <span class="rec-count muted st-{html.escape(status, quote=True)}">{label}</span>'
     return (f'<details class="recruiters"><summary>{summary}</summary>'
             f'<div class="recruiters-body">{body}</div></details>'), ids
+
+
+def render_recruiter_panel(stats: dict) -> str:
+    """Compteurs de la recherche de recruteurs (dernier scan)."""
+    if not stats or "error" in stats and len(stats) == 1:
+        body = '<span class="src-stat st-muted"><b>Recherche</b> · pas encore exécutée avec ce pipeline</span>'
+        copy = "pas encore de données"
+    else:
+        errors = len(stats.get("errors") or [])
+        blocked = int(stats.get("pages_blocked") or 0)
+        month = (f" · Tavily {stats['tavily_month_used']}/{stats['tavily_month_limit']} crédits ce mois"
+                 if stats.get("tavily_month_used") is not None else "")
+        cells = [
+            ("Entreprises en attente", stats.get("companies_pending", 0), "warn"),
+            ("Entreprises recherchées", stats.get("companies_searched_total", 0), "ok"),
+            ("Pages lues (dernier scan)", stats.get("pages_read", 0), "ok"),
+            ("Contacts trouvés", stats.get("contacts_found", 0), "ok" if stats.get("contacts_found") else "warn"),
+            ("Erreurs et blocages", f"{errors} erreurs · {blocked} pages bloquées", "bad" if errors or blocked else "ok"),
+            ("Recherches consommées", f"{stats.get('searches_used', 0)}/{stats.get('searches_allowed', 0)} ce scan{month}", "muted"),
+        ]
+        body = "".join(f'<span class="src-stat st-{css}"><b>{html.escape(label)}</b> · {html.escape(str(value))}</span>'
+                       for label, value, css in cells)
+        if stats.get("budget"):
+            body += f'<span class="src-stat st-muted"><b>Budget</b> · {html.escape(stats["budget"])}</span>'
+        copy = (f"{stats.get('contacts_found', 0)} contacts · {stats.get('companies_pending', 0)} entreprises "
+                f"en attente · afficher le détail")
+    return f"""<details class="source-health" data-live="recruiter-health">
+  <summary>
+    <span class="source-health-title"><span class="live-dot" aria-hidden="true"></span>Recherche de recruteurs</span>
+    <span class="source-health-copy">{html.escape(copy)}</span>
+  </summary>
+  <div class="sources-panel" translate="no">{body}</div>
+</details>"""
 
 
 def render_dashboard(offers: list[dict], new_ids: set,
@@ -3803,7 +3924,16 @@ def render_dashboard(offers: list[dict], new_ids: set,
         tech_tags = "".join(f'<span class="tag tech">{html.escape(t)}</span>'
                             for t in technologies[:MAX_TECHNOLOGIES])
         highlighted = shows_highlight(o, config)
-        score = offer_score(o, active_ids)
+        raw_score = offer_score(o, active_ids)
+        match = o.get("match") or {}
+        if not match:
+            try:
+                import matching
+                match = matching.compute_match(o["title"], "", o.get("technologies"))
+            except Exception:
+                match = {}
+        score = int(match.get("score", 0))
+        best = score >= BEST_MATCH_THRESHOLD
         first_seen = o.get("first_seen") or o.get("sort_date") or ""
         last_seen = o.get("last_seen_run") or first_seen
         if date_known:
@@ -3842,6 +3972,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
                         f'<dd>Non vérifiable — {html.escape(short_reason)}{last_html}</dd></div>')
             app_tag = f'<span class="tag unverified" title="{app_reason}">Ouverture non vérifiée</span>'
 
+        fingerprint, fp_city = offer_fingerprint(o)
         recruiters_html, recruiter_ids = render_recruiters(o)
         recruiter_total += len(recruiter_ids)
         url = safe_url(o["url"])
@@ -3857,15 +3988,16 @@ def render_dashboard(offers: list[dict], new_ids: set,
                data-highlight="{'1' if highlighted else '0'}" data-search="{search_attr}"
                data-published="{_iso_attr(published_at)}" data-precision="{precision}"
                data-first-seen="{_iso_attr(first_seen)}" data-last-seen="{_iso_attr(last_seen)}"
-               data-score="{score}" data-recruiters="{html.escape(','.join(recruiter_ids), quote=True)}"
-               data-app-status="{app_status}">
+               data-score="{score}" data-best="{'1' if best else '0'}" data-recruiters="{html.escape(','.join(recruiter_ids), quote=True)}"
+               data-app-status="{app_status}" data-fp="{fingerprint}" data-city="{html.escape(fp_city, quote=True)}">
         <div class="job-top">
           <div class="job-content">
             <div class="job-heading">
               <h3 class="job-title">{title_html}</h3>
-              <span class="score-pill" title="Score de pertinence du domaine (titre +3, description +1 par mot-clé)">Score <b>{score}</b></span>
+              <span class="score-pill{' best' if best else ''}" title="{html.escape(f"Intérêt du domaine {match.get('interest', '?')}/100 · compétences {match.get('skills', '?')}/100 · note fondée sur {'la description' if match.get('basis') == 'description' else 'le titre'} · score brut de mots-clés {raw_score} (filtre d'admission)", quote=True)}">Note <b>{score}</b>/100</span>
             </div>
             <p class="job-company"><span class="company">{company}</span><span class="sep" aria-hidden="true">·</span><span class="city">{location}</span></p>
+            <p class="match-reason">{html.escape(match.get("reason", ""))}</p>
             <dl class="job-dates">
               <div class="date-item published"><dt>Publiée</dt><dd>{published_html}</dd></div>
               <div class="date-item"><dt>Détectée</dt><dd>{_time_html(first_seen, "datetime")}</dd></div>
@@ -4029,6 +4161,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
   </summary>
   <div class="sources-panel" translate="no">{status_rows}</div>
 </details>
+{render_recruiter_panel(scan_state.get("recruiters") or {})}
 
 <section class="workspace" aria-labelledby="offersTitle">
 <div class="workspace-head">
@@ -4039,6 +4172,10 @@ def render_dashboard(offers: list[dict], new_ids: set,
   </label>
 </div>
 <div class="filter-panel" aria-label="Filtres des offres">
+  <div class="filter-group"><span class="filter-label">Vue</span>
+    <button class="fchip view-chip on" data-view="all" aria-pressed="true">Toutes les opportunités compatibles <b id="viewAllCount"></b></button>
+    <button class="fchip view-chip" data-view="best" aria-pressed="false">Meilleures correspondances (note ≥ {BEST_MATCH_THRESHOLD}) <b id="viewBestCount"></b></button>
+  </div>
   <div class="filter-group"><span class="filter-label">Candidature</span>
     <button class="fchip status-chip on" data-status="todo" aria-pressed="true">Pas encore postulé <b id="todoCount"></b></button>
     <button class="fchip status-chip" data-status="applied" aria-pressed="false">Déjà postulé <b id="appliedCount"></b></button>
@@ -4075,7 +4212,7 @@ def render_dashboard(offers: list[dict], new_ids: set,
   <div class="filter-group" translate="no"><span class="filter-label">Trier</span>
     <button class="fchip sort-chip on" data-sort="desc" aria-pressed="true">↓ Plus récentes</button>
     <button class="fchip sort-chip" data-sort="asc" aria-pressed="false">↑ Plus anciennes</button>
-    <button class="fchip sort-chip" data-sort="score" aria-pressed="false">★ Meilleur score</button>
+    <button class="fchip sort-chip" data-sort="score" aria-pressed="false">★ Meilleure note</button>
   </div>
   <div class="filter-group" translate="no"><span class="filter-label">Options</span>
     <button id="highlightFilter" class="fchip" aria-pressed="false">✓ {highlight_label}</button>
@@ -4084,7 +4221,12 @@ def render_dashboard(offers: list[dict], new_ids: set,
     <span id="activeFilters" class="active-filters" translate="no"></span>
     <button id="resetBtn" class="fchip reset-btn" disabled>✕ Réinitialiser les filtres</button>
   </div>
-  <p class="tracking-help">L’ouverture d’une annonce ou d’un profil met automatiquement à jour votre suivi. Vous pouvez annuler ce statut.</p>
+  <p class="tracking-help">L’ouverture d’une annonce ou d’un profil met automatiquement à jour votre suivi. Vous pouvez annuler ce statut. Un stage déjà postulé reste marqué s’il réapparaît sur un autre site ou avec un nouveau lien.</p>
+  <p id="storageWarning" class="storage-warning" hidden>Ce navigateur n’enregistre pas votre suivi (navigation privée ou stockage bloqué) : il sera perdu à la fermeture de l’onglet. Exportez-le pour le conserver.</p>
+  <div class="tracking-tools">
+    <button id="exportTracking" class="fchip" type="button">⇩ Exporter mon suivi</button>
+    <label class="fchip import-label">⇧ Importer un suivi<input id="importTracking" type="file" accept="application/json,.json" hidden></label>
+  </div>
 </div>
 <div class="list-head"><h3 class="list-title">Offres recommandées</h3><span id="visibleCount" class="visible-count" aria-live="polite"></span></div>
 <p id="emptyState" class="empty" hidden>Aucune offre ne correspond à ces filtres.</p>
@@ -4198,6 +4340,7 @@ def main() -> None:
     application_check = verify_application_status(window_offers, new_ids, run_at)
     dashboard_offers = [o for o in window_offers if o.get("applicationStatus") != "closed"]
     archived = archived_offers_from_store(offer_store, run_at, active_ids, active_region_ids)
+    update_matches(dashboard_offers)
     enrichment = enrich_recruiters(dashboard_offers, new_ids, run_at)
     print(f"Dashboard persistant : {len(dashboard_offers)} offres actives · "
           f"{len(archived)} fermées en archives · store={len(offer_store)} entrées")
@@ -4229,6 +4372,40 @@ def main() -> None:
     save_scan_state(state)
 
 
+def offer_texts() -> dict[str, str]:
+    """Textes d'annonce lus pendant ce run : descriptions des sources et
+    pages ouvertes par la vérification des candidatures."""
+    texts = dict(RUN_DESCRIPTIONS)
+    try:
+        import application_status
+        import recruiters
+        for offer_id_value, page in application_status.READ_PAGES.items():
+            text = recruiters.html_to_text(page)
+            if len(text) > len(texts.get(offer_id_value, "")):
+                texts[offer_id_value] = text[:12000]
+    except Exception as exc:
+        print(f"[WARN] textes d'annonce : {safe_error(exc)}", file=sys.stderr)
+    return texts
+
+
+def update_matches(offers: list[dict]) -> None:
+    """Note personnalisée (0-100). Recalculée quand le texte de l'annonce est
+    lu ; sinon la dernière note fondée sur la description est conservée."""
+    try:
+        import matching
+        texts = offer_texts()
+        for offer in offers:
+            text = texts.get(offer["id"], "")
+            stored = offer.get("match") or {}
+            if len(text) > 200 or stored.get("basis") != "description":
+                if text:
+                    offer["technologies"] = extract_technologies(f"{offer['title']} {text}")
+                offer["match"] = matching.compute_match(offer["title"], text,
+                                                        offer.get("technologies"))
+    except Exception as exc:
+        print(f"[WARN] classement personnalisé : {safe_error(exc)}", file=sys.stderr)
+
+
 def verify_application_status(offers: list[dict], new_ids: set, now: datetime) -> dict:
     """applicationStatus des offres affichables ; un échec ne bloque pas le scan."""
     try:
@@ -4253,33 +4430,58 @@ def enrich_recruiters(offers: list[dict], new_ids: set, now: datetime) -> dict:
     """Recruteurs des offres affichées ; un échec n'interrompt jamais le scan."""
     try:
         import recruiters
+        settings = {**recruiters.DEFAULT_SETTINGS, **APP_CONFIG.get("recruiter_search", {})}
+        api_key = os.environ.get("TAVILY_API_KEY", "").strip()
+        usage = recruiters.tavily_usage(api_key) if api_key else None
+        allowed, budget_detail = recruiters.searches_budget(settings, usage, now)
         stats = recruiters.enrich_offers(
-            offers, descriptions=RUN_DESCRIPTIONS, hints=RUN_RECRUITER_HINTS,
-            settings=APP_CONFIG.get("recruiter_search", {}),
-            api_key=os.environ.get("TAVILY_API_KEY", "").strip(),
+            offers, descriptions=offer_texts(), hints=RUN_RECRUITER_HINTS,
+            settings=settings, api_key=api_key,
             region_labels={rid: REGIONS[rid]["label"] for rid in REGIONS},
-            now=now, priority_ids=new_ids,
+            now=now, priority_ids=new_ids, searches_allowed=allowed,
+            budget_detail=budget_detail,
         )
+        cache = recruiters.load_cache()
     except Exception as exc:
         print(f"[WARN] recruteurs : {safe_error(exc)}", file=sys.stderr)
         return {"error": safe_error(exc)[:200]}
+    companies = cache.get("companies", {})
+    statuses = {}
+    for entry in companies.values():
+        statuses[entry.get("status", "?")] = statuses.get(entry.get("status", "?"), 0) + 1
     summary = {
+        "companies_total": len({f"{recruiters.company_key(o.get('company', ''))}|"
+                                f"{'|'.join(o.get('regions') or [])}" for o in offers}),
+        "companies_pending": stats.companies_pending,
+        "companies_searched_total": sum(1 for e in companies.values() if e.get("checked_at")),
+        "companies_searched_run": stats.companies_searched,
+        "companies_by_status": statuses,
+        "pages_read": stats.pages_read,
+        "pages_blocked": stats.pages_blocked,
+        "pages_skipped_robots": stats.pages_skipped_robots,
+        "candidates_rejected": stats.candidates_rejected,
+        "contacts_found": stats.contacts_found,
         "offers_with_people": stats.offers_with_people,
         "people_from_offers": stats.people_from_offers,
-        "companies_searched": stats.companies_searched,
         "searches_used": stats.searches_used,
-        "pages_read": stats.pages_read,
-        "pages_skipped_robots": stats.pages_skipped_robots,
-        "cache_hits": stats.cache_hits,
+        "searches_allowed": stats.searches_allowed,
+        "budget": stats.budget_detail,
+        "tavily_month_used": (usage or {}).get("used"),
+        "tavily_month_limit": (usage or {}).get("limit"),
         "errors": [safe_error(RuntimeError(e))[:160] for e in stats.errors[:10]],
         "notes": stats.notes,
     }
-    print(f"Recruteurs : {stats.offers_with_people} offres avec recruteur vérifié · "
-          f"{stats.people_from_offers} cités dans les annonces · "
-          f"{stats.companies_searched} entreprises recherchées "
-          f"({stats.searches_used} recherches, {stats.pages_read} pages lues, "
-          f"{stats.pages_skipped_robots} refusées par robots.txt, "
-          f"{stats.cache_hits} en cache) · erreurs={len(stats.errors)}")
+    print(f"Recruteurs : {stats.contacts_found} contacts · {stats.offers_with_people} offres avec contact · "
+          f"{stats.companies_searched} entreprises recherchées ce scan, {summary['companies_pending']} en attente · "
+          f"{stats.searches_used}/{stats.searches_allowed} recherches ({stats.budget_detail}) · "
+          f"{stats.pages_read} pages lues, {stats.pages_blocked} bloquées, "
+          f"{stats.pages_skipped_robots} refusées (robots/exclues) · "
+          f"{stats.candidates_rejected} candidats écartés · erreurs={len(stats.errors)}")
+    for trace in stats.traces:
+        print(f"  · {trace['company']} ({trace['country']}) : "
+              + " | ".join(f"« {q['query']} » {q['status']}" for q in trace["queries"])
+              + f" → {sum(1 for p in trace['pages'] if p['status'] == 'ok')} pages lues, "
+              f"{len(trace['accepted'])} retenus, {len(trace['rejected'])} écartés")
     return summary
 
 

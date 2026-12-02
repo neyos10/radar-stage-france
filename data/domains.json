@@ -64,7 +64,26 @@
       "data officer",
       "data automation",
       "mlops",
-      "llm"
+      "llm",
+      "data platform",
+      "plateforme de données",
+      "plateforme data",
+      "dataops",
+      "data integration",
+      "intégration de données",
+      "entrepôt de données",
+      "datawarehouse",
+      "décisionnel",
+      "informatique décisionnelle",
+      "qualité des données",
+      "data catalog",
+      "catalogue de données",
+      "data pipelines",
+      "pipelines de données",
+      "ingénieur data",
+      "data analytics engineer",
+      "data engineer intern",
+      "data analyst intern"
     ],
     "negative": [
       "audit",
@@ -108,7 +127,23 @@
       "marketing analytics"
     ],
     "description_only_min_positives": 3,
-    "enabled": true
+    "enabled": true,
+    "extended_queries": [
+      "stage ingénieur data",
+      "stage power bi",
+      "stage analytics engineer",
+      "stage data platform",
+      "stage intégration de données",
+      "stage data quality",
+      "stage développeur python data",
+      "stage dataops",
+      "stage gouvernance des données",
+      "stage décisionnel",
+      "data engineer intern",
+      "data analyst intern",
+      "business intelligence intern",
+      "big data internship"
+    ]
   },
   "dev_web": {
     "label": "Développement Web / Logiciel",

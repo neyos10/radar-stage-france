@@ -1369,3 +1369,85 @@ a.recruiter-name {
   border-color: rgba(251, 113, 133, 0.35);
 }
 
+/* Suivi : sauvegarde et alerte de stockage */
+.tracking-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.import-label {
+  display: inline-flex;
+  align-items: center;
+}
+
+.storage-warning {
+  margin-top: 10px;
+  border-left: 3px solid var(--danger);
+  border-radius: 0 10px 10px 0;
+  padding: 8px 12px;
+  background: rgba(251, 113, 133, 0.12);
+  color: #fecdd3;
+  font-size: 12px;
+}
+
+.storage-warning[hidden] {
+  display: none;
+}
+
+/* Note personnalisée */
+.match-reason {
+  margin-top: 6px;
+  color: var(--text-soft);
+  font-size: 12.5px;
+}
+
+.score-pill.best {
+  border-color: rgba(67, 214, 160, 0.6);
+  background: var(--green-soft);
+  color: #c9f5e4;
+}
+
+/* Recruteurs : portée, extrait, statut de recherche */
+.recruiter-scope {
+  margin-top: 4px;
+  color: var(--warning);
+  font-size: 11.5px;
+  font-weight: 650;
+}
+
+.recruiter-scope.offer {
+  color: var(--success);
+}
+
+.recruiter-excerpt {
+  margin-top: 6px;
+  border-left: 2px solid var(--border-strong);
+  padding-left: 8px;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-style: italic;
+}
+
+.recruiter-status {
+  margin-top: 4px;
+  color: var(--text-soft);
+  font-size: 12px;
+}
+
+.recruiter-status.st-blocked,
+.recruiter-status.st-error {
+  color: var(--warning);
+}
+
+.source-health + .source-health {
+  margin-top: 10px;
+}
+
+.manual-search {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+

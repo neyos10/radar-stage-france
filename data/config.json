@@ -69,11 +69,43 @@
     "SGS"
   ],
   "recruiter_search": {
-    "max_searches_per_run": 2,
+    "enabled": true,
+    "tavily_monthly_credits": 1000,
+    "tavily_reserve_credits": 50,
+    "tavily_other_credits_per_run": 13,
+    "runs_per_day": 2,
+    "max_searches_per_run": 6,
+    "fallback_searches_per_run": 2,
     "queries_per_company": 2,
-    "max_pages_per_company": 4,
-    "cache_days": 21,
-    "page_delay_s": 1.0
+    "max_pages_per_company": 6,
+    "page_delay_s": 1.0,
+    "ttl_found_days": 21,
+    "ttl_empty_days": 5,
+    "retry_hours": [
+      12,
+      24,
+      48
+    ],
+    "exclude_domains": [
+      "linkedin.com",
+      "welcometothejungle.com",
+      "rekrute.com",
+      "indeed.com",
+      "glassdoor.com",
+      "glassdoor.fr",
+      "rocketreach.co",
+      "recruitercontacts.com",
+      "contactout.com",
+      "signalhire.com",
+      "lusha.com",
+      "zoominfo.com",
+      "apollo.io",
+      "theorg.com",
+      "aeroleads.com",
+      "reveliolabs.com",
+      "tavily.com",
+      "ambitionbox.com"
+    ]
   },
   "application_check": {
     "max_checks_per_run": 120,

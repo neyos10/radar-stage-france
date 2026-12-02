@@ -155,6 +155,41 @@ un radar personnel pour un stage PFE Data (début 2027, 4 à 6 mois).
   (filtre « Fermées (archives) », 120 jours) pour garder l'historique de
   suivi. Budget : `config.json` → `application_check` (120 requêtes par
   scan, 40 par domaine, revalidation des offres ouvertes toutes les 24 h).
+- **Doublons et suivi** : chaque carte porte une empreinte (entreprise +
+  intitulé normalisés, ville). Un stage marqué « Déjà postulé » le reste
+  quand il réapparaît sur un autre site ou republié avec un nouveau lien
+  (mesuré : 126 stages sur 1 059 présents sous plusieurs identifiants du 27/11
+  au 02/12/2026). Deux offres de même intitulé dans deux villes différentes
+  restent distinctes. Boutons « Exporter / Importer mon suivi » et alerte si
+  le navigateur n'enregistre pas le suivi (navigation privée).
+- **Note personnalisée** (`matching.py`, `data/profile.json`) : note sur 100
+  = intérêt du domaine (préférences) × 0,55 + compatibilité des compétences ×
+  0,45, avec une raison courte (« Bon match Python/SQL/Airflow ; Azure à
+  apprendre »). Une compétence manquante réduit modérément la note ; les
+  offres IA/ML sont classées plus bas sauf si leurs missions comptent une
+  part réelle de données (pipelines, SQL, reporting), jamais exclues. Le score
+  brut de mots-clés reste le filtre d'admission, sans échelle, et n'est pas
+  affiché comme une note. Vues « Toutes les opportunités compatibles » et
+  « Meilleures correspondances » (note ≥ 70). Le profil ne contient aucune
+  donnée d'identité (dépôt public).
+- **Requêtes** : variantes FR/EN (`extended_queries`) pour Indeed et France
+  Travail ; LinkedIn garde ses 9 requêtes (≈ 21 min par scan, limite 45 min).
+- **Recruteurs — diagnostic du 02/12/2026** : 0 contact sur 1 218 offres. En
+  cause : 2 recherches par scan (1 entreprise / 364), recherches vides
+  gardées 21 jours, résultats dominés par LinkedIn (illisible) et des sites
+  d'emploi, extraction limitée à « Nom – Titre » sur une ligne. Corrigé :
+  budget calculé sur la consommation réelle Tavily (API /usage, partagée avec
+  LinkedIn Posts et Sites Maroc), requêtes tournantes, domaines illisibles et
+  courtiers en données exclus, extraction HTML (cartes, deux lignes, poste
+  avant le nom, tableaux, données structurées Person), candidats écartés
+  tracés avec leur raison, caches séparés (trouvé 21 j, vide 5 j, erreur ou
+  blocage 12/24/48 h sans perdre les contacts fiables), statut réel par offre
+  (en attente, trouvé, sans contact, bloqué, erreur), lien de recherche
+  LinkedIn à ouvrir soi-même. Vérification réelle sur 5 entreprises
+  (Capgemini, CGI, Centrale Danone au Maroc ; Coface, Sopra Steria en France) :
+  31 pages officielles et carrières lues, aucun recruteur nommé publiquement
+  hors LinkedIn et courtiers. Trace d'une entreprise :
+  `TAVILY_API_KEY=… python recruiters.py "Entreprise" "Pays"`.
 - **Suivi personnel** : ouvrir une annonce (titre ou « Ouvrir l'annonce »)
   la marque « Déjà postulé » ; ouvrir un profil recruteur le marque
   « Contacté » ; une notification permet d'annuler. Statuts dans le

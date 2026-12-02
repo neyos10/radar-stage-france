@@ -43,7 +43,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Vérification syntaxe
-        run: python -m py_compile scan.py recruiters.py application_status.py
+        run: python -m py_compile scan.py recruiters.py application_status.py matching.py
 
       - name: Tests
         run: python -m unittest discover -s tests -v

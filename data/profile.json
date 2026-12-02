@@ -1,0 +1,44 @@
+{
+  "_comment": "Profil de classement : préférences, pas des filtres. Aucune donnée d'identité (dépôt public).",
+  "pfe": {
+    "duration_months": 6,
+    "preferred_start": "2027-02",
+    "acceptable_start": ["2027-01", "2027-02", "2027-03"]
+  },
+  "skills_known": {
+    "Python": 3, "SQL": 3, "Spark": 2, "PySpark": 2, "Kafka": 2, "Airflow": 3,
+    "Hadoop": 2, "HDFS": 1, "Talend": 2, "ETL": 3, "ELT": 2, "PostgreSQL": 2,
+    "MySQL": 1, "MongoDB": 1, "Elasticsearch": 2, "FastAPI": 2, "Flask": 1,
+    "Django": 1, "Docker": 2, "Git": 1, "GitLab": 1, "Power BI": 3, "Alembic": 1,
+    "schéma en étoile": 1, "star schema": 1, "SCD": 1, "OLAP": 1,
+    "data warehouse": 2, "entrepôt de données": 2, "modélisation de données": 2
+  },
+  "skills_missing": {
+    "AWS": 1, "GCP": 1, "Google Cloud": 1, "Azure": 1, "Scala": 1, "dbt": 1,
+    "Databricks": 1, "Snowflake": 1
+  },
+  "domains": {
+    "preferred": {
+      "Data Engineering": ["data engineer", "data engineering", "ingénieur data", "ingénieur données", "ingénierie des données", "ingénierie data", "data pipeline", "pipelines de données"],
+      "Big Data": ["big data", "spark", "pyspark", "hadoop", "kafka"],
+      "Business Intelligence": ["business intelligence", "bi", "décisionnel", "informatique décisionnelle", "reporting"],
+      "Power BI": ["power bi"],
+      "Data Analysis": ["data analyst", "data analysis", "analyste de données", "analyste données", "data analytics"],
+      "Analytics Engineering": ["analytics engineer", "analytics engineering"],
+      "Intégration de données / ETL": ["etl", "elt", "intégration de données", "data integration", "talend"],
+      "Data Platform / Data Quality / Bases de données": ["data platform", "plateforme de données", "plateforme data", "data quality", "qualité des données", "base de données", "bases de données", "data warehouse", "entrepôt de données", "datawarehouse", "sql"]
+    },
+    "related": {
+      "Backend Python orienté données": ["python", "fastapi", "api", "backend", "elasticsearch", "postgresql"],
+      "Gouvernance des données": ["data governance", "gouvernance des données", "gouvernance de la donnée", "data management", "data catalog", "catalogue de données", "data officer", "mdm"],
+      "Automatisation, reporting, DataOps": ["dataops", "automatisation", "data automation", "tableau de bord", "dashboard", "airflow", "orchestration"]
+    },
+    "distant": {
+      "Recherche IA / Deep Learning": ["deep learning", "computer vision", "vision par ordinateur", "reinforcement learning", "apprentissage par renforcement", "recherche", "research", "thèse", "doctorat", "phd"],
+      "Data Science / Machine Learning": ["machine learning", "data scientist", "data science", "nlp", "llm", "ia générative", "generative ai", "intelligence artificielle", "ia", "ai", "mlops"]
+    },
+    "data_work_signals": ["pipeline", "sql", "etl", "préparation des données", "data preparation", "reporting", "tableau de bord", "dashboard", "plateforme", "platform", "base de données", "data warehouse", "ingestion", "nettoyage", "qualité des données"]
+  },
+  "weights": {"interest": 0.55, "skills": 0.45},
+  "best_match_threshold": 70
+}

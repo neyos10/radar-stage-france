@@ -358,7 +358,7 @@ class TestRegions(unittest.TestCase):
         scan.fetch_jobspy_site("indeed", "Indeed", scrape_fn=fake_scrape,
                                region_id="maroc", region_config=maroc)
         self.assertEqual([c["search_term"] for c in calls],
-                         scan.DOMAINS["data_ia"]["queries"])
+                         scan.DOMAINS["data_ia"]["queries"] + scan.DOMAINS["data_ia"]["extended_queries"])
         self.assertEqual(calls[0]["country_indeed"], "Morocco")
 
     def test_morocco_offer_without_city_is_located_in_morocco(self):
@@ -995,7 +995,9 @@ class TestJobspyAccounting(unittest.TestCase):
 
         seen.clear()
         scan.fetch_jobspy_site("indeed", "Indeed", scrape_fn=fake_scrape)
-        self.assertEqual([call["search_term"] for call in seen], scan.active_queries())
+        # Indeed (rapide) reçoit aussi les variantes FR/EN ; LinkedIn non.
+        self.assertEqual([call["search_term"] for call in seen],
+                         scan.active_queries() + scan.extended_queries())
 
 
 class TestRetiredNoiseSources(unittest.TestCase):
