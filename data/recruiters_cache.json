@@ -157,6 +157,105 @@
    ],
    "status": "empty"
   },
+  "post linkedin|maroc": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-03T15:12:11+00:00",
+   "company": "Post LinkedIn",
+   "country": "Maroc",
+   "last_attempt_at": "2026-12-03T15:12:11+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-08T15:12:11+00:00",
+   "people": [],
+   "queries": [
+    "Post LinkedIn recrutement stage Maroc",
+    "Post LinkedIn talent acquisition Maroc"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Post LinkedIn",
+    "country": "Maroc",
+    "pages": [
+     {
+      "status": "HTTP 429",
+      "url": "https://www.modiami.com/2026/09/offres-de-stage-et-recrutement-au-maroc.html"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/100083694878503/posts/recrutement-stage-de-fin-d%C3%A9tudes-pfe-2026-chez-groupe-bcp-qui-recrute-groupe-bcp/828425083290647"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.marocannonces.com/emploi-stage-rh-recrutement?pge=2"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobma.ma/recrutement-decathlon-maroc"
+     },
+     {
+      "status": "ok",
+      "url": "https://profilsrecrutements.com/package_cv"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.wizbii.com/company/act-digital-maroc"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.profilsrecrutements.com/pack_annonce"
+     },
+     {
+      "status": "ok",
+      "url": "https://profilsrecrutements.com/contactez-nous"
+     },
+     {
+      "status": "ok",
+      "url": "https://teletravail.ma/emploi/talent-acquisition-specialist-azumuta-5c3504c2"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://ma.bold.pro/my/bahia-rahiani"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.facebook.com/MajorelAfrica/posts/we-are-proud-to-announce-that-we-made-it-to-the-top-25-recruiters-in-morocco-202/4859327204150559"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.upwork.com/hire/recruiting-assistants/ma"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recruitee.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://simplify.jobs/p/b619fa96-a1ce-4b66-a140-5d5226cc01cf/Talent-Acquisition-Specialist"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.facebook.com/ozeolcom/videos/discover-the-people-behind-ozeol-meet-hamza-gammoudi-our-recruiter-spotting-pote/988176046935495"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&page=JobDetails&JobId=J0726-1464&lang=7"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Post LinkedIn recrutement stage Maroc",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Post LinkedIn talent acquisition Maroc",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "saegus|france": {
    "attempts": 0,
    "career_site": {
@@ -218,5 +317,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-02T16:02:07+00:00"
+ "updated_at": "2026-12-03T15:12:11+00:00"
 }
