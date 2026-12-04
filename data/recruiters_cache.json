@@ -1,5 +1,96 @@
 {
  "companies": {
+  "cve changing visions of energy|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-04T13:47:11+00:00",
+   "company": "CVE (Changing Visions of Energy)",
+   "country": "France",
+   "last_attempt_at": "2026-12-04T13:47:11+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-09T13:47:11+00:00",
+   "people": [],
+   "queries": [
+    "CVE (Changing Visions of Energy) recrutement stage France",
+    "CVE (Changing Visions of Energy) talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "CVE (Changing Visions of Energy)",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://stagios.fr/stages/entreprise/cve-changing-visions-of-energy"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobstore.com/fr/company/1866343/cve-changing-visions-of-energy/reviews"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.cvegroup.com/en"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.cvegroup.com/en/pages/our-jobs-and-teams"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.macquarie.com/au/en/about/news/2026/macquarie-asset-management-provides-350-million-financing-to-cve.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://bebee.com/fr/jobs/stage-ingenieur-data-performance-reporting-exploitation-pv-cve-changing-visions-of-energy-greater-ma--t7xk-884574552"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://europa.eu/!NN77dB"
+     },
+     {
+      "status": "pas une page HTML",
+      "url": "https://www.nissan-global.com/EN/SUSTAINABILITY/LIBRARY/SR/2025/ASSETS/PDF/DB25_E_All.pdf"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.icgam.com/2020/09/14/cve-group-reinforces-capital-with-the-entry-of-icg-infra"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.bnamericas.com/en/company-profile/changing-visions-of-energy"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://hyperionsearch.com/sectors/renewables"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.icpac.net/documents/619/IGAD_IRCCS_v_61.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.iss.europa.eu/sites/default/files/EUISSFiles/CP_157.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.uscis.gov/sites/default/files/document/data/h-1b-fy09%20counts-employers.csv"
+     }
+    ],
+    "queries": [
+     {
+      "query": "CVE (Changing Visions of Energy) recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "CVE (Changing Visions of Energy) talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "eos|france": {
    "attempts": 0,
    "career_site": {
@@ -317,5 +408,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-03T15:12:11+00:00"
+ "updated_at": "2026-12-04T13:47:11+00:00"
 }
