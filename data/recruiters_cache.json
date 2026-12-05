@@ -563,6 +563,113 @@
    ],
    "status": "empty"
   },
+  "universal music|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://umusiccareers.com/france",
+    "verified_at": "2026-12-05T20:39:48+00:00"
+   },
+   "checked_at": "2026-12-05T20:39:48+00:00",
+   "company": "Universal Music France",
+   "country": "France",
+   "last_attempt_at": "2026-12-05T20:39:48+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-10T20:39:48+00:00",
+   "people": [],
+   "queries": [
+    "Universal Music France recrutement stage France",
+    "Universal Music France talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Universal Music France",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.universalmusic.fr/contact"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://fr.jooble.org/emploi-universal-music"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobijoba.com/fr/emploi/Universal+Music/Paris"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://umusic.wd5.myworkdayjobs.com/UMGFRA"
+     },
+     {
+      "status": "ok",
+      "url": "https://umusiccareers.com/france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.universalmusic.com/careers"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.sonymusic.fr/nous-rejoindre"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.wmg.com/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bebee.com/gb/jobs/talent-acquisition-test-uk-universal-music-france-london--techmap_gb_639528686361248081"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.umusiccareers.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://variety.com/2026/music/news/universal-music-libby-bush-global-brands-1236878574"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.recordoftheday.com/news-and-press/universal-music-france-and-binetou-sylla-founder-of-leading-independent-label-wr-wr-music-partner-to-lead-def-jam-africa-across-french-speaking-africa"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://en.wikipedia.org/wiki/Universal_Music_Group"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.universalmusic.com/contact-us"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.universalmusic.com/about"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Universal Music France recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Universal Music France talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Lead Développeur",
+      "reason": "mot courant pris pour un nom (« Lead »)",
+      "title": "Futur CTO / Logiciel Saas RH",
+      "url": "https://www.jobijoba.com/fr/emploi/Universal+Music/Paris"
+     }
+    ]
+   }
+  },
   "wavestone|france": {
    "attempts": 0,
    "career_site": null,
@@ -578,5 +685,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-05T07:56:04+00:00"
+ "updated_at": "2026-12-05T20:39:48+00:00"
 }
