@@ -379,6 +379,176 @@
    ],
    "status": "empty"
   },
+  "sopra steria|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers.soprasteria.com/job/stage-charge-e-de-recrutement-services-financiers-ile-de-france-in-paris-france-jid-6322",
+    "verified_at": "2026-12-05T07:56:04+00:00"
+   },
+   "checked_at": "2026-12-05T07:56:04+00:00",
+   "company": "Sopra Steria",
+   "country": "France",
+   "last_attempt_at": "2026-12-05T07:56:04+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-10T07:56:04+00:00",
+   "people": [],
+   "queries": [
+    "Sopra Steria recrutement stage France",
+    "Sopra Steria talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Sopra Steria",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.stageio.fr/entreprises/sopra-steria"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/soprasteria/job-offers"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.soprasteria.com/job/stage-charge-e-de-recrutement-services-financiers-ile-de-france-in-paris-france-jid-6322"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.soprasteria.fr"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/sopra-steria-3436.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobirl.com/entreprises/sopra-steria-933"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.soprasteria.com/jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.smartrecruiters.com/SopraSteria1/soprasteria-fr-stage"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.soprasteria.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000152489294-technical-recruiter"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bilingualjobs.io/jobs/technical-recruiter-sopra-steria-51f2124a14ddcb94"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://builtin.com/job/talent-acquisition-specialist/7443993"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.soprasteria.com/careers-at-soprasteria"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.soprasteria.be/job/talent-acquisition-specialist-cybersecurity-in-machelen-belgium-jid-7328"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.soprasteria.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.greatplacetowork.com/worlds-best-profile/sopra-steria"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Sopra Steria recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Sopra Steria talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "talents handicap|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-05T07:56:04+00:00",
+   "company": "Groupe Talents Handicap",
+   "country": "France",
+   "last_attempt_at": "2026-12-05T07:56:04+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-10T07:56:04+00:00",
+   "people": [],
+   "queries": [
+    "Groupe Talents Handicap recrutement stage France",
+    "Groupe Talents Handicap talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Groupe Talents Handicap",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.meteojob.com/pages-entreprises/emploi-Groupe-Talents-Handicap-e-32188"
+     },
+     {
+      "status": "ok",
+      "url": "https://espace-emploi.agefiph.fr/Emploi-Talents-Handicap"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/talents.handicap"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://x.com/TalentsHandicap"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.glassdoor.co.uk/Job/les-hauts-de-ch%C3%A9e-groupe-talents-handicap-jobs-SRCH_IL.0,17_IC4337795_KO18,41.htm"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupe.talents-handicap.com"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.handicap-job.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://conxto.com/company/groupe-talents-handicap"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Groupe Talents Handicap recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Groupe Talents Handicap talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "thales|france": {
    "attempts": 0,
    "career_site": null,
@@ -408,5 +578,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-04T13:47:11+00:00"
+ "updated_at": "2026-12-05T07:56:04+00:00"
 }
