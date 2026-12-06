@@ -1,5 +1,111 @@
 {
  "companies": {
+  "canal|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://joinus.canalplus.com/go/Nos-offres/8554202",
+    "verified_at": "2026-12-06T20:39:43+00:00"
+   },
+   "checked_at": "2026-12-06T20:39:43+00:00",
+   "company": "CANAL+ Group",
+   "country": "France",
+   "last_attempt_at": "2026-12-06T20:39:43+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-11T20:39:43+00:00",
+   "people": [],
+   "queries": [
+    "CANAL+ Group recrutement stage France",
+    "CANAL+ Group talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "CANAL+ Group",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/en/companies/groupe-canal-plus/job-offers"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://paris.fr.expertini.com/job/stage-assistantassistante-dedition-journaliste-sport-canal-afrique-fhx-paris-canal-group-637736058385861801"
+     },
+     {
+      "status": "ok",
+      "url": "https://joinus.canalplus.com/go/Nos-offres/8554202"
+     },
+     {
+      "status": "ok",
+      "url": "https://joinus.canalplus.com/go/Our-offers/8554302/75?q=&sortColumn=sort_shifttype&sortDirection=desc"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/en/internships-and-jobs-at/Groupe_Canal%2B/11244"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://jobs.canalplus.com/en/students"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://jobs.canalplus.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.canalplusgroup.com/en/join-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://scoutify.com/companies/canal-group"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.seeqle.com/en/cas-clients/canal-plus-x-seeqle-couverture-triplee-recrutement-etudiants"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.canalplusgroup.com/en/group"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://deadline.com/2025/09/canal-plus-negotiations-minority-stake-ugc-1236504148"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://en.wikipedia.org/wiki/Canal%2B_S.A."
+     }
+    ],
+    "queries": [
+     {
+      "query": "CANAL+ Group recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "CANAL+ Group talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Rayane Bouafia",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-founder & CTO",
+      "url": "https://scoutify.com/companies/canal-group"
+     },
+     {
+      "how": "données structurées",
+      "name": "Jules Lemée",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Founder & CEO",
+      "url": "https://scoutify.com/companies/canal-group"
+     }
+    ]
+   }
+  },
   "cve changing visions of energy|france": {
    "attempts": 0,
    "career_site": null,
@@ -891,5 +997,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-06T07:32:12+00:00"
+ "updated_at": "2026-12-06T20:39:43+00:00"
 }
