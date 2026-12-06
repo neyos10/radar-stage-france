@@ -248,6 +248,212 @@
    ],
    "status": "empty"
   },
+  "kersia|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://jobs.kersia-group.com/fr/annonce/4692749-stage-ingenieur-junior-en-ergonomie-et-amelioration-continue-hf-35800-dinard",
+    "verified_at": "2026-12-06T07:32:12+00:00"
+   },
+   "checked_at": "2026-12-06T07:32:12+00:00",
+   "company": "KERSIA",
+   "country": "France",
+   "last_attempt_at": "2026-12-06T07:32:12+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-11T07:32:12+00:00",
+   "people": [],
+   "queries": [
+    "KERSIA recrutement stage France",
+    "KERSIA talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "KERSIA",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://jobs.kersia-group.com/fr/annonce/4692749-stage-ingenieur-junior-en-ergonomie-et-amelioration-continue-hf-35800-dinard"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.optioncarriere.com/soci%C3%A9t%C3%A9/Kersia/emploi"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/kersia-7613.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.kersia-group.com/fr/annonce/4692809-stage-ouvrierere-en-production-hf-35800-dinard"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.kersia-group.com/en/annonces"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.kersia-group.com/fr/annonces"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.kersia-group.com/fr-fr/candidats"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.kersia.ca/fr/nous-joindre/carrieres"
+     }
+    ],
+    "queries": [
+     {
+      "query": "KERSIA recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "KERSIA talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "orange|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://orange.jobs/fr/fr/avantages-remuneration/recrutement-etapes-france",
+    "verified_at": "2026-12-06T07:32:12+00:00"
+   },
+   "checked_at": "2026-12-06T07:32:12+00:00",
+   "company": "Orange",
+   "country": "France",
+   "last_attempt_at": "2026-12-06T07:32:12+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-27T07:32:12+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Orange",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://www.jobzmall.com/jobs/l/e4b4b229-f8f1-4c35-896a-0e3f9070c904",
+     "excerpt": "Talent Acquisition Specialist â Temporary Position (1 Year) · Orange · Discover more jobs · Oslo, Norway · Not Specified · Human Resources",
+     "id": "b8806d019b8d",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Not Specified",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Talent Acquisition Specialist â Temporary Position (1 Year)",
+     "verified_at": "2026-12-06T07:32:12+00:00"
+    }
+   ],
+   "queries": [
+    "Orange recrutement stage France",
+    "Orange talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "high",
+      "excerpt": "Talent Acquisition Specialist â Temporary Position (1 Year) · Orange · Discover more jobs · Oslo, Norway · Not Specified · Human Resources",
+      "name": "Not Specified",
+      "title": "Talent Acquisition Specialist â Temporary Position (1 Year)",
+      "url": "https://www.jobzmall.com/jobs/l/e4b4b229-f8f1-4c35-896a-0e3f9070c904"
+     }
+    ],
+    "company": "Orange",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/stage/metier_charge-de-recrutement-ville_orange-84100.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84538364.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://hellowork.com/fr-fr/stage.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85271667.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84538363.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://tekkit.io/ent/orange-business/offres"
+     },
+     {
+      "status": "ok",
+      "url": "https://orange.jobs/fr/fr/avantages-remuneration/recrutement-etapes-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.insa-hautsdefrance.fr/forum-recrutement-alternance-stage"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobzmall.com/jobs/l/e4b4b229-f8f1-4c35-896a-0e3f9070c904"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.orange.com/en/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.glassdoor.sg/Reviews/Employee-Review-Orange-E4075-RVW71952865.htm"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://orange.jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://revenuebase.ai/companies/talent-acquisition-firms/united-states/orange"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cielotalent.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.ocps.net/131067_3"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.intuitive.com/en/jobs/744000153272759/JOB219471/vice-president-talent-acquisition"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Orange recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Orange talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Stage Chargé SIRH",
+      "reason": "mot courant pris pour un nom (« Stage »)",
+      "title": "Stage Conseiller en ressources humaines",
+      "url": "https://www.hellowork.com/fr-fr/stage/metier_charge-de-recrutement-ville_orange-84100.html"
+     }
+    ]
+   }
+  },
   "post linkedin|maroc": {
    "attempts": 0,
    "career_site": null,
@@ -685,5 +891,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-05T20:39:48+00:00"
+ "updated_at": "2026-12-06T07:32:12+00:00"
 }
