@@ -1,5 +1,76 @@
 {
  "companies": {
+  "accenture|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.accenture.com/fr-fr/careers/life-at-accenture/internships-students",
+    "verified_at": "2026-12-07T08:07:59+00:00"
+   },
+   "checked_at": "2026-12-07T08:07:59+00:00",
+   "company": "Accenture France",
+   "country": "France",
+   "last_attempt_at": "2026-12-07T08:07:59+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-12T08:07:59+00:00",
+   "people": [],
+   "queries": [
+    "Accenture France recrutement stage France",
+    "Accenture France talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Accenture France",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/accenture-3197/contrat_stage.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.accenture.com/fr-fr/careers/life-at-accenture/internships-students"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.accenture.com/fr-fr/careers"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.accenture.com/us-en/careers/explore-careers/area-of-interest/journey-to-accenture"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efinancialcareers.com/jobs/at-accenture/in-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.accenture.com/us-en/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.accenture.com/us-en/careers/life-at-accenture/entry-level"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.accenture.com/fr-fr/careers/jobsearch"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Accenture France recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Accenture France talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "canal|france": {
    "attempts": 0,
    "career_site": {
@@ -863,17 +934,106 @@
   },
   "thales|france": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-11-29T22:21:55+00:00",
-   "last_attempt_at": "2026-11-29T22:21:55+00:00",
-   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique et les pages exigent une connexion",
-   "next_check_at": "2026-12-04T22:21:55+00:00",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers.thalesgroup.com/fr/fr/futurs-talents-france",
+    "verified_at": "2026-12-07T08:07:59+00:00"
+   },
+   "checked_at": "2026-12-07T08:07:59+00:00",
+   "company": "Thales",
+   "country": "France",
+   "last_attempt_at": "2026-12-07T08:07:59+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-12T08:07:59+00:00",
    "people": [],
    "queries": [
-    "Thales talent acquisition France",
-    "Thales recrutement stage"
+    "Thales recrutement stage France",
+    "Thales talent acquisition France"
    ],
-   "status": "empty"
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Thales",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.studyrama.com/emploi/premier-emploi/secteurs-recrutent/recrutements-thales-premier-emploi-alternance-stages"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/thales/job-offers"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.thalesgroup.com/fr/fr/futurs-talents-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.aeroemploiformation.com/Emploi-Thales"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.thalesgroup.com/fr/fr/stage-alternance"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.thalesgroup.com/fr/fr/etudiantsetjeunesdiplomes"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.thalesaleniaspace.com/fr/talents-carrieres"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.thalesgroup.com/fr/fr/home"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://builtin.com/job/talent-acquisition-partner-recruiter-french-speaker/11702361"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://nextraise.ai/jobs/talent-acquisition-partner-recruiter-french-speaker-at-thales-6fdc0855ce8e"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.swe.org/job/85400968/talent-acquisition-partner-recruiter-french-speaker"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.thalesgroup.com/global/en/job/R0344709/Talent-Acquisition-Partner-Recruiter-French-Speaker"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.thalesgroup.com/global/en/jointalentcommunity"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.thalesgroup.com/fr/fr/c/ressources-humaines-jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.thalesgroup.com/global/en/france-careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.thalesgroup.com/global/en/home"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Thales recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Thales talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
   },
   "universal music|france": {
    "attempts": 0,
@@ -997,5 +1157,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-06T20:39:43+00:00"
+ "updated_at": "2026-12-07T08:07:59+00:00"
 }
