@@ -71,6 +71,215 @@
     "rejected": []
    }
   },
+  "asys|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-08T02:21:31+00:00",
+   "company": "Asys",
+   "country": "France",
+   "last_attempt_at": "2026-12-08T02:21:31+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-29T02:21:31+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Asys",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://www.asys.fr/travailler-chez-asys",
+     "excerpt": "Gestion rh · Portail Collaborateur · Gestion documentaire · Tableau de bord RH · Signature électronique",
+     "id": "276425ac8709",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Portail Collaborateur",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Gestion rh",
+     "verified_at": "2026-12-08T02:21:31+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Asys",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software",
+     "excerpt": "Asys · asys.fr · Open Profile · Industry · HR and Payroll Software",
+     "id": "b6dd46799c42",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Open Profile",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "HR and Payroll Software",
+     "verified_at": "2026-12-08T02:21:31+00:00"
+    }
+   ],
+   "queries": [
+    "Asys recrutement stage France",
+    "Asys talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Gestion rh · Portail Collaborateur · Gestion documentaire · Tableau de bord RH · Signature électronique",
+      "name": "Portail Collaborateur",
+      "title": "Gestion rh",
+      "url": "https://www.asys.fr/travailler-chez-asys"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Asys · asys.fr · Open Profile · Industry · HR and Payroll Software",
+      "name": "Open Profile",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     }
+    ],
+    "company": "Asys",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://fr.trabajo.org/emploi-stage+4+mois/Nantes?page=3"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobleads.com/fr/job/stage-ingenieur-logiciel-integration-d-un-moteur-de-planification-f-h--nantes--e76e86cc9005b8222a64152a60c8f9f44"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobleads.com/fr/job/stage-strategie-et-customer-insight-f-h--lyon--ec7f4aeabd64220ad2e7b1a5aa2457b7b"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.jobintree.com/emplois/71790855.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.youtube.com/watch?v=htQwHiYUumY"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.asys.fr/travailler-chez-asys"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.asys.fr/decouvrir-asys"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrute.francetravail.fr/page-employeur/asys-671"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://avolta.io/deal-subsector/hr"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cbinsights.com/company/horizontal-software"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://mergr.com/company/asys/ma"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.amtechsystems.com/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.asus.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://ansys.synopsys.com/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.scribd.com/document/798189095/Contacts-Recruteurs-LinkedIn-1-0"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Asys recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Asys talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Open Profile",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Arctic Shores / Open Profile",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Open Profile",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Open Profile",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Open Profile",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Open Profile",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Open Profile",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "All HQ Locations / All Types",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Company Snapshots",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR and Payroll Software",
+      "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
+     }
+    ]
+   }
+  },
   "canal|france": {
    "attempts": 0,
    "career_site": {
@@ -730,6 +939,105 @@
     "rejected": []
    }
   },
+  "ratp dev|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-08T02:21:31+00:00",
+   "company": "RATP Dev",
+   "country": "France",
+   "last_attempt_at": "2026-12-08T02:21:31+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-29T02:21:31+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "RATP Dev",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.hellowork.com/fr-fr/entreprises/ratp-dev-79710.html",
+     "excerpt": "Carole Martinez, DRH Ratp Dev France Suisse",
+     "id": "24a195c003cd",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Carole Martinez",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "DRH Ratp Dev France Suisse",
+     "verified_at": "2026-12-08T02:21:31+00:00"
+    }
+   ],
+   "queries": [
+    "RATP Dev recrutement stage France",
+    "RATP Dev talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Carole Martinez, DRH Ratp Dev France Suisse",
+      "name": "Carole Martinez",
+      "title": "DRH Ratp Dev France Suisse",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/ratp-dev-79710.html"
+     }
+    ],
+    "company": "RATP Dev",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://hellowork.com/fr-fr/entreprises/ratp-dev-79710/contrat_stage.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.remoterocketship.com/fr/entreprise/ratpdevusa/emplois/charge-de-recrutement-alternant-france-remote"
+     },
+     {
+      "status": "ok",
+      "url": "https://hellowork.com/fr-fr/entreprises/ratp-dev-79710/ville_villeurbanne-69100.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://remoterocketship.com/company/ratpdevusa/jobs/charge-de-recrutement-alternant-france-remote"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.remoterocketship.com/company/ratpdevusa/jobs/charge-de-recrutement-alternant-france-remote"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/ratp-dev-79710.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://hellowork.com/fr-fr/entreprises/ratp-dev-79710/metier_charge-de-recrutement.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/ratp-dev-casablanca-emploi-recrutement"
+     }
+    ],
+    "queries": [
+     {
+      "query": "RATP Dev recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "RATP Dev talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Entreprise RATP Dev",
+      "reason": "mot courant pris pour un nom (« Entreprise »)",
+      "title": "Chargé de recrutement",
+      "url": "https://hellowork.com/fr-fr/entreprises/ratp-dev-79710/metier_charge-de-recrutement.html"
+     }
+    ]
+   }
+  },
   "saegus|france": {
    "attempts": 0,
    "career_site": {
@@ -1157,5 +1465,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-07T08:07:59+00:00"
+ "updated_at": "2026-12-08T02:21:31+00:00"
 }

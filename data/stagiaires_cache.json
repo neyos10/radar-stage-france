@@ -1,17 +1,4 @@
 {
- "https://www.stagiaires.ma/stage-emploi-maroc/8417-integrateur-web-wordpress-html-css-h-f": {
-  "lastmod": "2026-11-30T18:20:05+00:00",
-  "posting": {
-   "city": "Marrakech",
-   "company": "STRATIMEO",
-   "country": "MA",
-   "date": "2026-11-30T18:20:05.015Z",
-   "description": "Stratiméo recrute un(e) Intégrateur Web en CDI à Marrakech pour son pôle production. Vous intégrerez des maquettes Figma/Adobe XD sous WordPress, développerez avec Elementor, réaliserez des intégrations HTML5/CSS3 responsive, assurerez la maintenance de sites WordPress et optimiserez les performances et le SEO technique. Vous travaillerez avec les équipes SEO et chefs de projet en France. Nous offrons un CDI, des projets variés avec des clients réels, une montée en compétences continue et des perspectives d'évolution. À propos du poste Stratiméo recrute un(e) Intégrateur Web en CDI, basé(e) à Marrakech, pour renforcer son pôle production et travailler sur la création et la maintenance de sites internet pour des artisans, TPE et PME. Vos missions Intégrer des maquettes web (Figma / Adobe XD) sous WordPress en respectant fidèlement le design Développer et personnaliser des pages avec Elementor ou un page builder équivalent Réaliser des intégrations HTML5 / CSS3 responsive (mobile, tablette, desktop) Assurer la mise à jour et la maintenance d'un parc de sites WordPress (thèmes, extensions, sauvegardes) Optimiser les performances et le SEO technique (balises, vitesse de chargement, maillage interne) Mettre en ligne les contenus (textes, images, landing pages) et effectuer les recettes avant livraison Travailler en lien avec les équipes SEO et chefs de projet en France Ce que nous offrons Un CDI dans une équipe dynamique et bienveillante Des projets variés et concrets, avec des clients réels Une montée en compétences continue (WordPress, SEO, outils web) Des perspectives d'évolution au sein du groupe",
-   "employment_type": "FULL_TIME",
-   "title": "Intégrateur Web WordPress / HTML-CSS (H/F)",
-   "valid_through": "2026-12-30T18:20:05.015Z"
-  }
- },
  "https://www.stagiaires.ma/stage-emploi-maroc/8420-stagiaire-en-ressources-humaines": {
   "lastmod": "2026-12-01T06:03:16+00:00",
   "posting": {
@@ -1297,6 +1284,32 @@
    "employment_type": "TEMPORARY",
    "title": "Mission Freelance – Data & AI Engineer (H/F)",
    "valid_through": "2027-01-06T07:11:53.765Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8602-stagiaire-en-assurance-beni-mellal": {
+  "lastmod": "2026-12-07T13:45:18+00:00",
+  "posting": {
+   "city": "Béni Mellal",
+   "company": "Wafa Assurance",
+   "country": "MA",
+   "date": "2026-12-07T13:45:18.456Z",
+   "description": "Wafa Assurance recherche des stagiaires motivés à Beni Mellal pour découvrir les métiers de l'assurance. Postulez via la plateforme pour rejoindre une équipe dynamique et bénéficier d'une expérience enrichissante dans le secteur. Stage en Assurance à Beni Mellal Wafa Assurance recherche des stagiaires motivés pour rejoindre son équipe à Beni Mellal. Description du stage Nous offrons une opportunité de stage enrichissante dans le secteur de l'assurance. Les stagiaires auront l'occasion de découvrir les métiers de l'assurance et de participer à diverses missions. Profil recherché Intérêt pour le secteur de l'assurance Motivation et sérieux Capacité à travailler en équipe Candidature Si vous êtes intéressé(e), merci de postuler via la plateforme. [Contacter via la plateforme]",
+   "employment_type": "INTERN",
+   "title": "Stagiaire en Assurance - Beni Mellal",
+   "valid_through": "2027-01-06T13:45:18.456Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8603-technicien-en-maintenance-des-utilites-et-des-equipements-anapec": {
+  "lastmod": "2026-12-07T16:06:43+00:00",
+  "posting": {
+   "city": "Benslimane",
+   "company": "Marbio",
+   "country": "MA",
+   "date": "2026-12-07T16:06:43.122Z",
+   "description": "Assurer la disponibilité des utilités énergétiques en réalisant la maintenance préventive et corrective, en alimentant les systèmes documentaires et en veillant au respect des procédures QHSE/BPF. Profil BAC+2/3 en Électromécanique ou équivalent, avec une première expérience en industrie pharmaceutique appréciée. Disponibilité immédiate requise. Missions principales Assurer, dans le cadre de la planification arrêtée, la disponibilité des utilités énergétiques de son domaine de responsabilité, en effectuant les activités suivantes : Réaliser les travaux de qualification et de maintenance préventive selon les plannings arrêtés et validés (contrôles, vérifications, etc.). Alimenter les systèmes documentaires de la maintenance. Détecter les éventuels dysfonctionnements et proposer des solutions. Signaler tout incident critique à son supérieur hiérarchique. Procéder aux interventions de maintenance corrective dans les délais impartis. Veiller au respect des procédures, des règlements et des consignes par les prestataires externes, dans le respect des standards QHSE/BPF, afin de permettre le fonctionnement optimal et en continu des lignes de production. Profil recherché BAC + 2/3 en Électromécanique ou équivalent. Une première expérience en industrie pharmaceutique (stage, intérim) dans un poste similaire est un atout. Disponibilité immédiate.",
+   "employment_type": "FULL_TIME",
+   "title": "Technicien en Maintenance des Utilités et des Équipements (ANAPEC)",
+   "valid_through": "2027-01-06T16:06:43.122Z"
   }
  }
 }
