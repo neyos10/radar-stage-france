@@ -77,6 +77,32 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/ai-language-evaluators-arabic-morocco-rws-trainai-mkbcp1ac": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Casablanca",
+   "company": "RWS TrainAI",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "AI Language Evaluator – Arabic (Morocco) We are looking for AI Language Evaluators to take part in an evaluation task and survey on users' language patterns and regional preferences for AI assistants in Arabic (Morocco) . Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Role Details Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date: Late December Qualification Requirement: Completion of an Intake Survey Tools Required: No special software or platform access needed; all surveys are completed via Google Forms Rate: USD 12/h What You'll Do The role involves participating in a linguistic research project focused on how people prefer AI assistants to communicate in everyday situations, including: Evaluating language preferences related to formality, tone, register, and communication style. Assessing dialectal variations and regional language usage within your native language. Reviewing examples of AI-generated conversations and providing preference-based feedback. Participating in surveys that explore code-mixing, language adaptation, and natural communication patterns. What We're Looking For Native Language Expertise: Native-level fluency and strong intuition regarding language use, communication styles, and regional variations within your language. Linguistic Background (Preferred): Academic or professional exposure to linguistics, translation, language studies, communications, education, or related fields. Formal linguistics education is not required. Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences. English Proficiency: Ability to understand project instructions and survey materials in English. AI Familiarity (Preferred): Interest in AI technologies, virtual assistants, language models, or previous experience with evaluation, annotation, or research-related tasks. What We Offer Flexible schedule Opportunity to earn extra income Timely payments",
+   "employment_type": "TEMPORARY",
+   "title": "AI Language Evaluator – Arabic (Morocco), Freelance Remote",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/ai-language-evaluators-french-morocco-rws-trainai-qzy74o81": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Casablanca",
+   "company": "RWS TrainAI",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "Overview Join an AI language evaluation project focused on French (Morocco). Participants help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Role Details Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date: Late December Rate: USD 12/h Tools Required: No special software or platform access needed; surveys are completed via Google Forms Qualification Requirement: Completion of an Intake Survey What You'll Do The role involves participating in a linguistic research project focused on how people prefer AI assistants to communicate in everyday situations, including: Evaluating language preferences related to formality, tone, register, and communication style. Assessing dialectal variations and regional language usage within your native language. Reviewing examples of AI-generated conversations and providing preference-based feedback. Participating in surveys that explore code-mixing, language adaptation, and natural communication patterns. What We're Looking For Native Language Expertise: Native-level fluency and strong intuition regarding language use, communication styles, and regional variations within your language. Linguistic Background (Preferred): Academic or professional exposure to linguistics, translation, language studies, communications, education, or related fields. Formal linguistics education is not required. Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences. English Proficiency: Ability to understand project instructions and survey materials in English. AI Familiarity (Preferred): Interest in AI technologies, virtual assistants, language models, or previous experience with evaluation, annotation, or research-related tasks. What We Offer Flexible schedule Opportunity to earn extra income Timely payments",
+   "employment_type": "TEMPORARY",
+   "title": "AI Language Evaluator (French, Morocco) - Remote Freelance",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/ai-research-lab-co-founder-cco-100-remote-mfd-ewor-pdf1d3zn": {
   "lastmod": "2026-12-02",
   "posting": {
@@ -337,6 +363,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/ingenieure-conception-developpement-data-ia-generative-llm-ribatis-bxgmgjyc": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Ribatis",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "Présentation du poste RIBATIS, opérateur de la transformation digitale dans le domaine du e-Gov , recherche un(e) ingénieur(e) pour concevoir et développer des applications qui exploitent les données métier et les grands modèles de langage (LLM). Le poste couvre l’ensemble de la chaîne, du cadrage du besoin à l’intégration dans les produits. Selon les projets, il peut porter sur un assistant conversationnel s’appuyant sur une base documentaire, un outil d’extraction d’informations ou une fonctionnalité d’aide au traitement de demandes. Il combine conception technique, développement logiciel, ingénierie des données et intégration de LLM . Vos missions Cadrer les cas d’usage avec les équipes métier et produit : animer les ateliers de recueil des besoins, identifier les données disponibles et proposer une architecture adaptée. Construire les flux de données : collecte, transformation et contrôle qualité à partir de bases de données, d’API et de sources documentaires, avec prise en compte des droits d’accès. Développer des fonctionnalités fondées sur les LLM , notamment des architectures RAG produisant des réponses ancrées dans des sources métier. Intégrer les fonctionnalités aux produits Ribatis : services backend, API, tests et collaboration avec les équipes jusqu’à la mise en production. Évaluer et améliorer la qualité : pertinence des réponses, fidélité aux sources, analyse des erreurs, temps de réponse et coûts d’usage. Assurer la fiabilité dans la durée : gestion des erreurs, supervision, versionnement, tests de non-régression et protection des données métier. Profil recherché Bac+5 en informatique, génie logiciel, data engineering, intelligence artificielle ou domaine équivalent. Expérience concrète en développement logiciel , avec une bonne maîtrise de Python, SQL, Git, des API REST et des tests automatisés . Maîtrise des fondamentaux de l’ ingénierie des données : modélisation, transformation, contrôle et pipelines d’ingestion et de mise à jour. Au moins une réalisation LLM à laquelle vous avez directement contribué par le code. Capacité à utiliser l’ IA générative dans votre pratique d’ingénierie, avec une démarche de vérification des résultats et de protection des données. Capacité à échanger avec des interlocuteurs métier, à formaliser un besoin et à justifier vos choix techniques. Compétences appréciées Recherche sémantique, embeddings et bases vectorielles (par exemple pgvector, Qdrant ou OpenSearch). Connaissance de FastAPI, de Java/JEE, de Docker ou des pratiques CI/CD. Déploiement de modèles open source, évaluation automatisée de réponses ou traitement de contenus. Candidatures à adresser à rh@ribatis.com en précisant l’offre pour laquelle vous postulez dans l’objet de l’e-mail.",
+   "employment_type": "FULL_TIME",
+   "title": "Ingénieur(e) Conception & Développement Data – IA générative / LLM",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/junior-entrepreneur-consultant-maroc-stage-inskip-ie1n0hbj": {
   "lastmod": "2026-12-02",
   "posting": {
@@ -506,6 +545,19 @@
    "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/pastry-intern-marriott-international-5a72fhut": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "",
+   "company": "Marriott International",
+   "country": "MA",
+   "date": "2026-12-07",
+   "description": "Pastry Intern (Hotel Internship Program) Build upon your classroom studies through our Hotel Internship Program. You will learn first-hand about a hotel's operations and experience the industry from the ground up, gaining hands-on experience in hotel management. Internships are typically available in many different areas of the hotel, helping you prepare for opportunities after graduation. Eligibility To be considered for an internship, you must be a current college or university student. About Marriott International Marriott International is the world's largest hotel company, with more brands, more hotels and more opportunities for associates to grow and succeed. You will become immersed in Marriott's culture and business as you explore your career in the travel industry. About the Team Your role will be to ensure that the “Gold Standards” of The Ritz-Carlton are delivered graciously and thoughtfully every day. You will learn and exemplify the Gold Standards, such as the Employee Promise, Credo and Service Values. Equal Opportunity Marriott International is an equal opportunity employer committed to non-discrimination on any protected basis, including disability, veteran status, or other basis protected by applicable law.",
+   "employment_type": "INTERN",
+   "title": "Pastry Intern (Hotel Internship Program)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/pfe-finance-2027-expleo-group-jwmpo7nn": {
   "lastmod": "2026-12-06",
   "posting": {
@@ -532,6 +584,32 @@
    "valid_through": "2027-03-06T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/pfe-intern-embedded-software-engineer-scalian-o1oalb4y": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Scalian",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "About Scalian Scalian is a multinational engineering consulting firm with over 35 years of experience and nearly 5,500 specialists across 11 countries. We provide expertise in Operations & Technology and Information Technology to industries including aerospace, defense, railways, and energy. At Scalian, people are at the heart of our priorities. About the Internship As part of an innovative R&D project, you will design and develop a Guided Assistant . The solution will run on an Embedded Linux platform and follow a product-like hardware and software architecture used in modern home appliances. You will work on a complete embedded software stack, from recipe modeling and power control to testing and system integration. Key Responsibilities Analyze and understand the existing cooktop software architecture, including domain managers, IPC services, configuration layers, and I/O abstraction. Model cooking recipes as configurable data structures using JSON. Design and implement a recipe execution engine in C++. Manage cooking sequences, timers, user interactions, and system events. Interface with a simulated or real induction power stage through an I/O layer. Develop software following object-oriented design principles and software architecture best practices. Create and execute unit and integration tests using GoogleTest/GMock. Contribute to system validation and demonstrate the end-to-end solution on the prototype platform. Document design choices, implementation details, and test results. Technical Environment C++14 / C++17 Embedded Linux (Raspberry Pi or similar platforms) JSON Configuration CMake GoogleTest / GMock UART / CAN communication Git CI/CD fundamentals Python (plus) Conan (plus) Candidate Profile Final-year Engineering Student or Master's Student in: Embedded Systems Electronics Engineering Computer Engineering Software Engineering Strong interest in embedded software development and connected products. Good knowledge of C++ and object-oriented programming. Familiarity with Embedded Linux environments. Understanding of software architecture, interfaces, and design patterns. Knowledge of software testing methodologies. Soft Skills Autonomous and proactive Curious and eager to learn Analytical mindset Strong problem-solving skills Ability to write clear technical documentation Team player with good communication skills What You Will Gain Hands-on experience on a real embedded product architecture. Exposure to induction cooking technologies and appliance software development. Experience with modern C++ development, testing, and integration practices. Opportunity to contribute to a complete end-to-end embedded system from design to demonstration.",
+   "employment_type": "INTERN",
+   "title": "Embedded Software Engineer Intern (PFE)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/pfe-internship-ai-powered-quality-compliance-automation-platform-scalian-mpe6l2sq": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Scalian",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "Company Description Scalian is a multinational engineering consulting firm with over 35 years of experience and nearly 5,500 specialists across 11 countries. It provides expertise in Operations & Technology and Information Technology to industries including aerospace, defense, railways, and energy. At Scalian, people are at the heart of its priorities, with a collaborative and supportive environment for professional growth. Job DescriptionProject Overview As part of its digital transformation and quality excellence initiatives, Scalian is looking for a final-year engineering student to develop an AI-powered workspace for software quality and compliance automation. The project aims to leverage Generative AI, AI Agents, and workflow automation to support development and quality teams throughout the software lifecycle. The platform will validate project deliverables, ensure compliance with internal processes and architecture standards, automate quality follow-up activities, and optimize collaboration workflows. Key Responsibilities Analyze existing software development and quality assurance processes. Design and implement AI-powered assistants to automate project validation activities. Develop mechanisms to validate software use cases, requirements, and specifications. Create automated architecture compliance checks against defined standards. Implement Jira ticket compliance verification and traceability controls. Design and integrate AI agents to monitor and track quality process milestones. Build workflow automations using Microsoft Power Automate and AI services. Explore MCP (Model Context Protocol) integration and token optimization strategies. Contribute to automated unit test generation and validation. Develop proof-of-concepts and case studies covering the full project lifecycle. Document architecture, implementation, and best practices. Technical Environment Python Generative AI / LLM Technologies AI Agents and Workflow Automation Microsoft Power Automate C++ (knowledge appreciated) Jira Git Software Quality and Compliance Processes Embedded Systems Fundamentals (plus) MCP (Model Context Protocol) concepts Candidate Profile Final-year Engineering or Master's student in: Software Engineering Embedded Systems Computer Science Electronics Engineering Industrial Engineering Artificial Intelligence Required Skills Strong Python development skills. Knowledge of Generative AI and Large Language Models. Understanding of software development lifecycles and quality processes. Familiarity with Jira and Agile methodologies. Interest in automation, AI agents, and process optimization. Basic knowledge of software architecture principles. Embedded systems knowledge is a plus. Soft Skills Analytical and problem-solving mindset. Curiosity and passion for AI technologies. Autonomy and proactive attitude. Strong communication and documentation skills. Ability to collaborate with multidisciplinary teams. What You Will Gain Hands-on experience in Generative AI and AI Agent development. Exposure to real-world software quality and compliance challenges. Experience with workflow automation and intelligent process monitoring. Opportunity to contribute to innovative AI-driven solutions within an international engineering environment.",
+   "employment_type": "INTERN",
+   "title": "Final-Year Engineering Internship (PFE) – AI-Powered Software Quality & Compliance Automation",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/political-and-public-diplomacy-internship-dfat-rabat-the-commonwealth-government-of-australia-gew4zwrq": {
   "lastmod": "2026-12-07",
   "posting": {
@@ -545,14 +623,27 @@
    "valid_through": "2027-01-03T23:59:59.000Z"
   }
  },
- "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-8i0bxxqo": {
-  "lastmod": "2026-12-04",
+ "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-rmulh84f": {
+  "lastmod": "2026-12-08",
   "posting": {
    "city": "Casablanca",
    "company": "Oracle",
    "country": "MA",
-   "date": "2026-12-04",
-   "description": "Research Assistant Internship (PFE 2027) Work on groundbreaking technology and get a head start on an interview for some of the world’s most sought-after tech roles through the internship program at Oracle Morocco R&D Center. About the Internship Join Oracle, a global leader in hardware and software innovation, for a rewarding learning experience. Work alongside industry experts and experienced professionals, contribute to real Oracle products and services, and build practical skills. Along the way, connect with professionals, managers, and executives to grow your network and support your career development. Responsibilities Examples include: GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Career Level Career Level: IC0 Hiring Process As part of Oracle’s hiring process, candidates must successfully complete pre-employment screening. This includes identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Oracle is committed to growing a workforce that promotes opportunities for all, with competitive benefits that support employees with flexible medical, life insurance, and retirement options.",
+   "date": "2026-12-08",
+   "description": "Ready to work on groundbreaking technology and get a head start on an interview for one of the world's most sought-after tech roles? Oracle's internship program at the Oracle Morocco R&D Center in Casablanca offers a rewarding learning experience alongside industry experts and experienced professionals. About the Internship Join Oracle, a global leader in hardware and software innovation, and contribute to real Oracle products and services while building practical skills. You will have the opportunity to connect with professionals, managers, and executives to grow your network and support your career development. Career Level: IC0 Responsibilities Examples listed in the posting: GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Hiring Process As part of Oracle's hiring process, candidates must successfully complete pre-employment screening. This includes identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Oracle brings together data, infrastructure, applications, and expertise, with AI embedded across its products and services. The company offers competitive benefits, including flexible medical, life insurance, and retirement options, and encourages employees to give back through volunteer programs. Oracle is committed to including people with disabilities at all stages of the employment process and is an Equal Employment Opportunity Employer.",
+   "employment_type": "INTERN",
+   "title": "Research Assistant Internship (PFE 2027) – Oracle Morocco R&D Center",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-t6hxb4up": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Oracle",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "Research Assistant Internship (PFE 2027) Career level: IC0 Explore our internship program at Oracle Morocco R&D Center and work on groundbreaking technology, with the opportunity to interview early for some of the world’s most sought-after tech roles. What You Will Do Work alongside industry experts and experienced professionals Contribute to real Oracle products and services and build practical skills Connect with professionals, managers, and executives to grow your network Responsibilities Example(s): GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Hiring Process Candidates must successfully complete pre-employment screening, which includes identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Oracle is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans’ status, or any other characteristic protected by law.",
    "employment_type": "INTERN",
    "title": "Research Assistant Internship (PFE 2027) – Oracle Morocco R&D Center",
    "valid_through": ""
@@ -581,6 +672,19 @@
    "description": "Sales Analyst Intern JTI is looking for a motivated and detail-oriented intern to join its Sales team for a six-month paid end-of-studies internship (PFE), reporting directly to the Route to Market & Commercial Planning Associate. In this role, you will support the collection, validation and analysis of sales data, prepare performance reports and identify trends to inform commercial decisions. Under your supervisor's guidance, you will contribute to accurate, reliable reporting and improved sales effectiveness while developing practical analytical and business skills. Key Responsibilities Sales performance analysis: Analyze sales volumes and performance against targets and previous periods by territory, channel and brand. Highlight trends and variances to support the team's understanding of commercial performance. Reporting and dashboards: Prepare and update regular sales reports and dashboards. Present accurate, clear and timely information for sales reviews and management discussions. Data quality and consolidation: Consolidate data from approved sources, check completeness and consistency, and flag discrepancies. Maintain organized datasets to improve reporting reliability. Commercial insights: Support analysis of distribution coverage, customer performance and sales activities, where data is available. Summarize findings and propose observations for review by the supervisor. Sales projects and reporting improvement: Support ad hoc analytical assignments and simplify recurring reporting tasks. Document improvements and contribute to more efficient ways of working. Other: Support additional tasks and projects relevant to the internship's scope and learning objectives, as requested by the supervisor. Requirements Final-year student pursuing a Master or Bachelor degree in Business, Economics, Statistics, Data Analytics or a related discipline. Looking for a 6-month end-of-studies internship. No previous professional experience required; analytical coursework, academic projects or a previous internship would be an advantage. French and English are mandatory. Good working knowledge of Microsoft Excel, including formulas, pivot tables and charts; ability to interpret numerical data and present findings clearly; familiarity with dashboard tools would be an advantage. Attention to detail, curiosity, organization, teamwork and willingness to learn. Handle business information confidentially and follow applicable data-access and compliance requirements. Next Steps If selected after applying, expect the following within 1-3 weeks of the job posting closure: phone screening with Talent Advisor, assessment tests, interviews and an offer. Each step is eliminatory and may vary by role type. JTI is an equal-opportunity employer and welcomes applicants from all backgrounds.",
    "employment_type": "INTERN",
    "title": "Sales Analyst Intern – 6-Month End-of-Studies Internship",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/sales-closer-b2b-clients-closer-remote-ai-acquisition-1xcjbxq5": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "",
+   "company": "AI Acquisition",
+   "country": "",
+   "date": "2026-12-08",
+   "description": "This is a full-cycle B2B closing role with a high-growth partner company in outbound-led revenue generation and high-ticket B2B sales. The outbound engine is already built and running, so qualified conversations are scheduled from day one. Your job is to convert them, not to chase them. You own the deal from first discovery call to signed agreement. You will run executive-level conversations, handle real objections, and close mid-to-high-ticket deals. This is a fully remote, full-time role (9 hours/day minimum). Fluent English and executive communication confidence are mandatory. What you will own Run discovery and sales calls with outbound prospects Execute the full sales cycle: qualification, discovery, demo, negotiation, close Convert cold email leads into revenue opportunities Apply structured qualification frameworks to assess deal viability Lead objection handling and commercial negotiations Deliver high-impact, ROI-focused product demonstrations Send proposals, manage follow-ups, and secure signed agreements Maintain a consistently healthy pipeline Update CRM daily and manage sales administration (around 1 hr/day) Provide structured end-of-day pipeline reporting Partner with SDR and leadership teams to optimize outbound performance Experience 2 to 3+ years proven B2B sales experience with documented quota achievement Full-cycle sales experience (mandatory) Strong outbound experience (cold email / cold outreach) Closed mid-to-high-ticket deals Experience in consultative, not transactional, selling Skills Fluent English (a must have) Strong discovery, qualification, and negotiation skills Able to uncover real problems and identify red flags early Handles pressure well and reframes concerns effectively Commercially strong; understands business models, ROI, and executive communication Strong written and verbal communication Mindset High resilience and rejection tolerance Takes full ownership of pipeline and results Money-motivated and driven to win Problem-solver who figures things out independently Coachable but not dependent on micromanagement Follows processes and contributes improvements Success metrics The team is transparent about the bar: 6+ discovery calls per day 15+ sales calls per week 60%+ discovery to sales call conversion 25 to 30% sales call to closed deal conversion 20 to 30% disqualification rate 15 deals closed per month 100%+ quota attainment Pipeline always accurate and updated Why this role stands out Competitive full-time compensation, with significant upside for top performers A pipeline that is already generating, so you spend your day closing rather than prospecting Fully remote, working across the UK, Canada, US, Poland, Brazil and Egypt Direct, visible impact on revenue growth, with your numbers seen at leadership level You sit alongside experienced commercial leaders in a high-performance sales culture Long-term growth within a scaling global business, with more seats opening as we grow How to apply Applications submitted without a Loom video will not be considered. Submit a mandatory 2 to 3 minute Loom video (paste the link as part of your application). In your Loom video, please cover: Who you are Your experience in outbound B2B sales and cold email closing Your strongest sales achievements (KPIs, metrics, deal sizes, win rates) Why you believe you're a strong fit for this role",
+   "employment_type": "FULL_TIME",
+   "title": "B2B Sales Closer (Full-Cycle, Remote, Full-Time)",
    "valid_through": ""
   }
  },
@@ -1325,6 +1429,19 @@
    "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-en-recrutement-mt-performance-9obifzh7": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "",
+   "company": "MT PERFORMANCE",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "Stagiaire en Ressources Humaines et Recrutement MT Performance recherche un(e) stagiaire en Ressources Humaines et Recrutement pour rejoindre son équipe basée à Casablanca. Missions principales Participer au processus de recrutement et à la gestion des candidatures. Assurer le sourcing des candidats sur les différentes plateformes de recrutement. Effectuer le tri et la présélection des CV. Réaliser les premiers échanges téléphoniques avec les candidats. Organiser et assurer le suivi des entretiens. Participer à la rédaction et à la publication des annonces de recrutement. Assurer le suivi administratif des dossiers candidats. Profil recherché Étudiant(e) en Bac+2 ou Bac+3 en Ressources Humaines, Gestion ou équivalent. Une première expérience en recrutement est un plus, mais n'est pas obligatoire. Bonne maîtrise des outils informatiques et bureautiques. Bonnes capacités de communication et d'expression. Sens de l'organisation, dynamisme et esprit d'équipe. Motivation et envie d'apprendre. Informations contractuelles Lieu du stage : Mers Sultan, Casablanca. Pour postuler Merci de déposer votre candidature directement via le portail de recrutement de l'entreprise.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire en Ressources Humaines et Recrutement – Casablanca",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/stagiaire-en-ressources-humaines-hf-abc-synthese-fbu8oc3r": {
   "lastmod": "2026-12-06",
   "posting": {
@@ -1609,6 +1726,32 @@
    "employment_type": "INTERN",
    "title": "Stage RH / Recrutement – PFE 2027",
    "valid_through": "2027-02-07T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/vehicle-data-analyst-hv-lv-bordnet-bertrandt-oeb2pymm": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Rabat",
+   "company": "bertrandt",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "About Bertrandt Bertrandt is an independent, international engineering service provider with decades of expertise. With cross-industry know-how and a comprehensive understanding of systems and products, we create technological solutions across the entire value chain. We focus on digitalization, e-mobility and autonomous systems, primarily for the automotive, aerospace, defense and mechanical engineering industries. With approximately 12,000 employees at over 50 locations worldwide, we work on this every day. What you can expect Analysis of .blf and .mf4 files Analysis of predetermined test cases and vehicle errors Reporting of analysis results Depending on the complexity of the vehicle error Handling Porsche error tickets Working via KPM, Cluu and Jira Analysis of fleet data with dashboards Automation of test cases for HIL and vehicle Coordination with the testing team on measurement results Work in the vehicle and on the test bench What you bring along Engineering degree (electrical engineering, mechatronics or a related field) Team player with an independent and autonomous approach to work Solid understanding of Vector CANape and CANoe (or comparable tools) Solid understanding of BEV/PHEV high-voltage systems Good written and spoken English is essential Basic written and spoken German is an advantage (but not a hard requirement) Equal opportunities Bertrandt is committed to equal treatment and equal opportunities. Our recruitment decisions are based on applicants’ qualifications, skills and experience. We welcome applications from people with disabilities and are committed to fostering an inclusive recruitment process. Are you interested? We look forward to receiving your application!",
+   "employment_type": "FULL_TIME",
+   "title": "Vehicle Data Analyst - HV/LV On-Board Network",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/vehicle-data-analyst-hv-system-ppe-bertrandt-rzdln8ec": {
+  "lastmod": "2026-12-08",
+  "posting": {
+   "city": "Rabat",
+   "company": "bertrandt",
+   "country": "MA",
+   "date": "2026-12-08",
+   "description": "About Bertrandt Bertrandt is an independent, international engineering service provider with decades of expertise. We create technological solutions across the entire value chain, focusing on digitalization, e-mobility, and autonomous systems, primarily for the automotive, aerospace, defense, and mechanical engineering industries. With approximately 12,000 employees at over 50 locations worldwide, we work on tailor-made solutions every day. What you can expect Analysis of .blfund and .mf4 files Analysing predetermined test cases and vehicle errors Reporting of analysis results Assessing the depth of analysis according to the complexity of the vehicle error Handling Porsche error tickets via KPM, Cluu and Jira Reporting and error tracking Assigning error tickets to the relevant components and functions, including coordination with Porsche departments Coordination with the testing team on measurement results in the vehicle and on the test bench What you bring along Engineering degree (electrical engineering, mechatronics or a related field) Team player with an independent and autonomous approach to work Solid understanding of Vector CANape (or a comparable tool) Solid understanding of BEV/PHEV high-voltage systems (ideally with experience of the PPE41 platform) Good written and spoken English is essential Basic written and spoken German is an advantage (but not a hard requirement) Bertrandt is committed to equal treatment and equal opportunities. Recruitment decisions are based on applicants’ qualifications, skills and experience. We welcome applications from people with disabilities and are committed to fostering an inclusive recruitment process. Are you interested? We look forward to receiving your application!",
+   "employment_type": "FULL_TIME",
+   "title": "Vehicle Data Analyst – HV-System PPE",
+   "valid_through": ""
   }
  }
 }

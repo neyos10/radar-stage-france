@@ -843,18 +843,18 @@
   "post linkedin|maroc": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-03T15:12:11+00:00",
+   "checked_at": "2026-12-08T23:53:21+00:00",
    "company": "Post LinkedIn",
    "country": "Maroc",
-   "last_attempt_at": "2026-12-03T15:12:11+00:00",
+   "last_attempt_at": "2026-12-08T23:53:21+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-08T15:12:11+00:00",
+   "next_check_at": "2026-12-13T23:53:21+00:00",
    "people": [],
    "queries": [
-    "Post LinkedIn recrutement stage Maroc",
-    "Post LinkedIn talent acquisition Maroc"
+    "Post LinkedIn campus recruiter",
+    "Post LinkedIn recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -862,81 +862,145 @@
     "country": "Maroc",
     "pages": [
      {
-      "status": "HTTP 429",
-      "url": "https://www.modiami.com/2026/09/offres-de-stage-et-recrutement-au-maroc.html"
+      "status": "ok",
+      "url": "https://www.scribd.com/document/839137423/Entry-level-HRs-that-are-approachable-post-on-LinkedIn"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.facebook.com/100083694878503/posts/recrutement-stage-de-fin-d%C3%A9tudes-pfe-2026-chez-groupe-bcp-qui-recrute-groupe-bcp/828425083290647"
+      "url": "https://www.reddit.com/r/Accounting/comments/1mk1uzx/messagedtried_to_connect_with_7_campus_recruiters"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.youtube.com/watch?v=cj6a6I8mLbY"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.usc.edu/videos/how-to-optimize-your-linkedin-profile-tips-from-first-gen-recruiter-at-linked-in"
+     },
+     {
+      "status": "ok",
+      "url": "https://preply.com/en/blog/message-recruiter-linkedin"
+     },
+     {
+      "status": "ok",
+      "url": "https://professional.charlotte.edu/what-recruiters-notice-on-your-linkedin-profile-in-the-first-10-seconds"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://medium.com/@mathieu.legagneux/how-to-reach-out-to-recruiters-to-land-your-dream-internship-or-first-full-time-job-c7c3e0bd6685"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.marocannonces.com/emploi-stage-rh-recrutement?pge=2"
+      "url": "https://www.facebook.com/LinkedIn/videos/expand-your-network/959913997157940"
      },
      {
       "status": "ok",
-      "url": "https://jobma.ma/recrutement-decathlon-maroc"
-     },
-     {
-      "status": "ok",
-      "url": "https://profilsrecrutements.com/package_cv"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.wizbii.com/company/act-digital-maroc"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.profilsrecrutements.com/pack_annonce"
-     },
-     {
-      "status": "ok",
-      "url": "https://profilsrecrutements.com/contactez-nous"
-     },
-     {
-      "status": "ok",
-      "url": "https://teletravail.ma/emploi/talent-acquisition-specialist-azumuta-5c3504c2"
+      "url": "https://apify.com/lentic_clockss/linkedin-jobs-scraper"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://ma.bold.pro/my/bahia-rahiani"
+      "url": "https://brightdata.com/products/datasets/linkedin/posts"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.facebook.com/MajorelAfrica/posts/we-are-proud-to-announce-that-we-made-it-to-the-top-25-recruiters-in-morocco-202/4859327204150559"
+      "url": "https://scrapecreators.com/linkedin-post-api"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.upwork.com/hire/recruiting-assistants/ma"
+      "url": "https://apiserpent.com/blog/best-linkedin-data-apis-2026"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://recruitee.com"
+      "url": "https://learn.microsoft.com/en-us/linkedin/talent/job-postings/api/overview?view=li-lts-2026-11"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://simplify.jobs/p/b619fa96-a1ce-4b66-a140-5d5226cc01cf/Talent-Acquisition-Specialist"
+      "url": "https://www.reddit.com/r/dataanalysis/comments/189l1t9/results_of_scrapped_linkedin_job_post_for_data"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.facebook.com/ozeolcom/videos/discover-the-people-behind-ozeol-meet-hamza-gammoudi-our-recruiter-spotting-pote/988176046935495"
+      "url": "https://www.facebook.com/careerflowai/videos/how-to-find-linkedin-jobs-posted-in-the-last-hour-most-job-seekers-have-no-idea/1566967051739994"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&page=JobDetails&JobId=J0726-1464&lang=7"
+      "url": "https://www.youtube.com/watch?v=1oq1Wle5sAk"
      }
     ],
     "queries": [
      {
-      "query": "Post LinkedIn recrutement stage Maroc",
+      "query": "Post LinkedIn campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Post LinkedIn talent acquisition Maroc",
+      "query": "Post LinkedIn recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Copy Link",
+      "reason": "entreprise absente de la page",
+      "title": "Share How To Optimize Your LinkedIn Profile | Tips From First-Gen Recruiter At Linked-In on Facebook",
+      "url": "https://careers.usc.edu/videos/how-to-optimize-your-linkedin-profile-tips-from-first-gen-recruiter-at-linked-in"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Tips From First",
+      "reason": "entreprise absente de la page",
+      "title": "Gen Recruiter At Linked-In",
+      "url": "https://careers.usc.edu/videos/how-to-optimize-your-linkedin-profile-tips-from-first-gen-recruiter-at-linked-in"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Tips From First",
+      "reason": "entreprise absente de la page",
+      "title": "Gen Recruiter At Linked-In on Facebook Share How To Optimi",
+      "url": "https://careers.usc.edu/videos/how-to-optimize-your-linkedin-profile-tips-from-first-gen-recruiter-at-linked-in"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Tips From First",
+      "reason": "entreprise absente de la page",
+      "title": "Gen Recruiter At Linked-In on LinkedIn Share How To Optimi",
+      "url": "https://careers.usc.edu/videos/how-to-optimize-your-linkedin-profile-tips-from-first-gen-recruiter-at-linked-in"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Tips From First",
+      "reason": "entreprise absente de la page",
+      "title": "Gen Recruiter At Linked-In on X",
+      "url": "https://careers.usc.edu/videos/how-to-optimize-your-linkedin-profile-tips-from-first-gen-recruiter-at-linked-in"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Son Nguyen",
+      "reason": "entreprise absente de la page",
+      "title": "a senior LinkedIn recruiter and first-generation professional",
+      "url": "https://careers.usc.edu/videos/how-to-optimize-your-linkedin-profile-tips-from-first-gen-recruiter-at-linked-in"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Preply Learning Hub / Business English",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "How to message a recruiter on LinkedIn + 7 templates",
+      "url": "https://preply.com/en/blog/message-recruiter-linkedin"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Nicole Greer",
+      "reason": "entreprise absente de la page",
+      "title": "an HR strategist and instructor who teaches human",
+      "url": "https://professional.charlotte.edu/what-recruiters-notice-on-your-linkedin-profile-in-the-first-10-seconds"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Darby Starnes",
+      "reason": "entreprise absente de la page",
+      "title": "an HR strategist and instructor in UNC Charlotte’s",
+      "url": "https://professional.charlotte.edu/what-recruiters-notice-on-your-linkedin-profile-in-the-first-10-seconds"
+     }
+    ]
    }
   },
   "ratp dev|france": {
@@ -1069,6 +1133,81 @@
     "Safran recrutement stage"
    ],
    "status": "empty"
+  },
+  "schneider electric|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-08T23:53:21+00:00",
+   "company": "Schneider Electric",
+   "country": "France",
+   "last_attempt_at": "2026-12-08T23:53:21+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-13T23:53:21+00:00",
+   "people": [],
+   "queries": [
+    "Schneider Electric recrutement stage France",
+    "Schneider Electric talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Schneider Electric",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/en/companies/schneider-electric/job-offers"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/schneider-electric-101921.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.se.com/early-careers?lang=fr-FR"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/SchneiderElectricUS/videos/hear-how-schneider-electric-empowered-alis-career-development-flexible-work-hour/964656704851762"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.se.com/early-careers"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.se.com/us-early-careers"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.se.com/jobs"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.se.com/ww/en/about-us/careers/overview"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Schneider Electric recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Schneider Electric talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "poste puis nom",
+      "name": "Schneider Electric",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "early career",
+      "url": "https://www.se.com/ww/en/about-us/careers/overview"
+     }
+    ]
+   }
   },
   "sopra steria|france": {
    "attempts": 0,
@@ -1465,5 +1604,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-08T02:21:31+00:00"
+ "updated_at": "2026-12-08T23:53:21+00:00"
 }
