@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T23:53:21+00:00",
- "scan_duration_s": 1354.9,
+ "generated_at": "2026-12-09T11:21:38+00:00",
+ "scan_duration_s": 593.0,
  "active_domains": [
   "data_ia"
  ],
@@ -19,198 +19,178 @@
    "source": "LinkedIn",
    "region_id": "france",
    "region_label": "France",
-   "status": "success",
-   "raw_count": 714,
-   "accepted_count": 76,
-   "rejected_count": 638,
+   "status": "blocked",
+   "raw_count": 200,
+   "accepted_count": 36,
+   "rejected_count": 164,
    "reject_reasons": {
-    "aucun domaine": 425,
-    "pas un stage": 88,
-    "doublon": 125
+    "aucun domaine": 106,
+    "doublon": 34,
+    "pas un stage": 24
    },
-   "unknown_date_count": 55,
+   "unknown_date_count": 33,
    "too_old_count": 0,
-   "duplicate_count": 125,
-   "pages_fetched": 32,
-   "duration_s": 958.5,
+   "duplicate_count": 34,
+   "pages_fetched": 10,
+   "duration_s": 406.5,
    "http_error": "HTTP 429",
-   "note": "",
+   "note": "circuit breaker : requêtes restantes ignorées après 2 blocages consécutifs",
    "query_yield": {
     "stage data engineer": {
-     "raw": 89,
-     "accepted": 37
-    },
-    "stage data engineering PFE": {
-     "raw": 79,
-     "accepted": 12
-    },
-    "stage big data": {
-     "raw": 40,
-     "accepted": 3
-    },
-    "stage ETL": {
-     "raw": 99,
-     "accepted": 5
-    },
-    "stage data analyst": {
-     "raw": 99,
-     "accepted": 3
-    },
-    "stage business intelligence": {
-     "raw": 118,
-     "accepted": 4
-    },
-    "stage data scientist": {
-     "raw": 90,
-     "accepted": 4
-    },
-    "stage machine learning": {
-     "raw": 80,
+     "raw": 10,
      "accepted": 8
     },
-    "stage ingénieur données": {
-     "raw": 20,
-     "accepted": 0
+    "stage data engineering PFE": {
+     "raw": 70,
+     "accepted": 16
+    },
+    "stage big data": {
+     "raw": 60,
+     "accepted": 7
+    },
+    "stage ETL": {
+     "raw": 60,
+     "accepted": 5
     }
    },
-   "label": "76 offres"
+   "label": "Bloqué temporairement — circuit breaker : requêtes restantes ignorées après 2 blocages consécutifs"
   },
   {
    "source": "LinkedIn",
    "region_id": "maroc",
    "region_label": "Maroc",
    "status": "success",
-   "raw_count": 173,
-   "accepted_count": 4,
-   "rejected_count": 169,
+   "raw_count": 113,
+   "accepted_count": 3,
+   "rejected_count": 110,
    "reject_reasons": {
-    "aucun domaine": 90,
-    "pas un stage": 55,
-    "doublon": 24
+    "pas un stage": 34,
+    "aucun domaine": 60,
+    "doublon": 16
    },
    "unknown_date_count": 3,
    "too_old_count": 0,
-   "duplicate_count": 24,
+   "duplicate_count": 16,
    "pages_fetched": 9,
-   "duration_s": 396.4,
-   "http_error": "HTTP 429",
+   "duration_s": 186.5,
+   "http_error": "",
    "note": "",
    "query_yield": {
     "stage data engineer": {
-     "raw": 20,
-     "accepted": 4
+     "raw": 14,
+     "accepted": 3
     },
     "stage data engineering PFE": {
-     "raw": 16,
+     "raw": 8,
      "accepted": 0
     },
     "stage big data": {
-     "raw": 20,
+     "raw": 11,
      "accepted": 0
     },
     "stage ETL": {
-     "raw": 24,
+     "raw": 14,
      "accepted": 0
     },
     "stage data analyst": {
-     "raw": 20,
+     "raw": 14,
      "accepted": 0
     },
     "stage business intelligence": {
-     "raw": 20,
+     "raw": 16,
      "accepted": 0
     },
     "stage data scientist": {
-     "raw": 15,
+     "raw": 10,
      "accepted": 0
     },
     "stage machine learning": {
-     "raw": 18,
+     "raw": 10,
      "accepted": 0
     },
     "stage ingénieur données": {
-     "raw": 20,
+     "raw": 16,
      "accepted": 0
     }
    },
-   "label": "4 offres"
+   "label": "3 offres"
   },
   {
    "source": "Indeed",
    "region_id": "france",
    "region_label": "France",
    "status": "success",
-   "raw_count": 395,
-   "accepted_count": 32,
-   "rejected_count": 363,
+   "raw_count": 302,
+   "accepted_count": 25,
+   "rejected_count": 277,
    "reject_reasons": {
-    "pas un stage": 151,
-    "doublon": 78,
-    "aucun domaine": 134
+    "pas un stage": 97,
+    "doublon": 61,
+    "aucun domaine": 119
    },
    "unknown_date_count": 0,
    "too_old_count": 0,
-   "duplicate_count": 78,
+   "duplicate_count": 61,
    "pages_fetched": 23,
-   "duration_s": 26.3,
+   "duration_s": 28.3,
    "http_error": "",
    "note": "",
    "query_yield": {
     "stage data engineer": {
-     "raw": 11,
-     "accepted": 2
+     "raw": 5,
+     "accepted": 4
     },
     "stage data engineering PFE": {
      "raw": 0,
      "accepted": 0
     },
     "stage big data": {
-     "raw": 5,
-     "accepted": 2
+     "raw": 4,
+     "accepted": 0
     },
     "stage ETL": {
      "raw": 0,
      "accepted": 0
     },
     "stage data analyst": {
-     "raw": 46,
-     "accepted": 12
+     "raw": 33,
+     "accepted": 9
     },
     "stage business intelligence": {
-     "raw": 11,
-     "accepted": 2
+     "raw": 8,
+     "accepted": 1
     },
     "stage data scientist": {
-     "raw": 31,
+     "raw": 25,
      "accepted": 0
     },
     "stage machine learning": {
-     "raw": 90,
-     "accepted": 7
+     "raw": 82,
+     "accepted": 6
     },
     "stage ingénieur données": {
-     "raw": 8,
+     "raw": 6,
      "accepted": 0
     },
     "stage ingénieur data": {
-     "raw": 12,
+     "raw": 10,
      "accepted": 2
     },
     "stage power bi": {
-     "raw": 32,
-     "accepted": 2
+     "raw": 18,
+     "accepted": 0
     },
     "stage analytics engineer": {
-     "raw": 3,
+     "raw": 0,
      "accepted": 0
     },
     "stage data platform": {
-     "raw": 9,
+     "raw": 7,
      "accepted": 0
     },
     "stage intégration de données": {
-     "raw": 30,
-     "accepted": 1
+     "raw": 28,
+     "accepted": 2
     },
     "stage data quality": {
      "raw": 2,
@@ -225,23 +205,23 @@
      "accepted": 0
     },
     "stage gouvernance des données": {
-     "raw": 11,
+     "raw": 7,
      "accepted": 0
     },
     "stage décisionnel": {
-     "raw": 10,
+     "raw": 7,
      "accepted": 0
     },
     "data engineer intern": {
-     "raw": 20,
-     "accepted": 2
+     "raw": 14,
+     "accepted": 1
     },
     "data analyst intern": {
-     "raw": 30,
+     "raw": 23,
      "accepted": 0
     },
     "business intelligence intern": {
-     "raw": 33,
+     "raw": 22,
      "accepted": 0
     },
     "big data internship": {
@@ -249,31 +229,31 @@
      "accepted": 0
     }
    },
-   "label": "32 offres"
+   "label": "25 offres"
   },
   {
    "source": "Indeed",
    "region_id": "maroc",
    "region_label": "Maroc",
    "status": "success",
-   "raw_count": 25,
+   "raw_count": 22,
    "accepted_count": 4,
-   "rejected_count": 21,
+   "rejected_count": 18,
    "reject_reasons": {
-    "pas un stage": 6,
     "doublon": 8,
-    "aucun domaine": 7
+    "aucun domaine": 6,
+    "pas un stage": 4
    },
    "unknown_date_count": 0,
    "too_old_count": 0,
    "duplicate_count": 8,
    "pages_fetched": 23,
-   "duration_s": 8.9,
+   "duration_s": 7.9,
    "http_error": "",
    "note": "",
    "query_yield": {
     "stage data engineer": {
-     "raw": 1,
+     "raw": 0,
      "accepted": 0
     },
     "stage data engineering PFE": {
@@ -301,7 +281,7 @@
      "accepted": 0
     },
     "stage machine learning": {
-     "raw": 1,
+     "raw": 0,
      "accepted": 0
     },
     "stage ingénieur données": {
@@ -325,7 +305,7 @@
      "accepted": 0
     },
     "stage intégration de données": {
-     "raw": 5,
+     "raw": 4,
      "accepted": 1
     },
     "stage data quality": {
@@ -333,7 +313,7 @@
      "accepted": 0
     },
     "stage développeur python data": {
-     "raw": 2,
+     "raw": 1,
      "accepted": 0
     },
     "stage dataops": {
@@ -341,7 +321,7 @@
      "accepted": 0
     },
     "stage gouvernance des données": {
-     "raw": 3,
+     "raw": 2,
      "accepted": 0
     },
     "stage décisionnel": {
@@ -349,11 +329,11 @@
      "accepted": 0
     },
     "data engineer intern": {
-     "raw": 0,
+     "raw": 1,
      "accepted": 0
     },
     "data analyst intern": {
-     "raw": 0,
+     "raw": 1,
      "accepted": 0
     },
     "business intelligence intern": {
@@ -382,7 +362,7 @@
    "too_old_count": 0,
    "duplicate_count": 2,
    "pages_fetched": 19,
-   "duration_s": 10.3,
+   "duration_s": 12.7,
    "http_error": "",
    "note": "",
    "query_yield": {},
@@ -431,126 +411,126 @@
    "region_id": "maroc",
    "region_label": "Maroc",
    "status": "success",
-   "raw_count": 14,
-   "accepted_count": 5,
-   "rejected_count": 9,
+   "raw_count": 12,
+   "accepted_count": 4,
+   "rejected_count": 8,
    "reject_reasons": {
-    "pas un stage": 5,
-    "aucun domaine": 3,
-    "doublon": 1
+    "doublon": 4,
+    "pas un stage": 3,
+    "aucun domaine": 1
    },
-   "unknown_date_count": 5,
-   "too_old_count": 0,
-   "duplicate_count": 1,
-   "pages_fetched": 4,
-   "duration_s": 24.1,
-   "http_error": "",
-   "note": "",
-   "query_yield": {},
-   "label": "5 offres"
-  },
-  {
-   "source": "Stagiaires.ma",
-   "region_id": "france",
-   "region_label": "France",
-   "status": "not_applicable_region",
-   "raw_count": 0,
-   "accepted_count": 0,
-   "rejected_count": 0,
-   "reject_reasons": {},
-   "unknown_date_count": 0,
-   "too_old_count": 0,
-   "duplicate_count": 0,
-   "pages_fetched": 0,
-   "duration_s": 0.0,
-   "http_error": "",
-   "note": "source locale non activée pour France",
-   "query_yield": {},
-   "label": "Non applicable à France"
-  },
-  {
-   "source": "Stagiaires.ma",
-   "region_id": "maroc",
-   "region_label": "Maroc",
-   "status": "success",
-   "raw_count": 123,
-   "accepted_count": 11,
-   "rejected_count": 112,
-   "reject_reasons": {
-    "aucun domaine": 112
-   },
-   "unknown_date_count": 0,
-   "too_old_count": 0,
-   "duplicate_count": 0,
-   "pages_fetched": 38,
-   "duration_s": 76.8,
-   "http_error": "",
-   "note": "",
-   "query_yield": {},
-   "label": "11 offres"
-  },
-  {
-   "source": "Sites Maroc",
-   "region_id": "france",
-   "region_label": "France",
-   "status": "not_applicable_region",
-   "raw_count": 0,
-   "accepted_count": 0,
-   "rejected_count": 0,
-   "reject_reasons": {},
-   "unknown_date_count": 0,
-   "too_old_count": 0,
-   "duplicate_count": 0,
-   "pages_fetched": 0,
-   "duration_s": 0.0,
-   "http_error": "",
-   "note": "source locale non activée pour France",
-   "query_yield": {},
-   "label": "Non applicable à France"
-  },
-  {
-   "source": "Sites Maroc",
-   "region_id": "maroc",
-   "region_label": "Maroc",
-   "status": "success",
-   "raw_count": 32,
-   "accepted_count": 2,
-   "rejected_count": 30,
-   "reject_reasons": {
-    "page hors offre (liste, demande de stage…)": 24,
-    "aucun domaine": 2,
-    "doublon": 4
-   },
-   "unknown_date_count": 2,
+   "unknown_date_count": 4,
    "too_old_count": 0,
    "duplicate_count": 4,
+   "pages_fetched": 4,
+   "duration_s": 17.2,
+   "http_error": "",
+   "note": "",
+   "query_yield": {},
+   "label": "4 offres"
+  },
+  {
+   "source": "Stagiaires.ma",
+   "region_id": "france",
+   "region_label": "France",
+   "status": "not_applicable_region",
+   "raw_count": 0,
+   "accepted_count": 0,
+   "rejected_count": 0,
+   "reject_reasons": {},
+   "unknown_date_count": 0,
+   "too_old_count": 0,
+   "duplicate_count": 0,
+   "pages_fetched": 0,
+   "duration_s": 0.0,
+   "http_error": "",
+   "note": "source locale non activée pour France",
+   "query_yield": {},
+   "label": "Non applicable à France"
+  },
+  {
+   "source": "Stagiaires.ma",
+   "region_id": "maroc",
+   "region_label": "Maroc",
+   "status": "success",
+   "raw_count": 135,
+   "accepted_count": 13,
+   "rejected_count": 122,
+   "reject_reasons": {
+    "aucun domaine": 122
+   },
+   "unknown_date_count": 0,
+   "too_old_count": 0,
+   "duplicate_count": 0,
+   "pages_fetched": 26,
+   "duration_s": 55.7,
+   "http_error": "",
+   "note": "",
+   "query_yield": {},
+   "label": "13 offres"
+  },
+  {
+   "source": "Sites Maroc",
+   "region_id": "france",
+   "region_label": "France",
+   "status": "not_applicable_region",
+   "raw_count": 0,
+   "accepted_count": 0,
+   "rejected_count": 0,
+   "reject_reasons": {},
+   "unknown_date_count": 0,
+   "too_old_count": 0,
+   "duplicate_count": 0,
+   "pages_fetched": 0,
+   "duration_s": 0.0,
+   "http_error": "",
+   "note": "source locale non activée pour France",
+   "query_yield": {},
+   "label": "Non applicable à France"
+  },
+  {
+   "source": "Sites Maroc",
+   "region_id": "maroc",
+   "region_label": "Maroc",
+   "status": "success",
+   "raw_count": 37,
+   "accepted_count": 1,
+   "rejected_count": 36,
+   "reject_reasons": {
+    "page hors offre (liste, demande de stage…)": 26,
+    "aucun domaine": 2,
+    "doublon": 8
+   },
+   "unknown_date_count": 1,
+   "too_old_count": 0,
+   "duplicate_count": 8,
    "pages_fetched": 5,
-   "duration_s": 6.6,
+   "duration_s": 10.8,
    "http_error": "",
    "note": "",
    "query_yield": {
-    "stage PFE big data Maroc": {
-     "raw": 6,
+    "stage PFE machine learning Maroc": {
+     "raw": 7,
      "accepted": 1
     },
-    "stage PFE ETL Maroc": {
-     "raw": 6,
-     "accepted": 0
-    },
-    "stage PFE data analyst Maroc": {
+    "stage PFE ingénieur données Maroc": {
      "raw": 7,
      "accepted": 0
     },
-    "stage PFE business intelligence Maroc": {
-     "raw": 6,
-     "accepted": 1
+    "stage PFE data engineer Maroc": {
+     "raw": 9,
+     "accepted": 0
     },
-    "stage PFE data scientist Maroc": {
+    "stage PFE data engineering Maroc": {
+     "raw": 7,
+     "accepted": 0
+    },
+    "stage PFE big data Maroc": {
      "raw": 7,
      "accepted": 0
     }
    },
-   "label": "2 offres"
+   "label": "1 offre"
   },
   {
    "source": "Postule.ma",
@@ -576,84 +556,84 @@
    "region_id": "maroc",
    "region_label": "Maroc",
    "status": "success",
-   "raw_count": 856,
-   "accepted_count": 6,
-   "rejected_count": 850,
+   "raw_count": 790,
+   "accepted_count": 8,
+   "rejected_count": 782,
    "reject_reasons": {
-    "pas un stage": 749,
-    "aucun domaine": 85,
-    "plus de 7 jours": 16
+    "pas un stage": 675,
+    "aucun domaine": 93,
+    "plus de 7 jours": 14
    },
    "unknown_date_count": 0,
-   "too_old_count": 16,
+   "too_old_count": 14,
    "duplicate_count": 0,
-   "pages_fetched": 15,
-   "duration_s": 27.8,
+   "pages_fetched": 36,
+   "duration_s": 58.8,
    "http_error": "",
    "note": "",
    "query_yield": {},
-   "label": "6 offres"
+   "label": "8 offres"
   },
   {
    "source": "Welcome to the Jungle",
    "region_id": "france",
    "region_label": "France",
    "status": "success",
-   "raw_count": 4514,
-   "accepted_count": 416,
-   "rejected_count": 4098,
+   "raw_count": 4792,
+   "accepted_count": 438,
+   "rejected_count": 4354,
    "reject_reasons": {
-    "aucun domaine": 4098
+    "aucun domaine": 4354
    },
-   "unknown_date_count": 416,
+   "unknown_date_count": 438,
    "too_old_count": 0,
    "duplicate_count": 0,
    "pages_fetched": 10,
-   "duration_s": 6.6,
+   "duration_s": 8.6,
    "http_error": "",
    "note": "",
    "query_yield": {},
-   "label": "416 offres"
+   "label": "438 offres"
   },
   {
    "source": "Welcome to the Jungle",
    "region_id": "maroc",
    "region_label": "Maroc",
    "status": "empty",
-   "raw_count": 10,
+   "raw_count": 13,
    "accepted_count": 0,
-   "rejected_count": 10,
+   "rejected_count": 13,
    "reject_reasons": {
-    "aucun domaine": 10
+    "aucun domaine": 13
    },
    "unknown_date_count": 0,
    "too_old_count": 0,
    "duplicate_count": 0,
    "pages_fetched": 0,
-   "duration_s": 0.5,
+   "duration_s": 0.7,
    "http_error": "",
    "note": "",
    "query_yield": {},
-   "label": "0 accepté / 10 reçus"
+   "label": "0 accepté / 13 reçus"
   },
   {
    "source": "SmartRecruiters",
    "region_id": "france",
    "region_label": "France",
    "status": "success",
-   "raw_count": 1145,
+   "raw_count": 1143,
    "accepted_count": 6,
-   "rejected_count": 1139,
+   "rejected_count": 1137,
    "reject_reasons": {
     "aucun domaine": 58,
     "pas un stage": 1015,
-    "plus de 45 jours": 66
+    "plus de 45 jours": 64
    },
    "unknown_date_count": 0,
-   "too_old_count": 66,
+   "too_old_count": 64,
    "duplicate_count": 0,
-   "pages_fetched": 18,
-   "duration_s": 5.6,
+   "pages_fetched": 16,
+   "duration_s": 5.8,
    "http_error": "",
    "note": "",
    "query_yield": {},
@@ -676,7 +656,7 @@
    "too_old_count": 4,
    "duplicate_count": 0,
    "pages_fetched": 8,
-   "duration_s": 1.5,
+   "duration_s": 2.1,
    "http_error": "",
    "note": "",
    "query_yield": {},

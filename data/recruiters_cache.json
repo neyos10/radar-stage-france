@@ -280,6 +280,73 @@
     ]
    }
   },
+  "betclic|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-09T11:21:38+00:00",
+   "company": "Betclic",
+   "country": "France",
+   "last_attempt_at": "2026-12-09T11:21:38+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-14T11:21:38+00:00",
+   "people": [],
+   "queries": [
+    "Betclic recrutement stage France",
+    "Betclic talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Betclic",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.findinternship.ai/internships/france/stage-assistant-directeur-artistique-f-h-betclic-group-1n94"
+     },
+     {
+      "status": "ok",
+      "url": "https://lesjoiesducode.fr/emploi/stage-data-scientist-betclic-group-bordeaux-1269"
+     },
+     {
+      "status": "ok",
+      "url": "https://lesjoiesducode.fr/emploi/stage-product-owner-betclic-group-bordeaux-1270"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://eurojobs.ai/jobs/companies/betclic-group"
+     },
+     {
+      "status": "ok",
+      "url": "https://lesjoiesducode.fr/emploi/stage-data-analytics-betclic-group-bordeaux-1267"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/75193735.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.parlayjobs.com/jobs/stage-app-releaser-f-m-4f3a22a3"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128.html"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Betclic recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Betclic talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "canal|france": {
    "attempts": 0,
    "career_site": {
@@ -700,6 +767,105 @@
      {
       "query": "KERSIA talent acquisition France",
       "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "mercure it|maroc": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-09T11:21:38+00:00",
+   "company": "Mercure IT",
+   "country": "Maroc",
+   "last_attempt_at": "2026-12-09T11:21:38+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-14T11:21:38+00:00",
+   "people": [],
+   "queries": [
+    "Mercure IT recrutement stage Maroc",
+    "Mercure IT talent acquisition Maroc"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Mercure IT",
+    "country": "Maroc",
+    "pages": [
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DVerXuJjqrF"
+     },
+     {
+      "status": "ok",
+      "url": "https://lestalents.ma/entreprises/mercure-it"
+     },
+     {
+      "status": "ok",
+      "url": "https://stage.ma/entreprises/mercure-industrie"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.novojob.com/entreprise/mercure-industrie/offres-d-emploi"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stagiaires.ma/entreprises/15376-accor-maroc-risma-sofitel-novotel-mercure-ibis-mgallery-stage-emploi"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.accor.com/fr/fr/jobs"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/stagiaires.ma/posts/vous-%C3%AAtes-%C3%A0-la-recherche-dun-stage-ou-dune-premi%C3%A8re-exp%C3%A9rience-professionnelle-d/1439355774900624"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://fr.jooble.org/emploi-hotel-mercure/%C3%A0-l%27%C3%A9tranger"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stagiaires.ma/entreprises/1412915-mercure-it"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talentstaff.ma/en"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://sqli.com/fr-fr/carriere/nos-offres-demploi/senior-it-talent-acquisition-5613"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://drh.ma/poste/talent-acquisition-specialist-it-econocom-maroc-sale-al-jadida"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://casablanca.ma.expertini.com/job/talent-acquisition-consultant-casablanca-interface-be195419ce1d"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://drh.ma/poste/talent-acquisition-specialist-it-rpo-econocom-maroc-sala-al-jadida-rabat"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobsquare.ma/blog/blog/cabinets-recrutement-chasseurs-tetes-talent-acquisition-maroc"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://ai.nextdata.ma/offres"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Mercure IT recrutement stage Maroc",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Mercure IT talent acquisition Maroc",
+      "status": "8 résultats"
      }
     ],
     "rejected": []
@@ -1604,5 +1770,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-08T23:53:21+00:00"
+ "updated_at": "2026-12-09T11:21:38+00:00"
 }
