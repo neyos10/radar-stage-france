@@ -1,17 +1,4 @@
 {
- "https://www.stagiaires.ma/stage-emploi-maroc/8472-vendeuse": {
-  "lastmod": "2026-12-02T23:50:02+00:00",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Flormar",
-   "country": "MA",
-   "date": "2026-12-02T23:50:02.632Z",
-   "description": "Offre de stage pour une vendeuse motivée à Casablanca-Settat. Accueil client, conseil et gestion de caisse. Postulez via la plateforme. Offre de stage : Vendeuse Nous recherchons une vendeuse motivée pour rejoindre notre équipe. Accueil et conseil de la clientèle Mise en valeur des produits Gestion de la caisse Pour postuler, merci de nous contacter via la plateforme.",
-   "employment_type": "FULL_TIME",
-   "title": "Vendeuse",
-   "valid_through": "2027-01-01T23:50:02.632Z"
-  }
- },
  "https://www.stagiaires.ma/stage-emploi-maroc/8473-developpeur-junior-stage-pre-embauche-h-f": {
   "lastmod": "2026-12-03T06:03:22+00:00",
   "posting": {
@@ -23,6 +10,19 @@
    "employment_type": "INTERN",
    "title": "Développeur Junior – Stage pré-embauche (H/F)",
    "valid_through": "2027-01-02T06:03:22.115Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8475-offre-de-stage-remunere-assurances-lyazidi": {
+  "lastmod": "2026-12-03T06:03:31+00:00",
+  "posting": {
+   "city": "Rabat",
+   "company": "ASSURANCES LYAZIDI",
+   "country": "MA",
+   "date": "2026-12-03T06:03:31.476Z",
+   "description": "Assurances Lyazidi recrute des stagiaires rémunérés à Rabat pour ses départements Systèmes d'information et Comptabilité & Finance. Profil : formation en informatique, comptabilité ou finance, sérieux, motivé et esprit d'équipe. Stage en présentiel avec une expérience professionnelle enrichissante. Postulez via la plateforme. À propos du stage Dans le cadre du renforcement de ses équipes, Assurances Lyazidi recrute des stagiaires rémunérés pour les départements suivants : Département des systèmes d'information Département Comptabilité & Finance Profil recherché Formation en informatique, comptabilité ou finance. Sérieux(se), motivé(e) et dynamique. Sens de l'organisation et esprit d'équipe. Envie d'apprendre et de développer ses compétences professionnelles. Informations pratiques Lieu : Rabat Type de stage : Stage rémunéré Modalité : En présentiel Candidature Merci d'adresser votre CV via la plateforme. Rejoignez-nous et bénéficiez d'une expérience professionnelle enrichissante au sein de nos équipes !",
+   "employment_type": "INTERN",
+   "title": "Offre de stage rémunéré – Assurances Lyazidi",
+   "valid_through": "2027-01-02T06:03:31.476Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8477-stage-pfe-modelisation-du-risque-de-contrepartie-sur-les-operations-de-marche-cva-dva-et-xva": {
@@ -75,6 +75,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire commercial",
    "valid_through": "2027-01-02T06:04:55.008Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8481-stagiaire-technicien-en-electronique-mecatronique": {
+  "lastmod": "2026-12-03T06:05:30+00:00",
+  "posting": {
+   "city": "Tanger",
+   "company": "COMPANIAMED",
+   "country": "MA",
+   "date": "2026-12-03T06:05:30.344Z",
+   "description": "Offre de stage de pré-embauche rémunéré à Tanger pour un Technicien Spécialisé en Électronique ou Mécatronique. Missions : câblage, installation de systèmes électroniques et domotiques, configuration, programmation KNX, tests et diagnostics. Profil : diplôme TS, connaissances en électronique, lecture de schémas, notions en domotique appréciées. Jeunes diplômés acceptés. Recrutement en CDI à l'issue du stage sous réserve de validation. Postuler via la plateforme. Offre de recrutement – Stage de pré-embauche rémunéré Dans le cadre du développement de notre activité à Tanger, nous recherchons un Technicien Spécialisé en Électronique ou en Mécatronique pour un stage de pré-embauche rémunéré. Profil recherché Diplôme de Technicien Spécialisé en Électronique ou en Mécatronique. Bonnes connaissances en électronique. Capacité à lire et comprendre les schémas techniques. Des notions en domotique seraient un atout. Sérieux, rigueur, autonomie et esprit d'équipe. Jeunes diplômés acceptés. Missions principales Participer au câblage et au raccordement des équipements. Aider à l'installation des systèmes électroniques et domotiques. Participer à la configuration des équipements. Contribuer à la programmation des systèmes d'automatisation et de domotique KNX. Effectuer des tests, diagnostics et recherches de solutions techniques. Conditions et avantages Poste basé à Tanger. Stage de pré-embauche rémunéré. Formation et accompagnement technique. Recrutement en CDI à l'issue du stage, sous réserve de validation. Pour postuler Envoyez votre candidature via la plateforme. Objet : Candidature – Technicien Électronique / Mécatronique.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Technicien en Électronique / Mécatronique",
+   "valid_through": "2027-01-02T06:05:30.344Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8482-stagiaire-en-account-management-6-mois": {
@@ -168,6 +181,19 @@
    "valid_through": "2027-01-02T06:09:41.768Z"
   }
  },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8493-stagiaire-rh": {
+  "lastmod": "2026-12-03T06:09:58+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Tractafric Equipment",
+   "country": "MA",
+   "date": "2026-12-03T06:09:58.094Z",
+   "description": "Tractafric Equipment, acteur majeur en Afrique dans la vente et maintenance d'équipements industriels, recrute un(e) Stagiaire en Ressources Humaines et Administration à Casablanca. Missions : suivi administratif des dossiers du personnel, gestion des documents RH, suivi des absences et congés, classement et archivage, support à l'équipe RH. Profil : étudiant(e) Bac+2 à Bac+5 en GRH, maîtrise bureautique, organisation, rigueur, dynamisme et esprit d'équipe. À propos de Tractafric Equipment Tractafric Equipment est un acteur majeur en Afrique dans la vente et la maintenance d'équipements industriels, BTP et de manutention. Filiale du groupe Optorg, Tractafric bénéficie d'un savoir-faire reconnu depuis plus de 80 ans, avec un large réseau de partenaires et de clients à travers le continent. Notre mission : accompagner les professionnels dans leurs projets grâce à des solutions fiables, un service de qualité et une expertise de proximité. Dans le cadre du développement de notre activité, nous sommes à la recherche d'un(e) Stagiaire en Ressources Humaines et Administration pour rejoindre notre équipe à Casablanca. Missions principales Assurer le suivi administratif des dossiers du personnel. Participer à la gestion des documents administratifs RH. Contribuer au suivi des absences, congés et pointages. Assurer le classement et l'archivage des dossiers. Apporter un support à l'équipe RH dans ses activités quotidiennes. Profil recherché Étudiant(e) en Bac+2 à Bac+5 en Gestion des Ressources Humaines ou équivalent. Bonne maîtrise des outils bureautiques (Word, Excel). Sens de l'organisation et rigueur. Dynamisme, discrétion et esprit d'équipe. Bonnes capacités de communication. Stage basé à Casablanca",
+   "employment_type": "INTERN",
+   "title": "Stagiaire RH",
+   "valid_through": "2027-01-02T06:09:58.094Z"
+  }
+ },
  "https://www.stagiaires.ma/stage-emploi-maroc/8494-stage-pfe-bac-2-a-bac-5-architecte-reseaux-telecom": {
   "lastmod": "2026-12-03T06:10:33+00:00",
   "posting": {
@@ -192,6 +218,32 @@
    "employment_type": "INTERN",
    "title": "Stage PFE - Modèles décisionnels basés sur l'IA",
    "valid_through": "2027-01-02T06:11:07.463Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8496-assistante-dentaire-poste-urgent": {
+  "lastmod": "2026-12-03T06:11:47+00:00",
+  "posting": {
+   "city": "Marrakech",
+   "company": "Cabinet Dentaire Dr AIT ADDI Rachid",
+   "country": "MA",
+   "date": "2026-12-03T06:11:47.959Z",
+   "description": "Le Cabinet Dentaire Dr AIT ADDI Rachid à Marrakech recherche une assistante dentaire sérieuse et motivée pour un poste urgent à temps plein ou en stage. Vous serez formée au sein du cabinet par un médecin dentiste expérimenté en formation et enseignement, dans le respect des règles d'hygiène et d'asepsie selon les normes internationales. Rémunération entre 1 500 et 3 000 DH par mois. Poste en présentiel à Massira 1 C, Marrakech. La proximité du lieu de résidence est fortement appréciée. Postulez via la plateforme. À propos du poste Le Cabinet Dentaire Dr AIT ADDI Rachid, spécialisé en orthodontie, Invisalign, implants, facettes dentaires, parodontologie et soins dentaires, recherche une assistante dentaire sérieuse et motivée pour un poste à pourvoir en urgence. Missions et formation La candidate retenue sera formée au sein de notre cabinet par un médecin dentiste expérimenté en formation et en enseignement. La formation couvre le respect des règles d'hygiène et d'asepsie selon les normes internationales. Profil recherché Sérieuse, motivée et impliquée La proximité du lieu de résidence est fortement appréciée Lieu du poste Le cabinet est situé à Massira 1 C, avenue Al Kantra, Résidence Al Rayan, 4ème étage, n° 19, Marrakech. Poste en présentiel. Conditions Type d'emploi : Temps plein, Stage Rémunération : 1 500,00 DH à 3 000,00 DH par mois Si vous êtes intéressée, postulez directement via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Assistante Dentaire - Poste Urgent",
+   "valid_through": "2027-01-02T06:11:47.959Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8498-e-retail-content-specialist-h-f-cdd": {
+  "lastmod": "2026-12-03T06:13:19+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Laboratoires Pierre Fabre",
+   "country": "MA",
+   "date": "2026-12-03T06:13:19.034Z",
+   "description": "Les Laboratoires Pierre Fabre recrutent un E-Retail Content Specialist (H/F) en CDD à Casablanca. Vous serez responsable de la création, de l’optimisation et de la gestion des contenus produits sur les plateformes e-commerce. Bac+3 à Bac+5 en marketing digital, 2 ans d’expérience, maîtrise du français, de l’arabe et de l’anglais professionnel. Rejoignez une entreprise engagée pour un impact scientifique et humain. Qui sommes-nous ? Nous sommes les Laboratoires Pierre Fabre, leader mondial qui allie expertise pharmaceutique et dermo-cosmétique pour accompagner les consommateurs et les patients à chaque étape de leur parcours de soins. Notre portefeuille compte plusieurs franchises médicales et marques internationales dont Eau thermale Avène, Ducray, A-Derma, Klorane, René Furterer et Pierre Fabre Oral Care. En nous rejoignant, vous intégrez une entreprise riche de sens, où la dimension humaine est essentielle. Vous devenez acteur du \"We Care Movement\", un mouvement qui valorise l'excellence et l'innovation au sein d'équipes passionnées. Ensemble, nous repoussons les limites de la science pour unir santé et beauté au bénéfice de tous, car à chaque fois que nous prenons soin d’une seule personne, nous rendons le monde meilleur. Présents dans 120 pays et une équipe de plus de 10 000 collaborateurs, nous sommes fiers de créer un impact scientifique et humain, aujourd'hui et demain ! Si prendre soin est au cœur de vos valeurs, rejoignez les Laboratoires Pierre Fabre et devenez un acteur clé du \"We Care Movement\". Qui êtes-vous ? Le candidat idéal pour la position de E-Retail Content Specialist (H/F) - CDD sera responsable de la création, de l’optimisation et de la gestion des contenus produits sur les plateformes de vente en ligne afin d'améliorer la visibilité de nos produits, l'expérience client et les ventes. Responsabilités Mettre à jour et enrichir les pages produits conformément aux directives des marques/HQ Suivre la présence et la disponibilité des références produits (SKU) sur les sites des partenaires e-retail. Coordonner les mises en ligne des produits, des pages marques et des espaces dédiés aux marques (Brand Stores/Corners). Participer à la mise en place des animations commerciales e-retail et préparer les contenus nécessaires aux campagnes Retail Media, en coordination avec la personne chargée du média Contrôler la qualité et la conformité des contenus : textes, assets, caractéristiques et informations produits. Tenir à jour un suivi par partenaire : contenus disponibles, mises en ligne, anomalies et corrections à effectuer. Produire les reportings de performance E-Retail Content / Media et proposer des pistes d’amélioration. Qualifications Bac+3 à Bac+5 en marketing digital, e-commerce, communication digitale Français & Arabe courants Anglais professionnel, pour comprendre les directives et échanger avec les équipes e-retail du HQ 2 ans d'expérience dans une position similaire, une première expérience en stage dans le e-commerce ou le contenu digital est appréciée. Bonne connaissance du e-commerce et des composantes d’une fiche produit. Capacités rédactionnelles et maîtrise des bases du référencement naturel appliqué aux contenus produits. Excellente maîtrise d’Excel ou de Google Sheets pour le suivi des références et des performances. Familiarité avec les interfaces de gestion de contenus e-commerce avec une connaissance des outils CMS et PIM. Capacité à adapter les visuels et les contenus aux contraintes des plateformes à travers des outils comme Adobe, Canva… Etc. Compréhension des indicateurs de qualité des contenus et de performance e-retail. Vos atouts pour réussir Organisation et respect des délais. Esprit d’équipe et qualité d’écoute. Rigueur et attention aux détails. Esprit d’analyse et capacité de synthèse. Aisance dans la coordination avec plusieurs interlocuteurs. Curiosité et capacité d’apprentissage. 📍 Poste basé à Casablanca - MAROC. La première richesse des Laboratoires Pierre Fabre, sont les femmes e",
+   "employment_type": "TEMPORARY",
+   "title": "E-Retail Content Specialist (H/F) CDD",
+   "valid_through": "2027-01-02T06:13:19.034Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8499-offre-de-stage-logistique-supply-chain-internationale": {
@@ -233,6 +285,19 @@
    "valid_through": "2027-01-02T06:14:20.494Z"
   }
  },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8502-offre-de-stage-technicien-ne-de-cablage-electrique": {
+  "lastmod": "2026-12-03T06:14:26+00:00",
+  "posting": {
+   "city": "Rabat",
+   "company": "SEWT GROUP",
+   "country": "MA",
+   "date": "2026-12-03T06:14:26.183Z",
+   "description": "Stage pour Technicien(ne) de câblage électrique à Rabat chez SEWT GROUP. Formation BAC + 2 en électricité, automatisme, électronique ou énergies renouvelables. Expérience d'un an appréciée. Compétences : lecture de schémas électriques, normes de câblage, tests, normes QSE, rigueur et travail en équipe. Profil recherché Formation : BAC + 2 en électricité, automatisme, électronique ou énergies renouvelables. Une expérience d'une année dans un poste similaire est souhaitable. Compétences demandées Lecture de schémas électriques Connaissance des normes de câblage Réalisation de tests Respect des normes QSE Bonne rigueur Travail en équipe",
+   "employment_type": "INTERN",
+   "title": "Offre de stage – Technicien(ne) de câblage électrique",
+   "valid_through": "2027-01-02T06:14:26.183Z"
+  }
+ },
  "https://www.stagiaires.ma/stage-emploi-maroc/8503-stage-en-administration-et-gestion-documentaire-academie-renault-industrie": {
   "lastmod": "2026-12-03T06:16:11+00:00",
   "posting": {
@@ -246,6 +311,19 @@
    "valid_through": "2027-01-02T06:16:11.597Z"
   }
  },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8505-assistant-administratif": {
+  "lastmod": "2026-12-03T06:18:05+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Neo Expertise",
+   "country": "MA",
+   "date": "2026-12-03T06:18:05.313Z",
+   "description": "Notre cabinet recherche un(e) assistant(e) administratif(ve) à Casablanca pour un stage pré-embauche. Missions : gestion et suivi administratif des dossiers clients, échanges par email et téléphone, facturation et relances, reporting. Profil Bac+2 à Bac+5 en gestion, administration, finance ou commerce, excellente maîtrise du français, aisance téléphonique et bonne maîtrise d'Excel. Rejoignez une équipe dynamique au contact d'une clientèle française. Contexte Dans le cadre du développement de nos activités auprès d'une clientèle basée en France, notre cabinet recherche un(e) assistant(e) administratif(ve) pour renforcer son équipe. Vos principales missions Assurer la gestion et le suivi administratif des dossiers clients. Gérer les échanges avec les clients par email et par téléphone. Traiter les demandes clients et assurer leur suivi. Participer au suivi de la facturation, des règlements et des relances clients. Mettre à jour les informations dans les différents outils de gestion. Assurer la coordination avec les différents interlocuteurs internes et externes. Préparer les tableaux de suivi et les reportings d'activité. Profil recherché Formation Bac+2 à Bac+5 en gestion, administration, finance, commerce ou équivalent. Excellente maîtrise du français, à l'oral comme à l'écrit (indispensable). Très bonnes capacités rédactionnelles et aisance téléphonique. Bonne maîtrise d'Excel et des outils bureautiques. Sens du service client et bonnes qualités relationnelles. Rigueur, autonomie, réactivité et sens de l'organisation. Capacité à gérer plusieurs dossiers simultanément. Lieu Casablanca Type d'offre Stage pré-embauche. Vous appréciez le contact client, le travail en équipe et la diversité des missions administratives ? Vous souhaitez mettre en pratique vos compétences et acquérir une expérience professionnelle auprès d'une clientèle française ? Nous vous invitons à nous transmettre votre candidature via la plateforme en joignant votre CV.",
+   "employment_type": "INTERN",
+   "title": "Assistant administratif",
+   "valid_through": "2027-01-02T06:18:05.313Z"
+  }
+ },
  "https://www.stagiaires.ma/stage-emploi-maroc/8507-developpeur-junior-stage-pre-embauche-h-f": {
   "lastmod": "2026-12-03T07:06:40+00:00",
   "posting": {
@@ -257,6 +335,19 @@
    "employment_type": "INTERN",
    "title": "Développeur Junior – Stage pré-embauche (H/F)",
    "valid_through": "2027-01-02T07:06:40.908Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8508-etudiant-e-en-architecture-maitrisant-archicad": {
+  "lastmod": "2026-12-03T07:12:24+00:00",
+  "posting": {
+   "city": "Marrakech",
+   "company": "Atelier H",
+   "country": "MA",
+   "date": "2026-12-03T07:12:24.887Z",
+   "description": "Stage en présentiel à Marrakech pour étudiant(e) en 6ᵉ année d'architecture. Maîtrise d'Archicad requise pour dessin 2D et modélisation 3D. Disponibilité rapide souhaitée. Candidature via la plateforme avec CV et portfolio. Mission de stage Nous recherchons un(e) étudiant(e) en 6ᵉ année d'architecture pour un stage en présentiel à Marrakech. Profil recherché Étudiant(e) en 6ᵉ année d'architecture Bonne maîtrise d'Archicad en dessin 2D et en modélisation 3D Disponibilité rapide pour un stage en présentiel à Marrakech Modalités de candidature Pour postuler, merci d'envoyer votre CV et un portfolio présentant une sélection de vos travaux via la plateforme. Lieu du poste : En présentiel",
+   "employment_type": "INTERN",
+   "title": "Étudiant(e) en architecture maîtrisant Archicad",
+   "valid_through": "2027-01-02T07:12:24.887Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8509-assistante-de-direction-comptable": {
@@ -283,6 +374,19 @@
    "employment_type": "INTERN",
    "title": "Stage – Assistant(e) E-commerce & Création de contenu",
    "valid_through": "2027-01-02T11:38:11.684Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8516-stagiaire-fiscalite-intern-vialto-morocco-casablanca": {
+  "lastmod": "2026-12-04T07:05:09+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Vialto",
+   "country": "MA",
+   "date": "2026-12-04T07:05:09.284Z",
+   "description": "Vialto, leader mondial du travail international, recrute un Stagiaire Fiscalité pour son bureau de Casablanca. Stage rémunéré de 5 à 6 mois (janvier-juillet 2027) en 100% présentiel. Missions : conformité fiscale quotidienne en mobilité internationale, préparation de calculs d'impôts et déclarations. Profil : étudiant en 5e année, bilingue français-anglais, analytique et proactif. Formation pratique et opportunités de carrière dans un environnement international. À propos de Vialto Rejoignez le leader mondial du travail international. Vialto aide les organisations de premier plan à identifier, développer et exécuter leurs priorités en matière de main-d'œuvre en toute confiance. Nos domaines d'expertise incluent la fiscalité internationale, l'immigration, les récompenses, le conseil et Vialto Private. Notre équipe est la référence pour naviguer dans les complexités de la conformité transfrontalière et des stratégies de main-d'œuvre. Nous recherchons des personnes sur lesquelles nos clients et les collaborateurs en mobilité peuvent compter pour apporter des solutions claires à des problèmes complexes. Pour être les meilleurs dans notre domaine, nous cultivons une culture dynamique et hautement collaborative qui stimule la croissance de nos collaborateurs. Nous vous invitons à poser des questions avec audace, à apprendre en profondeur et à grandir sans limites avec nous. Vous travaillerez aux côtés d'experts reconnus, en façonnant des solutions centrées sur les personnes et portées par la technologie, qui dessinent l'avenir du travail. Nous aidons nos clients à atteindre leurs objectifs et à imaginer de nouvelles possibilités. Et nous pouvons en faire de même pour vous. Quelles que soient vos aspirations, Vialto peut vous aider à trouver votre voie. Description du poste Nous recherchons des personnes motivées et enthousiastes pour rejoindre notre équipe pour un stage rémunéré de cinq à six mois à notre bureau de Casablanca, de janvier à juillet 2027. Pendant ce stage, vous recevrez une formation pratique et acquerrez une expérience professionnelle précieuse en travaillant aux côtés de professionnels de la fiscalité et de l'immigration de Vialto Partners à différents niveaux. En tant que stagiaire, vous devrez : Assister sur la conformité fiscale quotidienne dans un contexte de mobilité internationale Préparer les calculs d'impôts, les feuilles de travail et les déclarations fiscales Fournir d'autres services de conformité fiscale Qualifications Formation : actuellement en cours d'obtention d'un diplôme de 5e année universitaire Désireux d'apprendre avec un fort esprit d'initiative et d'équipe Capacité à évoluer sous une forte pression et à respecter des délais serrés Maîtrise du français et de l'anglais, avec de bonnes compétences en lecture et en rédaction Excellentes compétences analytiques Maîtrise des applications informatiques Engagement à préserver la confidentialité des informations des clients, du personnel et du cabinet Responsable et proactif dans l'approche du travail Passionné par la croissance personnelle et professionnelle Informations complémentaires Rejoignez une équipe accueillante et solidaire de collègues et de spécialistes dévoués qui sont heureux de soutenir votre apprentissage et votre développement. Contribuez au développement d'outils et de processus de pointe tout en travaillant sur des projets intéressants dans un environnement international dynamique, avec des bureaux dans plus de 50 pays. Bénéficiez de programmes de formation internes personnalisés et d'opportunités de progression de carrière adaptées à vos aspirations. Faites partie d'une culture amicale et professionnelle qui valorise la collaboration, la créativité et l'initiative. Durée : cinq à six mois (janvier–juillet 2027). Lieu : Millennium Zenith Building, Casablanca, Maroc. Modalité de travail : 100 % sur site. Nous sommes un employeur offrant l'égalité des chances qui ne discrimine sur la base d'aucun statut légalement protégé. Veuillez not",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Fiscalité (Intern) – Vialto Morocco – Casablanca",
+   "valid_through": "2027-01-03T07:05:09.284Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8517-assistante-rh-mohammedia": {
@@ -660,6 +764,19 @@
    "employment_type": "INTERN",
    "title": "Web Designer",
    "valid_through": "2027-01-04T07:10:19.552Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8554-e-retail-content-specialist-junior-h-f-cdd": {
+  "lastmod": "2026-12-05T07:11:02+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Laboratoires Pierre Fabre",
+   "country": "MA",
+   "date": "2026-12-05T07:11:02.457Z",
+   "description": "Laboratoires Pierre Fabre recrute un E-Retail Content Specialist Junior (H/F) en CDD à Casablanca. Missions : créer, optimiser et gérer les contenus produits sur les plateformes e-commerce, suivre les SKU, coordonner les mises en ligne et produire des reportings. Profil Bac+3 à Bac+5 en marketing digital ou e-commerce, 2 ans d'expérience, français/arabe courants, anglais professionnel, maîtrise d'Excel et outils CMS/PIM. Rejoignez une entreprise internationale engagée dans la santé et la beauté. Qui sommes-nous ? Laboratoires Pierre Fabre, leader mondial alliant expertise pharmaceutique et dermo-cosmétique pour accompagner les consommateurs et les patients à chaque étape de leur parcours de soins. Notre portefeuille comprend plusieurs franchises médicales et marques internationales dont Eau thermale Avène, Ducray, A-Derma, Klorane, René Furterer et Pierre Fabre Oral Care. En nous rejoignant, vous intégrez une entreprise riche de sens, où la dimension humaine est essentielle. Vous devenez acteur du \"We Care Movement\", un mouvement qui valorise l'excellence et l'innovation au sein d'équipes passionnées. Ensemble, nous repoussons les limites de la science pour unir santé et beauté au bénéfice de tous. Présents dans 120 pays avec plus de 10 000 collaborateurs, nous sommes fiers de créer un impact scientifique et humain, aujourd'hui et demain ! Si prendre soin est au cœur de vos valeurs, rejoignez les Laboratoires Pierre Fabre et devenez un acteur clé du \"We Care Movement\". Qui êtes-vous ? Le candidat idéal pour la position de E-Retail Content Specialist Junior (H/F) - CDD sera responsable de la création, de l'optimisation et de la gestion des contenus produits sur les plateformes de vente en ligne afin d'améliorer la visibilité des produits, l'expérience client et les ventes. Responsabilités : Mettre à jour et enrichir les pages produits conformément aux directives des marques/HQ Suivre la présence et la disponibilité des références produits (SKU) sur les sites des partenaires e-retail Coordonner les mises en ligne des produits, des pages marques et des espaces dédiés aux marques (Brand Stores/Corners) Participer à la mise en place des animations commerciales e-retail et préparer les contenus nécessaires aux campagnes Retail Media, en coordination avec la personne chargée du média Contrôler la qualité et la conformité des contenus : textes, assets, caractéristiques et informations produits Tenir à jour un suivi par partenaire : contenus disponibles, mises en ligne, anomalies et corrections à effectuer Produire les reportings de performance E-Retail Content / Media et proposer des pistes d'amélioration Qualifications : Bac+3 à Bac+5 en marketing digital, e-commerce, communication digitale Français et arabe courants Anglais professionnel, pour comprendre les directives et échanger avec les équipes e-retail du HQ 2 ans d'expérience dans une position similaire, une première expérience en stage dans le e-commerce ou le contenu digital est appréciée Bonne connaissance du e-commerce et des composantes d'une fiche produit Capacités rédactionnelles et maîtrise des bases du référencement naturel appliqué aux contenus produits Excellente maîtrise d'Excel ou de Google Sheets pour le suivi des références et des performances Familiarité avec les interfaces de gestion de contenus e-commerce, connaissance des outils CMS et PIM Capacité à adapter les visuels et les contenus aux contraintes des plateformes via des outils comme Adobe, Canva, etc. Compréhension des indicateurs de qualité des contenus et de performance e-retail Vos atouts pour réussir : Organisation et respect des délais Esprit d'équipe et qualité d'écoute Rigueur et attention aux détails Esprit d'analyse et capacité de synthèse Aisance dans la coordination avec plusieurs interlocuteurs Curiosité et capacité d'apprentissage 📍 Poste basé à Casablanca - MAROC. La première richesse des Laboratoires Pierre Fabre sont les femmes et les hommes qui les composent , disait M. Pierre Fabre. Fie",
+   "employment_type": "TEMPORARY",
+   "title": "E-Retail Content Specialist Junior (H/F) - CDD",
+   "valid_through": "2027-01-04T07:11:02.457Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8555-offre-de-stage-assistant-production-qualite": {
@@ -1468,6 +1585,19 @@
    "valid_through": "2027-01-08T07:04:30.410Z"
   }
  },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8640-stages-pfe-et-pfa": {
+  "lastmod": "2026-12-09T07:05:10+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Accor",
+   "country": "MA",
+   "date": "2026-12-09T07:05:10.356Z",
+   "description": "Mercure (Accor) propose des stages PFE et PFA à Casablanca dans un SOC 24/7, l'audit, le pentest, la GRC et les fonctions support. Encadrant dédié, projets concrets et vivier de talents. Étudiants Bac+3 à Bac+5 en ingénierie, université ou commerce. Postulez avec CV, type de stage, domaine et disponibilités. Rejoignez Mercure pour votre projet de fin d'études Votre projet de fin d'études mérite un vrai terrain : des cas concrets, des équipes expertes et un encadrant qui prend le temps de transmettre. Chez Mercure, nos stagiaires travaillent au cœur d'un SOC opéré 24/7, de nos missions d'audit et de nos projets de gouvernance. Les domaines ouverts SOC : détection, analyse d'alertes, automatisation, threat hunting. Audit et Pentest : tests d'intrusion, audits techniques, outillage offensif. GRC : analyse de risques, ISO 27001, conformité. Fonctions support : commercial, IT, finance, achats, RH et administration. Ce que vous ferez Mener un projet concret, défini avec votre encadrant dès le début du stage. Travailler au quotidien aux côtés de nos équipes. Présenter vos résultats à l'équipe en fin de stage. Ce qu'on cherche chez vous Étudiant en Bac+3 à Bac+5, en école d'ingénieurs, à l'université ou en école de commerce, vous cherchez un stage PFE ou PFA. Vous êtes curieux, rigoureux et vous avez envie d'apprendre vite. Un projet personnel, un CTF, un club cyber ou une première certification est un vrai plus. Ce qu'on vous offre Un encadrant dédié et un suivi régulier. Un sujet utile, sur des cas concrets. Une porte d'entrée vers nos équipes : nos stagiaires rejoignent notre vivier de talents. Comment postuler Envoyez votre CV et précisez le type de stage, le domaine qui vous intéresse et vos dates de disponibilité. Nous étudions chaque candidature et revenons vers vous dans les meilleurs délais.",
+   "employment_type": "INTERN",
+   "title": "Stages PFE et PFA",
+   "valid_through": "2027-01-08T07:05:10.356Z"
+  }
+ },
  "https://www.stagiaires.ma/stage-emploi-maroc/8641-stage-pfe-moyens-generaux-groupe": {
   "lastmod": "2026-12-09T07:05:16+00:00",
   "posting": {
@@ -1611,6 +1741,32 @@
    "valid_through": "2027-01-08T07:10:59.586Z"
   }
  },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8657-stage-en-patisserie": {
+  "lastmod": "2026-12-09T07:11:52+00:00",
+  "posting": {
+   "city": "Rabat",
+   "company": "The Ritz-Carlton",
+   "country": "MA",
+   "date": "2026-12-09T07:11:52.251Z",
+   "description": "Stage en pâtisserie au sein du The Ritz-Carlton Hotel Company à Rabat. Poste sur site. Postulez via Stagiaires.ma pour découvrir les missions et rejoindre une équipe hôtelière de prestige. Stage en Pâtisserie Rejoignez l'équipe du The Ritz-Carlton Hotel Company, L.L.C. à Rabat pour un stage sur site en pâtisserie. Cette offre est proposée via la plateforme Stagiaires.ma. Pour postuler, veuillez utiliser les moyens de contact disponibles sur la plateforme. Les détails complémentaires sur les missions et prérequis seront communiqués par l'employeur via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stage en Pâtisserie",
+   "valid_through": "2027-01-08T07:11:52.251Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8658-stage-pfe-sales-b2b": {
+  "lastmod": "2026-12-09T07:12:11+00:00",
+  "posting": {
+   "city": "Maroc",
+   "company": "geteam",
+   "country": "MA",
+   "date": "2026-12-09T07:12:11.958Z",
+   "description": "geteam AI recrute un stagiaire PFE Sales B2B pour 6 mois, 100 % à distance. Vous serez formé à la prospection téléphonique B2B : recherche de contacts RH, appels, relances et mise à jour du CRM. Profil master en commerce, vente ou marketing, à l'aise au téléphone et en français. Sujet de mémoire basé sur des données commerciales réelles, accompagnement hebdomadaire et attestation de stage à la clé. Informations générales Durée : 6 mois Lieu : 100 % à distance Entreprise : geteam AI Qui sommes-nous ? geteam AI développe une IA vocale dédiée aux RH. Notre logiciel mène le premier entretien avec les candidats de l'entreprise, à l'oral, en darija, en français ou en anglais. Le recruteur fixe et valide les critères de chaque poste. L'IA pose les questions et relance lorsqu'une réponse reste floue. Chaque compte rendu relie chaque note à ce que le candidat a réellement dit, permettant au recruteur de vérifier le raisonnement avant de décider. La décision finale reste toujours au recruteur. Nous travaillons d'abord avec les équipes qui ont beaucoup de premiers entretiens à mener : industriels, cabinets de recrutement et d'intérim au Maroc. Chaque client est accompagné de près au démarrage. Vos missions Ce stage comprend une part importante d'appels et de relances. Vous serez formé et encadré avant de représenter geteam AI auprès des prospects. Rechercher les bons interlocuteurs dans les entreprises ciblées, en priorité les responsables RH et recrutement ; Appeler les standards pour obtenir le nom du bon contact, puis joindre la personne par une ligne professionnelle ; Présenter clairement la raison de l'appel, comprendre le contexte du prospect et proposer un rendez-vous lorsque le besoin est pertinent ; Effectuer les relances convenues par téléphone, LinkedIn ou e-mail, sans multiplier les canaux le même jour ; Préparer les rendez-vous et transmettre des notes complètes au responsable Sales & Marketing ; Tenir le CRM à jour après chaque action ; Recueillir les objections et tester des variantes de scripts validées ; Participer au suivi des contacts rencontrés lors de salons et forums emploi. Profil recherché Formation de niveau master en commerce, vente, marketing ou domaine proche ; Aisance au téléphone et capacité à garder un ton professionnel après plusieurs refus ; Très bon français oral et écrit ; la darija professionnelle est utile pour certains échanges ; Écoute, curiosité et capacité à poser des questions sans réciter un texte ; Méthode dans les relances et la mise à jour du CRM ; Respect strict de la confidentialité, de l'identité du contact et de son refus éventuel. Ce que nous offrons Une formation au produit, aux cibles et aux règles de prospection de geteam AI ; Des jeux de rôle et des retours sur les premiers appels ; Un sujet de mémoire fondé sur des données commerciales réelles et mesurables ; Un travail direct avec le responsable Sales & Marketing ; Une expérience complète de la prospection B2B, de la recherche du contact au rendez-vous ; Un point hebdomadaire fixe et un accompagnement pour le mémoire (méthode, données, relecture) ; Un stage 100 % à distance, avec des horaires organisés autour de vos cours ; Une attestation de stage en fin de parcours. Comment postuler Par e-mail : envoyez votre CV et un court message expliquant pourquoi vous êtes à l'aise avec un stage centré sur les appels, les relances et la mesure des résultats, avec pour objet « Candidature PFE Sales B2B – Prénom Nom » ; Sur LinkedIn : cliquez sur « Candidature simplifiée » sur cette offre. [Contacter via la plateforme]",
+   "employment_type": "INTERN",
+   "title": "Stage PFE Sales B2B",
+   "valid_through": "2027-01-08T07:12:11.958Z"
+  }
+ },
  "https://www.stagiaires.ma/stage-emploi-maroc/8659-stage-fin-d-etudes-full-stack-developer-angular-spring-boot-node-js-securite-applicative-m-f": {
   "lastmod": "2026-12-09T07:12:55+00:00",
   "posting": {
@@ -1648,6 +1804,19 @@
    "employment_type": "INTERN",
    "title": "PFE Projet 2027",
    "valid_through": "2027-01-08T07:13:04.483Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8664-stagiaire-communication-gestion-des-reseaux-sociaux": {
+  "lastmod": "2026-12-09T07:13:33+00:00",
+  "posting": {
+   "city": "Temara",
+   "company": "RYTHMEX",
+   "country": "MA",
+   "date": "2026-12-09T07:13:33.658Z",
+   "description": "RYTHMEX recrute un(e) stagiaire en communication et gestion des réseaux sociaux à Témara (Rabat) pour une durée de 3 à 6 mois, début janvier 2027. Stage non rémunéré. Missions : animer Instagram, Facebook, LinkedIn et TikTok, créer des contenus, gérer le calendrier éditorial, rédiger des textes, interagir avec la communauté et suivre les statistiques. Profil : étudiant(e) en communication ou marketing digital, maîtrise de Canva, bonne plume en français, créatif(ve) et autonome. candidature avec CV et exemples de contenus. À propos du stage RYTHMEX, spécialisée dans la conception et la fabrication de tenues sportives pour la gymnastique, renforce son équipe et recherche un(e) stagiaire créatif(ve) et motivé(e) pour développer sa présence en ligne. Lieu : Témara (Rabat) Durée : 3 à 6 mois Démarrage : début janvier 2027 Rémunération : stage non rémunéré Vos missions Gérer et animer les comptes Instagram, Facebook, LinkedIn et TikTok Créer des contenus : posts, stories, reels, visuels et vidéos courtes Construire et suivre le calendrier éditorial Rédiger des textes accrocheurs et adaptés à chaque plateforme Interagir avec la communauté (commentaires et messages) Suivre les statistiques et proposer des pistes d'amélioration Participer aux campagnes de lancement des collections Profil recherché Étudiant(e) en communication, marketing digital ou équivalent Très à l'aise avec les réseaux sociaux et leurs tendances Maîtrise de Canva (CapCut, Photoshop ou Premiere est un plus) Bonne plume en français (l'anglais est un plus) Créatif(ve), organisé(e), autonome et force de proposition Intérêt pour le sport, la mode ou le textile apprécié Ce que nous offrons Une vraie expérience terrain au sein d'une entreprise en croissance De l'autonomie et des projets concrets dès le premier jour Une équipe dynamique et à l'écoute Candidature Joignez votre CV. Obligatoire : quelques exemples de contenus que vous avez créés.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Communication & Gestion des Réseaux Sociaux",
+   "valid_through": "2027-01-08T07:13:33.658Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8665-stage-pfe-finance": {
@@ -1728,6 +1897,19 @@
    "valid_through": "2027-01-08T07:16:57.912Z"
   }
  },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8673-dermo-conseiller-dermo-conseillere-animation": {
+  "lastmod": "2026-12-09T07:17:07+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Odarym",
+   "country": "MA",
+   "date": "2026-12-09T07:17:07.723Z",
+   "description": "ODARYM, marque marocaine de cosmétiques naturels, recrute des Dermo-Conseillers / Dermo-Conseillères pour des animations en pharmacie, parapharmacie, salons et événements dans tout le Maroc. Missions en vacation ponctuelle, disponibilité week-ends et jours fériés requise. Expérience en animation commerciale ou dermo-conseil appréciée, formation en pharmacie ou esthétique un plus. Poste ouvert aux personnes en recherche de stage. Rémunération par journée, frais de déplacement pris en charge, formation complète assurée. À propos d'ODARYM ODARYM est une marque marocaine de cosmétiques naturels, spécialisée dans les déodorants et les soins capillaires. Nos produits sont disponibles en ligne, en pharmacie et en parapharmacie. Missions En tant qu'Animateur / Animatrice Dermo-Conseiller / Conseillère (H/F), vous représenterez ODARYM sur le terrain lors d'animations en pharmacie, en parapharmacie, dans des salons et des événements : Conseiller la clientèle et l'orienter vers les produits adaptés à ses besoins (peau, aisselles, cheveux) Présenter et faire tester les produits, distribuer des échantillons Construire une relation de confiance avec les pharmaciens et les équipes en point de vente Développer les ventes pendant les animations Rédiger un court compte rendu après chaque mission (ventes, retours clients, remarques) Profil recherché Expérience en animation commerciale, en dermo-conseil ou en vente de cosmétiques (une formation en pharmacie ou en esthétique est un plus) ou vous êtes en recherche de stage. Aisance à l'oral, excellent sens du contact, présentation soignée Français et darija courants. Mobilité dans toutes les villes du Royaume : Casablanca, Rabat, Mohammedia, Fès, Meknès, Tanger, Marrakech, etc. Disponibilité les week-ends et les jours fériés (indispensable) : la plupart des animations ont lieu à ces moments-là. Flexibilité horaire : les horaires varient selon les missions et les événements Intérêt pour les cosmétiques naturels Conditions Missions en vacation, ponctuelles et selon les besoins de la marque Rémunération par journée d'animation Frais de déplacement pris en charge / remboursés Formation complète sur la marque et les produits avant la première mission Lieu du poste : En présentiel",
+   "employment_type": "TEMPORARY",
+   "title": "Dermo-Conseiller / Dermo-Conseillère – Animation",
+   "valid_through": "2027-01-08T07:17:07.723Z"
+  }
+ },
  "https://www.stagiaires.ma/stage-emploi-maroc/8674-stagiaire-en-marketing-digital-community-management-creation-de-contenu-h-f-tanger-disponibilite-immediate": {
   "lastmod": "2026-12-09T07:17:36+00:00",
   "posting": {
@@ -1739,6 +1921,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en Marketing Digital, Community Management & Création de Contenu (H/F) – Tanger – Disponibilité immédiate",
    "valid_through": "2027-01-08T07:17:36.583Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/8675-suivi-coordination-teleconseiller-ere-f-h": {
+  "lastmod": "2026-12-09T07:18:25+00:00",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Manaos Consulting",
+   "country": "MA",
+   "date": "2026-12-09T07:18:25.168Z",
+   "description": "Manaos Consulting recrute un(e) stagiaire Téléconseiller(ère) Francophone pour le suivi client et la coordination à Casablanca. Missions : relances téléphoniques, gestion des demandes clients, planification des échanges, suivi des dossiers et mise à jour des tableaux de bord. Profil Bac+2/Bac+3 en gestion, relation client ou commerce, excellente maîtrise du français, aisance téléphonique et sens de l'organisation. Stage pré-embauche avec possibilité de CDI, indemnité de stage, mutuelle et télétravail partiel. 📞 Téléconseiller(ère) Francophone – Suivi Client & Coordination | Stage Pré-embauche 📍 Casablanca Dans le cadre de notre développement, Manaos Consulting recherche un(e) Stagiaire Téléconseiller(ère) Francophone – Suivi Client & Coordination, avec une réelle possibilité d'embauche à l'issue du stage en fonction des performances et de l'adéquation au poste. Nous recherchons avant tout une personne dotée d'une excellente communication en français, aussi bien à l'oral qu'à l'écrit, avec une forte aisance téléphonique et un bon sens de l'organisation. 🎯 Vos missions principales Assurer le suivi des relances clients, prestataires et équipes internes (appels entrants et sortants quotidiens – 90 % du temps) Répondre aux demandes clients et assurer leur traitement ou transmission aux équipes concernées Organiser et planifier les échanges entre clients, partenaires et équipes internes Suivre l'avancement des dossiers et garantir le respect des délais Assurer les relances régulières et le suivi des actions en cours Identifier les blocages et assurer leur remontée Garantir une communication fluide entre les différents interlocuteurs Mettre à jour les outils de suivi et tableaux de bord Participer à l'organisation des réunions de suivi et points de coordination Assurer le suivi administratif et la centralisation des informations Veiller à la qualité du suivi et à la bonne transmission des informations 📌 Exigences liées au poste Excellente maîtrise du français à l'écrit et à l'oral (indispensable) Aisance téléphonique et sens de la communication client Capacité à gérer un volume important d'appels et de suivis quotidiens Organisation, rigueur et gestion des priorités Capacité à travailler en équipe et à rendre compte 👤 Profil recherché ✅ Bac+2 / Bac+3 en gestion, relation client, commerce ou réseau ✅ Une première expérience en relation client, coordination téléphonique ou centre d'appels est fortement appréciée ✅ Bonne maîtrise des outils bureautiques (Excel, Word, PowerPoint) ✅ Très bon relationnel et sens du service ✅ Capacité à gérer plusieurs sujets en parallèle ✅ Autonomie, rigueur et esprit d'analyse 🎁 Ce que nous proposons 📚 Stage pré-embauche 🚀 Possibilité d'embauche en CDI à l'issue du stage selon les performances 💰 Indemnité de stage 🩺 Mutuelle en cas d'embauche 💻 Équipements fournis 🏠 Télétravail partiel possible 📈 Environnement dynamique et évolutif 🌟 Réelles opportunités d'évolution 🌟 Pourquoi rejoindre Manaos Consulting ? ✔️ Environnement en croissance ✔️ Équipe dynamique et structurée ✔️ Missions variées orientées coordination et relation client ✔️ Accompagnement et montée en compétences ✔️ Perspective d'évolution vers un CDI 📩 Candidature 📝 Objet : Stage Pré-embauche – Téléconseiller(ère) Francophone",
+   "employment_type": "INTERN",
+   "title": "Suivi & Coordination – Téléconseiller(ère) F/H",
+   "valid_through": "2027-01-08T07:18:25.168Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/8676-stage-pfe-partenariats-et-ecosystemes-pme-mm": {

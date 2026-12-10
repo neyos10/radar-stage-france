@@ -456,92 +456,108 @@
   "cve changing visions of energy|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-04T13:47:11+00:00",
+   "checked_at": "2026-12-10T03:31:51+00:00",
    "company": "CVE (Changing Visions of Energy)",
    "country": "France",
-   "last_attempt_at": "2026-12-04T13:47:11+00:00",
+   "last_attempt_at": "2026-12-10T03:31:51+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-09T13:47:11+00:00",
-   "people": [],
-   "queries": [
-    "CVE (Changing Visions of Energy) recrutement stage France",
-    "CVE (Changing Visions of Energy) talent acquisition France"
+   "next_check_at": "2026-12-31T03:31:51+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "CVE (Changing Visions of Energy)",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://leadiq.com/c/cve-changing-visions-of-energy/5a1d9e392300005e008e4bc5/employee-directory?page=4",
+     "excerpt": "F. D. · Recruiter , People Development And Campus Manager · Mobile Phone · Email · France, Provence-Alpes-CÃ´te d'Azur · Nov 25, 2026",
+     "id": "546ca10c9ebe",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Mobile Phone",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Recruiter , People Development And Campus Manager",
+     "verified_at": "2026-12-10T03:31:51+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "CVE (Changing Visions of Energy) campus recruiter",
+    "CVE (Changing Visions of Energy) recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "high",
+      "excerpt": "F. D. · Recruiter , People Development And Campus Manager · Mobile Phone · Email · France, Provence-Alpes-CÃ´te d'Azur · Nov 25, 2026",
+      "name": "Mobile Phone",
+      "title": "Recruiter , People Development And Campus Manager",
+      "url": "https://leadiq.com/c/cve-changing-visions-of-energy/5a1d9e392300005e008e4bc5/employee-directory?page=4"
+     }
+    ],
     "company": "CVE (Changing Visions of Energy)",
     "country": "France",
     "pages": [
      {
       "status": "ok",
+      "url": "https://leadiq.com/c/cve-changing-visions-of-energy/5a1d9e392300005e008e4bc5/employee-directory?page=4"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.zeliq.com/company/france/utilities/renewable-energy-power-generation/cve-changing-visions-of-energy"
+     },
+     {
+      "status": "HTTP 404",
       "url": "https://stagios.fr/stages/entreprise/cve-changing-visions-of-energy"
      },
      {
+      "status": "ok",
+      "url": "https://www.tamtam.ai/c/cve-changing-visions-of-energy"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-2958-1f6c8659e2c52cedf652ffbb437a811e"
+     },
+     {
+      "status": "ok",
+      "url": "https://cyberattack.ai/vulnerabilities/cve-2026-57912"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://bebee.com/ch/jobs/gestionnaire-administratif-et-comptable-cve-changing-visions-of-energy-porrentruy-jura--t7xk-783145227"
+     },
+     {
       "status": "HTTP 403",
-      "url": "https://www.jobstore.com/fr/company/1866343/cve-changing-visions-of-energy/reviews"
+      "url": "https://www.jobleads.com/fr/job/stagiaire-charge-suivi-des-financements-h-f--marseille--eddbab83aad6532326a4e8627853f04fc"
      },
      {
       "status": "ok",
-      "url": "https://www.cvegroup.com/en"
+      "url": "https://gomet.net/emploi-energies-renouvelables-30-recrutements-en-cdi-dans-le-groupe-cve-marseille"
      },
      {
       "status": "ok",
-      "url": "https://jobs.cvegroup.com/en/pages/our-jobs-and-teams"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.macquarie.com/au/en/about/news/2026/macquarie-asset-management-provides-350-million-financing-to-cve.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://bebee.com/fr/jobs/stage-ingenieur-data-performance-reporting-exploitation-pv-cve-changing-visions-of-energy-greater-ma--t7xk-884574552"
-     },
-     {
-      "status": "HTTP 429",
-      "url": "https://europa.eu/!NN77dB"
-     },
-     {
-      "status": "pas une page HTML",
-      "url": "https://www.nissan-global.com/EN/SUSTAINABILITY/LIBRARY/SR/2025/ASSETS/PDF/DB25_E_All.pdf"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.icgam.com/2020/09/14/cve-group-reinforces-capital-with-the-entry-of-icg-infra"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.bnamericas.com/en/company-profile/changing-visions-of-energy"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://hyperionsearch.com/sectors/renewables"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.icpac.net/documents/619/IGAD_IRCCS_v_61.pdf"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.iss.europa.eu/sites/default/files/EUISSFiles/CP_157.pdf"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.uscis.gov/sites/default/files/document/data/h-1b-fy09%20counts-employers.csv"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cve-102161.html"
      }
     ],
     "queries": [
      {
-      "query": "CVE (Changing Visions of Energy) recrutement stage France",
+      "query": "CVE (Changing Visions of Energy) campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "CVE (Changing Visions of Energy) talent acquisition France",
+      "query": "CVE (Changing Visions of Energy) recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "poste puis nom",
+      "name": "People Development And",
+      "reason": "mot courant pris pour un nom (« People »)",
+      "title": "Recruiter",
+      "url": "https://leadiq.com/c/cve-changing-visions-of-energy/5a1d9e392300005e008e4bc5/employee-directory?page=4"
+     }
+    ]
    }
   },
   "eos|france": {
@@ -677,6 +693,77 @@
      },
      {
       "query": "EOS France talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "esker|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers-france.esker.com/jobs",
+    "verified_at": "2026-12-10T03:31:51+00:00"
+   },
+   "checked_at": "2026-12-10T03:31:51+00:00",
+   "company": "Esker",
+   "country": "France",
+   "last_attempt_at": "2026-12-10T03:31:51+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-15T03:31:51+00:00",
+   "people": [],
+   "queries": [
+    "Esker recrutement stage France",
+    "Esker talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Esker",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://careers-france.esker.com/jobs"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.thejobsmap.com/company/esker"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers-france.esker.com"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.esker.fr/emploi"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.viseo.com/fr/nos-offres-demploi/page/8"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://fr.jooble.org/emploi-esker"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.viseo.com/fr/nos-offres-demploi/poei-consultant-sap-f-h"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/esker-110185.html"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Esker recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Esker talent acquisition France",
       "status": "non lancée (budget du scan atteint)"
      }
     ],
@@ -1770,5 +1857,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-09T11:21:38+00:00"
+ "updated_at": "2026-12-10T03:31:51+00:00"
 }
