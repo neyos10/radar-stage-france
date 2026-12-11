@@ -560,6 +560,236 @@
     ]
    }
   },
+  "edf power solutions|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://france.edf-powersolutions.com/carrieres/stage-et-alternance",
+    "verified_at": "2026-12-11T06:10:29+00:00"
+   },
+   "checked_at": "2026-12-11T06:10:29+00:00",
+   "company": "EDF power solutions",
+   "country": "France",
+   "last_attempt_at": "2026-12-11T06:10:29+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-01T06:10:29+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "EDF power solutions",
+     "confidence": "high",
+     "entity": "",
+     "evidence_url": "https://www.edf-re.com/careers/our-people",
+     "excerpt": "Angelina Edwards, Offshore Talent Acquisition & HR Business Partner Lead",
+     "id": "76d6ed551468",
+     "justification": "Recrutement de l'entité confirmé par une page officielle.",
+     "name": "Angelina Edwards",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Offshore Talent Acquisition & HR Business Partner Lead",
+     "verified_at": "2026-12-11T06:10:29+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "EDF power solutions",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://www.edf-re.com/careers/our-people",
+     "excerpt": "Corporate Purchasing, HR",
+     "id": "e4433bde3727",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Corporate Purchasing",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "HR",
+     "verified_at": "2026-12-11T06:10:29+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "EDF power solutions",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.edf-re.com/about-us/meet-our-team",
+     "excerpt": "Tina Chen · Chief Human Resources Officer",
+     "id": "644d7f29e159",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Tina Chen",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Chief Human Resources Officer",
+     "verified_at": "2026-12-11T06:10:29+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "EDF power solutions",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.edf-re.com/about-us/meet-our-team",
+     "excerpt": "Total Rewards, HR Business Partners and Diversity",
+     "id": "17e2d84c64c7",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Total Rewards",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "HR Business Partners and Diversity",
+     "verified_at": "2026-12-11T06:10:29+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "EDF power solutions",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.edf-re.com/about-us/meet-our-team",
+     "excerpt": "HR including People Research, Organizational Development",
+     "id": "ebe8ed78208c",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Organizational Development",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "HR including People Research",
+     "verified_at": "2026-12-11T06:10:29+00:00"
+    }
+   ],
+   "queries": [
+    "EDF power solutions recrutement stage France",
+    "EDF power solutions talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "high",
+      "excerpt": "Angelina Edwards, Offshore Talent Acquisition & HR Business Partner Lead",
+      "name": "Angelina Edwards",
+      "title": "Offshore Talent Acquisition & HR Business Partner Lead",
+      "url": "https://www.edf-re.com/careers/our-people"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Corporate Purchasing, HR",
+      "name": "Corporate Purchasing",
+      "title": "HR",
+      "url": "https://www.edf-re.com/careers/our-people"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Tina Chen · Chief Human Resources Officer",
+      "name": "Tina Chen",
+      "title": "Chief Human Resources Officer",
+      "url": "https://www.edf-re.com/about-us/meet-our-team"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Total Rewards, HR Business Partners and Diversity",
+      "name": "Total Rewards",
+      "title": "HR Business Partners and Diversity",
+      "url": "https://www.edf-re.com/about-us/meet-our-team"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "HR including People Research, Organizational Development",
+      "name": "Organizational Development",
+      "title": "HR including People Research",
+      "url": "https://www.edf-re.com/about-us/meet-our-team"
+     }
+    ],
+    "company": "EDF power solutions",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://france.edf-powersolutions.com/carrieres/stage-et-alternance"
+     },
+     {
+      "status": "ok",
+      "url": "https://france.edf-powersolutions.com/en/carrieres/stage-et-alternance"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://energierecrute.com/stage-energie/stage-ingenieur-performance-fh~301608.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4112-4e45fba1a58fe61a3d8e5fc1e31c61bb"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.energierecrute.com/stage-energie/stage-assistant-chef-de-projet-knowledge-management-fh~301322.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/2025-153629"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-185849"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://energierecrute.com/stage-energie/alternance-analyste-strategie-fh~302570.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://rejobs.org/en/renewable-energy-jobs/employer/edf-energy"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.edf-re.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.edf-re.com/careers/our-people"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.edf-re.com/about-us/meet-our-team"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://india.edf-powersolutions.com/team"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.edfenergy.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.pv-tech.org/edf-agrees-to-sell-north-american-renewables-business-to-kkr"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.edf-re.com/wp-content/uploads/Employee-Handbook-US-11-2022_FINAL.pdf"
+     }
+    ],
+    "queries": [
+     {
+      "query": "EDF power solutions recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "EDF power solutions talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "North America",
+      "reason": "mot courant pris pour un nom (« North »)",
+      "title": "please contact Human Resources at 866-952-1085 or US-TA-Accommodations@edf",
+      "url": "https://careers.edf-re.com"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "North America",
+      "reason": "mot courant pris pour un nom (« North »)",
+      "title": "please contact Human Resources at 866-952-1085 or US-TA-Accommodations@edf",
+      "url": "https://www.edf-re.com/careers/our-people"
+     }
+    ]
+   }
+  },
   "eos|france": {
    "attempts": 0,
    "career_site": {
@@ -1462,6 +1692,105 @@
     ]
    }
   },
+  "siemens|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-11T06:10:29+00:00",
+   "company": "Siemens France",
+   "country": "France",
+   "last_attempt_at": "2026-12-11T06:10:29+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-16T06:10:29+00:00",
+   "people": [],
+   "queries": [
+    "Siemens France recrutement stage France",
+    "Siemens France talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Siemens France",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 410",
+      "url": "https://www.levalloisperret-emplois.com/emplois/73097934.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84439631.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/77788384.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85605390.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85765982.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/emplois/83646846.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.parisjob.com/entreprises/siemens-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84997279.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.instagram.com/p/DbSif3fDtBM"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.ceo-worldwide.com/france-dequilbec.php"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.youtube.com/watch?v=uQ8lEViA-wc"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.siemens.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://contactscout.io/ic-ra-germany-recruiting-services-team_email_87705716"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.siemens.com/en-us/company/jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.siemens-healthineers.com/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.repvue.com/companies/SiemensDISW/salaries/countries/FR"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Siemens France recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Siemens France talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "sopra steria|france": {
    "attempts": 0,
    "career_site": {
@@ -1857,5 +2186,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-10T03:31:51+00:00"
+ "updated_at": "2026-12-11T06:10:29+00:00"
 }
