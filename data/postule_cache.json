@@ -194,6 +194,19 @@
    "valid_through": "2027-03-10T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/analystes-performances-des-applications-et-des-infrastructures-data-agile-et-devops-trusted-advisors-djb4pbcm": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2019-02-19",
+   "description": "Mission Pour le compte d'une filiale d'une banque internationale, nous recherchons un Analyste Performances des Applications et des Infrastructures pour une mission au sein du service « Data, Agile et Devops ». Un minimum de 4 ans d'expérience sur le périmètre « Test de performance » est requis. Activités principales Appréhender les besoins des clients, apporter une expertise sur les projets associés et les conseiller sur les tests de performance Identifier les outils et moyens techniques nécessaires à la réalisation des tests de performance Construire, réaliser et exécuter des tests de performance de bout en bout Analyser les mesures de performance et proposer des axes d'optimisation Préparation des tests Participer à la phase d'étude et aux réunions de cadrage Préparer le document d'EDB de tests de performance avec l'équipe projet Remonter les interrogations, incohérences et manques détectés à la lecture des spécifications Élaborer la stratégie de test de performance Conception et exécution des tests Concevoir les cas de tests, le plan de test, les scripts et les scénarios de tests Rechercher ou construire les jeux de données Exécuter les scripts de tests et rédiger les comptes rendus des tirs et le rapport de test de performance Contrôle et reporting Remonter les comptes rendus, roadmaps et informations nécessaires à ses responsables Veiller au respect des procédures, normes et méthodes, et renseigner les outils de gestion Participer aux réunions périodiques internes (comité projet, comité de pilotage, réunions d'équipe) Réaliser un feedback hebdomadaire des activités et alerter immédiatement le responsable de l'équipe Informations complémentaires Type de contrat : Freelance Lieu : Casablanca Durée : 3 mois renouvelable (avec une visibilité sur une année) Date de démarrage : ASAP",
+   "employment_type": "FULL_TIME",
+   "title": "Analyste Performances des Applications et des Infrastructures (Tests de performance) - Data, Agile et DevOps - Freelance, Casablanca",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/applied-ai-co-founder-cto-100-remote-mfd-ewor-277legds": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -259,19 +272,6 @@
    "valid_through": "2027-03-11T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/back-office-support-coordinator-stage-rabat-yakeey-zri76t9t": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Rabat",
-   "company": "Yakeey",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stagiaire Back Office & Support Coordinator à Rabat Yakeey, marketplace transactionnelle immobilière, recrute un(e) stagiaire Back Office & Support Coordinator à Rabat. Vous accompagnerez les conseillers immobiliers tout au long de leur parcours : onboarding, gestion administrative, support quotidien, coordination avec les équipes internes et suivi sur HubSpot. À propos de Yakeey Yakeey est une marketplace transactionnelle qui simplifie et accélère l'expérience d'achat, de vente et de location de biens immobiliers. La plateforme s'appuie sur une communauté de conseillers immobiliers, YakeeyPRO, pour garantir un suivi professionnel et personnalisé à chaque étape de la transaction. Responsabilités Accompagner les conseillers à chaque étape de leur parcours, du pitch jusqu'à l'évolution de leur activité ou leur sortie Gérer les accès, les créations de comptes et l'onboarding des nouveaux conseillers Assurer le suivi de la partie redevance des conseillers Accompagner les conseillers dans leurs besoins au quotidien : publication des annonces, facturation, documents, etc. Assurer la coordination avec les différentes BU internes : Back office, Marketing et Produit Apporter un support quotidien aux conseillers via email, WhatsApp et téléphone Assurer le suivi des listes de parrainage et la gestion des entrées/sorties sur HubSpot Participer à l'organisation et au support logistique des événements (formations, JPO, etc.) Assurer le suivi des fichiers et bases de données, et contribuer à la fiabilité des informations dans les outils internes Participer à l'amélioration continue des process de support et de gestion backoffice Profil recherché Étudiant(e) en Bac+3 à Bac+5 (gestion, commerce, administration ou équivalent) ; un premier stage en backoffice, support administratif ou coordination opérationnelle est un plus Bonne maîtrise des outils bureautiques et des tableaux (Excel, Google Sheets, Google Workspace) Excellente capacité rédactionnelle et aisance dans les échanges professionnels Maîtrise du français et de l'arabe, à l'écrit comme à l'oral Organisation, rigueur et sens des priorités Capacité à gérer plusieurs sujets en parallèle dans un environnement dynamique Aisance relationnelle et sens du service Proactivité et autonomie dans la gestion des missions Une connaissance d'un CRM type HubSpot constitue un atout Ce que vous allez apprendre Utiliser un CRM professionnel (HubSpot) dans un contexte réel Comprendre le parcours d'un conseiller immobilier indépendant, du pitch au développement de son activité Organiser des événements de A à Z (formations, JPO) Structurer et fiabiliser des données et des process backoffice Travailler au quotidien dans une startup proptech en pleine croissance Processus de recrutement Un premier échange avec l'équipe RH pour faire connaissance et en savoir plus sur le projet Un entretien métier avec la future manager Une proposition de stage en cas de compatibilité",
-   "employment_type": "INTERN",
-   "title": "Stagiaire Back Office & Support Coordinator - Rabat",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/chargee-marketing-stage-pre-embauche-agence-marocaine-de-developpement-academique-glkpl8vy": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -283,6 +283,123 @@
    "employment_type": "INTERN",
    "title": "Chargé(e) Marketing – Stage pré-embauche à Rabat",
    "valid_through": "2027-03-10T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/chef-de-projet-data-analytics-data-quality-freelance-ref05-trusted-advisors-t92iztw4": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2026-04-30",
+   "description": "Chef de Projet Data Analytics & Data Quality (Freelance) Pour le compte d'une banque de la place basée à Casablanca, vous êtes rattaché(e) au COO du CDO. Vous accompagnez les chantiers Data Analytics et Data Quality liés à la valorisation de la donnée et à l'amélioration de sa qualité, afin de garantir la production d'indicateurs fiables. Activités principalesAccompagnement des chantiers Data Analytics Piloter la feuille de route des projets analytics avec la Stratégie CDO Accompagner la conception des dashboards Garantir la pertinence et la fiabilité des indicateurs produits Coordonner les contributions métiers, IT et data Suivre l'avancement des chantiers Data Analytics Accompagnement des chantiers Data Quality Définir et implémenter des règles de qualité de données Mettre en place des dispositifs de contrôle et de monitoring Analyser les anomalies de données et piloter les plans de remédiation Suivi fonctionnel des projets Data Participer à la bonne exécution des projets Data (qualité, délais, suivi budget, risques) Représenter les besoins métiers auprès des équipes techniques Assurer la coordination avec les métiers et les équipes IT pour garantir la bonne réalisation des livrables Gouvernance et coordination Assurer la communication avec les parties prenantes Contribuer à la gouvernance Data (comités, reporting, etc.) Profil recherchéCompétences métiers Expérience confirmée en gestion de portefeuille de projets (idéalement Analytics / BI / Data Quality / IT) Bonne compréhension des enjeux Data Banque Expérience en pilotage de backlog Connaissance des métiers de la banque Maîtrise des fondamentaux du Lean et de l'Agile Compétences comportementales Forte capacité d'organisation Capacité à arbitrer et prioriser Leadership collaboratif Capacité à décider Rigueur et orientation résultats Capacité à communiquer à l'oral et par écrit Proactivité Capacité à collaborer et travail d'équipe Compétences transversales Animation des cérémonies d'équipe Capacité d'analyse et de résolution de problèmes Capacité à définir des indicateurs de performance pertinents Capacité à gérer plusieurs projets en parallèle Capacité de négociation Maîtrise des frameworks Agiles Méthodologies, outils et technologies Outils Agile Méthodologie de gestion de projets Outils de reporting Langues Français, anglais. Indicateurs de performance Taux de qualité des données Adoption des dashboards et usage analytics Localisation : Casablanca (présentiel)",
+   "employment_type": "FULL_TIME",
+   "title": "Chef de Projet Data Analytics & Data Quality (Freelance) - Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/chef-de-projet-data-bi-freelance-ref06-trusted-advisors-amj29fnc": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2024-09-27",
+   "description": "Chef de Projet DATA & BI - Freelance Pour le compte d'un organisme de crédit basé à Casablanca, nous recherchons un Chef de Projet DATA & BI. Mission Responsable sur le plan opérationnel du bon aboutissement du projet, dans sa composante maîtrise d'œuvre, dans le respect des méthodes et normes de travail, de la sécurité, du cahier des charges, des coûts, de la qualité, des délais et des contraintes de production. Validation et veille à la cohérence des solutions retenues avec l'architecture du Système d'Information existant. Gestion de la relation projet avec les différents acteurs internes et externes. Activités Études de faisabilité et choix de solution Planification et suivi opérationnel du projet Coordination entre les différents acteurs du projet Définition de la conception technique et des spécifications fonctionnelles détaillées Organisation et animation de workshops Qualification Assistance au déploiement des solutions Établissement des dossiers d'exploitation Transfert de compétences Profil Formation supérieure (ingénieur, niveau BAC+5) avec un bon bagage informatique et au minimum 7 ans d'expérience. Compétences générales Ingénieur (BAC+5 ou plus) informatique, avec minimum 10 ans d'expérience, de préférence dans le domaine des crédits et des outils Data et BI. Un bon sens de la communication, une faculté d'adaptation et de conception, la capacité de rédaction et des aptitudes managériales. Expérience dans la maîtrise d'œuvre et l'intégration de solutions informatiques DATA et BI (Datawarehouse, outils OLAP, DataMart, Datamining, scoring ; interaction des données via API avec des outils de présentation comme Tableau, portail entreprise ou application Front ; utilisation de données de provenances externes). Bonnes capacités d'analyse et rédactionnelles Sens de la communication et aisance relationnelle Autonomie et esprit d'équipe Motivé(e), dynamique, orienté(e) résultats Compétences techniques Connaissances informatiques transversales : bases de données, infocentre, BigData, analyse de données, outils business intelligence, solide connaissance des ETL, conception de tableaux de bord, utilisation et production d'API, ateliers de développement, outils collaboratifs, réseau, systèmes et nouvelles technologies Connaissances techniques applicatives Contrat et durée Type de contrat : Freelance Durée de la mission : 3 mois renouvelables (projet sur minimum 1 année)",
+   "employment_type": "FULL_TIME",
+   "title": "Chef de Projet DATA & BI (Freelance)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/chef-de-projet-data-protection-trusted-advisors-v5v4bjh3": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2019-03-18",
+   "description": "Chef de Projet « Data Protection » Pour le compte d'une filiale d'une banque de la place, nous recherchons un Chef de Projet chargé d'accompagner le CDO dans le déploiement du projet « Data Protection ». Missions Cadrage du projet : gouvernance, planning, étude d'impacts, périmètre, acteurs, prérequis Animation des ateliers liés au projet avec les différentes fonctions de la banque (juridique, risques, conformité, DSI) Communication sur l'avancée du projet, remontée d'alertes et points d'arbitrage Suivi de l'exécution du plan d'action Pilotage et coordination des tâches et gestion des priorités Préparation des comités projet et du comité de pilotage, production de comptes rendus Formalisation de la documentation projet Profil recherché Profil senior en gestion de projet (méthodes, pilotage, prise d'initiative, autonomie) Expérience bancaire Connaissances en conformité, juridique et risque bancaire Maîtrise de l'anglais Durée et démarrage Mission de 3 mois renouvelable (visibilité sur 1 an). Démarrage : ASAP.",
+   "employment_type": "FULL_TIME",
+   "title": "Chef de Projet « Data Protection » – Secteur bancaire",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/chef-de-projet-data-security-ref01-trusted-advisors-ka5xfcob": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2021-03-15",
+   "description": "Chef de Projet Data Security Pour le compte d'une filiale d'une banque internationale, nous recherchons un Chef de Projet Data Security disposant d'au moins 5 ans d'expérience en gestion de projet, avec une bonne connaissance du domaine de la cybersécurité. Missions principales Le chef de projet a pour mission principale d'assurer le pilotage du déploiement des applications de cybersécurité. Comprendre le besoin en cybersécurité à couvrir par les solutions Formaliser les expressions de besoin Rédiger la documentation projet (note de cadrage, dossier d'architecture, dossier de recette, guide utilisateur, ...) Coordonner les contributeurs techniques pour assurer l'avancement du déploiement Maintenir et animer les comités projet et de pilotage, notamment auprès des filiales de la Région Afrique Accompagner les utilisateurs dans la prise en main des solutions Compétences requises Connaissance des systèmes de détection de fuite d'information (DLP) Connaissance des systèmes de traçabilité, découverte et classification des données (Data Activity Monitoring, ...) Connaissance des systèmes de gestion et de stockage des clés de chiffrement (HSM), ainsi que des solutions de chiffrement des bases de données et des systèmes de fichiers Expérience dans la classification des données (évaluation de la confidentialité, des impacts et des menaces, ...) Très bonne connaissance de la cybersécurité (Data Security, PAM, SIEM, Vulnerability Management) Informations sur la mission Lieu : Casablanca Type de contrat : Freelance Durée : 3 mois renouvelable (projet sur minimum 1 année)",
+   "employment_type": "FULL_TIME",
+   "title": "Chef de Projet Data Security (Cybersécurité) – Freelance, Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/chef-de-projet-moe-data-bi-ref06-trusted-advisors-r6pcmdv1": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2020-06-16",
+   "description": "Chef de Projet MOE Data et BI Pour le compte d'une filiale d'une banque internationale basée à Casablanca, nous recherchons un Chef de Projet Sénior MOE, rattaché à la Direction Organisation, Systèmes d'Information et Transformation. Missions Responsable, sur le plan opérationnel, de la bonne réussite du projet dans sa composante maîtrise d'œuvre, dans le respect de : Méthodes et normes de travail Sécurité Cahier des charges Coût, qualité et délais Contraintes de production Valider et veiller à la cohérence des solutions retenues avec l'architecture du Système d'Information existant Gestion de la relation projet avec les différents acteurs internes et externes Activités Études de faisabilité et choix de solution Planification et suivi opérationnel du projet Coordination entre les différents acteurs du projet Définition de la conception technique et des spécifications fonctionnelles détaillées Organisation et animation de workshops Qualification Assistance au déploiement des solutions Établissement des dossiers d'exploitation Transfert de compétences Profil recherché Ingénieur (BAC+5 ou plus) en informatique, ayant au minimum 10 ans d'expérience, de préférence dans le domaine du crédit Expérience dans la maîtrise d'œuvre et l'intégration de solutions Data et BI (Datawarehouse, outils OLAP, DataMart, Datamining, scoring ; interaction des données via API avec des outils de présentation comme Tableau, portail entreprise ou application Front ; utilisation de données externes) Connaissances informatiques transversales : bases de données, infocentre, BigData, analyse de données, outils de business intelligence, solide connaissance des ETL, conception de tableaux de bord, utilisation et production d'API, ateliers de développement, outils collaboratifs Conditions Type de contrat : Freelance Date de démarrage : Immédiate Durée de la mission : 3 mois renouvelables Lieu : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Chef de Projet MOE Data et BI (Freelance, Casablanca)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/consultant-big-data-dataiku-hortonworks-gpfs-freelance-ref-x-trusted-advisors-il2cs0d7": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2023-11-07",
+   "description": "Consultant Big Data (DataIKU, Hortonworks, GPFS) Pour le compte d'une multinationale spécialisée en intégration et infogérance, nous recherchons un Consultant Big Data. Profil recherché Ingénieur en informatique de formation (ou équivalent), vous justifiez d'une expérience minimale de 5 ans dans le Big Data, avec une expérience sur l'une des solutions suivantes : DataIKU : pour une activité Build GPFS/HDFS : pour un mix d'activité Build/RUN Hortonworks : pour un mix d'activité Build/RUN Compétences techniques DataIKU GPFS/HDFS Hortonworks Aptitudes Autonomie Rigueur Capacité d'analyse Force de proposition Esprit d'équipe Détails de la mission Type de contrat : Freelance Durée : 3 mois renouvelables (visibilité du projet sur 1 année minimum) Lieu : Casablanca / Rabat / Fès",
+   "employment_type": "FULL_TIME",
+   "title": "Consultant Big Data (DataIKU, Hortonworks, GPFS) - Freelance",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/consultant-data-bi-analyst-bi-developper-cognos-freelance-ref05-trusted-advisors-6rrnfw5f": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2026-01-19",
+   "description": "Consultant Data / BI Analyst – Cognos (Freelance) Mission freelance à forte dominante technique autour de Cognos et de la chaîne décisionnelle, au profit d'une banque basée à Casablanca, dans le cadre du renforcement des équipes Data & BI. Missions Maîtrise de l'activité data-driven sur l'ensemble du cycle de vie de la valorisation d'une donnée. Création, amélioration et optimisation des dashboards au niveau Cognos. Suivi et gestion des anomalies en production. Analyse, recette, packaging et mise en production des livrables. Profil recherché Profil technique avec 5 à 8 ans d'expérience sur des missions BI, idéalement sur Cognos. Expérience confirmée en environnement bancaire exigée. Compétences techniques requises Excellente maîtrise de Cognos. Maîtrise d'au moins un outil de préparation de données : Alteryx, Talend, Informatica. Très bonnes connaissances de Vertica et du langage VSQL. Bonne compréhension des environnements Big Data. Expérience sur des outils d'intégration continue (Jenkins, Git, GitLab). Maîtrise du SQL. Maîtrise du scripting PowerShell et de la gestion des batchs. Expérience sur des sujets d'automatisation technique et de migration de données. Expérience dans la mise en place ou l'utilisation d'outils tels que Tableau, Vertica, Alteryx, Autosys, ou outils similaires. Maîtrise de la gestion des ordonnanceurs sous Linux (Autosys). Solides compétences en analyse de données. Compétences comportementales Excellentes capacités analytiques et de synthèse. Aisance relationnelle et esprit d'équipe. Bonne capacité de rédaction. Très bon niveau de communication orale et écrite. Capacité à anticiper les problématiques et proposer des solutions adaptées. Informations pratiques Lieu : Casablanca Durée de la mission : 3 mois renouvelables (visibilité sur un minimum d'un an)",
+   "employment_type": "FULL_TIME",
+   "title": "Consultant Data / BI Analyst – Cognos (Freelance) – Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/consultant-data-migration-ref16-trusted-advisors-mmsqtm12": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2022-04-28",
+   "description": "Consultant Data Migration - Casablanca Pour le compte d'un leader international de la transformation digitale, basé à Casablanca, nous recherchons un Consultant Data Migration. Profil recherché Minimum 5 ans d'expérience Migration de données (consolidations, comparaisons, mapping, …) Connaissance Oracle et/ou SAP souhaitables Détails de la mission Type de contrat : Freelance Durée : 3 mois Lieu de la mission : Casablanca (possibilité en remote)",
+   "employment_type": "FULL_TIME",
+   "title": "Consultant Data Migration (Freelance) - Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/consultant-data-ref02-trusted-advisors-hmmhw27n": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2023-09-18",
+   "description": "Nous recherchons un consultant Data hautement qualifié pour nous accompagner dans l'évolution et la structuration de notre architecture data. Ce consultant jouera un rôle central dans la définition, la mise en place et la gestion de notre infrastructure et de nos solutions data. Principales responsabilités Évaluer l'architecture data actuelle et proposer des améliorations et des solutions innovantes Déployer de nouvelles solutions data, assurer leur intégration aux systèmes existants et garantir leur performance Interpréter les données, identifier les tendances et élaborer des recommandations stratégiques pour la direction Assurer que les données soient correctement structurées, cohérentes et prêtes à être analysées Superviser l'ensemble des flux de données, veiller à leur qualité et mettre en place les bonnes pratiques de gestion Profil recherché Plus de 10 ans d'expérience en tant que consultant Data ou rôle similaire Expertise avérée en architecture et mise en place de solutions data Compétences avancées en analyse et structuration de données Capacité à communiquer des insights complexes à des audiences non techniques Une expérience antérieure avec les institutions financières serait un plus Solides compétences interpersonnelles et de gestion de projet Informations sur la mission Type de contrat : Freelance Durée : 3 mois renouvelables (projet sur minimum 1 année) Lieu : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Consultant Data Senior (Freelance), Casablanca (REF02)",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/consultant-genai-ai-hf-devoteam-22yhwv6k": {
@@ -337,6 +454,84 @@
    "valid_through": "2027-03-07T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/consultante-data-quality-freelance-ref05-trusted-advisors-v0uqzu4f": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2025-07-21",
+   "description": "Présentation du poste Pour le compte d'une banque internationale basée à Casablanca, vous intervenez en tant que Consultant·e Data Quality (freelance) au sein de la direction des données (CDO). Vous jouez un rôle central dans la fiabilisation et la valorisation des données, sur l'ensemble du cycle de vie de la donnée : de l'analyse des sources à la mise en place d'indicateurs de qualité, en passant par la définition de règles métier et l'accompagnement des projets de gouvernance. Responsabilités principalesÉvaluation de la qualité des données Analyser les sources de données pour identifier les problématiques de qualité : doublons, incohérences, données manquantes, etc. Diagnostiquer les écarts de qualité par rapport aux attentes métiers. Définition des règles de qualité Collaborer avec les métiers pour définir les critères de qualité : complétude, exactitude, unicité, actualité… Formaliser ces règles dans une logique de gouvernance partagée. Indicateurs de qualité Concevoir, produire et maintenir des KPI de qualité des données. Créer des tableaux de bord de suivi pour le pilotage de la qualité. Remédiation et fiabilisation Proposer des plans de remédiation adaptés et en assurer le pilotage. Accompagner les équipes métiers dans la correction des données erronées. Gouvernance des données Contribuer à l'enrichissement du référentiel data (dictionnaire de données, glossaires…). Clarifier et documenter les rôles de chaque acteur (data owner, data domain manager, etc.). Documentation et reporting Documenter les règles de gestion et les processus de contrôle qualité. Rédiger des rapports d'analyse et des recommandations. Profil recherché Formation supérieure Bac +5 (informatique, data, SI, ou équivalent). Expérience significative en qualité des données, data management ou gouvernance des données. Bonne compréhension des problématiques métiers liées à la donnée. Maîtrise des outils de data profiling, de reporting (Power BI, Excel avancé…) et des référentiels de données. Excellente capacité d'analyse, de communication et de collaboration transverse. Localisation : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Consultant·e Data Quality (Freelance) – Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/consultants-amoa-big-data-telecoms-ref16-trusted-advisors-79gf3pez": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2022-04-08",
+   "description": "Consultant AMOA Big Data / Télécoms Pour le compte d'un leader international de la transformation digitale, basé à Casablanca, nous recherchons un Consultant AMOA Big Data dans le secteur des télécoms. Activités Apporter le support nécessaire pour les développements des cas d'usage Data. Assurer la structuration et la formalisation des besoins business. Être le SPOC relatif à la collecte des besoins business. Garantir la cohérence globale des processus de bout en bout. Assurer la validation du design et des spécifications tout en veillant à rester le plus proche possible du standard Produit. Missions Recueillir l'ensemble des besoins utilisateurs. Rédiger les cahiers des charges formalisant les besoins business. Valider les spécifications fonctionnelles. Gérer la relation projet avec les différents acteurs internes et externes. Animer les ateliers de travail avec les interlocuteurs projet et suivre les circuits de validation. Élaborer les livrables de la recette : stratégie, cahiers et PV de recette. Dérouler les UAT et organiser les phases de tests avec les utilisateurs métier. Collaborer avec les différents membres de l'équipe projet selon la phase projet. Assurer la gestion et le suivi du projet en coordination avec le PMO (tableau de bord, remontée des risques et alertes, etc.). Produire la documentation nécessaire pour chaque phase du projet. Compétences Avoir une expérience significative dans la mise en place de solutions Big Data, et précisément dans le secteur Telecom. Maîtriser plusieurs cas d'usage dans les télécoms. Avoir des convictions et un discours autour des nouveaux usages de la Data. Maîtriser les concepts de modélisation et de construction d'une plateforme de management de données ou d'un entrepôt de données métier (DataLake, Datawarehouse). Disposer d'une maîtrise des méthodologies projet, un sens de la communication développé et de la rigueur dans la production des livrables projets. La maîtrise de l'anglais est nécessaire. Livrables attendus Expression des besoins / Cahier des charges Documents de spécifications fonctionnelles Dictionnaire des données Dictionnaire des règles de gestion Documents de recette fonctionnelle : stratégie de recette, cahiers et PV de recette PV de recette contenant la validation des batteries de tests Comptes rendus des réunions de suivi du projet (différents comités projet) Support des présentations Procédures et modes d'emploi Guides utilisateurs Plan d'assurance qualité Informations sur la mission Type de contrat : Freelance Durée : 3 mois renouvelables (visibilité sur minimum 1 an) Lieu de la mission : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Consultant AMOA Big Data / Télécoms (Freelance, Casablanca)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/consultants-formateurs-en-finance-digitale-analytics-data-science-blockchain-trusted-advisors-blwxkr60": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Rabat",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2019-06-27",
+   "description": "Consultant formateur en finance digitale, analytics, data science et blockchain Pour le compte d'un acteur majeur du secteur bancaire, nous recherchons des consultants formateurs pour assurer un ou plusieurs modules du cycle de formation ci-dessous, en fonction de leurs domaines d'expertise. Pour postuler, merci de transmettre votre CV en détaillant les projets réalisés en lien avec les thèmes choisis. Modules de formation Finance digitale : connaissance et compréhension des produits et services financiers digitaux, ainsi que de leurs enjeux et impacts. Durée : 2 jours. Audience : Département Organisation et Transformation Digitale. Digital BootCamp : faire le point sur la feuille de route digitale et découvrir les nouvelles tendances du digital à travers plusieurs thématiques associées. Durée : 3 jours. Audience : Département Organisation et Transformation Digitale. Techniques de réingénierie de processus et d'organisation : techniques d'amélioration et/ou de remise en cause de procédures et processus pour plus d'efficacité. Durée : 2 jours. Audience : Département Organisation et Transformation Digitale et entités concernées. Nouvelles technologies : connaissance de base des nouvelles technologies (blockchain, IA, cloud, big data...), de leurs usages et applications dans le secteur financier. Durée : 2 jours. Audience : Département Organisation et Transformation Digitale. Data analytics et data science : notions, techniques d'utilisation et plateformes technologiques associées. Durée : 2 jours. Audience : Département Organisation et Transformation Digitale. Data science : enjeux de l'explosion des données en entreprise, collecte et compilation de données diverses et complexes pour analyse. Durée : 2 jours. Audience : Direction Systèmes d'Information, Département Organisation et Transformation Digitale et autres entités concernées. Blockchain : développement d'applications basées sur la blockchain avec des cas d'usage de smart contracts. Durée : 2 jours. Audience : Direction Systèmes d'Information, Département Organisation et Transformation Digitale et autres entités concernées. Informations complémentaires Dates : négociables en fonction des disponibilités du consultant et des contraintes du client. Type de contrat : indépendant. Localisation : Rabat, Rabat-Salé-Kénitra, Maroc.",
+   "employment_type": "FULL_TIME",
+   "title": "Consultant formateur en finance digitale, analytics, data science et blockchain (secteur bancaire)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/data-analyst-experimente-freelance-ref-x-trusted-advisors-7mo63w4m": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2024-12-12",
+   "description": "Data Analyst Expérimenté – Mission freelance à Casablanca Pour le compte d’un de nos clients, multinationale spécialisée en infogérance et intégration informatique, nous recherchons un Data Analyst Expérimenté pour une mission freelance de longue durée à Casablanca. Missions Mettre en œuvre des techniques avancées d’analyse de données en remplacement des diligences traditionnelles d’audit (audit et control analytics). Traiter et transformer des données avec Python (NumPy, Pandas). Analyser les données pour identifier des anomalies et justifier les écarts. Mettre en œuvre des tableaux de bord et des outils d’analyse exploratoire sur les données risques des clients. Accompagner la définition et la mise en œuvre de hubs data, de la gouvernance d’utilisation et de la modélisation des données. Réaliser des prédictions et modélisations sur des sujets réglementaires ou métiers financiers (ex. quantification, risques de crédit) et opérationnels (ex. prévision des ventes, prévision des risques projets). Profil Diplôme d’ingénieur ou cycle universitaire bac +5 avec une spécialisation en informatique ou en Business Intelligence/Big Data. Expérience de 1 à 3 ans au sein d’un cabinet de conseil, d’une grande société dans la Data ou d’une ESN, avec gestion de projets d’envergure en Business Intelligence et Data Analytics. Compétences techniques Data Preparation : Python (Pandas, NumPy), ETL (Talend, Informatica, SSIS). Data Visualisation : PowerBI, Tableau, Qlik. Data Query : SQL (MySQL, PostgreSQL, SQL Server). Big Data : Cloudera, Spark, Hive, PySpark, Impala. Data Science : Dataiku, Knime, IBM SPSS. Aptitudes Aisance relationnelle et sens du collectif. Intelligence émotionnelle et empathie. Maîtrise du français et de l’anglais, à l’oral et à l’écrit, avec un excellent relationnel. Type de contrat et durée Freelance. Mission de 3 mois renouvelables (visibilité du projet sur 1 année minimum).",
+   "employment_type": "FULL_TIME",
+   "title": "Data Analyst Expérimenté – Mission freelance à Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/data-analyst-product-owner-ref01-trusted-advisors-phpx435r": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2019-01-21",
+   "description": "Data Analyst / Product Owner MOA BI – Casablanca Pour le compte d'une banque internationale basée à Casablanca, nous recherchons un Data Analyst / Product Owner au profil senior en gestion de projet MOA BI. Expertise souhaitée Une forte connaissance de la méthodologie Agile est attendue. Le profil doit savoir réaliser le planning du projet, gérer les priorités, piloter et coordonner les tâches et les intervenants, formaliser les documents, conduire les tests, rédiger les comptes-rendus et présentations. Missions Accompagner la Data Factory dans le processus d'insertion des dashboards de pilotage. Proposer et développer une stratégie de test visant l'insertion rapide des dashboards développés. Mener les tests des dashboards produits avec le métier. Coordonner les travaux avec les différentes parties prenantes. Respecter les délais imposés par la DG. Fournir toute l'aide nécessaire pour accompagner la mise en place et l'insertion des dashboards pour le métier. Détails de la mission Durée : 3 mois renouvelables (visibilité sur un minimum de 1 année) Lieu : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Data Analyst / Product Owner MOA BI – Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/data-analyst-ref05-trusted-advisors-6ezoxmqi": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2019-01-31",
+   "description": "Data Analyst (REF05) - Mission freelance à Casablanca Pour le compte d'une banque de la place à Casablanca, nous recherchons un Data Analyst pour une mission freelance de 3 mois renouvelables. Principales missions Produire des dashboards pour le métier à partir des besoins définis. Adapter les applicatifs aux besoins des métiers de la banque. Piloter les développements nécessaires autour des dashboards. Fournir l'aide nécessaire à la mise en place des dashboards pour le métier. Mener des formations pour les nouvelles entrantes et les nouveaux utilisateurs, et produire la documentation nécessaire. Expertise souhaitée Profil senior en gestion de projet (planning, gestion des priorités, pilotage et coordination des tâches et intervenants, formalisation des documents, conduite des tests, compte-rendu, présentations), avec une connaissance des process et activités de la banque. Maîtrise de Tableau pour le développement. Expertise en data science, data analysis, modélisation de données et visualisation. Expertise Tableau nécessaire et Alteryx souhaitée. Connaissance de la méthodologie Agile. Informations complémentaires Type de contrat : Freelance Durée de la mission : 3 mois renouvelables Lieu : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Data Analyst (REF05) - Mission freelance à Casablanca",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/data-annotator-gaming-background-fusion-r3rup46l": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -376,6 +571,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/data-engineer-cloudera-apache-atlas-freelance-refx-trusted-advisors-yzqn69w9": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2024-12-31",
+   "description": "Data Engineer (Cloudera / Apache Atlas) – Freelance Pour le compte d’un client, multinationale spécialisée en infogérance et intégration informatique, nous recherchons un Data Engineer (Cloudera / Apache Atlas) pour une mission freelance de longue durée à Casablanca. Missions Aider les clients à acquérir un avantage concurrentiel en mettant en œuvre des solutions Big Data qui fournissent des informations commerciales pour optimiser leurs performances opérationnelles Mettre en œuvre des solutions décisionnelles de données de bout en bout et gérer des projets Big Data pour des clients de différents secteurs Avoir une connaissance avancée de Hadoop (Cloudera), y compris des projets d’appui tels que Spark, Kafka, HBase et SOLR Communiquer régulièrement avec les clients et leur personnel, ainsi qu’avec des spécialistes de domaines connexes (développeurs de bases de données, ingénieurs logiciel) Assurer la gestion de projet et la direction, au besoin, afin de respecter les délais et les produits livrables Profil Ingénieur en informatique de formation (ou équivalent), vous justifiez d’une expérience minimale de 5 ans en tant que Data Engineer (Cloudera / Apache Atlas). Compétences techniques Expérience dans le développement de données volumineuses dans la pile Hadoop avec la plateforme Cloudera Gouvernance de la donnée ( Apache Atlas ) La connaissance de la science des données et de l’apprentissage automatique est un atout Aptitudes Autonomie Rigueur Esprit d’équipe Qualité relationnelle et rédactionnelle Contrat et durée Type de contrat : Freelance Durée de la mission : 3 mois renouvelables (visibilité du projet sur 1 année minimum)",
+   "employment_type": "FULL_TIME",
+   "title": "Data Engineer (Cloudera / Apache Atlas) – Freelance, Casablanca",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/data-engineer-labelvie-7xh617cw": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -402,6 +610,19 @@
    "valid_through": "2027-02-08T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/data-engineer-sap-bwbi-freelance-ref-x-trusted-advisors-7m0gd98g": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2025-03-20",
+   "description": "Data Engineer SAP BW/BI – Mission freelance à Casablanca Pour le compte de notre client, multinationale spécialisée dans l'infogérance et l'intégration informatique, nous recherchons un Data Engineer SAP (BW/BI) pour une mission en freelance à Casablanca. Missions Participation à l’analyse des besoins métiers et traduction des exigences en solutions techniques SAP BW/BI Développement et optimisation des flux ETL (Extraction, Transformation, Chargement) Mise en œuvre des rapports et tableaux de bord pour les utilisateurs métiers Surveillance des processus de chargement et résolution des incidents liés aux données Mise à jour et optimisation des systèmes existants (performance, qualité des données) Support aux utilisateurs sur les outils de reporting et d’analyse Collaboration avec les équipes métiers pour identifier les besoins en données Documentation des processus et des modèles de données Veille sur les évolutions technologiques autour des outils BW et BI (SAP BW/4HANA, SAP Analytics Cloud, etc.) Proposition de solutions innovantes pour améliorer les processus de gestion des données Profil Ingénieur en informatique de formation (ou équivalent), vous justifiez d'une expérience minimale de 5 ans sur des projets SAP (BW/BI). Compétences techniques SAP BW 7.5 SAP BI 4.2 SP7 Connaissance de SAP HANA (modélisation, SQL) et de SAP BO (Business Objects), un atout Solide expérience en ETL (SAP Data Services ou équivalent) Bonne compréhension des processus métiers et des besoins analytiques Aptitudes Autonomie Rigueur Esprit d'équipe Qualité relationnelle et rédactionnelle Contrat Type de contrat : Freelance Durée de la mission : 3 mois renouvelables (visibilité du projet sur 1 an minimum)",
+   "employment_type": "FULL_TIME",
+   "title": "Data Engineer SAP BW/BI – Mission freelance à Casablanca",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/data-engineer-senior-dbt-sql-bigquery-bigtable-gcp-elasticsearch-alten-sp76j6xz": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -412,6 +633,71 @@
    "description": "Description de l'entreprise ALTEN Delivery Center Maroc, filiale du leader mondial de l'ingénierie et du conseil en technologie, est présent à Fès, Rabat, Tétouan et Casablanca et compte plus de 2200 consultants. Rejoindre ALTEN Maroc, c'est bénéficier : de parcours professionnels diversifiés, avec des opportunités de carrière et une mobilité interne, sectorielle, géographique et métiers ; de formations certifiantes et diplômantes ; d'événements réguliers pour combiner bien-être et performance. Description du poste Concevoir, développer et maintenir des solutions de traitement de données massives (technologies Big Data et outils GCP) au sein de la Digital Factory Supply Chain, dont la solution principale RAO (réapprovisionnement automatique des magasins, commandes) sur le périmètre des produits de grande consommation. Responsabilités Mettre en place et optimiser les pipelines de données, analyser les performances et améliorer en continu les solutions existantes. Piloter la vision technique et l'adoption des bonnes pratiques. Concevoir l'architecture technique et aligner la roadmap avec le Product Manager. Coder activement et résoudre les blocages techniques pour l'équipe. Participer éventuellement à un dispositif d'astreinte. Analyser les situations et proposer des solutions adaptées en identifiant les axes d'amélioration. Qualifications Bac+5 en école d'ingénieur ou équivalent universitaire avec une spécialisation en informatique, ou expérience significative équivalente. Expérience : plus de 7 ans d'expérience en Data Engineering SQL. Une expérience dans le secteur retail / grande distribution constitue un avantage. Compétences requises Indispensable : BigQuery / BigTable sur GCP, SQL, Elasticsearch. Souhaité : environnements Data et Cloud (GCP), BigQuery et SQL avancé sur de gros volumes de données, analyse de données en SQL, Elasticsearch (recherche et analyse de données textuelles). Souhaité : Jenkins, GitLab, Kubernetes, Docker, Ansible ; outils de CI/CD et pratiques de développement logiciel. DBT (intitulé de la mission). Environnement agile (Scrum). Communication claire à l'écrit et à l'oral en français.",
    "employment_type": "FULL_TIME",
    "title": "Data Engineer Sénior – BigQuery / BigTable (GCP) / DBT / SQL / Elasticsearch",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/data-manager-trusted-advisors-8kuq1y54": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2019-01-25",
+   "description": "Data Manager Pour le compte d'une filiale d'une banque internationale, nous recherchons un profil Data Manager. Missions principales Cadrage des sujets data sensibles. Veiller au respect de la protection des données personnelles. Élaboration et déploiement des processus de gestion des données. Élaboration du dictionnaire des données. Élaboration du linéage des données. Profil recherché Bac+5 avec 8 ans d'expérience, dont 2 ans minimum dans cette activité. Compétences techniques Bonne connaissance de la réglementation GDPR (General Data Protection Regulation). Très bonne connaissance des outils de Data Lineage (maîtrise de l'outil AB Initio fortement souhaitable). Très bonnes compétences techniques et de management dans les systèmes d'information, les méthodologies de projets IT, le data management, la data gouvernance et la data privacy. Informations complémentaires Type de contrat : CDI Lieu : Casablanca Date de démarrage : ASAP",
+   "employment_type": "FULL_TIME",
+   "title": "Data Manager (Gouvernance et protection des données) – Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/data-scientist-ref04-trusted-advisors-lgt1oslr": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2022-03-11",
+   "description": "Data Scientist – Banque internationale, Casablanca Pour le compte d'une banque internationale basée à Casablanca, nous recherchons un Data Scientist. Missions et activitésCas de nouveaux besoins Cadrage et définition du besoin avec les métiers Ateliers avec les équipes digital, architecture et infrastructure pour fournir les prérequis à l'industrialisation des modèles Développement des modèles sur le datalab Partage itératif des résultats obtenus Planification de phase de tests avec les métiers Ajustements suite aux retours des métiers Mise en production et ordonnancement du modèle sur la plateforme dédiée Documentation des modèles développés Formation sur les modèles développés Modèles existants Interactions avec les équipes architecture, DIFA et IT pour l'industrialisation des modèles Tests des modèles sur les plateformes datalab et de production Échange avec les métiers pour cibler les améliorations à apporter aux modèles Monitoring des résultats vs prévisions Documentations associées Profil recherché Ingénieur (BAC+5 ou plus), ayant minimum 2 ans d'expérience dans le domaine bancaire. Data scientist confirmé, avec un minimum de 5 ans d'expérience dans le développement de modèles analytiques et Machine Learning. Compétences opérationnelles Expérience dans le domaine bancaire sur des sujets analytiques. Bonne connaissance des outils Python, GytHub. Capacité à développer sous SQL. Connaissance des méthodes de gestion de projet en Agile. Bonnes capacités d'analyse et rédactionnelles. Capacité de coordination avec les différents acteurs d'un projet. Maîtrise des méthodologies projets (cadrage, conception, homologation bancaire, conduite de changement, ...). Sens de la communication et aisance relationnelle. Compétences techniques L'environnement technologique repose sur les technologies suivantes : Langage et environnement de développement : Python/Anaconda, JupyterLab, Gitlab Machine Learning : Scikit-learn Ordonnanceur : Air flow ETL : Talend, SQL Server Reporting : Business Objects, Cognos, SAS UNIX/Windows : scripting Shell/Power Shell Durée et lieu Mission de 3 mois renouvelable (projet sur minimum 1 année). Lieu : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Data Scientist – Banque internationale, Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/dba-sql-server-avec-7-ans-dexperience-freelance-ref01-trusted-advisors-wlbvt5ho": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2022-12-09",
+   "description": "Mission : DBA SQL Server (freelance) Pour le compte d'une banque internationale, nous recherchons un DBA SQL Server freelance justifiant d'un minimum de 7 ans d'expérience. Le consultant gérera et administrera les systèmes de gestion de données de l'entreprise, en assurant leur cohérence, leur qualité et leur sécurité. Objectifs de la mission Fédérer les projets, les outils et l'administration de toutes les bases de données. Mettre en place des procédures d'exploitation pour les serveurs, les sauvegardes et les bases de données. Piloter les ressources d'exploitation. Prestations principales Administration : définir les standards et bonnes pratiques, concevoir et modéliser les bases, administrer les accès et la sécurité des données, optimiser les performances (tuning). Exploitation : définir les règles de sécurité physique et logique, assurer l'intégrité des bases ainsi que la sauvegarde et la restauration, dimensionner le serveur. Support et sécurité : gérer les montées en charge et les migrations de version, appliquer les patches, superviser les incidents, préconiser les dispositifs de sauvegarde et d'archivage. Contrôle et reporting : assurer la veille technologique, tester et valider les SGBD, maintenir la documentation, élaborer des tableaux de bord et assurer la reprise après incident (disaster recovery). Compétences techniques Expertise Microsoft SQL Server ; connaissances des bases IBM, Oracle et MySQL. Bonne maîtrise de Windows Server, Linux Red Hat et IBM AIX, ainsi que des aspects de licensing Microsoft SQL. Connaissances en virtualisation (VMware, Hyper-V) et en sauvegarde/restauration (Networker, TSM, NetBackup, Veeam). Connaissances transverses en architecture d'infrastructure IT. Compétences métier et comportementales Connaissance des opérations bancaires courantes et sensibilisation aux risques ; connaissances en data. Autonomie, rigueur, esprit d'équipe, capacité à travailler sous pression, sens de la communication et de la pédagogie. Excellente communication écrite et orale.",
+   "employment_type": "FULL_TIME",
+   "title": "DBA SQL Server Senior (Freelance) – 7 ans d'expérience minimum",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/developpeur-big-data-scala-spark-senior-freelance-ref01-trusted-advisors-2pskd1qy": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2024-03-22",
+   "description": "Présentation du poste Pour le compte d'une filiale d'une banque basée à Casablanca, nous recherchons un Développeur Big Data Senior / Datalake. Connaissances techniques requises Maîtrise du langage de programmation Scala Maîtrise des frameworks Hadoop, Spark, Hive et SQL Expérience avec des outils d'intégration continue (Jenkins, Artifactory, Git/GitLab) Expérience en mode Release automation et avec une toolchain Connaissances fonctionnelles Bonne connaissance des domaines et produits bancaires Méthodologie Scrum / Agile Responsabilités Appropriation du projet Datalake et du contexte préexistant Intégration, modélisation et mise à disposition de nouvelles données Gestion des incidents Respect du planning Conseiller, former et assister les membres de l'équipe Expérience 5 ans minimum en développement logiciel Big Data Expérience sur un projet Datalake Expérience bancaire Durée de la mission 3 mois renouvelables (visibilité du projet sur un minimum d'un an).",
+   "employment_type": "FULL_TIME",
+   "title": "Développeur Big Data Senior Scala / Spark – Freelance (Casablanca)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/developpeur-big-data-scala-spark-senior-freelance-ref01-trusted-advisors-6xexybqn": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2023-01-27",
+   "description": "Présentation du poste Pour le compte d'une filiale d'une banque basée à Casablanca, nous recherchons un Développeur Big Data Senior spécialisé Datalake. Compétences techniques requises Maîtrise du langage de programmation Scala Maîtrise des frameworks Hadoop, Spark, Hive et SQL Expérience des outils d'intégration continue (Jenkins, Artifactory, Git/GitLab) Expérience en release automation et avec une toolchain Connaissances fonctionnelles Bonne connaissance des domaines et produits bancaires Méthodologie Scrum / Agile Responsabilités Appropriation du projet Datalake et du contexte existant Intégration, modélisation et mise à disposition de nouvelles données Gestion des incidents Respect du planning Conseiller, former et assister les membres de l'équipe Expérience 5 ans minimum en développement logiciel Big Data Expérience sur un projet Datalake Expérience bancaire Durée et lieu Mission de 3 mois renouvelable (visibilité du projet sur 1 an minimum). Lieu : Casablanca",
+   "employment_type": "FULL_TIME",
+   "title": "Développeur Big Data Senior Scala / Spark (Datalake) - Freelance, Casablanca",
    "valid_through": ""
   }
  },
@@ -426,6 +712,32 @@
    "employment_type": "INTERN",
    "title": "Stagiaire DevOps & Process Engineer (Casablanca)",
    "valid_through": "2027-03-08T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/ingenieur-bi-talend-avec-6-ans-dexperience-freelance-ref13-trusted-advisors-fdr7p2v1": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Rabat",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2019-04-10",
+   "description": "Ingénieur BI Talend - Mission freelance Nous recherchons un ingénieur BI Talend pour une mission freelance au sein d'un grand groupe européen basé à Rabat, Maroc. Principales tâches Développer et intégrer des mappages de données ETL à l'aide de Talend Data Integration, puis concevoir, développer et mettre en œuvre les flux de travail de chargement des données. Évaluer les spécifications techniques et fonctionnelles et les traduire en packages de travail Talend BI. Évaluer les bugs, analyser le code et déployer les correctifs. Fournir des suggestions pour améliorer le modèle de données. Principales responsabilités Collecter les données requises et concevoir ou développer à partir de la documentation source vers la cible. Développer, tester, mettre en œuvre et documenter l'intégration des solutions de gestion de données. Prendre en charge les tests d'intégration et interagir avec les utilisateurs finaux si nécessaire pour la correction des bugs. Éditer et maintenir à jour une documentation cohérente (modèle de données, conception ETL). Réduire les problèmes de qualité des données et les incohérences dans les données sources. Fournir de manière proactive des astuces et avertissements sur les dépendances et les tâches de planification, et assurer la liaison avec l'équipe de surveillance et l'équipe DBA. Connaissances facultatives Java backend au niveau basique. Durée 3 mois renouvelable (projet sur un minimum d'un an).",
+   "employment_type": "FULL_TIME",
+   "title": "Ingénieur BI Talend (6 ans d'expérience) - Mission freelance à Rabat",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/ingenieur-data-en-cdi-trusted-advisors-50e08nih": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2021-12-10",
+   "description": "Présentation du poste Pour le compte d'une entreprise filiale d'un groupe international, nous recherchons un Ingénieur Data en CDI. Missions Analyser les besoins techniques pour la mise en place de l'outil BI Mettre en place des processus informatiques de collecte, d'extraction, d'homogénéisation et d'uniformisation des données (ETL) Participer à la définition de l'architecture et des spécifications techniques en collaboration avec les équipes techniques Participer au choix des outils BI Extraire les données du Datawarehouse Réaliser les paramétrages dans l'outil BI Réaliser et tester le MPV avec les premiers indicateurs et tableaux de bord Consolider les données, produire des KPI et construire des tableaux de bord (Power BI, Tableau Software, QlikView, …) Profil recherché Formation Bac+5 en informatique, avec une expérience probante de plus de 5 ans dans un poste similaire. Connaissance approfondie des outils BI Connaissances approfondies de langages de programmation ou de script (Scala, Java, Python, Shell, …) Forte expertise du stockage et connaissance des processus et outils ETL Aisance dans les environnements cloud (AWS, …) Aisance avec les outils d'intégration et de déploiement continu : Jenkins, Git, GitHub, GitLab, CI/CD, Docker, Kubernetes, etc. Expérience en développement agile Expérience de la gestion des priorités techniques et de la création de feuilles de route Type de contrat : CDI",
+   "employment_type": "FULL_TIME",
+   "title": "Ingénieur Data (CDI) – Business Intelligence & ETL",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/intern-marketing-babel-sistemas-de-informacion-glzqw4n2": {
@@ -623,6 +935,19 @@
    "valid_through": "2027-03-11T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/offre-de-stage-en-pre-embauche-creation-et-referencement-web-prestati-services-wakwkuft": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Marrakech",
+   "company": "Prestati Services",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage en pré-embauche à Marrakech Prestati Services recherche un stagiaire en pré-embauche pour un profil Création et Référencement Web (H/F), en présentiel à Marrakech. Description du poste Ce stage en pré-embauche porte sur la création et le référencement web. Profil recherché Connaissance de WordPress et Elementor Référencement web (SEO) Expérience en création et optimisation de fiches GMB (Google Business Profile) Connaissance de Google Ads Configuration des serveurs VPS OVH Modalités de candidature Poste en présentiel. Envoyez votre CV via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stage en pré-embauche – Création et Référencement Web (H/F), Marrakech",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/offre-de-stage-pfe-assistante-project-manager-marcom-edge-59cbqp19": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -660,19 +985,6 @@
    "employment_type": "INTERN",
    "title": "Stage rémunéré – Systèmes d'information et Comptabilité & Finance (Rabat)",
    "valid_through": "2027-03-03T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/offre-de-stage-stagiaire-en-comptabilite-hf-majjane-8h2gyujf": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Rabat",
-   "company": "Majjane",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stagiaire en Comptabilité (H/F) – Rabat MAJJANE AGENCY, agence digitale établie depuis plus de 20 ans, recherche un(e) stagiaire en comptabilité pour rejoindre son pôle administratif et financier à Rabat. Spécialisée en communication, web, e-commerce et développement d'applications, l'agence conçoit des solutions innovantes pour des clients au Maroc et à l'international. Vos missions Sous la supervision du Responsable Comptable, vous participerez notamment à : La saisie des opérations comptables : achats, ventes, mouvements bancaires et salaires La préparation et la vérification des déclarations fiscales (TVA, IS, IR) et sociales (CNSS) L'établissement et le suivi des factures, bons de commande et fiches de paie Le contrôle des relevés bancaires et le suivi des paiements clients et fournisseurs Le classement et l'archivage des pièces comptables La participation aux clôtures (bilan annuel et situations intermédiaires) et un soutien administratif au service financier Profil recherché Formation Bac+2 / Bac+3 en comptabilité, gestion ou finance Une première expérience de 3 à 6 mois minimum, en cabinet comptable ou dans un service financier Bonne maîtrise du logiciel JBS Compta ou d'un logiciel équivalent Aisance avec Excel, Word et Outlook Rigueur, sens de l'organisation et discrétion Esprit d'équipe Ce que nous vous offrons Une équipe jeune et dynamique, dans une agence en pleine croissance Un cadre de travail structuré pour développer vos compétences techniques et opérationnelles Une expérience concrète sur des dossiers réels, encadrée par des professionnels expérimentés Comment postuler Envoyez votre CV, accompagné si possible d'une lettre de motivation, avec pour objet : Candidature – Stage Comptabilité . Lieu du poste : en présentiel.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en Comptabilité (H/F) – Stage à Rabat",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/offre-de-stage-stagiaire-en-comptabilite-hf-majjanema-ofy5j4vu": {
@@ -727,6 +1039,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/pfe-2027-stage-en-gestion-de-programme-oracle-6sntfpy9": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Agadir",
+   "company": "Oracle",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage PFE 2027 – Gestion de programmes d'apprentissage Oracle recherche un stagiaire PFE 2027 pour soutenir la planification et la réalisation d'événements, de bootcamps techniques, d'ateliers et de programmes d'apprentissage à Agadir. Le stage dure 6 mois, en présentiel, avec un début entre janvier et mars 2027. Missions Coordonner les activités du programme : aider à organiser les plannings, les intervenants, les mentors, les inscriptions des participants et les communications. Assurer le bon déroulement : maintenir les plans de projet et les tableaux de suivi des actions, assurer le suivi des prochaines étapes et signaler les retards potentiels. Soutenir les participants : partager les informations en temps utile, répondre aux questions courantes et contribuer à une expérience fluide avant, pendant et après les sessions. Mesurer et améliorer : suivre la présence, synthétiser les retours des participants et recommander des améliorations pratiques. Simplifier les tâches récurrentes : identifier les opportunités d'utiliser l'IA ou l'automatisation pour les rappels, les synthèses de retours et le reporting. Communiquer les progrès : préparer des mises à jour claires, des présentations et des rapports simples pour l'équipe. Profil recherché Être en dernière année de diplôme et éligible à un stage PFE 2027, en commerce, économie, informatique, systèmes d'information ou domaine connexe. Disponibilité pour un stage de six mois, en présentiel à Agadir. Maîtrise de Microsoft Excel et PowerPoint . Connaissances de base en SQL et concepts de développement logiciel . Solides compétences organisationnelles, souci du détail et fiabilité dans le suivi. Communication écrite et verbale claire, approche collaborative et pensée analytique. Curiosité, initiative et volonté d'apprendre. Atouts supplémentaires La familiarité avec les outils de reporting, l'IA générative ou les outils d'automatisation est un plus. L'expérience dans l'organisation d'événements étudiants, la coordination de projets académiques, le bénévolat ou le soutien à des initiatives communautaires est également pertinente. Détails du stage Lieu : Agadir, Maroc Durée : 6 mois Date de début : entre janvier et mars 2027 Mode de travail : en présentiel Comment postuler Postulez avec votre CV en anglais , en indiquant votre date de fin d'études prévue et votre disponibilité pour commencer.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE 2027 – Gestion de programmes d'apprentissage (Agadir)",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/pfe-2027-stage-en-intelligence-artificielle-agent-ia-pour-le-pmo-expleo-group-5o6yw174": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -738,19 +1063,6 @@
    "employment_type": "INTERN",
    "title": "PFE 2027 : Stage en Intelligence Artificielle, Agent IA pour le PMO",
    "valid_through": "2027-03-10T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/pfe-finance-2027-expleo-group-jwmpo7nn": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Tanger",
-   "company": "EXPLEO GROUP",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stage PFE Finance 2027 chez Expleo à Tanger Expleo recrute 2 stagiaires PFE pour son département Finance à Tanger. Le poste est basé sur site. Expleo compte 19 000 collaborateurs hautement qualifiés dans 30 pays. Missions Vous intégrerez une équipe dynamique et participerez à des projets réels et stratégiques, adaptés à vos compétences et centres d'intérêt. Vous pourrez être affecté(e) à : Finance & Contrôle de gestion : analyse financière, reporting, suivi des budgets et tableaux de bord Power BI / Data : développement de dashboards, automatisation des reportings, modélisation et analyse de données Responsabilités principales Participer à l'analyse financière et au suivi des indicateurs clés Contribuer à l'optimisation des processus financiers et du reporting Créer ou améliorer des dashboards interactifs pour le suivi des performances Automatiser et consolider les données financières Collaborer avec les équipes internes pour comprendre et répondre aux besoins métiers Chaque stagiaire sera encadré(e) par un expert du département Finance pour assurer un suivi et un apprentissage optimal. Profil recherché Étudiant(e) en Finance, Contrôle de gestion ou Audit Bonne maîtrise d'Excel et intérêt pour la Data / BI Esprit analytique, rigueur et autonomie Curiosité, initiative et capacité à travailler en équipe Bon niveau de communication en français et en anglais Pourquoi nous rejoindre ? Travailler sur des projets concrets avec un vrai impact sur le département Être encadré(e) par des experts Finance & BI Développer des compétences recherchées en Finance et Data / Power BI Évoluer dans un environnement de travail sain et collaboratif",
-   "employment_type": "INTERN",
-   "title": "Stage PFE Finance 2027 – Contrôle de gestion et Data/BI à Tanger",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/pfe-finance-2027-expleo-group-kacju66g": {
@@ -816,6 +1128,19 @@
    "employment_type": "FULL_TIME",
    "title": "Product Data Engineer – Windows, Doors & Façades (Aluminium/PVC Systems)",
    "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/programme-de-stage-maroc-2027-glovo-2siy45iw": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Glovo",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage Glovo Maroc 2027 : une cohorte de six mois avec un impact réel Glovo Maroc lance son programme de stage 2027 au bureau de Casablanca. Le programme s'adresse aux étudiants en dernière année (PFE de 6 mois) et démarre fin janvier - début février 2027. Filières disponibles Gestion des comptes retail Comptes Top & SMB LaaS / À la demande Publicités de marques Missions Soutenir la gestion des comptes et servir de point de référence pour les tâches opérationnelles Créer des rapports et automatiser l'analyse des données Aider à définir et suivre la stratégie du portefeuille : croissance, promotions, publicité et opérations Travailler avec les départements internes (opérations, marketing, corporate, service client) sur des solutions adaptées aux partenaires Être proactif dans la résolution de problèmes et fournir des améliorations via des rapports basés sur les données Profil recherché Étudiant en dernière année, orienté données, curieux sur le plan commercial Maîtrise avancée de Google Sheets et connaissance de SQL Bon niveau d'anglais à l'écrit et à l'oral Forte attention aux détails et esprit d'équipe collaboratif Processus de recrutement Postulez avant le 20 décembre 2026 Présélection Journée portes ouvertes au bureau le 13 janvier : rencontre avec les équipes et présentation d'un cas business Démarrage fin janvier - début février 2027 Glovo fait partie du groupe Delivery Hero, plateforme de livraison locale présente dans environ 65 pays.",
+   "employment_type": "INTERN",
+   "title": "Stage 6 mois 2027 : gestion de comptes et data, Glovo Maroc (Casablanca)",
+   "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/quality-process-management-pre-employment-internship-mestanza-group-pbt7cus6": {
@@ -896,6 +1221,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/scientific-consultant-intern-spanish-speaker-leyton-n9egvjtr": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Leyton",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Description du poste Leyton, cabinet de conseil international, recherche un stagiaire en consultance scientifique locuteur espagnol pour son bureau de Casablanca. Vous participerez à l'analyse technique de projets de R&D, à l'identification de financements publics et à l'accompagnement des clients. Vos missions Sous la supervision de nos consultants, vous participerez à : L'analyse technique et scientifique des projets de R&D des clients. L'identification des opportunités de financement public de l'innovation. L'élaboration de la documentation justificative à caractère technique et financier. La recherche technologique et l'analyse des tendances du marché. Le suivi des projets et l'accompagnement des clients. Profil recherché Étudiant en dernière année d'ingénierie informatique, industrielle ou autre spécialité scientifique ou technologique. Bonne maîtrise de l'espagnol, à l'oral comme à l'écrit. Bonnes compétences rédactionnelles, de synthèse et d'analyse. Intérêt pour la recherche, l'innovation et le conseil. Curiosité intellectuelle, rigueur, autonomie et capacité à travailler en équipe. Ce que nous offrons Une expérience professionnelle dans un environnement international et multidisciplinaire. Un accompagnement par des consultants expérimentés. Une participation à des projets technologiques et innovants. Le développement de compétences techniques, analytiques et professionnelles. Un environnement collaboratif et une culture d'apprentissage continu. Informations sur le stage Lieu : Casablanca, Maroc. Durée : 6 mois. Type de stage : stage de fin d'études (PFE). Modalité : présentiel. Stage rémunéré.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire consultant scientifique (locuteur espagnol) - Casablanca",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/secretaire-assistante-de-bureau-stage-pre-embauche-hf-tactical-tactics-tbz5heyx": {
   "lastmod": "2026-12-09",
   "posting": {
@@ -909,6 +1247,19 @@
    "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/senior-data-engineer-freelance-trusted-advisors-0um6pdve": {
+  "lastmod": "2026-12-12",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Trusted Advisors",
+   "country": "MA",
+   "date": "2026-10-15",
+   "description": "Senior Data Engineer en Freelance – Casablanca Trusted Advisors recherche un·e Senior Data Engineer en freelance pour une mission chez l'un de ses clients, un acteur majeur du financement basé à Casablanca. Votre rôle Au sein du département Data du client, vous concevez, développez et industrialisez les pipelines de données qui alimentent sa Data Platform, dans une architecture Data Lake moderne. Vos responsabilitésIngestion et transformation Concevoir et développer les flux d'ingestion, de transformation et d'intégration des données Contribuer à l'architecture Data Lake (couches Bronze / Silver / Gold) Mettre en place l'historisation et les traitements incrémentaux Garantir la qualité, la fiabilité et la performance des pipelines Industrialisation et DataOps Travailler avec l'équipe DataOps sur l'orchestration des traitements Appliquer les bonnes pratiques de versionnement (Git) et de CI/CD Documenter les flux et partager les bonnes pratiques avec l'équipe Data Compétences techniques attendues Maîtrise d'Apache NiFi Maîtrise de SQL et Python Expérience confirmée en PySpark et dbt Connaissance des architectures Data Lake / Lakehouse (MinIO, Apache Iceberg) Pratique de Git et des chaînes CI/CD Profil recherché Bac+5 en informatique, data engineering ou équivalent Expérience significative en tant que Data Engineer sur des plateformes data modernes (profil senior) Une expérience dans le secteur bancaire ou financier est un plus Rigueur, autonomie et sens du travail en équipe Modalités Mission en freelance portée par Trusted Advisors Localisation : Casablanca Démarrage : dès que possible Pour postuler, envoyez votre CV à jour en précisant votre disponibilité et votre TJM.",
+   "employment_type": "FULL_TIME",
+   "title": "Senior Data Engineer en Freelance – Casablanca",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/site-it-lead-harmattan-ai-6i5kq0ur": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -920,19 +1271,6 @@
    "employment_type": "FULL_TIME",
    "title": "Site IT Owner (Rabat, Morocco)",
    "valid_through": ""
-  }
- },
- "https://www.postule.ma/job/stage-analyste-des-ventes-pfe-jti-ly370omd": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Marrakech",
-   "company": "JTI",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stage de fin d'études (PFE) – Analyste des Ventes JTI recherche un stagiaire Analyste des Ventes pour un stage de fin d'études (PFE) rémunéré de 6 mois à Marrakech, sous la responsabilité directe de l'Associé Route to Market & Commercial Planning. Vous contribuerez à la collecte, à la validation et à l'analyse des données de ventes, à la préparation des rapports de performance et à l'identification des tendances pour éclairer les décisions commerciales. Principales responsabilités Analyser les volumes de ventes et la performance par rapport aux objectifs, par territoire, canal et marque. Préparer et mettre à jour les rapports de ventes et tableaux de bord réguliers. Consolider les données issues de sources approuvées, vérifier leur complétude et cohérence, et signaler les écarts. Contribuer à l'analyse de la couverture de distribution et de la performance client, et synthétiser les conclusions pour revue. Participer à des missions analytiques ponctuelles et simplifier les tâches de reporting récurrentes. Profil recherché Étudiant(e) en dernière année de Master ou Licence en Business, Économie, Statistiques, Data Analytics ou discipline connexe. Français et anglais obligatoires. Bonne maîtrise de Microsoft Excel (formules, tableaux croisés dynamiques, graphiques). Rigueur, curiosité, organisation, esprit d'équipe et volonté d'apprendre. Processus de recrutement Si vous êtes sélectionné(e), les étapes suivantes sont prévues dans un délai de 1 à 3 semaines après la clôture de l'offre : entretien téléphonique avec un Talent Advisor > tests d'évaluation > entretiens > offre. Chaque étape est éliminatoire.",
-   "employment_type": "INTERN",
-   "title": "Stage de fin d'études (PFE) – Analyste des Ventes à Marrakech",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-analyste-des-ventes-sales-analyst-intern-jti-y5k9luz6": {
@@ -959,6 +1297,19 @@
    "employment_type": "INTERN",
    "title": "Stage – Assistant(e) E-commerce & Création de contenu (Casablanca)",
    "valid_through": "2026-12-17T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-assistante-rh-et-administration-du-personnel-a-distance-agh-data-agency-holding-sa-wvgk1rnm": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "",
+   "company": "AGH. DATA AGENCY HOLDING SA",
+   "country": "",
+   "date": "2026-12-12",
+   "description": "Stage Assistant(e) RH et Administration du Personnel – 100 % télétravail Vous souhaitez acquérir une première expérience professionnelle et développer vos compétences en Ressources Humaines ? Cette opportunité est faite pour vous. Missions principales Participer aux activités de recrutement : diffusion des offres d'emploi, présélection des CV et programmation des entretiens. Contribuer aux démarches administratives liées à l'accueil et à l'intégration des nouveaux collaborateurs. Mettre à jour les dossiers du personnel et les bases de données RH. Participer à la préparation des événements internes et des activités de team building. Assister l'équipe RH dans la réalisation des tâches administratives quotidiennes. Profil recherché Diplômé(e) en Ressources Humaines, Gestion d'entreprise ou Droit social. Maîtrise des outils bureautiques, notamment Google Workspace ou Microsoft Office. Sens de l'organisation, rigueur et respect de la confidentialité. Bonnes capacités relationnelles et esprit d'équipe. Motivation et volonté d'apprendre. Conditions du stage Durée : 1 à 3 mois. Stage non rémunéré. 100 % télétravail. Candidature Les candidat(e)s intéressé(e)s sont invité(e)s à postuler via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stage Assistant(e) RH et Administration du Personnel – Télétravail",
+   "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-bim-modeleur-pre-embauche-continuum-bim-5b7ijqlm": {
@@ -1078,19 +1429,6 @@
    "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-developpeur-full-stack-java-100-teletravail-e-ambition-jgvq8d7z": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "",
-   "company": "E-AMBITION",
-   "country": "",
-   "date": "2026-12-05",
-   "description": "Présentation du poste E-AMBITION recherche un stagiaire développeur Full Stack Java pour un stage de 6 mois minimum, en télétravail à 100 %. E-AMBITION est une société spécialisée dans l'accompagnement, la modélisation et la réalisation de projets informatiques. Missions Back-end : développement avec Java, Spring Boot, Spring Security et REST API Bases de données : PostgreSQL et MySQL Outils : Git, GitKraken, SonarQube, Bamboo, DBeaver Travail en méthodologie agile avec des réunions régulières de suivi Profil recherché Formation ou expérience en développement web ou informatique (Bac+3 minimum) Maîtrise des technologies back-end : Java, Spring Boot, Spring Security, REST API Intérêt marqué pour les technologies web, avec envie d'apprendre et d'évoluer Qualités : organisation, rigueur, réactivité, créativité, esprit d'équipe Aisance en télétravail et motivation pour un environnement agile Informations importantes Poste de stage à temps plein, d'une durée minimale de 6 mois Disponibilité totale requise : pas d'autre activité en parallèle (emploi, études ou autre stage) Ce que nous offrons Immersion dans des projets ambitieux (back-office, front-office, mobile) Accompagnement technique favorisant une montée en compétences rapide Échanges quotidiens avec des experts techniques et lien direct avec la direction générale",
-   "employment_type": "INTERN",
-   "title": "Stage Développeur Full Stack Java (Télétravail 100 %)",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-developpeur-full-stack-java-100-teletravail-e-ambition-ta5fpbre": {
   "lastmod": "2026-12-07",
   "posting": {
@@ -1156,6 +1494,19 @@
    "valid_through": "2027-03-10T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-en-comptabilite-fidel-audit-zg7kgd0b": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "FIDEL AUDIT",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage en Comptabilité Le cabinet fiduciaire FIDEL AUDIT, situé à Aïn Chock (Casablanca), recherche des stagiaires comptables débutants, hommes ou femmes, sérieux et ponctuels. Lieu et modalités Stage en présentiel (sur site). Comment postuler Les personnes intéressées sont priées de faire parvenir leur CV via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stage en Comptabilité à Casablanca",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-en-comptabilite-skyweb-s15zfabd": {
   "lastmod": "2026-12-12",
   "posting": {
@@ -1180,6 +1531,19 @@
    "employment_type": "INTERN",
    "title": "Stage de fin d'études en consultance scientifique, locuteur espagnol (Casablanca)",
    "valid_through": "2027-03-11T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-en-data-et-ia-schneider-electric-xvl7635z": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "SCHNEIDER ELECTRIC",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage en Data et IA chez Schneider Electric Ce stage à Casablanca vous permet d'acquérir une expérience pratique sur des jeux de données complexes, en créant des visualisations et en apprenant les essentiels de la gouvernance des données et du développement de modèles d'IA. Vos missions Nettoyer et préparer les jeux de données pour soutenir l'analyse et garantir la qualité des données Créer des tableaux de bord et des visualisations pour aider les équipes à comprendre et à agir sur les insights Documenter votre travail et contribuer aux rapports qui éclairent la prise de décision stratégique Apprendre les bonnes pratiques en matière de confidentialité des données, de gouvernance et de développement de modèles d'IA Profil recherché Une forte envie d'apprendre et un intérêt réel pour la data, l'analytique et l'IA Un esprit méticuleux et une approche méthodique pour résoudre les problèmes De bonnes compétences en communication et la capacité à collaborer au sein d'une équipe La volonté de suivre les directives tout en faisant preuve d'initiative Ce que vous y gagnerez Une expérience concrète sur des projets data et IA Un mentorat et des conseils de professionnels attentifs à votre développement Un environnement accueillant et soutenant, conçu pour vous aider à grandir et à réussir Une candidature en ligne est requise pour être considéré pour ce poste.",
+   "employment_type": "INTERN",
+   "title": "Stage en Data et IA – Schneider Electric (Casablanca)",
+   "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-en-developpement-full-stack-devops-fortee-r5wnhghb": {
@@ -1234,6 +1598,19 @@
    "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-en-marketing-bic-vkajd6ez": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "BIC",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Présentation du poste BIC recherche un stagiaire en marketing à Casablanca pour participer à l'élaboration de campagnes sur les catégories Papeterie, Briquet et Rasoir au Maroc. Depuis plus de 75 ans, BIC crée des produits ingénieusement simples et joyeux. Le stagiaire contribuera à la réinvention des essentiels du quotidien de manière durable et responsable. Missions Soutenir l'équipe de la marque dans le développement et l'exécution des activités ATL et BTL. Mener une veille concurrentielle, analyser les tendances du marché et fournir des insights stratégiques. Identifier les enjeux et opportunités clés pour accroître la part de marché. Soutenir la préparation de briefs et assurer le suivi des agences pour les supports de formation. Aider à optimiser le contenu digital mensuel avec l'agence. Collecter les retours du terrain pour informer les améliorations continues. Projets Aider à construire des campagnes marketing basées sur des concepts. Collaborer avec l'équipe de la marque pour le lancement de nouveaux produits. Soutenir la mise en œuvre d'activations consommateurs pour renforcer l'engagement et la fidélité à la marque. Profil recherché Étudiant en licence poursuivant un bachelor en commerce ou en ingénierie. Solides compétences analytiques et prise de décision basée sur les données. Capacité à travailler en collaboration dans un contexte multifonctionnel. Proactif et organisé, à l'aise dans des environnements dynamiques. Maîtrise obligatoire de l'arabe, du français et de l'anglais. Créativité, empathie et passion pour les marques et les consommateurs.",
+   "employment_type": "INTERN",
+   "title": "Stage en Marketing – Casablanca (BIC)",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-en-marketing-digital-pfe-convention-de-stage-obligatoire-jti-c07la2yy": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -1284,19 +1661,6 @@
    "employment_type": "INTERN",
    "title": "Stage en Ressources Humaines – Acquisition de talents et opérations RH",
    "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-en-test-recette-informatique-100-teletravail-e-ambition-50sdq1s2": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "",
-   "company": "E-AMBITION",
-   "country": "",
-   "date": "2026-12-05",
-   "description": "Stage en Test / Recette informatique (100 % télétravail) E-AMBITION recrute un(e) stagiaire en Test / Recette informatique en 100 % télétravail. Le stage porte sur la préparation et l'exécution des tests fonctionnels, la phase de recette, la rédaction des cas de test et le suivi des anomalies. Missions Participer à la préparation et à l'exécution des tests fonctionnels des applications. Contribuer à la phase de recette des projets en cours. Aider à la rédaction des cas de test, à partir des spécifications fonctionnelles et du cahier des charges. Participer à l'identification, à l'analyse et au suivi des anomalies fonctionnelles. Collaborer avec les équipes de développement pour comprendre les dysfonctionnements et vérifier les correctifs. Contribuer à la mise à jour des documents de test et à la rédaction du bilan de recette. Profil recherché Étudiant(e) de niveau Bac+3 à Bac+5 en informatique, systèmes d'information, génie logiciel ou équivalent. Intérêt pour le test logiciel, la recette fonctionnelle et la qualité applicative. Capacité d'analyse, rigueur, sens du détail et bonnes compétences rédactionnelles. Aisance en environnement 100 % télétravail et avec les outils collaboratifs. Une connaissance des outils de suivi des anomalies (ex. Jira) ou des environnements web est un plus, mais non obligatoire. Informations importantes Stage obligatoirement conventionné, à temps plein, d'une durée minimale de 6 mois. Stage en 100 % télétravail, non rémunéré. Candidature Envoyer votre CV et, si possible, tout élément attestant de votre intérêt pour le test, la recette ou la qualité logicielle (projet académique, rapport, expérience scolaire) via la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stage Test et Recette Informatique (100 % télétravail)",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-fin-detudes-full-stack-developer-angular-spring-boot-nodejs-securite-applicative-mf-idemia-public-security-0u6hrzs6": {
@@ -1455,6 +1819,19 @@
    "valid_through": "2027-02-08T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-pfe-chef-de-projet-organisation-qualite-junior-hf-bmce-capital-1ssffzgs": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Bmce Capital",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage PFE – Chef de Projet Organisation & Qualité Junior (H/F) Chez BMCE Capital, à Casablanca, vous serez rattaché(e) à la direction Organisation & Qualité. Vous contribuerez à la gestion opérationnelle et logistique des projets, à l'animation d'ateliers et à l'élaboration des livrables (SLA, rapports, référentiels). Missions Contribuer à la gestion opérationnelle, logistique et courante des projets ; Participer et animer les ateliers de travail avec les équipes opérationnelles ; Contribuer à l'élaboration des livrables de la DOQ (SLA, rapports, référentiel acteurs…). Sujet préconisé Mise en place d'une démarche d'amélioration continue des processus et du SMQ. Profil recherché Diplômé(e) d'une école de commerce au Maroc ou à l'étranger ; Expérience antérieure dans l'audit ; Bonne capacité rédactionnelle. Compétences Capacité d'analyse et de synthèse ; Maîtrise d'Access ; Maîtrise de Business Object. Langues Français et anglais courants. Localisation Casablanca, Maroc.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE – Chef de Projet Organisation & Qualité Junior (H/F)",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-pfe-chef-de-projet-organisation-qualite-junior-hf-bmce-capital-o2aoqx1e": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1520,6 +1897,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/stage-pfe-controleur-interne-hf-bmce-capital-gkf6efdn": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Bmce Capital",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Description du poste BMCE Capital Bourse recrute un stagiaire PFE Contrôleur Interne à Casablanca. Missions Contrôler les dépôts/retraits et assurer le rapprochement bancaire ; Contrôler le traitement des ordres de bourse ; Contrôler les souscriptions dans le cadre des OPV ; Analyser les opérations inhabituelles remontées par SIRON ; Contribuer à l'élaboration des reportings réglementaires. Thématiques PFE préconisées Finance de marché Contrôle et conformité opérationnel Marché boursier Profil recherché Diplômé(e) d'une école de commerce au Maroc ou à l'étranger Bonne maîtrise des outils bureautiques (Excel, PowerPoint, Word) Aisance relationnelle et capacité à travailler en équipe Capacité d'apprentissage rapide et volonté d'acquérir de nouvelles compétences Organisé(e), capacité d'analyse et de synthèse Localisation Localisation : Maroc Lieu : Casablanca",
+   "employment_type": "INTERN",
+   "title": "Stage PFE Contrôleur Interne (H/F)",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-pfe-controleur-interne-hf-bmce-capital-yuvof9ci": {
   "lastmod": "2026-12-12",
   "posting": {
@@ -1531,6 +1921,19 @@
    "employment_type": "INTERN",
    "title": "Stage PFE Contrôleur Interne Junior (H/F) - BMCE Capital Bourse",
    "valid_through": "2027-03-11T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-pfe-data-analyst-rh-hf-bmce-capital-dledvb6o": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Bmce Capital",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage PFE Data Analyst RH (H/F) – BMCE Capital, Casablanca Stage de fin d'études (PFE) en Data Analytics RH au sein de BMCE Capital, à Casablanca, sur site. Missions principales Rattaché(e) à la Direction des Ressources Humaines, vous serez amené(e) à : Analyser les besoins en matière de reporting et de pilotage RH ; Cartographier les sources de données et définir les indicateurs clés de performance ; Structurer et fiabiliser les données RH ; Concevoir des tableaux de bord dynamiques et interactifs ; Automatiser la production des reportings périodiques. Sujets de PFE préconisés Conception et développement d'outils de reporting RH ; Digitalisation et automatisation du reporting RH. Profil recherché Étudiant(e) en dernière année Bac+5 (école d'ingénieurs, école de commerce ou université) au Maroc ou à l'étranger, spécialisé(e) en Data Analytics, Business Intelligence, systèmes d'information, ingénierie informatique ou gestion. Maîtrise des outils de traitement et de visualisation de données (Excel avancé, Power BI, etc.) et bonnes capacités de présentation à l'oral. Rigueur, fiabilité, esprit d'analyse et de synthèse, sens de la collaboration et du travail en équipe. Informations complémentaires Nombre d'ETP : 1 Lieu : Casablanca Type : Sur site Diplôme : Bac+5",
+   "employment_type": "INTERN",
+   "title": "Stage PFE Data Analyst RH (H/F) – BMCE Capital, Casablanca",
+   "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-data-analyst-rh-hf-bmce-capital-hce954ju": {
@@ -1650,6 +2053,19 @@
    "valid_through": "2026-12-25T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-pfe-en-developpement-applicatif-fh-cgi-ugno8fwi": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "CGI",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage PFE 2027 en Développement & Applicatif CGI recrute des stagiaires de fin d'études (PFE 2027, Bac+5) en informatique pour des projets en développement, Data/BI, Cloud/DevOps, systèmes, réseaux, ITSM et Mainframe. Poste basé à Casablanca, sur site. Missions Selon votre spécialité et le projet d'affectation, vous serez amené(e) à : Participer à la conception, au développement et à l'évolution de solutions informatiques. Contribuer à des projets en développement logiciel, Data, Cloud, infrastructures et systèmes d'information. Participer à l'analyse des besoins, à la réalisation technique et aux phases de tests. Collaborer avec les équipes techniques et fonctionnelles. Participer aux échanges, réunions et activités de suivi de projet. Rédiger la documentation technique et assurer le partage des informations. Proposer des idées et contribuer à l'amélioration continue des solutions. Domaines technologiques Développement : .NET, Angular, Java J2EE. Data / ETL / BI : SQL, PL/SQL et traitement de données. DevOps & Cloud. Systèmes & Réseaux, avec une spécialisation ou un intérêt pour l'IA. ITSM, processus ITIL, gouvernance IT et analyse de données. AS400 et développement en langage X++. Mainframe : COBOL / Pacbase. Unix / Linux / Shell. Profil recherché Étudiant(e) en dernière année d'école d'ingénieurs ou de formation Bac+5 en informatique ou domaine équivalent, à la recherche d'un stage de fin d'études (PFE) pour 2027. Excellente communication orale et écrite. Très bon relationnel et esprit d'équipe. Esprit d'analyse et de synthèse. Curiosité, motivation et volonté d'apprendre. Autonomie, rigueur et sens de l'organisation. Bonnes connaissances dans au moins l'un des domaines technologiques mentionnés. Ce que CGI propose Une expérience professionnelle enrichissante au sein d'un groupe international. L'opportunité de travailler sur des projets concrets et des technologies variées. Un accompagnement par des professionnels expérimentés. Un environnement collaboratif favorisant le partage des connaissances et le développement des compétences.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE 2027 en Développement & Applicatif (F/H), Casablanca",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-pfe-finance-banque-centrale-populaire-bcp-cpar2582": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1663,6 +2079,19 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-pfe-growth-marketing-automatisation-ia-geteam-vvmlghln": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "",
+   "company": "geteam",
+   "country": "",
+   "date": "2026-12-12",
+   "description": "Stage PFE Growth Marketing & Automatisation (IA) Durée : 6 mois · Lieu : 100 % à distance geteam AI développe une IA vocale pour les RH : elle mène le premier entretien avec les candidats, tandis que le recruteur fixe les critères et prend la décision finale. Le stagiaire construira la « machine » de prospection de l'entreprise, aux côtés du Sales & Marketing Manager. Ce stage est technique : il ne s'agit ni de community management, ni de création de contenu. Missions Construire des outils et scripts IA (LLM, agents de code) pour automatiser la recherche et la préparation des prospects. Trouver et vérifier des comptes et contacts B2B, avec provenance notée pour chaque donnée. Concevoir des workflows no-code ou low-code (n8n ou équivalent). Mettre en place l'infrastructure e-mail (domaines, SPF, DKIM, DMARC, chauffe des boîtes, délivrabilité). Préparer et tester (A/B) des séquences e-mail et LinkedIn (HeyReach, Lemlist). Tenir un CRM propre, construire un scoring des prospects et suivre les résultats dans un tableau de bord. Chaque campagne est validée avant lancement et respecte la loi 09-08 (CNDP) ainsi que les limites d'envoi de chaque plateforme. Profil recherché Étudiant(e) en dernière année (master, ENCG, école de commerce ou d'ingénieurs) avec un PFE à réaliser. Bases en IA (LLM), e-mailing, automatisation (n8n, Make, Zapier…) et données. Esprit « hacker » et rigueur sur les données. Bonne maîtrise de l'anglais et du français. Ce que nous offrons Un stage 100 % à distance, avec des horaires organisés autour des cours. Un point hebdomadaire fixe et un travail direct avec le responsable Sales & Marketing. Un sujet de mémoire mesurable, avec un accompagnement dédié. Une attestation de stage en fin de parcours. Comment postuler Par e-mail : envoyez votre CV avec pour objet « Growth Marketing Intern – Prénom Nom », avec si possible un exemple de réalisation. Sur LinkedIn : cliquez sur « Candidature simplifiée » sur cette offre.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE Growth Marketing & Automatisation (IA) – 6 mois, 100 % à distance",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-pfe-ingenieur-logiciel-embarque-scalian-w11g7w0m": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1674,19 +2103,6 @@
    "employment_type": "INTERN",
    "title": "Stage PFE – Ingénieur Logiciel Embarqué (Casablanca)",
    "valid_through": "2027-03-09T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-pfe-it-telecom-btechnologie-r4syifh2": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Rabat",
-   "company": "BTechnologie",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stage PFE IT & Télécom à Rabat Btechnologie, filiale de Bouygues Telecom, propose des stages de fin d'études (PFE) à Rabat, en poste hybride, au sein de son hub d'excellence technique. Le stage se déroule au choix sur deux parcours. Parcours 1 : Ingénierie & Déploiement FTTO (Fibre B2B) Conception de raccordements optiques dédiés aux entreprises et analyses SIG / CAO. Suivi technique des chantiers, coordination terrain et respect des exigences SLA. Analyse des indicateurs de production et amélioration continue des processus. Parcours 2 : Finance, Contrôle de Gestion & Performance Suivi des investissements et dépenses d'exploitation (Capex / Opex). Création et automatisation de dashboards de pilotage (Power BI, Excel avancé). Études de coûts et aide à la décision sur les projets opérationnels. Profil recherché Étudiant(e) en dernière année (Bac+5) en école d'ingénieurs (Télécoms, Réseaux, SIG) ou en école de commerce / université (Finance, Contrôle de gestion, Audit). Rigueur, curiosité, esprit analytique et aisance relationnelle. Maîtrise des outils de votre domaine (SIG/CAO ou Excel avancé/Power BI). Une première expérience (stage ou projet académique significatif) est un atout. Ce que nous offrons Rejoindre un hub d'excellence technique en pleine croissance à Rabat. La force d'un grand groupe international (Bouygues) alliée à l'agilité d'une structure à taille humaine. Un environnement de travail moderne, collaboratif et propice à l'apprentissage continu. Une politique de télétravail flexible (mode hybride).",
-   "employment_type": "INTERN",
-   "title": "Stage PFE IT & Télécom : Ingénierie FTTO ou Contrôle de Gestion (Rabat)",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-marketing-de-contenu-et-inbound-b2b-geteam-dm7ioged": {
@@ -1765,6 +2181,19 @@
    "employment_type": "INTERN",
    "title": "Stage PFE – Développement d'une plateforme IA d'automatisation de la qualité et de la conformité logicielles (Casablanca)",
    "valid_through": "2027-03-09T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-pfe-sales-b2b-geteam-5ai2traj": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "",
+   "company": "geteam",
+   "country": "",
+   "date": "2026-12-12",
+   "description": "Stage PFE Sales B2B Durée : 6 mois Lieu : 100 % à distance Présentation de geteam AI geteam AI développe une IA vocale pour les RH. Son logiciel mène le premier entretien avec les candidats, à l'oral, en darija, en français ou en anglais. Le recruteur fixe les critères de chaque poste et garde la décision finale. Les clients visés sont les industriels et les cabinets de recrutement et d'intérim au Maroc. Vos missions Ce stage comprend une part importante d'appels et de relances. Vous serez formé et encadré avant de représenter geteam AI auprès de prospects. Rechercher les bons interlocuteurs, en priorité les responsables RH et recrutement Appeler les standards pour obtenir le bon contact, puis joindre la personne par une ligne professionnelle Présenter la raison de l'appel et proposer un rendez-vous lorsque le besoin est pertinent Effectuer les relances convenues par téléphone, LinkedIn ou e-mail Préparer les rendez-vous, transmettre des notes complètes et tenir le CRM à jour Profil recherché Formation de niveau master en commerce, vente, marketing ou domaine proche Aisance au téléphone et ton professionnel après plusieurs refus Très bon français oral et écrit ; darija professionnelle utile pour certains échanges Écoute, curiosité et capacité à poser des questions sans réciter un texte Méthode dans les relances et la mise à jour du CRM Respect strict de la confidentialité et du refus éventuel du contact Ce que nous offrons Formation au produit, aux cibles et aux règles de prospection Jeux de rôle et retours sur les premiers appels Sujet de mémoire fondé sur des données commerciales réelles et mesurables Travail direct avec le responsable Sales & Marketing Point hebdomadaire fixe et accompagnement pour le mémoire Horaires organisés autour de vos cours Attestation de stage en fin de parcours Comment postuler Postulez via la plateforme avec votre CV et un court message expliquant pourquoi vous êtes à l'aise avec un stage centré sur les appels, les relances et la mesure des résultats.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE Sales B2B (6 mois, 100 % à distance)",
+   "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-sales-b2b-geteam-6he5phjk": {
@@ -1897,19 +2326,6 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-remunere-stagiaire-en-achats-hf-abc-synthese-m3183h03": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Casablanca",
-   "company": "ABC SYNTHESE",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stagiaire en Achats (H/F) – Stage rémunéré ABC Synthèse recrute un stagiaire en Achats à Casablanca. Ce stage rémunéré est ouvert aux profils Bac+2 à Bac+5 en Achats, Logistique, Commerce International ou Gestion. Les débutants et jeunes diplômés sont acceptés. Missions principales Participer au suivi des demandes d'achat. Assister dans la recherche et la sélection des fournisseurs. Participer à la préparation et au suivi des commandes. Assurer le suivi des livraisons et des délais d'approvisionnement. Participer à la comparaison des offres fournisseurs. Contribuer à la mise à jour des tableaux de suivi des achats. Assurer le classement et le suivi des documents liés aux achats. Profil recherché Formation Bac+2 à Bac+5 en Achats, Logistique, Commerce International ou Gestion. Débutants et jeunes diplômés acceptés. Bonne maîtrise des outils bureautiques, notamment Excel. Bonnes capacités de communication et de négociation. Sens de l'organisation, rigueur et réactivité. Esprit d'équipe et motivation. Ce que nous offrons Un stage rémunéré. Un encadrement professionnel. Une expérience pratique dans le domaine des achats et de l'approvisionnement. Candidature Merci de postuler via la plateforme en joignant votre CV. Lieu : Casablanca – En présentiel",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en Achats (H/F) – Stage rémunéré à Casablanca",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stages-pfe-et-pfa-accor-bjukzke1": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -2027,32 +2443,6 @@
    "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-creatif-ai-video-studio-stage-pre-embauche-tactical-tactics-28q78u5q": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Tactical Tactics",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stagiaire Créatif AI · Vidéo & Studio ASSORS, agence créative et digitale 360° basée à Casablanca, recrute un stagiaire créatif AI pour son studio de création. Il s'agit d'un stage pré-embauche (contrat ANAPEC Idmaj) avec pour objectif un CDI. Missions Tourner des photos et vidéos : usines, produits, événements, clients Monter et produire les contenus avec les outils AI (vidéo, image, voix) Créer des visuels et des maquettes d'interfaces (graphisme, UI/UX) Publier sur les réseaux sociaux et lancer des campagnes payantes Tester chaque semaine un nouvel outil AI et l'intégrer au studio Profil recherché Formation en audiovisuel, design, multimédia ou communication digitale Pratique déjà du tournage et du montage, avec un portfolio à présenter Utilisation déjà actuelle d'outils AI de création, avec envie d'aller plus loin Curiosité, autonomie et capacité à apprendre vite Ce que nous offrons Un studio à construire, du matériel professionnel, des projets réels dès le premier jour et une embauche en CDI si les résultats sont au rendez-vous. Conditions Stage pré-embauche (contrat ANAPEC Idmaj), objectif CDI Rémunération : 1 500 DH par mois Lieu : Casablanca, en présentiel Début : dès que possible Processus de recrutement Après un premier échange, les candidats retenus passent un test pratique de 48 h : un brief réel à tourner, produire avec l'AI et monter. Pour postuler Envoyez votre CV et votre portfolio (vidéos, visuels) via cette annonce.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire Créatif AI · Vidéo & Studio (stage pré-embauche, Casablanca)",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-en-administration-et-finance-abc-synthese-9hmgls8i": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Casablanca",
-   "company": "ABC SYNTHESE",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stagiaire en Administration et Finance Entreprise : ABC Synthèse Lieu : Casablanca Type : Stage rémunéré Niveau d'études : Bac+2 à Bac+5 Lieu du poste : En présentiel ABC Synthèse recrute un stagiaire en Administration et Finance à Casablanca. Stage rémunéré ouvert aux Bac+2 à Bac+5 en Finance, Comptabilité, Gestion ou Administration. Missions principales Participer au suivi administratif et financier de l'entreprise. Assister à la gestion et au classement des documents administratifs. Participer au suivi des factures et des opérations de paiement. Contribuer à la préparation et à la mise à jour des tableaux de suivi financier. Participer au suivi des dossiers fournisseurs et clients. Assister à la préparation des documents comptables. Apporter un soutien aux différentes tâches administratives et financières. Profil recherché Formation Bac+2 à Bac+5 en Finance, Comptabilité, Gestion ou Administration. Débutants et jeunes diplômés acceptés. Bonne maîtrise des outils bureautiques, notamment Excel et Word. Connaissances de base en comptabilité et gestion financière. Sens de l'organisation, rigueur et discrétion. Esprit d'équipe, autonomie et motivation. Nous offrons Un stage rémunéré. Un encadrement professionnel. Une expérience pratique en administration, comptabilité et finance. Candidature Merci d'envoyer votre CV en précisant en objet : « Stage Administration et Finance – ABC Synthèse ».",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en Administration et Finance (Casablanca)",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stagiaire-en-assurance-beni-mellal-wafa-assurance-apw3hfts": {
   "lastmod": "2026-12-08",
   "posting": {
@@ -2064,6 +2454,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en assurance – Beni Mellal",
    "valid_through": "2027-01-06T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-en-commerce-international-import-export-et-logistique-rutaso-6zli19fa": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Rutaso",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Description du poste RUTASO Group, groupe international d'origine turque spécialisé dans le mobilier haut de gamme et la logistique, recherche un(e) stagiaire en commerce international à Casablanca pour une durée de 3 mois, en présentiel à Aïn Sebaâ. Missions Sous la supervision de la direction, vous participerez aux missions suivantes : Traitement des demandes clients issues des campagnes publicitaires digitales et des réseaux sociaux. Qualification des prospects et suivi commercial. Assistance aux opérations d'import-export. Suivi des demandes de transport international et de groupage de marchandises. Communication avec les clients, fournisseurs et partenaires logistiques. Participation à la préparation des devis et des offres commerciales. Gestion et suivi des dossiers administratifs et commerciaux. Mise à jour des bases de données et des tableaux de suivi. Réalisation de tâches bureautiques et assistance administrative. Découverte des collections de mobilier turc et des solutions d'aménagement proposées par le groupe. Profil recherché Formation Bac+3 à Bac+5 en commerce international, logistique, supply chain ou domaine similaire. Une première expérience professionnelle ou un stage dans le domaine serait apprécié. Connaissances en Incoterms, transport international, groupage et calcul des volumes (CBM). Bonne maîtrise du français et de l'arabe, à l'écrit comme à l'oral. La maîtrise de l'anglais constitue un atout. Maîtrise des outils bureautiques (Excel, Word et Google Workspace). Aisance relationnelle, sens commercial, rigueur, organisation, polyvalence et esprit d'initiative. Conditions du stage Type de contrat : stage rémunéré, d'une durée de 3 mois. Lieu : Aïn Sebaâ, Casablanca, en présentiel. Indemnité mensuelle : 1 500 à 2 500 MAD selon le profil et les compétences. Ce que nous proposons Une expérience pratique dans un environnement international. Un encadrement et un accompagnement par notre équipe. Une immersion dans les opérations commerciales et logistiques entre la Turquie et l'Afrique. Une découverte du secteur du mobilier haut de gamme. Candidature Merci de transmettre votre CV accompagné d'une courte présentation via la plateforme. Objet du mail : Candidature – Stage Commerce International & Logistique.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire en Commerce International, Import-Export et Logistique – Casablanca",
+   "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-en-commerce-international-import-export-et-logistique-rutaso-8tjo4gut": {
@@ -2131,19 +2534,6 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-en-gestion-de-stock-hf-abc-synthese-vbqzni7d": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Casablanca",
-   "company": "ABC SYNTHESE",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stage rémunéré en gestion de stock à Casablanca ABC Synthèse recrute un stagiaire en gestion de stock (H/F) à Casablanca. Le poste est en présentiel et est ouvert aux débutants et jeunes diplômés. Missions principales Participer à la gestion et au suivi des stocks. Assurer le suivi des entrées et sorties de marchandises. Participer aux opérations d'inventaire. Vérifier la conformité des produits réceptionnés. Contribuer à la mise à jour des fichiers et tableaux de suivi des stocks. Participer au classement et à l'organisation de l'espace de stockage. Profil recherché Formation Bac+2 à Bac+5 en logistique, gestion des stocks, supply chain ou domaine équivalent. Débutants et jeunes diplômés acceptés. Bonne maîtrise des outils bureautiques, notamment Excel. Sens de l'organisation, rigueur et réactivité. Esprit d'équipe et motivation. Nous offrons Un stage rémunéré. Un encadrement professionnel. Une expérience pratique dans la gestion des stocks et la logistique. Candidature Envoyez votre CV en précisant en objet : « Stage Gestion de Stock – ABC Synthèse ».",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en Gestion de Stock (H/F) – Stage rémunéré, Casablanca",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stagiaire-en-marketing-digital-community-management-creation-de-contenu-hf-tanger-disponibilite-immediate-prime-synergy-group-psg-19nv727v": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -2194,19 +2584,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en recrutement (Casablanca, sur site)",
    "valid_through": "2027-03-09T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-en-ressources-humaines-hf-abc-synthese-fbu8oc3r": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Casablanca",
-   "company": "ABC SYNTHESE",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Présentation du stage Stage rémunéré en Ressources Humaines à Casablanca, au sein de ABC Synthèse. Le poste se déroule en présentiel. Missions principales Participer à la gestion administrative du personnel. Assurer le suivi des absences, congés et dossiers salariés. Participer au processus de recrutement : publication des offres, tri des CV et organisation des entretiens. Préparer les documents administratifs RH. Participer à la mise à jour des tableaux de bord RH. Apporter un soutien aux différentes activités du département RH. Profil recherché Formation Bac+2 à Bac+5 en Ressources Humaines, Gestion ou domaine équivalent. Débutants et jeunes diplômés acceptés. Bonne maîtrise de Word et Excel. Bonnes capacités de communication et de rédaction. Sens de l'organisation, rigueur, discrétion et esprit d'équipe. Motivation et envie d'apprendre. Nous offrons Un stage rémunéré. Un encadrement professionnel. Une expérience pratique dans différents domaines des Ressources Humaines. Candidature Envoyer votre CV en précisant en objet : « Stage Ressources Humaines – ABC Synthèse ».",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en Ressources Humaines (H/F) – Casablanca",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-en-ressources-humaines-hotel-dellarosa-b4gsr1wh": {
@@ -2261,6 +2638,19 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-ingenieur-genie-civil-pfe-nobasud-coe0o367": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Agadir",
+   "company": "NOBASUD",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "À propos de NOBASUD NOBASUD est une entreprise de construction basée à Agadir, active dans le bâtiment et les travaux publics (voirie, assainissement, bâtiment). Elle réalise des chantiers pour des maîtres d'ouvrage publics et privés dans la région Souss-Massa. Le poste Stage de fin d'études (PFE) en génie civil au sein de l'équipe technique, sur des chantiers en cours. Poste sur site à Agadir. Missions Participer au suivi de l'exécution des travaux aux côtés de l'équipe terrain Établir les métrés et les attachements, et participer à la préparation des décomptes Contribuer à l'élaboration des plannings et des mémoires techniques Assurer le suivi qualité : contrôles, essais, rapports de chantier Appuyer la préparation des dossiers d'appels d'offres Traiter un sujet de fin d'études en lien avec les chantiers de l'entreprise Profil recherché Étudiant(e) en dernière année d'école d'ingénieurs en génie civil ou BTP Convention de stage PFE délivrée par votre école Maîtrise d'AutoCAD et Excel Rigueur, autonomie, sens de l'organisation et goût du terrain Bonne communication en français Ce que nous offrons Une immersion dans des chantiers réels, de la préparation à la réception Un encadrement direct par la direction Des responsabilités concrètes dès les premières semaines Une possibilité d'embauche à l'issue du stage selon les résultats Pour postuler Candidatez directement via la plateforme, ou envoyez votre CV en précisant votre date de début possible et le sujet de votre PFE.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire ingénieur génie civil (PFE) – Agadir",
+   "valid_through": "2027-03-12T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stagiaire-marketing-communication-digitale-ngbs-itu1lbug": {
   "lastmod": "2026-12-08",
   "posting": {
@@ -2311,6 +2701,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire Onboarding & Partenariats (Marrakech)",
    "valid_through": "2027-03-08T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-pfe-2027-somaca-renault-group-renault-tanger-production-usine-de-tanger-lfuge9mi": {
+  "lastmod": "2026-12-13",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Renault Tanger Production (Usine de Tanger)",
+   "country": "MA",
+   "date": "2026-12-12",
+   "description": "Stage PFE 2027 – SOMACA (Renault Group) SOMACA, usine du Renault Group à Casablanca, lance sa campagne de stages PFE 2027. Ce stage s'adresse aux étudiants en dernière année d'école d'ingénieurs ou de Master, motivés et curieux, qui souhaitent contribuer à des projets concrets au cœur de l'industrie automobile. Rejoindre SOMACA, c'est l'opportunité de : Découvrir les métiers de l'industrie automobile. Participer à des projets à forte valeur ajoutée. Développer vos compétences techniques et professionnelles. Évoluer aux côtés d'équipes expérimentées. Profils recherchés Élèves ingénieurs en dernière année et étudiants en Master. Localisation Casablanca, Maroc Prêt(e) à relever le défi ? Rejoignez-nous et contribuez à construire l'industrie automobile de demain !",
+   "employment_type": "INTERN",
+   "title": "Stage de fin d'études (PFE) 2027 – SOMACA, Renault Group, Casablanca",
+   "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-pfe-cabinet-dexpertise-comptable-et-finance-academ-sciences-3ypb1yon": {
@@ -2415,19 +2818,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire Technicien Spécialisé en Électronique / Mécatronique (Pré-embauche) – Tanger",
    "valid_through": "2027-03-03T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaires-en-comptabilite-alpha55-qq5gb31i": {
-  "lastmod": "2026-12-06",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Alpha55",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Présentation du poste Alpha 55 recrute des stagiaires en comptabilité à Casablanca dans le cadre du renforcement de ses équipes. Le stage est à pourvoir. Profil recherché Formation en comptabilité, gestion ou finance (Bac+2 minimum). Bonne maîtrise des notions de base en comptabilité. Maîtrise des outils bureautiques, notamment Excel. Sérieux(se), organisé(e), dynamique et motivé(e). Bon esprit d'équipe et sens de la responsabilité. Informations complémentaires Type de contrat : Stage Lieu : Casablanca Niveau d'études : Bac+2 Salaire : À discuter Candidature Les personnes intéressées sont invitées à envoyer leur CV par message privé via la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en comptabilité - Casablanca",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaires-pfe-en-developpement-full-stack-hf-mercure-it-mcuck5l3": {

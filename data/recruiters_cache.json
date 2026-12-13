@@ -347,6 +347,116 @@
     "rejected": []
    }
   },
+  "bpce solutions informatiques|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-13T04:44:37+00:00",
+   "company": "Bpce Solutions Informatiques",
+   "country": "France",
+   "last_attempt_at": "2026-12-13T04:44:37+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-18T04:44:37+00:00",
+   "people": [],
+   "queries": [
+    "Bpce Solutions Informatiques recrutement stage France",
+    "Bpce Solutions Informatiques talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Bpce Solutions Informatiques",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://getyourjob.pro/companies/bpce-solutions-informatiques?fromJobId=d6627cb0-d557-4fb8-be66-fabda16c00c6&fromJobRole=Chef+de+Projet+SI+%28F%2FH%29+-+Lead+et+Opportunit%C3%A9s"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobintree.com/emplois/84631960.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/bpce-solutions-informatiques-108873.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.talent.com/view?id=642441000056915272"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobintree.com/emplois/85154837.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.clustor.app/jobs/entreprises/bpce-solutions-informatiques"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.clustor.app/entreprises/bpce-solutions-informatiques-538592312"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84194955.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://profiles.crustdata.com/company/bpce-solutions-informatiques"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.clodura.ai/directory/company/bpce-solutions-informatiques"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://prospeo.io/c/bpce-solutions-informatiques"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://leadiq.com/c/bpce-solutions-informatiques/624daf081c78b33666fa7248/employee-directory"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://leadiq.com/c/bpce-solutions-informatiques/624daf081c78b33666fa7248"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.groupebpce.com/annuaire/bpce-solutions-informatiques"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.topograph.co/companies/fr/bpce-solutions-informatiques-538592312"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Bpce Solutions Informatiques recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Bpce Solutions Informatiques talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Brieuc Favennec",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Cofondateur, responsable commercial",
+      "url": "https://www.clustor.app/jobs/entreprises/bpce-solutions-informatiques"
+     },
+     {
+      "how": "données structurées",
+      "name": "Paul Giral",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Cofondateur, responsable technique",
+      "url": "https://www.clustor.app/jobs/entreprises/bpce-solutions-informatiques"
+     }
+    ]
+   }
+  },
   "canal|france": {
    "attempts": 0,
    "career_site": {
@@ -1196,6 +1306,77 @@
     "rejected": []
    }
   },
+  "l oreal|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers.loreal.com/fr/internship-apprenticeship",
+    "verified_at": "2026-12-13T04:44:37+00:00"
+   },
+   "checked_at": "2026-12-13T04:44:37+00:00",
+   "company": "L Oreal",
+   "country": "France",
+   "last_attempt_at": "2026-12-13T04:44:37+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-18T04:44:37+00:00",
+   "people": [],
+   "queries": [
+    "L Oreal recrutement stage France",
+    "L Oreal talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "L Oreal",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/L%27Or%C3%A9al/6460"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.hugodecrypte.com/entreprises/l-oreal"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/loreal/job-offers"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.fashionjobs.com/recrutement/l-oreal-group.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.loreal.com/fr/internship-apprenticeship"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.studyrama.com/emploi/stages/recrutements-loreal-alternance-stages"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobijoba.com/fr/emploi/L+Oreal"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.loreal.com/en"
+     }
+    ],
+    "queries": [
+     {
+      "query": "L Oreal recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "L Oreal talent acquisition France",
+      "status": "non lancée (budget du scan atteint)"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "mercure it|maroc": {
    "attempts": 0,
    "career_site": null,
@@ -1289,6 +1470,109 @@
      },
      {
       "query": "Mercure IT talent acquisition Maroc",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "natixis corporate investment banking|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://home.cib.natixis.com/careers",
+    "verified_at": "2026-12-13T04:44:37+00:00"
+   },
+   "checked_at": "2026-12-13T04:44:37+00:00",
+   "company": "Natixis Corporate & Investment Banking",
+   "country": "France",
+   "last_attempt_at": "2026-12-13T04:44:37+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-18T04:44:37+00:00",
+   "people": [],
+   "queries": [
+    "Natixis Corporate & Investment Banking recrutement stage France",
+    "Natixis Corporate & Investment Banking talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Natixis Corporate & Investment Banking",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://recrutement.natixis.com/job/low-code-application-developer"
+     },
+     {
+      "status": "HTTP 405",
+      "url": "https://www.efinancialcareers-canada.com/jobs/trainee/at-natixis-corporate-%26-investment-banking"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efinancialcareers.com/jobs/us/at-natixis-corporate-&-investment-banking/in-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://home.cib.natixis.com/careers"
+     },
+     {
+      "status": "ok",
+      "url": "https://home.cib.natixis.com/shape-your-career"
+     },
+     {
+      "status": "ok",
+      "url": "https://americas.cib.natixis.com/career"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.natixis.com/en"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.smartrecruiters.com/NatixisInPortugal"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://profiles.crustdata.com/company/natixis-corporate-investment-banking"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://natixis.groupebpce.com/articles/natixis-gains-2021-top-employer-france-accreditation"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://newsroom-en.groupebpce.fr/news/recruitment-and-appointments-at-natixis-corporate-investment-banking-e0f9-53927.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.tamtam.ai/c/natixis-corporate-and-investment-banking"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.instagram.com/p/DU74eoZCJhY"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efinancialcareers.co.uk/jobs/client-service-management-trainee/at-natixis-corporate-%26-investment-banking/in-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://oceanfrogs.com/search-by-company/natixis"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://devsunite.com/jobs/natixis-corporate-investment-banking-quantitative-research-commodities-intern-london-area-dec2026-0f6261"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Natixis Corporate & Investment Banking recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Natixis Corporate & Investment Banking talent acquisition France",
       "status": "8 résultats"
      }
     ],
@@ -2352,5 +2636,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-12T06:06:12+00:00"
+ "updated_at": "2026-12-13T04:44:37+00:00"
 }
