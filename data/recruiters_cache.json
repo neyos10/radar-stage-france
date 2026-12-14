@@ -1579,6 +1579,113 @@
     "rejected": []
    }
   },
+  "octopus energy|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://octopus.energy/careers/join-us",
+    "verified_at": "2026-12-14T04:01:38+00:00"
+   },
+   "checked_at": "2026-12-14T04:01:38+00:00",
+   "company": "Octopus Energy",
+   "country": "France",
+   "last_attempt_at": "2026-12-14T04:01:38+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-19T04:01:38+00:00",
+   "people": [],
+   "queries": [
+    "Octopus Energy recrutement stage France",
+    "Octopus Energy talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Octopus Energy",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://aijobs.app/stage-project-manager-flexibilite-h-f-octopus_energy-7658278"
+     },
+     {
+      "status": "ok",
+      "url": "https://workingreen.jobs/offers/stagiaire-energy-market-specialist-at-octopus-energy-paris-fr"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.lever.co/octoenergy/82279013-cc97-4b59-800c-eec88e70e9a9"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.makesense.org/fr/projects/plmnergie-257"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.makesense.org/fr/projects/plmnergie-257/nos-offres"
+     },
+     {
+      "status": "ok",
+      "url": "https://octopus.energy/careers/join-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://climatechangejobs.com/jobs/810155930-project-engineer-data-centres-industrials"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.chooseparisregion.org/fr/success-stories/octopus-energy-sancre-en-ile-de-france-pour-accelerer-sa-croissance-en-france-et-en"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.chooseparisregion.org/success-stories/octopus-energy-plugs-paris-region-it-accelerates-its-growth-across-france-and"
+     },
+     {
+      "status": "ok",
+      "url": "https://polesocietes.com/actualites/economie/octopus-energy-france-ouvre-un-nouveau-bureau-a-rennes-et-recrute-30-nouveaux-collaborateurs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.talent.com/view?id=550651488012075596"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.inclimate.com/climate-jobs/france/heating"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://offres-travail.com/emplois/talent-acquisition-specialist/hauts-de-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://up2staff.com/compliance-consultant-electrical-at-octopus-energy"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://rejobs.org/en/renewable-energy-jobs/102795-commerciale-solaire-btoc-octopus-energy"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Octopus Energy recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Octopus Energy talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Maud Petitgars",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Journaliste",
+      "url": "https://polesocietes.com/actualites/economie/octopus-energy-france-ouvre-un-nouveau-bureau-a-rennes-et-recrute-30-nouveaux-collaborateurs"
+     }
+    ]
+   }
+  },
   "orange|france": {
    "attempts": 0,
    "career_site": {
@@ -2011,74 +2118,256 @@
   "schneider electric|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-08T23:53:21+00:00",
+   "checked_at": "2026-12-14T04:01:38+00:00",
    "company": "Schneider Electric",
    "country": "France",
-   "last_attempt_at": "2026-12-08T23:53:21+00:00",
+   "last_attempt_at": "2026-12-14T04:01:38+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-13T23:53:21+00:00",
-   "people": [],
-   "queries": [
-    "Schneider Electric recrutement stage France",
-    "Schneider Electric talent acquisition France"
+   "next_check_at": "2027-01-04T04:01:38+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Schneider Electric",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://www.wizbii.com/company/schneider-electric/job/university-recruiter-18",
+     "excerpt": "Recruiter - Schneider Electric - Mexico City",
+     "id": "452e56d38499",
+     "justification": "Fonction recrutement pour cette entreprise.",
+     "name": "Mexico City",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Recruiter - Schneider Electric",
+     "verified_at": "2026-12-14T04:01:38+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "Schneider Electric campus recruiter",
+    "Schneider Electric recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Recruiter - Schneider Electric - Mexico City",
+      "name": "Mexico City",
+      "title": "Recruiter - Schneider Electric",
+      "url": "https://www.wizbii.com/company/schneider-electric/job/university-recruiter-18"
+     }
+    ],
     "company": "Schneider Electric",
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 403",
-      "url": "https://www.jobteaser.com/en/companies/schneider-electric/job-offers"
-     },
-     {
       "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/schneider-electric-101921.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.se.com/early-careers?lang=fr-FR"
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.facebook.com/SchneiderElectricUS/videos/hear-how-schneider-electric-empowered-alis-career-development-flexible-work-hour/964656704851762"
+      "url": "https://www.jobaaj.com/job/schneider-electric-talent-acquisition-strategy-recruiting-experienced-professional-bengaluru-bangalore-karnataka-0-to-1-years-1319307"
      },
      {
       "status": "ok",
-      "url": "https://careers.se.com/early-careers"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://careers.se.com/us-early-careers"
+      "url": "https://www.wizbii.com/company/schneider-electric/job/university-recruiter-18"
      },
      {
       "status": "ok",
+      "url": "https://resources.ripplematch.com/schneider-electric-2025-campus-forward-award-winner"
+     },
+     {
+      "status": "ok",
+      "url": "https://claveprep.com/blog/schneider-electric-hiring-process-guide-2026"
+     },
+     {
+      "status": "ok",
+      "url": "https://fresherjobseva.com/schneider-electric-off-campus-drive-2025"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/popular/schneider-electric-avinya-campus?hl=en"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.geeksforgeeks.org/interview-experiences/schneider-electric-interview-experience-on-campus-1"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hiringtempo.com/company/schneider-electric/data-analytics"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.glassdoor.co.in/Jobs/Schneider-Electric-data-analyst-Jobs-EI_IE3956.0,18_KO19,31.htm"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.facebook.com/SchneiderElectric/videos/why-join-the-schneider-electric-ai-hub/1301631730680255"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.se.com/united-states"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://careers.se.com/jobs"
      },
      {
-      "status": "ok",
+      "status": "non lue (plafond de pages)",
       "url": "https://www.se.com/ww/en/about-us/careers/overview"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.se.com/ca/en/about-us/careers/overview"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.se.com/digital"
      }
     ],
     "queries": [
      {
-      "query": "Schneider Electric recrutement stage France",
+      "query": "Schneider Electric campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Schneider Electric talent acquisition France",
-      "status": "non lancée (budget du scan atteint)"
+      "query": "Schneider Electric recrutement data",
+      "status": "8 résultats"
      }
     ],
     "rejected": [
      {
-      "how": "poste puis nom",
+      "how": "bloc HTML",
       "name": "Schneider Electric",
       "reason": "reprend le nom de l'entreprise",
-      "title": "early career",
-      "url": "https://www.se.com/ww/en/about-us/careers/overview"
+      "title": "Talent Acquisition Business Partner",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Schneider Electric",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Talent Acquisition Business Partner",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Permanent Job",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Talent Acquisition",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Workforce Planning",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Campus Recruitment",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Market Intelligence",
+      "reason": "mot courant pris pour un nom (« Intelligence »)",
+      "title": "Talent Acquisition",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Analytical Skills",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Hr Business Partnering",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Employee Relations",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Stakeholder Management",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR Systems",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Performance Management",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR Practices",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Generative AI",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "recruiter",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Employer Branding",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Workforce Planning",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Hr Business Partnering",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Stakeholder Management",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Performance Management",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "HR Systems",
+      "url": "https://www.foundit.sg/job/talent-acquisition-business-partner-schneider-electric-singapore-52645245"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Schneider Electric",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Mexico City - WIZBII University Recruiter at Schneider Electric in Mexico City",
+      "url": "https://www.wizbii.com/company/schneider-electric/job/university-recruiter-18"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "At Schneider Electric",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "the talent acquisition team is dedicated to creating a positive can",
+      "url": "https://resources.ripplematch.com/schneider-electric-2025-campus-forward-award-winner"
+     },
+     {
+      "how": "données structurées",
+      "name": "Manibabu Pippalla",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Chief Architect",
+      "url": "https://claveprep.com/blog/schneider-electric-hiring-process-guide-2026"
+     },
+     {
+      "how": "données structurées",
+      "name": "Ramya Balendiran",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CEO",
+      "url": "https://claveprep.com/blog/schneider-electric-hiring-process-guide-2026"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Schneider Electric Off",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Campus Recruitment Drive 2025?",
+      "url": "https://fresherjobseva.com/schneider-electric-off-campus-drive-2025"
      }
     ]
    }
@@ -2418,97 +2707,133 @@
     "url": "https://careers.thalesgroup.com/fr/fr/futurs-talents-france",
     "verified_at": "2026-12-07T08:07:59+00:00"
    },
-   "checked_at": "2026-12-07T08:07:59+00:00",
+   "checked_at": "2026-12-14T04:01:38+00:00",
    "company": "Thales",
    "country": "France",
-   "last_attempt_at": "2026-12-07T08:07:59+00:00",
+   "last_attempt_at": "2026-12-14T04:01:38+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-12T08:07:59+00:00",
-   "people": [],
-   "queries": [
-    "Thales recrutement stage France",
-    "Thales talent acquisition France"
+   "next_check_at": "2027-01-04T04:01:38+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Thales",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://www.sudouest.fr/gironde/merignac/comment-le-campus-de-thales-a-bordeaux-va-revolutionner-les-process-dans-l-aeronautique-3676699.php",
+     "excerpt": "Vincent Mattei, responsable du recrutement",
+     "id": "7df1e61fd3fb",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Vincent Mattei",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "responsable du recrutement",
+     "verified_at": "2026-12-14T04:01:38+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Thales",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://simplify.jobs/p/e2c50681-1cbe-4e13-b0be-1a36f9b9aba0/Talent-Acquisition-Partner",
+     "excerpt": "Desired Qualifications · Knowledge of LinkedIn Recruiter, Workday, and Phenom is strongly appreciated.",
+     "id": "5f89eea1d6da",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Desired Qualifications",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Knowledge of LinkedIn Recruiter, Workday, and Phenom is strongly appreciated.",
+     "verified_at": "2026-12-14T04:01:38+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Thales",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://simplify.jobs/p/e2c50681-1cbe-4e13-b0be-1a36f9b9aba0/Talent-Acquisition-Partner",
+     "excerpt": "Talent Acquisition Partner · Technical Recruiting · · · Posted on Jul 21 · · · Views · Simplify+",
+     "id": "3ae68950fe22",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Technical Recruiting",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Talent Acquisition Partner",
+     "verified_at": "2026-12-14T04:01:38+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "Thales campus recruiter",
+    "Thales recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "high",
+      "excerpt": "Vincent Mattei, responsable du recrutement",
+      "name": "Vincent Mattei",
+      "title": "responsable du recrutement",
+      "url": "https://www.sudouest.fr/gironde/merignac/comment-le-campus-de-thales-a-bordeaux-va-revolutionner-les-process-dans-l-aeronautique-3676699.php"
+     },
+     {
+      "confidence": "high",
+      "excerpt": "Desired Qualifications · Knowledge of LinkedIn Recruiter, Workday, and Phenom is strongly appreciated.",
+      "name": "Desired Qualifications",
+      "title": "Knowledge of LinkedIn Recruiter, Workday, and Phenom is strongly appreciated.",
+      "url": "https://simplify.jobs/p/e2c50681-1cbe-4e13-b0be-1a36f9b9aba0/Talent-Acquisition-Partner"
+     },
+     {
+      "confidence": "high",
+      "excerpt": "Talent Acquisition Partner · Technical Recruiting · · · Posted on Jul 21 · · · Views · Simplify+",
+      "name": "Technical Recruiting",
+      "title": "Talent Acquisition Partner",
+      "url": "https://simplify.jobs/p/e2c50681-1cbe-4e13-b0be-1a36f9b9aba0/Talent-Acquisition-Partner"
+     }
+    ],
     "company": "Thales",
     "country": "France",
     "pages": [
      {
       "status": "ok",
-      "url": "https://www.studyrama.com/emploi/premier-emploi/secteurs-recrutent/recrutements-thales-premier-emploi-alternance-stages"
+      "url": "https://www.sudouest.fr/economie/emploi/merignac-campus-thales-immersion-dans-le-monde-de-l-electronique-top-secret-qui-recrute-13988703.php"
      },
      {
       "status": "HTTP 403",
-      "url": "https://www.jobteaser.com/fr/companies/thales/job-offers"
+      "url": "https://careers.swe.org/job/85403403/campus-recruiter"
      },
      {
       "status": "ok",
-      "url": "https://careers.thalesgroup.com/fr/fr/futurs-talents-france"
+      "url": "https://www.sudouest.fr/gironde/merignac/comment-le-campus-de-thales-a-bordeaux-va-revolutionner-les-process-dans-l-aeronautique-3676699.php"
      },
      {
       "status": "ok",
-      "url": "https://www.aeroemploiformation.com/Emploi-Thales"
+      "url": "https://bghit-nekhdem.com/thales-recrutement-france"
      },
      {
       "status": "ok",
-      "url": "https://careers.thalesgroup.com/fr/fr/stage-alternance"
+      "url": "https://link.univ-cotedazur.fr/fr/event/recrutement-thales-2026/2026/04/09/1412"
      },
      {
       "status": "ok",
-      "url": "https://careers.thalesgroup.com/fr/fr/etudiantsetjeunesdiplomes"
+      "url": "https://simplify.jobs/p/e2c50681-1cbe-4e13-b0be-1a36f9b9aba0/Talent-Acquisition-Partner"
      },
      {
       "status": "ok",
-      "url": "https://www.thalesaleniaspace.com/fr/talents-carrieres"
+      "url": "https://www.wizbii.com/company/thales-avs-france-sas/job/conseiller-e-talent-acquisition-h-f-9"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://careers.thalesgroup.com/fr/fr/home"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://builtin.com/job/talent-acquisition-partner-recruiter-french-speaker/11702361"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://nextraise.ai/jobs/talent-acquisition-partner-recruiter-french-speaker-at-thales-6fdc0855ce8e"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.swe.org/job/85400968/talent-acquisition-partner-recruiter-french-speaker"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.thalesgroup.com/global/en/job/R0344709/Talent-Acquisition-Partner-Recruiter-French-Speaker"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.thalesgroup.com/global/en/jointalentcommunity"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.thalesgroup.com/fr/fr/c/ressources-humaines-jobs"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.thalesgroup.com/global/en/france-careers"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.thalesgroup.com/global/en/home"
+      "url": "https://www.jobijoba.com/fr/emploi/Thales/Ile-de-france"
      }
     ],
     "queries": [
      {
-      "query": "Thales recrutement stage France",
+      "query": "Thales campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Thales talent acquisition France",
-      "status": "8 résultats"
+      "query": "Thales recrutement data",
+      "status": "non lancée (budget du scan atteint)"
      }
     ],
     "rejected": []
@@ -2636,5 +2961,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-13T04:44:37+00:00"
+ "updated_at": "2026-12-14T04:01:38+00:00"
 }
