@@ -283,18 +283,18 @@
   "betclic|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-09T11:21:38+00:00",
+   "checked_at": "2026-12-15T10:11:26+00:00",
    "company": "Betclic",
    "country": "France",
-   "last_attempt_at": "2026-12-09T11:21:38+00:00",
+   "last_attempt_at": "2026-12-15T10:11:26+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-14T11:21:38+00:00",
+   "next_check_at": "2026-12-20T10:11:26+00:00",
    "people": [],
    "queries": [
-    "Betclic recrutement stage France",
-    "Betclic talent acquisition France"
+    "Betclic campus recruiter",
+    "Betclic recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -303,48 +303,221 @@
     "pages": [
      {
       "status": "ok",
-      "url": "https://www.findinternship.ai/internships/france/stage-assistant-directeur-artistique-f-h-betclic-group-1n94"
+      "url": "https://betclicgroup.com/en/people"
      },
      {
       "status": "ok",
-      "url": "https://lesjoiesducode.fr/emploi/stage-data-scientist-betclic-group-bordeaux-1269"
-     },
-     {
-      "status": "ok",
-      "url": "https://lesjoiesducode.fr/emploi/stage-product-owner-betclic-group-bordeaux-1270"
+      "url": "https://betclic-group.breezy.hr"
      },
      {
       "status": "HTTP 403",
-      "url": "https://eurojobs.ai/jobs/companies/betclic-group"
+      "url": "https://weloveproduct.co/companies/betclic-group"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/BetclicGroup/posts/betclic-group-invites-you-to-meet-on-18th-and-19th-november-at-the-job-connect-o/4778745118851837"
      },
      {
       "status": "ok",
-      "url": "https://lesjoiesducode.fr/emploi/stage-data-analytics-betclic-group-bordeaux-1267"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://www.hellowork.com/fr-fr/emplois/75193735.html"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://www.parlayjobs.com/jobs/stage-app-releaser-f-m-4f3a22a3"
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
      },
      {
       "status": "ok",
+      "url": "https://bettsrecruiting.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://universityrecruiters.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128/metier_data-analyst.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.bordeaux-emplois.com/emplois/83755214.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://alion.io/company/betclic-group/jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://infonet.fr/actualite/levees-de-fonds/betclic-bordeaux-1200-salaries-2026"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.screeningpass.ai/entreprises/betclic-group"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128/ville_bordeaux-33000.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.bordeaux-emplois.com/emplois/83755406.html"
      }
     ],
     "queries": [
      {
-      "query": "Betclic recrutement stage France",
+      "query": "Betclic campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Betclic talent acquisition France",
-      "status": "non lancée (budget du scan atteint)"
+      "query": "Betclic recrutement data",
+      "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Romain Pichou",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-CEO",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Mistral AI",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition Specialist, Early Careers - EMEA",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Romain Pichou",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Campus manager",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "In France",
+      "reason": "mot courant pris pour un nom (« France »)",
+      "title": "a campus manager",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Business Partner",
+      "reason": "mot courant pris pour un nom (« Business »)",
+      "title": "HRBP",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Mistral AI",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition Specialist",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Talent Acquisition",
+      "reason": "mot courant pris pour un nom (« Talent »)",
+      "title": "recruiter",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Early Careers",
+      "reason": "mot courant pris pour un nom (« Careers »)",
+      "title": "Talent Acquisition Specialist",
+      "url": "https://www.getpro.co/en/jobs/campus-manager"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Cyber Security",
+      "reason": "entreprise absente de la page",
+      "title": "HR / Legal Tech",
+      "url": "https://bettsrecruiting.com"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Madeleine Larsen",
+      "reason": "entreprise absente de la page",
+      "title": "Recruiter, Attentive",
+      "url": "https://bettsrecruiting.com"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Learn More",
+      "reason": "entreprise absente de la page",
+      "title": "The Betts Recruiting subscription model with unlimited hires and full recruiter support",
+      "url": "https://bettsrecruiting.com"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Senior Corporate Recruiter",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Executive Recruiter",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Recruitment Specialist",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Senior Corporate Recruiter",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Talent Acquisition Manager",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Recruiter",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Senior Corporate Recruiter",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Talent Acquisition Manager",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Position Title",
+      "reason": "entreprise absente de la page",
+      "title": ": Campus Recruiter",
+      "url": "https://hicounselor.com/fortune500/university-recruiters"
+     }
+    ]
    }
   },
   "bpce solutions informatiques|france": {
@@ -668,6 +841,93 @@
       "url": "https://www.hellowork.com/fr-fr/entreprises/cdiscount-8652.html"
      }
     ]
+   }
+  },
+  "cnr compagnie nationale du rhone|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-15T10:11:26+00:00",
+   "company": "CNR (Compagnie Nationale du Rhône)",
+   "country": "France",
+   "last_attempt_at": "2026-12-15T10:11:26+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-20T10:11:26+00:00",
+   "people": [],
+   "queries": [
+    "CNR (Compagnie Nationale du Rhône) recrutement stage France",
+    "CNR (Compagnie Nationale du Rhône) talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "CNR (Compagnie Nationale du Rhône)",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.lyon-emplois.com/entreprises/compagnie-nationale-du-rhone-6532.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobijoba.com/fr/emploi/Compagnie+Nationale+Du+Rhone"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobstore.com/fr/job/l37203498/ingenieur-solutions-stockage-par-batterie-hf-stage-lyon-job"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.cnr.tm.fr/rejoignez-nous"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.energierecrute.com/energie-et-environnement/societe-compagnie-nationale-du-rhone-cnr-301/adresses"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://fr.jooble.org/emploi-compagnie-nationale-du-rh%C3%B4ne-cnr"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/compagnie-nationale-du-rhone-6532.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://ontherhone.com/en/cnr-the-compagnie-nationale-du-rhone"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.zeliq.com/company/france/utilities/electric-power-generation/cnr-compagnie-nationale-du-rhone"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.energierecrute.com/en/energy-and-environment-company/company-compagnie-nationale-du-rhone-cnr-301/locations"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://pitchbook.com/profiles/company/66416-59"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.pappers.fr/entreprise/cnr-compagnie-nationale-du-rhone-957520901"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cnr.tm.fr/en"
+     }
+    ],
+    "queries": [
+     {
+      "query": "CNR (Compagnie Nationale du Rhône) recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "CNR (Compagnie Nationale du Rhône) talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
    }
   },
   "cve changing visions of energy|france": {
@@ -1153,68 +1413,183 @@
     "url": "https://careers-france.esker.com/jobs",
     "verified_at": "2026-12-10T03:31:51+00:00"
    },
-   "checked_at": "2026-12-10T03:31:51+00:00",
+   "checked_at": "2026-12-15T10:11:26+00:00",
    "company": "Esker",
    "country": "France",
-   "last_attempt_at": "2026-12-10T03:31:51+00:00",
+   "last_attempt_at": "2026-12-15T10:11:26+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-15T03:31:51+00:00",
-   "people": [],
-   "queries": [
-    "Esker recrutement stage France",
-    "Esker talent acquisition France"
+   "next_check_at": "2027-01-05T10:11:26+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Esker",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://blog.adatechschool.fr/chez-esker-la-tech-au-feminin-sorganise-et-inspire",
+     "excerpt": "Emilie Buisson · - Corporate Employer Branding Manager",
+     "id": "1a6c22239e87",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Emilie Buisson",
+     "profile_url": "https://www.linkedin.com/in/emilie-buisson/?ref=blog.adatechschool.fr",
+     "source_type": "web",
+     "title": "- Corporate Employer Branding Manager",
+     "verified_at": "2026-12-15T10:11:26+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Esker",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://blog.adatechschool.fr/chez-esker-la-tech-au-feminin-sorganise-et-inspire",
+     "excerpt": "Johanna Boissenin · - Corporate Employer Branding Manager",
+     "id": "8fec16d97237",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Johanna Boissenin",
+     "profile_url": "https://www.linkedin.com/in/johanna-boissenin-9a7868221/?ref=blog.adatechschool.fr",
+     "source_type": "web",
+     "title": "- Corporate Employer Branding Manager",
+     "verified_at": "2026-12-15T10:11:26+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Esker",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://blog.adatechschool.fr/chez-esker-la-tech-au-feminin-sorganise-et-inspire",
+     "excerpt": "Aurélie Guimera , Directrice People and Culture",
+     "id": "5dc7bc0d9dda",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Aurélie Guimera",
+     "profile_url": "https://www.linkedin.com/in/aurelie-guimera/?ref=blog.adatechschool.fr",
+     "source_type": "web",
+     "title": "Directrice People and Culture",
+     "verified_at": "2026-12-15T10:11:26+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "Esker campus recruiter",
+    "Esker recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Emilie Buisson · - Corporate Employer Branding Manager",
+      "name": "Emilie Buisson",
+      "title": "- Corporate Employer Branding Manager",
+      "url": "https://blog.adatechschool.fr/chez-esker-la-tech-au-feminin-sorganise-et-inspire"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Johanna Boissenin · - Corporate Employer Branding Manager",
+      "name": "Johanna Boissenin",
+      "title": "- Corporate Employer Branding Manager",
+      "url": "https://blog.adatechschool.fr/chez-esker-la-tech-au-feminin-sorganise-et-inspire"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Aurélie Guimera , Directrice People and Culture",
+      "name": "Aurélie Guimera",
+      "title": "Directrice People and Culture",
+      "url": "https://blog.adatechschool.fr/chez-esker-la-tech-au-feminin-sorganise-et-inspire"
+     }
+    ],
     "company": "Esker",
     "country": "France",
     "pages": [
      {
       "status": "ok",
-      "url": "https://careers-france.esker.com/jobs"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.thejobsmap.com/company/esker"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers-france.esker.com"
+      "url": "https://www.esker.com/fr/carrieres/offres-stages"
      },
      {
       "status": "HTTP 404",
-      "url": "https://www.esker.fr/emploi"
+      "url": "https://www.esker.com/fr/a-propos-esker/communiques-de-presse/esker-recrute-une-centaine-de-collaborateurs-pour-repondre-sa"
      },
      {
       "status": "ok",
-      "url": "https://www.viseo.com/fr/nos-offres-demploi/page/8"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://fr.jooble.org/emploi-esker"
+      "url": "https://www.esker.fr/carrieres/notre-culture"
      },
      {
       "status": "ok",
-      "url": "https://www.viseo.com/fr/nos-offres-demploi/poei-consultant-sap-f-h"
+      "url": "https://www.esker.com/blog/esker-news-and-culture/exciting-things-happening-hr-esker-yes-hr-exciting"
      },
      {
       "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/esker-110185.html"
+      "url": "https://blog.adatechschool.fr/chez-esker-la-tech-au-feminin-sorganise-et-inspire"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.esker.com/fr/carrieres/offres-emploi"
+     },
+     {
+      "status": "ok",
+      "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/2832420/Esker-Inc/Esker-Sales-Talent-Community---Drop-Your-Resume"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.esker.com/fr/carrieres"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers-us.esker.com/jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers-asia.esker.com/jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers-asia.esker.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.levels.fyi/companies/esker/jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.esker.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.esker.com/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.esker.com/careers/our-culture"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.repvue.com/companies/Esker"
      }
     ],
     "queries": [
      {
-      "query": "Esker recrutement stage France",
+      "query": "Esker campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Esker talent acquisition France",
-      "status": "non lancée (budget du scan atteint)"
+      "query": "Esker recrutement data",
+      "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Esker Blog / Blog Taxonomy Pages",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "› Exciting Things Happening in HR at Esker (Yes, HR is Exciting!)",
+      "url": "https://www.esker.com/blog/esker-news-and-culture/exciting-things-happening-hr-esker-yes-hr-exciting"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "At Esker",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "HR programs and benefits are put in place to pr",
+      "url": "https://www.esker.com/blog/esker-news-and-culture/exciting-things-happening-hr-esker-yes-hr-exciting"
+     }
+    ]
    }
   },
   "expleo|maroc": {
@@ -2961,5 +3336,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-14T04:01:38+00:00"
+ "updated_at": "2026-12-15T10:11:26+00:00"
 }
