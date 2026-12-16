@@ -1912,6 +1912,208 @@
     "rejected": []
    }
   },
+  "mbda|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-16T21:12:14+00:00",
+   "company": "MBDA",
+   "country": "France",
+   "last_attempt_at": "2026-12-16T21:12:14+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-21T21:12:14+00:00",
+   "people": [],
+   "queries": [
+    "MBDA recrutement stage France",
+    "MBDA talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "MBDA",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/medias/mbda-france-recrute.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://mbda.gestmax.fr/search?vacsearchfront_title=stage&vacsearchfront_etudes%5B%5D=003&submit=Rechercher"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.letudiant.fr/jobsstages/stage-en-entreprise-mbda-lance-sa-nouvelle-campagne-de-recrutement.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/medias/face-crise-mbda-reste-solide-recrute-france-200-postes-cdi-emploi.html"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/mbda_france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.energycoaching.fr/offres-emploi-alternance-mbda"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.youtube.com/watch?v=4ViLQrpgEKE"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.stage.fr/job/11308240/apprenti-e-assistant-e-d-%C3%A9quipe-f-h"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hec.edu/en/news-room/how-mbda-partners-hec-paris-executive-education-attract-nurture-and-retain-top-talent"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.mbda-systems.com/country-fr/nous-sommes-une-entreprise-en-mouvement-entretien-avec-jean-baptiste-ertle-drh-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.usine-digitale.fr/cherche-talents-numeriques/offre-emploi/offre-emploi-ergonome-et-ingenieur-facteurs-humains-f-h-o-4296193"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-charge-des-contrats-publics-f-h-o-4192783"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-responsable-de-planification-de-production-f-h-o-4329794"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.mbda-systems.com/country-fr/careers/responsable-daffaires-simulation-et-entrainement-fh-r35919"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://lafrenchfab.usw.cloud.bpifrance.fr/entreprise/mbda-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.mbda-systems.com/country-fr/careers/job-vacancies"
+     }
+    ],
+    "queries": [
+     {
+      "query": "MBDA recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "MBDA talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "poste puis nom",
+      "name": "Assistant Recrutement",
+      "reason": "mot courant pris pour un nom (« Recrutement »)",
+      "title": "Ressources Humaines",
+      "url": "https://mbda.gestmax.fr/search?vacsearchfront_title=stage&vacsearchfront_etudes%5B%5D=003&submit=Rechercher"
+     }
+    ]
+   }
+  },
+  "mda|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://mda.loire-atlantique.fr/44/la-maison-des-ados-a-nantes/44/le-groupement-d-interet-public-gip/44/offres-d-emplois-et-stages/44/recrutement-accompagnant-e-social-e-ou-intervenant-e-specialise-e-pour-son-equipe-mobile/44/la-maison-des-ados-de-loire-atlantique-recrute/mda_9699",
+    "verified_at": "2026-12-16T21:12:14+00:00"
+   },
+   "checked_at": "2026-12-16T21:12:14+00:00",
+   "company": "MDA",
+   "country": "France",
+   "last_attempt_at": "2026-12-16T21:12:14+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-21T21:12:14+00:00",
+   "people": [],
+   "queries": [
+    "MDA recrutement stage France",
+    "MDA talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "MDA",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://mda.loire-atlantique.fr/44/la-maison-des-ados-a-nantes/44/le-groupement-d-interet-public-gip/44/offres-d-emplois-et-stages/44/recrutement-accompagnant-e-social-e-ou-intervenant-e-specialise-e-pour-son-equipe-mobile/44/la-maison-des-ados-de-loire-atlantique-recrute/mda_9699"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.mda-electromenager.com/fr/p/recrutement"
+     },
+     {
+      "status": "ok",
+      "url": "https://mda.space/fr/carrieres"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.remoterocketship.com/fr/entreprise/groupe-mda/emplois/formateur-en-cybersecurite-france-teletravail"
+     },
+     {
+      "status": "ok",
+      "url": "https://mda.recruitee.com/o/agent-commercial-freelance-dans-la-formation-3"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.xerfi.com/etudes-par-entreprise/mda-recrutement_505260265"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/viedecomptable/posts/d%C3%A9couvrez-nos-offres-demploi-%C3%A0-pourvoir-d%C3%A8s-maintenant-chez-mda-lien-de-loffre-c/1197354222982982"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.mbda-systems.com/country-fr/careers/job-vacancies"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupe-mda.fr/conseil/expertises/conseil-en-recrutement-talent-management"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobgether.com/offer/698598a79242569942766134-senior-talent-acquisition-partner"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://mda-conseils.fr"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://spacecrew.com/space-jobs/m0dii93u-mda-talent-acquisition-advisor"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.ca.sercanto.com/detail/a/specialiste-intermediaire-en-acquisition-de-talents-bilingue_sainte-anne-de-bellevue_172845934"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://groupe-mda.fr/groupe"
+     }
+    ],
+    "queries": [
+     {
+      "query": "MDA recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "MDA talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "mercure it|maroc": {
    "attempts": 0,
    "career_site": null,
@@ -2719,6 +2921,173 @@
       "url": "https://hellowork.com/fr-fr/entreprises/ratp-dev-79710/metier_charge-de-recrutement.html"
      }
     ]
+   }
+  },
+  "rsm|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://recrutement.rsmfrance.fr/fr/annonce/4719045-pmo-programme-de-transformation-si-hf-75009-paris",
+    "verified_at": "2026-12-16T21:12:14+00:00"
+   },
+   "checked_at": "2026-12-16T21:12:14+00:00",
+   "company": "RSM France",
+   "country": "France",
+   "last_attempt_at": "2026-12-16T21:12:14+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-06T21:12:14+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "RSM France",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.studyrama.com/emploi/premier-emploi/secteurs-recrutent/rsm-recrutements",
+     "excerpt": "Bénédicte Boureux, DRH de RSM en France",
+     "id": "96524e6b1849",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Bénédicte Boureux",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "DRH de RSM en France",
+     "verified_at": "2026-12-16T21:12:14+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "RSM France",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.rsm.global/france/fr/newsroom/2026-rsm-en-france-coopte-8-nouveaux-associes",
+     "excerpt": "Associée Conseil RH, Social et Paie - Montpellier · Axelle Autier",
+     "id": "e6c4e91c8d47",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Axelle Autier",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Associée Conseil RH, Social et Paie - Montpellier",
+     "verified_at": "2026-12-16T21:12:14+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "RSM France",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.rsm.global/france/fr/newsroom/2026-rsm-en-france-coopte-8-nouveaux-associes",
+     "excerpt": "Associée Conseil RH, Social et Paie - Lyon · Amélie de Chantemèle",
+     "id": "80d91bab4abd",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Amélie de Chantemèle",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Associée Conseil RH, Social et Paie - Lyon",
+     "verified_at": "2026-12-16T21:12:14+00:00"
+    }
+   ],
+   "queries": [
+    "RSM France recrutement stage France",
+    "RSM France talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Bénédicte Boureux, DRH de RSM en France",
+      "name": "Bénédicte Boureux",
+      "title": "DRH de RSM en France",
+      "url": "https://www.studyrama.com/emploi/premier-emploi/secteurs-recrutent/rsm-recrutements"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Associée Conseil RH, Social et Paie - Montpellier · Axelle Autier",
+      "name": "Axelle Autier",
+      "title": "Associée Conseil RH, Social et Paie - Montpellier",
+      "url": "https://www.rsm.global/france/fr/newsroom/2026-rsm-en-france-coopte-8-nouveaux-associes"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Associée Conseil RH, Social et Paie - Lyon · Amélie de Chantemèle",
+      "name": "Amélie de Chantemèle",
+      "title": "Associée Conseil RH, Social et Paie - Lyon",
+      "url": "https://www.rsm.global/france/fr/newsroom/2026-rsm-en-france-coopte-8-nouveaux-associes"
+     }
+    ],
+    "company": "RSM France",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://neria-compta.com/reseaux/rsm"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.studyrama.com/emploi/premier-emploi/secteurs-recrutent/rsm-recrutements"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/rsm-france/job-offers"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://hellowork.com/fr-fr/emplois/76001991.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.meteojob.com/jobs/53530165"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.rsmfrance.fr/fr/annonce/4719045-pmo-programme-de-transformation-si-hf-75009-paris"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/80532855.html"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/rsmfrance2"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.rsm.global/france/en/newsroom/rsm-continues-growth-2022"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.rsm.global/france/fr/newsroom/2026-rsm-en-france-coopte-8-nouveaux-associes"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.internationalaccountingbulletin.com/news/newsrsms-french-firms-merge-7477865"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.rsm.global/france/en/newsroom/rsm-strenghtens-presence-in-west-with-acquisition-cifralex"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.rsm.global/france/fr/node/150"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.rsmus.com/insights/services/global/french-company-seeks-help-with-acquisition-of-first-us-target.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efinancialcareers.de/jobs-Vietnam-Ho_Chi_Minh_City-Talent_Acquisition_Assistant.id23907428"
+     }
+    ],
+    "queries": [
+     {
+      "query": "RSM France recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "RSM France talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
    }
   },
   "saegus|france": {
@@ -3625,5 +3994,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-16T06:26:07+00:00"
+ "updated_at": "2026-12-16T21:12:14+00:00"
 }
