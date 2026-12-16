@@ -12,6 +12,32 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/ai-analytics-sap-s4hana-data-engineer-casablanca-infomineo-iwy5lfd1": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "",
+   "company": "Infomineo",
+   "country": "",
+   "date": "2026-12-15",
+   "description": "About Infomineo Infomineo is a pioneering global AI-enhanced research company that transforms how businesses access, analyze, and act on critical intelligence. It offers three services to global clients (leading consulting companies, Fortune 500 companies, and government entities): AI and Data Advisory, Next-Gen Insights, and Resource Scaling. About this role We are seeking an experienced Freelance Senior Data Engineer specialized in SAP S/4HANA data extraction and integration to support the extraction, transformation, and integration of data from SAP environments into modern data platforms. The ideal candidate will have strong technical knowledge of SAP S/4HANA data structures, particularly within the Production Planning (PP) and Controlling (CO) modules, combined with hands-on experience in SAP data extraction technologies such as OData services and SAP Datasphere. The successful candidate will be responsible for identifying relevant SAP data sources, defining appropriate extraction strategies, and ensuring that data can be accessed efficiently and securely while respecting SAP's technical, contractual, and licensing restrictions. Required skills and experience Minimum of 3 or 4 years of relevant and similar experience. Significant experience as a Data Engineer working with SAP data environments. Strong technical knowledge of SAP S/4HANA data structures and underlying data models. In-depth knowledge of SAP Production Planning (PP) and Controlling (CO) tables. Hands-on experience extracting SAP data through OData services and/or SAP Datasphere. Understanding of SAP APIs, CDS Views, and data exposure mechanisms. Knowledge of SAP's technical and licensing restrictions regarding third-party data extraction tools. Experience designing and implementing data extraction and integration pipelines. Ability to identify relevant SAP tables and translate business data requirements into technical extraction specifications. Strong understanding of data engineering principles, data quality, and data integration architectures. Microsoft certifications are a plus, particularly in Fabric and Azure. Language requirements Fluent French (spoken and written) is mandatory. Strong English communication skills are highly desirable, particularly for technical documentation and collaboration with international stakeholders. Availability From 4 January to 15 March, potentially beyond. What we offer A competitive salary. A great working environment. A steep learning curve with interesting and diverse topics to work on. A healthy work-life balance. Infomineo is an equal opportunity employer and prohibits discrimination in all aspects of employment (recruiting, hiring, wages and salary, promotions, benefits, training and job termination).",
+   "employment_type": "FULL_TIME TEMPORARY",
+   "title": "Freelance Senior SAP S/4HANA Data Engineer - Casablanca",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/ai-analytics-senior-azure-microsoft-fabric-platform-engineer-casablanca-infomineo-qry2i6cq": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "",
+   "company": "Infomineo",
+   "country": "",
+   "date": "2026-12-15",
+   "description": "About the role Infomineo is seeking an experienced freelance Senior Azure / Microsoft Fabric Platform Engineer to lead the design, implementation, and deployment of a secure, scalable, and fully automated Microsoft cloud environment. The engineer will build and configure the platform using Infrastructure as Code (IaC), ensuring the entire environment can be consistently deployed, managed, and redeployed within the client's own Azure infrastructure. Acting as the technical lead throughout the engagement, the engineer will be the primary technical point of contact for the client's IT department, overseeing technical discussions, implementation decisions, and knowledge transfer. Required skills and experience 6+ years of professional experience in Azure engineering, cloud platform engineering, DevOps, or a closely related field, with strong hands-on experience in the Microsoft ecosystem Significant hands-on experience as a Senior Azure Engineer, Cloud Platform Engineer, DevOps Engineer, or similar role Strong expertise in Microsoft Azure architecture and platform engineering Practical experience with Microsoft Fabric, including deployment, administration, configuration, and integration with Azure services Proven experience building and managing Microsoft environments using Infrastructure as Code (Terraform and/or Azure Bicep) Strong understanding of CI/CD pipelines using Azure DevOps and/or GitHub Actions Solid knowledge of Microsoft Entra ID, identity management, role-based access control (RBAC), service principals, and managed identities Fluent French (spoken and written) is mandatory Strong English communication skills are highly desirable, particularly for technical documentation and collaboration with international stakeholders Microsoft certifications are a plus, particularly in Fabric and Azure Availability From 4 January to 15 March, potentially beyond. What we offer A competitive salary A great working environment A steep learning curve with interesting and diverse topics to work on A healthy work-life balance About Infomineo Infomineo is a pioneering global AI-enhanced research company with 350+ industry experts across 5 offices (Cairo, Casablanca, Mexico City, Dubai, Barcelona). It serves leading consulting companies, Fortune 500 companies, and government entities.",
+   "employment_type": "FULL_TIME TEMPORARY",
+   "title": "Senior Azure / Microsoft Fabric Platform Engineer (Freelance) - Casablanca",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/ai-co-founder-ceo-100-remote-mfd-ewor-ql9s3pv9": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -74,19 +100,6 @@
    "description": "Role Overview Volga Partners is seeking Arabic language specialists for a remote, on-demand freelance role supporting multilingual transcription, AI data annotation, speech recognition auditing, and Large Language Model (LLM) evaluation initiatives. The role suits detail-oriented language professionals who value schedule flexibility and can manage variable workloads. Volga Partners is a U.S.-based company that specializes in AI and machine learning solutions for global technology clients and multinational corporations. The project covers 26 target languages, including Arabic. Key Responsibilities Perform high-accuracy multilingual transcription and speech recognition auditing. Execute structured AI data annotation and linguistic tagging tasks. Evaluate and grade LLM outputs for naturalness, accuracy, and cultural nuance in your native language. Maintain consistent quality standards across long-term project workflows. Required Qualifications Primary-language speaker of Arabic, with strong English comprehension for project guidelines and client communication. Minimum of 4+ years of relevant professional experience (e.g., linguistics, AI data annotation, translation, transcription, or localization). Previous hands-on experience in AI data annotation, data labeling, or AI training data projects. Ability to work in a quiet, distraction-free environment during active task blocks. Comfort working from company-issued devices. Assessment and Selection Shortlisted candidates will be invited to complete two role-related assessments. These assessments are part of the candidate evaluation process and are unpaid. Schedule and Workload 8 hours a day, Monday to Friday. Must be able to commit to uninterrupted work blocks when active tasks are available. Compensation Arabic: $4–$6 USD per hour. Rates vary based on experience level, task complexity (L1–L2 tiers), language, and location. Engagement Terms This is an independent contractor engagement, not an employment relationship or an offer of employment. Work is project-based. No minimum working hours, continuous assignments, or employee benefits are guaranteed. Non-U.S. contractors may be required to complete a W-8BEN form for U.S. tax compliance. How to Apply If you meet the language, experience, working hours, and technical requirements, we welcome your application.",
    "employment_type": "CONTRACTOR",
    "title": "AI Language Specialist (Arabic) – Remote Freelance",
-   "valid_through": ""
-  }
- },
- "https://www.postule.ma/job/ai-language-specialist-french-l2-expertise-volga-partners-aetr0yoj": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "",
-   "company": "Volga Partners",
-   "country": "",
-   "date": "2026-12-08",
-   "description": "Company Overview Volga Partners is a U.S.-based company that specializes in Artificial Intelligence (AI) and Machine Learning (ML) solutions for top global technology clients and multinational corporations. The company also provides services in IT, business process outsourcing, professional services, and crowdsourced data operations across established and emerging markets. Project Overview Volga Partners is seeking Language Data Annotators across 26 languages to support multilingual transcription, AI data annotation, speech recognition auditing, and Large Language Model (LLM) evaluation initiatives. This is a remote, on-demand freelance opportunity for detail-oriented language professionals who value schedule flexibility and are comfortable managing variable workloads for supplemental income. Key Responsibilities Perform high-accuracy multilingual transcription and speech recognition auditing. Execute structured AI data annotation and linguistic tagging tasks. Evaluate and grade LLM outputs for naturalness, accuracy, and cultural nuance in your native language. Maintain consistent quality standards across long-term project workflows. Required Qualifications Language proficiency: Primary-language speaker of one of the 26 target languages, with strong English comprehension for project guidelines and client communication. Experience: Minimum of 4+ years of relevant professional experience (e.g., linguistics, AI data annotation, translation, transcription, or localization). Previous hands-on experience in AI data annotation, data labeling, or AI training data projects is required. Technical and work environment: Ability to work in a quiet, distraction-free environment during active task blocks. Comfortable working from company-issued devices. Assessment and Selection Process Shortlisted candidates will be invited to complete two role-related assessments to help the company understand their skills, knowledge, and suitability for the position. These assessments are part of the candidate evaluation process and are unpaid. Candidates will receive instructions and guidance before starting. Successful candidates will be contacted regarding the next steps. Target Languages (26) Hindi, Japanese, Mandarin, Malay, Indonesian, Vietnamese, Korean, Thai, German, Spanish, Portuguese, French, Italian, Polish, Dutch, Romanian, Russian, Turkish, Hebrew, Greek, Swedish, Danish, Norwegian, Ukrainian, Arabic, and Bulgarian. Schedule and Workload Scheduling: 8 hours a day, Monday to Friday. Workload: 8 hours a day on weekdays. Session commitment: Must be able to commit to uninterrupted work blocks when active tasks are available. Compensation Hourly rates vary based on experience level, task complexity (L1–L2 tiers), language, and location. French: $4–$6 USD per hour Classification, Compliance and Engagement Terms This is an independent contractor engagement, not an employment relationship or an offer of employment. Work is project-based and subject to client requirements and task availability. No minimum working hours, continuous assignments, or employee benefits are guaranteed. U.S.-based contractors will be engaged under applicable independent contractor arrangements, with Form 1099 tax reporting where applicable. Non-U.S. contractors may be required to complete a W-8BEN form for U.S. tax compliance. Non-U.S. participants are responsible for understanding and complying with applicable local freelance, contractor, and tax regulations. Applicants in EU and EEA countries are encouraged to review their local freelance registration and tax requirements before accepting assignments. How to Apply If you meet the language, experience, working hours, and technical requirements, you are welcome to apply.",
-   "employment_type": "CONTRACTOR",
-   "title": "AI Language Specialist (French) – Remote Freelance Data Annotation",
    "valid_through": ""
   }
  },
@@ -311,6 +324,45 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/collaborateur-comptable-stage-preembauche-casablanca-synergie-experts-y1k9vzjk": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Casablanca",
+   "company": "SYNERGIE EXPERTS",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Collaborateur comptable (stage de préembauche) – Casablanca Le cabinet SYNERGIE EXPERTS, cabinet d'expertise comptable à Casablanca, recrute un collaborateur comptable pour un stage de préembauche avec prise de fonction immédiate. Entreprise Le cabinet intervient dans le conseil aux entreprises, l'audit et l'expertise comptable. Membre de l'Ordre des Experts Comptables du Maroc, il est habilité à certifier les comptes des sociétés et accompagne les chefs d'entreprise et directeurs financiers tout au long des phases d'évolution de leurs sociétés. Missions Sous la responsabilité d'un superviseur, le stagiaire assurera le suivi global des dossiers, notamment : Saisie des opérations comptables ; Établissement des fiches de paie ; Établissement des déclarations fiscales et sociales ; Élaboration des bilans ; Établissement des documents juridiques de fin d'année. L'objectif est une responsabilisation rapide et une évolution vers des missions et des dossiers de plus en plus importants. Profil recherché Le candidat devra disposer d'un Bac + 5 minimum et d'un très bon niveau de français, à l'oral comme à l'écrit. Les qualités attendues sont : Rigueur ; Esprit d'analyse ; Motivation ; Sens des responsabilités ; Professionnalisme ; Force de proposition. Informations Lieu : Casablanca Mode de travail : sur site",
+   "employment_type": "INTERN",
+   "title": "Collaborateur comptable (stage de préembauche) – Casablanca",
+   "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/commercial-debutant-stage-pre-embauche-obstra-cqwhuoyr": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Obstra",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Commercial(e) débutant(e) – Stage pré-embauche de 3 mois Vous êtes jeune diplômé(e) Bac+2 et souhaitez acquérir une première expérience professionnelle ? Cette opportunité est faite pour vous ! Dans le cadre de son développement, l'entreprise recrute des profils motivés, sérieux et dynamiques pour un stage pré-embauche de 3 mois , avec possibilité d'intégration à l'issue du stage selon les résultats et les besoins de l'entreprise. Profil recherché Formation Bac+2 (toutes spécialités selon le poste). Débutant(e) accepté(e), aucune expérience exigée. Motivation, sérieux et sens des responsabilités. Bon esprit d'équipe et capacité d'adaptation. Envie d'apprendre et de développer ses compétences. Nous vous proposons Un stage de 3 mois en environnement professionnel. Un accompagnement et un encadrement durant le stage. Une opportunité de développer vos compétences. Une possibilité de pré-embauche à l'issue du stage. Rémunération : 2 500 DH à 3 000 DH par mois Lieu du poste : Casablanca, en présentiel",
+   "employment_type": "INTERN",
+   "title": "Commercial(e) débutant(e) – Stage pré-embauche (Casablanca)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/comptable-stagiaire-remunere-expert-fiscaliste-08p5r58t": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Tanger",
+   "company": "Expert Fiscaliste",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stagiaire comptable rémunéré à Tanger Cabinet fiduciaire spécialisé en comptabilité, fiscalité et audit recherche un stagiaire comptable rémunéré pour la période fiscale. Le poste est en présentiel à Tanger. Missions Travaux d'inventaire Arrêtés annuels des comptes Établissement des bilans des sociétés Détermination du résultat fiscal Profil recherché Formation minimum Bac+2 en comptabilité Expérience préalable d'au moins 6 mois en cabinet comptable Les candidats intéressés souhaitant approfondir leurs compétences sont invités à postuler via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire comptable rémunéré à Tanger",
+   "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/comptable-stagiaire-remunere-expert-fiscaliste-ajj665b1": {
   "lastmod": "2026-12-15",
   "posting": {
@@ -376,30 +428,17 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/consultant-junior-solution-onestream-stage-newreport-o2uvpc2z": {
-  "lastmod": "2026-12-09",
+ "https://www.postule.ma/job/consultant-senior-technico-fonctionnel-data-gec-hh8xcef0": {
+  "lastmod": "2026-12-15",
   "posting": {
-   "city": "Casablanca",
-   "company": "NewReport",
+   "city": "",
+   "company": "GEC Groupe",
    "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage pré-embauche – Consultant Junior Solution OneStream NewReport recrute des stagiaires pré-embauche à Casablanca pour rejoindre son équipe Solution. Vous travaillerez sur des projets EPM et de consolidation financière sous OneStream aux côtés de nos consultants, et acquerrez une expérience pratique sur des missions clients. Profil recherché Diplômé récent ou étudiant en dernière année Master en Finance, Audit, Comptabilité ou Consolidation Affinité pour les outils techniques (Excel, VBA, programmation…) Fort esprit analytique et souci du détail Envie d'apprendre et de relever de nouveaux défis Informations pratiques Lieu : Casablanca – Stage sur site Entreprise : NewReport Pour postuler, merci de soumettre votre candidature via la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stage Consultant Junior Solution OneStream (EPM et consolidation financière) – Casablanca",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/consultant-sap-junior-hf-cdi-ou-stage-pfe-consap-owm3i6ce": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Consap",
-   "country": "MA",
-   "date": "2026-12-07",
-   "description": "Présentation ConSAP, cabinet de conseil SAP au Maroc, recrute des consultants SAP juniors pour accompagner ses clients dans leurs projets SAP S/4HANA. Le recrutement passe par un parcours structuré de 39 semaines encadré par la ConSAP Academy, avec préparation à la certification officielle SAP, projet pratique et perspective d'intégration en CDI ou en stage PFE. Le poste Poste hybride basé à Casablanca, démarrage en janvier. Le parcours prépare au métier de consultant SAP fonctionnel. Les candidats qui valident le parcours se voient proposer une intégration chez ConSAP en CDI ou en stage PFE, selon leur profil. Le parcours d'intégration Fondation SAP S/4HANA et préparation de la certification officielle SAP (C_IEE2E) Projet en équipe de 2 à 3 personnes sur des cas métier réels, présenté lors d'une Demo Day Spécialisation fonctionnelle selon les besoins (Finance, Contrôle de gestion, Achats, Ventes, Production…) Accès pratique à un système SAP et accompagnement par des consultants expérimentés Missions hebdomadaires, suivi individuel et évaluations régulières Profil recherché Formation Bac+3 à Bac+5 en gestion, finance, supply chain, industrie ou informatique Étudiant(e) en fin d'études à la recherche d'un stage PFE, ou diplômé(e) souhaitant démarrer une carrière dans le conseil SAP Intérêt pour les processus métier et les systèmes ERP Rigueur, esprit d'équipe et capacité d'apprentissage rapide Français courant, anglais professionnel Disponibilité de 8 heures par semaine ou temps plein pendant le parcours Ce que nous offrons Une formation SAP complète avec certification officielle Une expérience projet concrète, valorisable sur votre CV Une perspective d'intégration en CDI ou en stage PFE chez ConSAP à l'issue du parcours Rémunération : 7 000,00 DH à 10 000,00 DH par mois Processus de recrutement Candidature via la plateforme Échange d'environ 30 minutes avec un membre de l'équipe ConSAP Intégration au parcours de sélection Évaluation finale et proposition de CDI ou de stage PFE",
-   "employment_type": "FULL_TIME",
-   "title": "Consultant SAP Junior (H/F) – CDI ou Stage PFE",
-   "valid_through": "2027-03-07T00:00:00.000Z"
+   "date": "2026-12-15",
+   "description": "Mission du poste Dans le cadre d'un programme stratégique de transformation auprès de son client bancaire, GEC – Global Experts Consulting recherche un consultant freelance chargé d'assurer l'interface entre les métiers et les équipes Data au sein de la banque, afin de garantir la bonne exécution des projets Data, de leur cadrage jusqu'à leur mise en production. Responsabilités Piloter et prioriser le backlog des demandes Data. Recueillir, analyser et challenger les besoins métiers. Réaliser le cadrage des sujets technico-fonctionnels et s'assurer des spécifications techniques pour la mise en œuvre. Coordonner les échanges entre les métiers, les équipes Data et les systèmes sources. Suivre l'avancement des développements et gérer les dépendances. Organiser et suivre les recettes technico-fonctionnelles. Préparer les pré-requis et suivre les mises en production. Assurer le reporting, le suivi des risques et la communication auprès des parties prenantes. Construire et maintenir le planning des sujets et veiller au respect des engagements de qualité, coût et délai. Compétences requises Cadrage technico-fonctionnel et rédaction de spécifications. Gestion de backlog et pilotage de portefeuille. Coordination d'équipes pluridisciplinaires. Maîtrise du langage SQL et des techniques d'interrogation des bases de données. Analyse et compréhension des modèles de données. Capacité à lire et analyser du code informatique Python et Scala/Spark. Excellente maîtrise des méthodologies Agile.",
+   "employment_type": "CONTRACTOR",
+   "title": "Consultant Senior Technico-Fonctionnel Data (Freelance)",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/consultante-data-quality-freelance-ref05-trusted-advisors-v0uqzu4f": {
@@ -480,19 +519,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/data-annotator-gaming-background-fusion-r3rup46l": {
-  "lastmod": "2026-12-11",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Fusion",
-   "country": "MA",
-   "date": "2026-12-10",
-   "description": "About the role Fusion is recruiting Data Annotators with a background or strong interest in gaming to work on projects related to Artificial Intelligence (AI) and data improvement. The position is based in Casablanca. Responsibilities Review and annotate different types of data related to gaming content. Analyze and classify gaming-related information according to specific guidelines. Evaluate and categorize game-related content, terminology, and interactions. Ensure the accuracy, consistency, and quality of annotations. Follow project guidelines, quality standards, and deadlines. Identify and report any inconsistencies or ambiguities in the data. Required profile Excellent command of English, both written and spoken. Good knowledge of the gaming industry, video games, and gaming terminology. Previous gaming experience or a strong personal interest in video games is highly desirable. Strong reading comprehension and analytical skills. Excellent attention to detail and accuracy. Good computer skills and familiarity with digital platforms. Ability to follow detailed instructions and work independently. Previous experience in data annotation, content moderation, or quality control is an advantage. Compensation and schedule Net salary plus bonuses: 6300 MAD. Working hours: shift-based.",
-   "employment_type": "FULL_TIME TEMPORARY",
-   "title": "Data Annotator (Gaming Background)",
-   "valid_through": "2027-02-10T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/data-consultant-capgemini-3k4ajjah": {
   "lastmod": "2026-12-14",
   "posting": {
@@ -545,17 +571,17 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/data-engineer-microsoft-fabric-hf-raedy-x9t6jb7u": {
-  "lastmod": "2026-12-09",
+ "https://www.postule.ma/job/data-engineer-orange-e2b74x14": {
+  "lastmod": "2026-12-15",
   "posting": {
-   "city": "Casablanca",
-   "company": "Raedy",
+   "city": "Salé",
+   "company": "Orange",
    "country": "MA",
-   "date": "2026-12-08",
-   "description": "Data Engineer Microsoft Fabric (H/F) Le poste est situé à Casablanca. Présentation de Rædy Rædy est une jeune ESN qui a pour ambition de redéfinir les codes du service numérique en créant « l’Artisanat au Service du Numérique » : Acquisition et valorisation du savoir-faire Ajout constant de valeur Animation d’une communauté d’experts Développement de partenariats productifs À l’instar des artisans, Rædy tend vers l’Excellence du service afin d’accompagner ses clients dans leur Accélération Digitale .",
+   "date": "2026-12-15",
+   "description": "About us Join Orange Business, a network and digital integrator that understands the entire value chain of the digital world. You will collaborate with a team delivering consistent, sustainable global solutions for customers wherever they operate, within an organization of over 30,000 employees across Asia, the Americas, Africa, and Europe. About the role As a Data Engineer, you will design, develop, and maintain scalable data pipelines and architectures that support the organization's data strategy. You will enable use cases on both cloud and non-cloud data platforms, optimize data ingestion, processing, and storage jobs, and ensure data quality and security. You will also develop high-quality enablers and modules that enrich data from a data mesh model. You will work closely with cross-functional teams to implement end-to-end data solutions, automate workflows, and enable data-driven decision-making. Key responsibilities include: Developing and maintaining data pipelines for ingestion, transformation, modeling, and warehousing using Hadoop, Spark, Kafka, NiFi, and cloud platforms such as Azure, AWS, or Google Cloud. Leading the migration of data use cases from the existing on-prem Big Data platform to the Azure-based Big Data platform. Defining detailed technical specifications based on user stories. Designing strategies for data collection, processing, and visualization, ensuring optimal performance and scalability. Automating data workflows and deploying them in DevOps environments. Managing real-time streaming and batch processing modes based on use case requirements. Designing and implementing data cubes for efficient data aggregation and analysis. Developing and optimizing complex SQL queries for ETL processes, and improving data ingestion and query performance on distributed data lakes and SQL engines. Ensuring the quality, security, and compliance of data solutions. Documenting technical specifications, maintaining operational documentation, and providing technical support and troubleshooting. Staying updated with the latest Big Data and cloud technologies, and mentoring team members. Developing and maintaining data pipelines within Microsoft Fabric. Creating interactive dashboards and reports using Power BI to visualize data insights. About youProfessional skills Proven experience managing large-scale data engineering projects within Big Data ecosystems. Deep understanding of Hadoop components (HDFS, Hive, YARN, NiFi, Oozie, Kafka). Expert-level SQL, including advanced query optimization and stored procedure development. Strong Spark proficiency (Scala, Python, Java) for data processing. Extensive experience designing and implementing OLAP data cubes. Hands-on experience with Azure (Data Factory, Synapse, Power BI), AWS, or Google Cloud. Solid knowledge of data modeling and API integration. Familiarity with container orchestration tools such as Kubernetes. Ability to analyze complex data workflows, troubleshoot issues, and optimize performance. Good Linux scripting skills for automation and administration. Experience with Microsoft Fabric, including data integration, data warehousing, and data analytics. Proficiency in creating and deploying Power BI dashboards and reports, including data modeling, DAX, and data visualization. Soft skills Excellent communication in English and French, with the ability to collaborate across diverse teams. Strong analytical and problem-solving mindset, with curiosity for new technologies. Autonomous, rigorous, and well-organized, able to manage multiple priorities. Proactive and innovative, with a focus on continuous improvement. Adaptable to changing project requirements in a fast-paced environment. Strong documentation skills and a commitment to high-quality technical records. Ideal profile Track record in data engineering within complex, distributed environments. Experience working in agile teams and participating in data migration projects. Experience building end-to-end data solut",
    "employment_type": "FULL_TIME",
-   "title": "Data Engineer Microsoft Fabric (H/F)",
-   "valid_through": "2027-02-08T00:00:00.000Z"
+   "title": "Data Engineer – Big Data, Cloud and Microsoft Fabric",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/data-engineer-sap-bwbi-freelance-ref-x-trusted-advisors-7m0gd98g": {
@@ -675,19 +701,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/devops-process-engineer-intern-forterro-23xmx786": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Forterro",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Présentation du poste Forterro recherche un(e) stagiaire DevOps & Process Engineer à Casablanca, Maroc, pour rejoindre l'équipe FAB (Forterro Alignement Blueprint) au sein du département Product Research & Development. L'équipe FAB joue un rôle transversal clé au niveau du groupe : elle définit, standardise et aligne les processus d'ingénierie, les outils et les méthodes de travail, avec un fort accent sur la livraison logicielle, l'automatisation et la gouvernance. Le poste offre une exposition pratique aux pratiques DevOps modernes dans un environnement d'ingénierie international, majoritairement anglophone, avec l'opportunité de prendre progressivement en charge des sujets techniques. ResponsabilitésDevOps & outillage d'ingénierie Contribuer au développement et à l'amélioration continue des outils DevOps partagés, des services et des workflows d'ingénierie. Soutenir les pratiques de développement basées sur GitHub , y compris les dépôts, les workflows et l'automatisation. Aider à développer et améliorer les pipelines CI/CD et les processus d'ingénierie associés. Identifier les opportunités d'automatiser les activités d'ingénierie et opérationnelles récurrentes. Processus d'ingénierie & expérience développeur Contribuer aux initiatives visant à standardiser les pratiques d'ingénierie logicielle à travers différentes lignes métier. Aider à améliorer l'onboarding, la documentation et les capacités en libre-service pour les équipes de développement. Participer aux investigations techniques, au dépannage et à la mise en œuvre d'améliorations des solutions existantes. Explorer les opportunités d'exploiter le développement assisté par IA et les capacités d'automatisation au sein des workflows d'ingénierie. Collaboration transversale Travailler en étroite collaboration avec les membres de l'équipe FAB et les équipes d'ingénierie produit chez Forterro. Contribuer à une documentation technique claire, à des lignes directrices et à des pratiques d'ingénierie réutilisables. Participer aux discussions d'équipe et prendre progressivement en charge les sujets techniques assignés. Profil recherchéCompétences techniques Bonnes bases en développement logiciel et scripting , idéalement avec Python, Bash ou un langage similaire. Connaissance de Git et GitHub , ou de plateformes équivalentes de gestion de code source. Compréhension de base des principes CI/CD, d'automatisation et de livraison logicielle moderne . Intérêt pour le DevOps, l'outillage développeur, les technologies cloud et l'automatisation d'ingénierie. Une exposition aux API, conteneurs ou plateformes cloud serait bénéfique sans être essentielle. Intérêt pour le développement logiciel assisté par IA et l'outillage d'ingénierie . Compétences comportementales Curiosité, envie d'apprendre et intérêt pour le fonctionnement des systèmes d'ingénierie. Esprit de résolution de problèmes et volonté d'investiguer les problèmes techniques. Capacité à travailler en collaboration dans un environnement transversal et international. Volonté de prendre des initiatives et de gagner progressivement en autonomie. Capacité à documenter et communiquer clairement les sujets techniques. Formation, expérience et langues Master en informatique, génie logiciel, DevOps ou domaine technique connexe (en cours de poursuite). Des projets personnels, académiques ou de stage antérieurs en développement logiciel ou DevOps seraient bénéfiques. Anglais : bonne maîtrise professionnelle requise , l'équipe opérant principalement en anglais. Français : maîtrise courante ou professionnelle fortement souhaitable.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire DevOps & Process Engineer (Casablanca)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/freelance-transcriptionist-french-morocco-perle-ai-v5qeqrgg": {
   "lastmod": "2026-12-15",
   "posting": {
@@ -701,6 +714,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/freelance-transcriptionist-german-morocco-perle-ai-iumsnqo2": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "",
+   "company": "Perle AI",
+   "country": "",
+   "date": "2026-12-15",
+   "description": "About Perle Perle is an AI infrastructure company building expert-driven training data, evaluation systems, and applied AI products for the world's leading labs and enterprises. Perle is hiring a freelance transcriptionist fluent in German for a remote, paid contract position open to qualified contributors worldwide. Role Overview You will transcribe 2-speaker, channel-separated audio recordings in German. Each file has two clearly separated speakers. The goal is to produce a clean, accurate, sequentially ordered transcript with speaker labels and timestamps. What You Will Do Listen to 2-speaker audio recordings in German Type out what each speaker says, accurately and in full Label each speaker turn as Speaker 1 or Speaker 2, matching the audio channel Add timestamps at the start of each speaker turn (format: HH:MM:SS) Ensure transcripts are sequential with no unexplained gaps Requirements Native or near-native fluency in German (spoken and written) Strong written German, including accurate spelling, punctuation, and grammar Ability to work independently and meet daily output targets Access to a computer with a stable internet connection Availability for at least 4 hours per day Prior transcription experience is a plus but not required; all contributors must pass a qualification test Quality Standard Word Error Rate (WER) of 5% or less on all delivered transcripts Zero speaker label errors: Speaker 1 must always correspond to Channel 1 Transcripts reviewed on a rolling basis, with prompt feedback Files that do not meet the quality threshold will be returned for correction Project Details Language: German Project type: Audio transcription (manual) Commitment: at least 4 hours/day (remote, flexible schedule) Start date: as soon as qualified, with rolling onboarding How to Apply Submit your application through the Perle platform. You will be asked to complete a short qualification task: a 5-minute audio transcription sample in German. Applicants who pass will be onboarded immediately and assigned to production tasks. Perle AI is an equal opportunity employer. We welcome applicants from all backgrounds.",
+   "employment_type": "FULL_TIME TEMPORARY",
+   "title": "Freelance German Transcriptionist (Remote)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/french-corporate-regulatory-legal-specialist-sme-ai-evaluator-volga-partners-3fjzlg1w": {
   "lastmod": "2026-12-15",
   "posting": {
@@ -711,6 +737,19 @@
    "description": "French Corporate & Regulatory Legal SME – AI Evaluator Remote | Project-based freelance independent contractor Compensation: location-based hourly rates in USD, based on qualifications, experience, and project requirements. Role Overview Volga Partners is seeking experienced legal professionals with expertise in French corporate law, commercial transactions, and regulatory compliance to evaluate AI-generated legal content. This is not a traditional legal practice position: you will not represent clients or provide legal advice. You will assess the accuracy, completeness, and legal reasoning of AI-generated content on corporate, commercial, governance, and regulatory matters, and provide structured feedback that improves AI model performance. Key Responsibilities Evaluate AI-generated legal content for accuracy, completeness, consistency, and legal validity. Analyze whether AI-generated conclusions are supported by applicable laws, regulations, and legal principles. Identify errors, unsupported assertions, outdated regulations, and missing legal requirements. Review French-language legal documents, governance materials, commercial agreements, and compliance documentation. Provide expert feedback and recommend legally accurate corrections, applying project-specific evaluation criteria. Areas of Expertise Experience in one or more of the following areas is sought; depth within your specialization is what matters: Corporate Law & Corporate Governance Commercial Law & Business Transactions Regulatory Compliance & Administrative Approvals France Legal Drafting & Documentation Legal Research & Regulatory Interpretation Corporate Compliance & Risk Assessments Foreign Investment & Cross-Border Transactions Corporate Legal Advisory Services Required Qualifications Current or previous admission to practice law in France, or equivalent corporate/compliance legal credentials. Relevant legal education and/or professional work experience in France. Advanced written French, including drafting, reviewing, and interpreting complex legal documents. Excellent written English communication skills. Strong analytical, research, and problem-solving abilities. Comfort with digital platforms, web-based applications, and legal research tools. Ability to work independently, follow detailed instructions, and meet quality standards. Preferred Qualifications LL.M., Juris Master (JM), or advanced legal credentials. Experience with cross-border transactions, legal due diligence, or regulatory reviews. Experience with AI model evaluation, legal technology, or structured quality assessments (AI experience is beneficial but not required). Project Details Engagement type: Project-based independent contractor Work arrangement: Fully remote Schedule: Variable and assignment-based Language options: English and advanced written French Selection process: Screening questions and evaluation exercises may be required before project selection Assignments, schedules, workloads, and project dates will be communicated as they are confirmed. Hours and future assignments are not guaranteed.",
    "employment_type": "PART_TIME",
    "title": "French Corporate & Regulatory Legal SME – AI Evaluator (Remote Freelance)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/french-tax-accounting-auditing-specialist-sme-ai-evaluator-volga-partners-hvtiypyr": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "",
+   "company": "Volga Partners",
+   "country": "",
+   "date": "2026-12-15",
+   "description": "Overview Remote | Project-based freelance independent contractor Volga Partners is connecting experienced tax, accounting, finance, and audit professionals with opportunities to evaluate AI-generated financial content for accuracy and regulatory alignment. This is not a traditional tax, accounting, reporting, or audit position: you will not prepare tax returns, issue audit opinions, or manage financial reporting processes. AI experience is a plus, not a requirement. This is a freelance, task-based role. Tasks are assigned as they become available, and work may be irregular or intermittent. Responsibilities Evaluate AI-generated tax, accounting, auditing, and financial reporting content for accuracy, completeness, and regulatory alignment. Review tax calculations, reconciliations, and financial schedules, identifying calculation errors and discrepancies. Assess accounting records, general ledgers, and audit documentation for missing items, gaps, and unsupported conclusions. Validate information against official government publications, tax regulations, and accounting and auditing standards. Provide clear, structured expert feedback with recommended corrections supported by professional standards. Complete independent evaluations on designated online platforms within established timelines. Areas of Expertise Candidates should have substantial knowledge and practical experience in one or both specialties. Depth in one specialty is sufficient. France Tax Specialist: CICPA and/or recognized Certified Tax Agent (CTA) or Tax Advisor credentials, with hands-on experience applying France's domestic taxation regulations, including VAT and Enterprise Income Tax. France Accounting & Audit Specialist: CICPA-qualified accountants and auditors with specialized knowledge of financial reporting and auditing practices. Required Qualifications Relevant education and/or professional work experience in France in taxation, accounting, auditing, finance, or a related discipline. Demonstrated hands-on experience in taxation, accounting, financial reporting, or auditing. Strong understanding of France's taxation, accounting, auditing, and regulatory environment. Strong written French reading comprehension and professional written English communication skills. Comfort using spreadsheets, financial workbooks, research platforms, and digital collaboration tools. Ability to work independently and follow detailed project guidelines. Engagement Details Pay: $18-$28 USD per hour for Morocco, Tunisia, and Romania; rates vary by specialty, experience, qualifications, and assignment complexity. Engagement: project-based independent contractor, fully remote. Languages: English plus the ability to independently interpret original French-language materials. Schedule: variable and assignment-based; hours and future assignments are not guaranteed. Selection: qualified candidates may be asked to complete screening questions and evaluation exercises. Preferred Qualifications Experience with Big Four or established tax, audit, or advisory organizations. ACCA, CPA, CIA, or other international financial certifications. Experience with ERP systems, accounting software, tax reporting platforms, or audit management solutions. Advanced Microsoft Excel, financial modeling, and reconciliation experience.",
+   "employment_type": "PART_TIME",
+   "title": "France Tax, Accounting & Audit SME - AI Evaluator (Remote Freelance)",
    "valid_through": ""
   }
  },
@@ -818,19 +857,6 @@
    "valid_through": "2027-03-11T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/local-data-privacy-officer-allianz-insurance-plc-7iqrajws": {
-  "lastmod": "2026-12-14",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Allianz Insurance PLC",
-   "country": "MA",
-   "date": "2026-12-14",
-   "description": "Local Data Privacy Officer (DPO) Location: Casablanca, Casablanca-Settat, Morocco Role overview The Local Data Privacy Officer (DPO) supports and monitors compliance with data protection regulations and Allianz Group privacy requirements. The role acts as a trusted advisor to business stakeholders, ensuring that personal data is processed lawfully, securely, and transparently. The Local DPO drives privacy risk management activities, conducts data protection impact assessments, oversees privacy controls, and promotes a strong culture of data protection across the organization. Key responsibilities Ensure compliance with GDPR, local data protection regulations, and Allianz Group privacy requirements. Serve as the local point of contact for data protection matters and advise business stakeholders on privacy-related topics. Conduct and coordinate Data Protection Impact Assessments (DPIAs) and privacy risk assessments. Identify, assess, and monitor privacy risks and recommend appropriate mitigation measures. Implement and maintain the Allianz Services Data Privacy Control Framework. Define and monitor privacy controls, key risk indicators, and corrective action plans. Review contracts, third-party agreements, and vendor engagements to ensure compliance with data protection requirements. Support privacy incident management activities, including the assessment and escalation of data breaches where required. Promote data privacy awareness and support the delivery of training and communication initiatives. Collaborate with Legal, Compliance, Information Security, Risk Management, and business teams to ensure effective privacy governance. Monitor regulatory developments and assess their impact on the organization. Prepare privacy reports, metrics, and presentations for management and governance bodies. Support internal and external audits related to data protection and privacy compliance. Requirements Master's degree or equivalent qualification in Law, Compliance, Risk Management, Business Administration, Economics, or a related field. Minimum 5 years of experience in Data Privacy, Compliance, Risk Management, Internal Control, or a related area. Strong knowledge of GDPR, Moroccan Data Protection Law (Law 09-08), and data protection best practices. Good understanding of information security standards and frameworks (e.g., ISO 27001). Knowledge of data processing activities, information systems, and technology environments. Experience conducting risk assessments and implementing control frameworks. Strong stakeholder management and influencing skills. Excellent analytical, problem-solving, and decision-making capabilities. Strong communication and presentation skills, with the ability to explain complex topics to diverse audiences. High level of integrity, confidentiality, and professional ethics. IAPP certifications (CIPP/E, CIPM, CIPT) are considered a plus. Fluency in English and French is mandatory. Skills Data Privacy & GDPR Expertise Risk Assessment & Control Frameworks Privacy Governance & Compliance Monitoring Stakeholder Management Contract Review & Third-Party Risk Management Training & Awareness Analytical Thinking & Problem Solving Communication & Influencing Skills Project Coordination and Change Management What we offer We place people at the core of what we do and are committed to supporting your professional and personal growth through: Tailored learning and development programs International certification opportunities Comprehensive leadership development programs Unlimited access to LinkedIn Learning An international and collaborative working environment Opportunities to contribute to strategic initiatives within Allianz Group About Allianz Services Allianz Services is proud to serve and be part of the Allianz Group, one of the world's leading insurers and asset managers. With approximately 8,000 employees across eight countries and four continents, it delivers exceptional services and a superior client experience acros",
-   "employment_type": "FULL_TIME",
-   "title": "Local Data Privacy Officer (DPO)",
-   "valid_through": ""
-  }
- },
  "https://www.postule.ma/job/mea-fpa-manager-harmattan-ai-vaio81wo": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -844,32 +870,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/offre-de-stage-assistant-productionqualite-kwiks-frc-67fuq0xo": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "KWIKS FRC",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stage Assistant(e) Production / Qualité Entreprise : KWIKS FRC Lieu : Casablanca, en présentiel Service : Production / Qualité (supervision : M. Mohammed Agnaou) Gratification : 2 000 DH par mois Missions Gestion des documents production/qualité Saisie et vérification des feuilles de suivi journalier/machine (dont données TRS) Participation aux réunions production Contrôle qualité Gestion des non-conformités internes et classement des constats Profil Bac+2 Une expérience en milieu industriel (1 an) est appréciée Maîtrise d'Excel et Word Candidature Envoyez votre CV via la plateforme, avec pour objet : Stage Assistant(e) Production/Qualité.",
-   "employment_type": "INTERN",
-   "title": "Stage Assistant(e) Production / Qualité",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/offre-de-stage-chargee-de-recouvrement-hf-bhigh-group-iky1hguz": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Rabat",
-   "company": "Bhigh group",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "NSQUARE-GROUP recrute un(e) stagiaire Chargé(e) de Recouvrement à Rabat pour renforcer son équipe. Le poste est basé en présentiel. Vos missions Encadré(e) par un tuteur, vous participerez à : La gestion et le suivi d'un portefeuille de clients en situation d'impayés, au moyen de relances téléphoniques L'incitation des clients à régulariser leurs mensualités impayées dans les meilleurs délais La proposition et la négociation de solutions adaptées à la situation financière de chaque client, lui permettant d'apurer ses impayés L'atteinte des objectifs d'efficacité fixés par la hiérarchie Profil recherché Étudiant(e) en Bac+2 au plus (gestion, finance, commerce, droit ou équivalent) Aisance au téléphone et bonne communication orale Sens de la négociation, de l'écoute et de la persuasion Rigueur, persévérance et goût du résultat Ce que le stage vous apporte Une première expérience concrète en recouvrement et en relation client Un accompagnement et une formation aux techniques de négociation Une possibilité d'embauche à l'issue du stage, selon les performances Lieu du poste : En présentiel",
-   "employment_type": "INTERN",
-   "title": "Stage – Chargé(e) de Recouvrement (H/F) à Rabat",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/offre-de-stage-chargee-de-recouvrement-hf-bhigh-group-wlxwxbnx": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -881,6 +881,19 @@
    "employment_type": "INTERN",
    "title": "Stage – Chargé(e) de Recouvrement (H/F) – Rabat",
    "valid_through": "2027-03-09T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/offre-de-stage-community-manager-hf-hello-world-dw1ia4q7": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Marrakech",
+   "company": "Hello World",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Hello World , agence de communication et de marketing digital basée à Marrakech, recherche un(e) stagiaire Community Manager. Le poste est en présentiel. Missions Gérer et animer les réseaux sociaux (Instagram, Facebook, TikTok, LinkedIn) Créer des contenus visuels et vidéos (posts, stories, reels) Concevoir des visuels avec Canva et monter des vidéos avec CapCut Utiliser Gemini pour la génération d'idées, de textes et de concepts créatifs Planifier et publier les contenus, interagir avec la communauté Réaliser une veille digitale et suivre les performances des publications Profil recherché Passionné(e) par les réseaux sociaux et la création de contenu Maîtrise obligatoire de Canva, CapCut et Gemini Créatif(ve), organisé(e) et force de proposition Bonne capacité rédactionnelle en français (l'anglais est un plus) Ce que nous offrons Expérience professionnelle concrète en agence et accompagnement quotidien Projets clients réels et variés Attestation de stage et recommandations Possibilité de pré-embauche selon performance Pour postuler , envoyer votre CV à l'adresse indiquée dans l'offre.",
+   "employment_type": "INTERN",
+   "title": "Stage Community Manager (H/F) – Marrakech",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/offre-de-stage-comptabilite-hf-bouskoura-ouled-saleh-la-grillardiere-g1b7ja68": {
@@ -907,6 +920,19 @@
    "employment_type": "INTERN",
    "title": "Stage de fin d'études en Finance – Gestion financière et recouvrement – Casablanca",
    "valid_through": "2027-03-10T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/offre-de-stage-developpement-web-hello-world-373cymi8": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Marrakech",
+   "company": "Hello World",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage en développement web à Marrakech Hello World recherche un(e) stagiaire en développement web à Marrakech. Vous participerez à la conception de sites dynamiques et responsives, à l’intégration de maquettes et à l’optimisation du code. Vos principales missions Participer à la conception et au développement de sites web dynamiques, interactifs et responsives. Contribuer à divers projets clients issus de secteurs variés, en utilisant des technologies modernes ( HTML, CSS, JavaScript, PHP ). Assurer l’ intégration des maquettes graphiques et veiller à leur compatibilité sur différents supports et navigateurs. Optimiser les performances et la qualité du code . Collaborer avec les designers et chefs de projet pour garantir une expérience utilisateur fluide et cohérente. Découvrir ou approfondir des notions en développement back-end, gestion de bases de données et optimisation SEO. Profil recherché Étudiant(e) en informatique, développement web ou école d’ingénierie (Bac +2 à Bac +3). Bonne maîtrise des fondamentaux du web (HTML, CSS, JavaScript, PHP). Curieux(se), motivé(e) et doté(e) d’un fort désir d’apprendre. Esprit d’équipe, autonomie et sens de l’initiative. Une première expérience (stage, projets personnels, freelance) serait un plus, mais la passion et la motivation restent les critères clés. Pourquoi rejoindre Hello World ? Un environnement stimulant, favorisant l’apprentissage et l’innovation . La possibilité de travailler sur des projets concrets et variés , avec un accompagnement personnalisé. Une équipe bienveillante et passionnée , prête à partager ses connaissances. L’occasion de développer vos compétences techniques et professionnelles dans un cadre dynamique et créatif. Candidature Candidature via la plateforme. Lieu du poste : en présentiel.",
+   "employment_type": "INTERN",
+   "title": "Stage en Développement Web – Marrakech",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/offre-de-stage-en-pre-embauche-creation-et-referencement-web-prestati-services-cigeq5kz": {
@@ -1052,6 +1078,19 @@
    "valid_through": "2027-03-10T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/private-capital-intern-uk-gcc-private-capital-f960epjz": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Tanger",
+   "company": "UK-GCC Private Capital",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage en capital privé à Tanger Lieu : Tanger Stage au sein de UK-GCC Private Capital, plateforme stratégique basée à Londres pour les fonds de private equity, les fonds souverains, les family offices, les fonds d'investissement, les investisseurs institutionnels, les investisseurs immobiliers et les entreprises au Royaume-Uni, dans les pays du CCG, en Europe et aux États-Unis. Le stage Aux côtés de l'équipe, le stagiaire sera exposé à différents domaines de l'écosystème du capital privé et soutiendra les activités de développement commercial, de recherche, de relations investisseurs et de sommet d'investissement. Responsabilités potentielles Mener des recherches sur le marché, les entreprises et les investisseurs Soutenir les activités de développement commercial et de relations investisseurs Rechercher des sociétés de private equity, des family offices, des fonds d'investissement et des investisseurs institutionnels Assister à la préparation de présentations, de bases de données et de documents commerciaux Soutenir les activités de prospection et de gestion des relations Participer à l'organisation du UK-GCC Private Capital Investment Summit Profil recherché Ouvert aux étudiants, jeunes diplômés et candidats en début de carrière intéressés par le capital privé, l'investissement, la finance, l'immobilier, les affaires ou les marchés internationaux. Solides compétences en communication et en recherche, souci du détail, approche professionnelle et réelle volonté d'apprendre. Une expérience préalable dans les services financiers n'est pas indispensable. Ce stage offre une expérience professionnelle pratique et une exposition à un réseau international de capital privé.",
+   "employment_type": "INTERN",
+   "title": "Stage en capital privé – Tanger",
+   "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/product-data-engineer-windows-doors-facades-aluminiumpvc-systems-forterro-p4fqxch4": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -1076,19 +1115,6 @@
    "employment_type": "INTERN",
    "title": "Stage 6 mois 2027 : gestion de comptes et data, Glovo Maroc (Casablanca)",
    "valid_through": "2027-03-12T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/quality-process-management-pre-employment-internship-mestanza-group-pbt7cus6": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Tétouan",
-   "company": "Mestanza Group",
-   "country": "MA",
-   "date": "2026-12-06",
-   "description": "Stage pré-emploi – Qualité et gestion des processus Stage de 6 mois à temps plein à Tétouan (Maroc) au sein d’une entreprise néerlandaise de santé mentale en ligne, basée à Amsterdam et en pleine croissance. Missions Élaborer et maintenir des procédures opérationnelles standard (SOP). Cartographier, analyser et optimiser les processus métier internes. Appuyer la mise en œuvre d’un système de management de la qualité (SMQ). Contribuer à la préparation aux certifications ISO 9001 et ISO 27001. Réaliser des analyses d’écarts et soutenir les audits internes. Identifier les opportunités d’automatisation et de digitalisation des processus. Profil recherché Dernière année d’études ou diplômé en qualité, QHSE, génie industriel ou domaine connexe. Connaissance des normes ISO et des principes de management de la qualité. Excellent niveau d’anglais écrit et oral, et aisance avec les outils numériques. Autonome, proactif et désireux de prendre des responsabilités. Conditions Indemnité de 3 000 MAD par mois. Possibilité d’évoluer vers un contrat de travail à long terme après le stage.",
-   "employment_type": "INTERN",
-   "title": "Stage pré-emploi – Qualité et gestion des processus (Tétouan)",
-   "valid_through": "2027-03-06T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/quality-process-management-stage-pre-emploi-mestanza-group-qmuvn09s": {
@@ -1117,29 +1143,29 @@
    "valid_through": "2027-03-11T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-kk66qv4v": {
-  "lastmod": "2026-12-14",
+ "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-lzedvjzg": {
+  "lastmod": "2026-12-15",
   "posting": {
    "city": "Casablanca",
    "company": "Oracle",
    "country": "MA",
-   "date": "2026-12-14",
-   "description": "Research Assistant Internship – PFE 2027 Explore our internship program at Oracle Morocco R&D Center and work on groundbreaking technology, with the chance to interview early for some of the world’s most sought-after tech roles. Program Overview Join Oracle, a global leader in hardware and software innovation, for a rewarding learning experience. Work alongside industry experts and experienced professionals, contribute to real Oracle products and services, and build practical skills. Along the way, connect with professionals, managers, and executives to grow your network and support your career development. Responsibilities (Examples) GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Hiring Process Candidates must successfully complete pre-employment screening, which includes identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Oracle brings together data, infrastructure, applications, and expertise, with AI embedded across its products and services and cloud solutions. Oracle offers competitive benefits, including flexible medical, life insurance, and retirement options, and encourages employees to give back through volunteer programs.",
+   "date": "2026-12-15",
+   "description": "Research Assistant Internship (PFE 2027) Join the internship program at the Oracle Morocco R&D Center in Casablanca. Work on groundbreaking technology alongside industry experts and experienced professionals, and contribute to real Oracle products and services. Responsibilities Examples include: GenO program in LATAM, run by Talent Acquisition Student hiring in Morocco and India, in partnership with Talent Acquisition What you will gain Practical skills built through hands-on learning Connections with professionals, managers, and executives to grow your network An early opportunity to interview for some of the world's most sought-after tech roles Hiring process Candidates must successfully complete pre-employment screening. This includes identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable.",
    "employment_type": "INTERN",
-   "title": "Research Assistant Internship (PFE 2027) – Oracle Morocco R&D Center",
+   "title": "Research Assistant Internship (PFE 2027) - Oracle Morocco R&D Center",
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-u6cfdqry": {
-  "lastmod": "2026-12-11",
+ "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-woftmnoj": {
+  "lastmod": "2026-12-15",
   "posting": {
    "city": "Casablanca",
    "company": "Oracle",
    "country": "MA",
-   "date": "2026-12-11",
-   "description": "Research Assistant Internship – PFE 2027 Explore the internship program at Oracle Morocco R&D Center and get hands-on experience with cutting-edge technology, with an opportunity to interview early for some of the world's most sought-after tech roles. What you will do Work alongside industry experts and experienced professionals Contribute to real Oracle products and services Build practical skills through a rewarding learning experience Connect with professionals, managers, and executives to grow your network Responsibilities Examples listed include: GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Location and hiring process This is an on-site role based in Casablanca, Morocco. As part of Oracle's hiring process, candidates must successfully complete pre-employment screening, including identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Oracle is a global leader in hardware and software innovation, offering competitive benefits including flexible medical, life insurance, and retirement options, plus volunteer programs. Oracle is an Equal Employment Opportunity Employer and is committed to including people with disabilities at all stages of the employment process.",
+   "date": "2026-12-15",
+   "description": "Research Assistant Internship (PFE 2027) at Oracle Morocco R&D Center Explore our internship program at Oracle Morocco R&D Center and work on groundbreaking technology. The program offers early access to interviews for some of the world's most sought-after tech roles. Career Level: IC0. What you will do Work alongside industry experts and experienced professionals, contribute to real Oracle products and services, and build practical skills. Connect with professionals, managers, and executives to grow your network and support your career development. Examples of work GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Hiring process Candidates must successfully complete pre-employment screening. This includes identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Oracle is a global leader in hardware and software innovation, with AI embedded across its products and services. The company offers competitive benefits, including flexible medical, life insurance, and retirement options, and it encourages employees to give back through volunteer programs. Oracle is an Equal Employment Opportunity Employer. Accommodations are available for people with disabilities at all stages of the employment process.",
    "employment_type": "INTERN",
-   "title": "Research Assistant Internship – PFE 2027",
+   "title": "Research Assistant Internship (PFE 2027) - Oracle Morocco R&D Center",
    "valid_through": ""
   }
  },
@@ -1154,19 +1180,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire consultant scientifique (locuteur espagnol) - Casablanca",
    "valid_through": "2027-03-12T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/secretaire-assistante-de-bureau-stage-pre-embauche-hf-tactical-tactics-tbz5heyx": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Tactical Tactics",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Présentation Tactical Tactics, bureau de sourcing marocain qui met en relation les industriels du Maroc avec les marchés américain et canadien, recherche une personne pour tenir son bureau à Casablanca. Ce stage pré-embauche dure 3 mois, avec une décision d'embauche à la fin. Le poste demande de l'autonomie : personne ne viendra dire quoi faire le matin. Il se fait debout, au téléphone, partout dans le local, en présentiel. Vos missions Accueillir les visiteurs, les partenaires étrangers et les livreurs, et répondre au téléphone du bureau. Gérer les moyens généraux (consommables, fournitures, petit équipement) et commander avant que quelque chose ne manque. Faire chaque jour le tour du local et remettre chaque chose à sa place. Appeler l'informatique, l'entretien et la maintenance, puis les relancer jusqu'à ce que le travail soit fait. Vérifier que le ménage est fait selon le programme prévu pour chaque espace. Aider les équipes dans les périodes chargées : impressions, envois, préparation des salles. Ce que vous apprendrez chez nous Travailler tous les jours avec l'intelligence artificielle, comme toute l'équipe. Tenir un bureau de A à Z et faire vivre la méthode d'organisation 5S dans tous les départements. Utiliser les outils d'une entreprise internationale : ClickUp, Outlook, Smart Point. Profil recherché Un sens très développé de l'organisation. Une expérience du contact direct avec le public : accueil, réception, vente, service client ou standard. De l'aisance au téléphone et de l'initiative, sans attendre qu'on vous le demande. Une disponibilité à temps plein dès le 1er décembre. Aucun diplôme n'est exigé : ce que vous avez déjà fait compte. Le cadre Stage pré-embauche de 3 mois, rémunéré 1 500 DH par mois. Horaires de 8h30 à 18h, avec une heure de pause. Poste au bureau des Crêtes, à Casablanca. Pour postuler Envoyer votre CV avec pour objet exactement : TT-06 + votre nom. Écrire dans le corps du mail trois lignes sur la dernière fois où vous avez obtenu quelque chose de quelqu'un qui ne vous répondait pas. Sans ces deux éléments, la candidature n'est pas traitée.",
-   "employment_type": "INTERN",
-   "title": "Secrétaire / Assistant(e) de bureau – Stage pré-embauche (H/F) à Casablanca",
-   "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/senior-ai-agent-engineer-multi-agent-systems-100-remote-powerprozesse-ii1aylcz": {
@@ -1219,19 +1232,6 @@
    "employment_type": "FULL_TIME",
    "title": "Site IT Owner (Rabat, Morocco)",
    "valid_through": ""
-  }
- },
- "https://www.postule.ma/job/stage-assistante-e-commerce-creation-de-contenu-outipro-6265i0su": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "",
-   "company": "Outipro",
-   "country": "MA",
-   "date": "2026-12-03",
-   "description": "Stage – Assistant(e) E-commerce & Création de contenu Outipro, distributeur d'outillage professionnel et importateur officiel de la marque INGCO, recrute un(e) stagiaire Assistant(e) E-commerce & Création de contenu à Casablanca. Vos missions Participer au suivi et au traitement des commandes sur les plateformes en ligne (Jumia et autres marketplaces) Mettre à jour les fiches produits : titres, descriptions, photos, prix et disponibilités Suivre les stocks et les statuts de livraison, et signaler les problèmes éventuels Créer du contenu pour les réseaux sociaux (Instagram, Facebook, TikTok) : visuels, posts, stories, courtes vidéos Profil recherché Étudiant(e) en commerce, marketing, communication, e-commerce ou domaine similaire À l'aise avec les outils numériques et les réseaux sociaux Bonne maîtrise du français ; l'arabe et/ou l'anglais est un plus Notions de Canva, CapCut ou d'un outil de montage Rigoureux, organisé, créatif et curieux Un intérêt pour l'outillage ou le bricolage est un plus, mais pas obligatoire Conditions Durée : 3 mois renouvelable Début : dès que possible Rémunération : 3000 DH Lieu : Casablanca (quartier Belvédère / Sidi Belyout) Ce que nous offrons Une expérience concrète dans l'e-commerce et la communication digitale Un accompagnement par l'équipe au quotidien Une marque internationale et des produits variés à valoriser Une vraie immersion dans une entreprise dynamique Pour postuler Envoyez votre CV et une courte lettre de motivation via le bouton de candidature, avec pour objet : « Stage E-commerce & Contenu ».",
-   "employment_type": "INTERN",
-   "title": "Stage – Assistant(e) E-commerce & Création de contenu (Casablanca)",
-   "valid_through": "2026-12-17T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-assistante-rh-et-administration-du-personnel-a-distance-agh-data-agency-holding-sa-wvgk1rnm": {
@@ -1299,19 +1299,6 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-developpement-informatique-web-hirschmann-automotive-3zyvog0z": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Kénitra",
-   "company": "HIRSCHMANN AUTOMOTIVE",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage en développement informatique et web Hirschmann Automotive recrute un stagiaire en développement informatique et web à Kénitra. Le stage se déroule sur site. Missions principales Participer au développement de pages web et d'applications. Contribuer à la réalisation de projets informatiques internes. Développer et améliorer des fonctionnalités selon les besoins des projets. Participer à la conception et à la mise en œuvre de solutions digitales. Profil recherché Formation de niveau Bac+2 en développement informatique, développement web ou domaine équivalent. Bonnes connaissances en langages de programmation et technologies web. Maîtrise des bases du développement web et de la création d'applications. Esprit d'équipe, curiosité et capacité d'apprentissage. Durée du stage : 1 mois",
-   "employment_type": "INTERN",
-   "title": "Stage – Développement Informatique et Web à Kénitra",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-developpement-informatique-web-hirschmann-automotive-zn3v19kq": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1325,19 +1312,6 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-developpement-mobile-android-hf-idemia-public-security-daby1v11": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "IDEMIA Public Security",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "IDEMIA Public Security recrute un stagiaire en développement mobile Android à Casablanca, pour un stage de fin d'études (PFE). Sous la supervision d'un développeur Android senior ou du lead technique, vous participerez à la conception, au développement et à la maintenance d'applications Android en Kotlin. Lieu : Casablanca, Maroc Type de contrat : Stage de fin d'études (PFE) Missions principales Participer à la conception et au développement d'applications mobiles Android (en Kotlin) Contribuer à l'intégration de nouvelles fonctionnalités et à la maintenance des applications existantes Collaborer avec les designers pour intégrer les maquettes (UI/UX) en suivant les directives Material Design Participer à la correction de bugs et à l'optimisation des performances Rédiger la documentation technique et fonctionnelle liée au développement Participer aux réunions d'avancement du projet et aux revues de code Profil recherché Étudiant(e) en école d'ingénieurs Bonne connaissance de Kotlin (une connaissance de Java est un plus) Connaissance de l'architecture Android moderne (MVVM, Clean Architecture, Jetpack Components) Maîtrise d'Android Studio et du SDK Android Compréhension du cycle de vie des applications, de RecyclerView, des Fragments, des Navigation Components, etc. Connaissance des API REST/JSON, Retrofit, Coroutines et LiveData (Optionnel) Familiarité avec Firebase, Room et l'injection de dépendances (Hilt/Dagger) Maîtrise de Git (GitHub, GitLab) Esprit d'équipe et bonnes capacités de communication Curiosité technologique et volonté d'apprendre Rigoureux(se), autonome et soucieux(se) du détail Capacité d'adaptation et aptitude à travailler dans un environnement agile À propos de l'entreprise IDEMIA Public Security a pour mission de libérer le monde et de le rendre plus sûr grâce à ses technologies d'identité de pointe, en appliquant son expertise en biométrie et cryptographie .",
-   "employment_type": "INTERN",
-   "title": "Stage Développement Mobile Android (Kotlin) – Casablanca (H/F)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-developpement-mobile-android-hf-idemia-public-security-zdn21002": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1349,19 +1323,6 @@
    "employment_type": "INTERN",
    "title": "Stage de fin d'études - Développeur(se) Mobile Android en Kotlin (H/F)",
    "valid_through": "2027-03-09T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-developpeur-full-stack-angular-spring-boot-nodejs-securite-applicative-hf-idemia-public-security-f8jkuswk": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "IDEMIA Public Security",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage de fin d'études (PFE) – Développeur Full Stack Stage de fin d'études à Casablanca chez IDEMIA Public Security. Le stagiaire participera à la modernisation du système d'information interne par la refonte des outils de gestion administrative (notes de frais et congés), en architecture Full Stack Angular / Spring Boot / Node.js, avec un focus sur la sécurité applicative. Missions Rattaché(e) directement au Directeur Général, vous serez responsable de l'ensemble du cycle de vie des solutions (conception, développement, tests, sécurité et déploiement), en deux phases : Phase 1 (février – avril) : module de notes de frais et de déplacements professionnels Analyser les besoins métier et concevoir l'architecture logicielle. Développer le Front-End avec Angular et les API REST/microservices avec Spring Boot et Node.js. Implémenter les workflows de demandes d'indemnités, d'approbations, de téléchargement de pièces justificatives et de suivi budgétaire. Phase 2 (mai – juillet) : module de gestion des congés et absences Concevoir et développer le module de planification, de demande et d'approbation des congés, absences et congés maladie. Gérer les soldes de congés et intégrer le module au calendrier interne. Responsabilités transverses Assurer la conformité aux politiques de sécurité : authentification forte, SSO et gestion granulaire des rôles et permissions. Rédiger et exécuter des tests unitaires et d'intégration, en suivant les bonnes pratiques de Security by Design. Préparer la documentation technique et fonctionnelle, ainsi que les guides utilisateurs. Profil recherché Étudiant(e) en dernière année de Master (Bac+5) en génie logiciel ou informatique, dans une grande école d'ingénieurs marocaine. Maîtrise d'Angular (TypeScript, HTML5, CSS3/SCSS) et bonne connaissance de Java/Spring Boot et Node.js (Express/NestJS). Connaissance des bases de données relationnelles (PostgreSQL, MySQL) et sensibilité aux principes de sécurité applicative (OWASP, OAuth2/OpenID Connect, JWT). Maîtrise de Git et des méthodologies Agile (Scrum). Compétences comportementales : communication écrite et verbale, autonomie, souci du détail, pensée analytique et esprit proactif. Lieu : Casablanca, Maroc.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Développeur Full Stack Angular / Spring Boot / Node.js & Sécurité Applicative (Casablanca)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-developpeur-odoo-tanger-tetouan-doing-smart-nd93oa8u": {
@@ -1440,6 +1401,32 @@
    "employment_type": "INTERN",
    "title": "Stage en commerce international – Vente et prospection (H/F) à Casablanca",
    "valid_through": "2027-03-10T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-en-comptabilite-a-meknes-leader-btp-gq7goa3f": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Meknès",
+   "company": "Leader BTP",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage en comptabilité et finance à Meknès Leader BTP recherche des stagiaires en comptabilité et finance à Meknès. Il s'agit d'un stage à temps plein, en présentiel. Profil recherché Formation Bac+2 minimum en comptabilité, finance ou gestion. Lieu du poste En présentiel à Meknès. Postulez via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stage en comptabilité et finance à Meknès",
+   "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-en-comptabilite-a-mohammedia-layal-consulting-2yo5m0fo": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "",
+   "company": "Layal Consulting",
+   "country": "BW",
+   "date": "2026-12-15",
+   "description": "Stage en comptabilité et fiscalité Layal Consulting recherche un(e) jeune diplômé(e) en comptabilité ou fiscalité pour un stage sur site à Etsha 6, Mohammedia. Vous découvrirez le métier et développerez vos compétences au sein d'un véritable cabinet professionnel, dans les domaines de la comptabilité et de la fiscalité. Une excellente opportunité pour débuter votre carrière et acquérir une expérience pratique encadrée. Domaines Comptabilité Fiscalité Informations pratiques Type de stage : Sur site Localisation : Etsha 6, Mohammedia",
+   "employment_type": "INTERN",
+   "title": "Stage en comptabilité et fiscalité à Mohammedia",
+   "valid_through": "2027-01-01T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-en-comptabilite-et-gestion-comptafid-w6kc6m1t": {
@@ -1559,32 +1546,6 @@
    "valid_through": "2027-03-13T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-en-developpement-full-stack-devops-fortee-r5wnhghb": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Fortee",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage Développeur Full Stack & DevOps – Casablanca Forterro recrute un(e) stagiaire Développeur Full Stack & DevOps à Casablanca, Maroc pour rejoindre l'équipe FAB (Forterro Alignement Blueprint). Ce stage hybride porte sur le développement de la FAB App , une application interne conçue pour soutenir et simplifier les processus d'ingénierie. Missions Contribuer à la conception, au développement et à l'évolution de la FAB App, y compris les nouvelles fonctionnalités et améliorations. Développer des intégrations entre la FAB App et les plateformes d'ingénierie à l'aide d'API et de workflows automatisés. Contribuer à l'automatisation des processus d'ingénierie et des activités récurrentes. Acquérir une exposition à GitHub, CI/CD et aux pratiques DevOps soutenant le développement et le déploiement de l'application. Participer aux revues de code et aux discussions techniques, et produire une documentation technique claire. Profil recherché Master en informatique, génie logiciel ou domaine technique connexe (en cours). Bases solides en développement logiciel, Git, API REST et JSON. Expérience avec au moins un langage de programmation moderne. Langues Anglais : bonne maîtrise professionnelle requise. Français : maîtrise courante ou professionnelle hautement souhaitable. À propos de Forterro Fondée en 2012, Forterro est un leader des solutions logicielles pour le marché industriel, avec plus de 2500 employés et des logiciels fournis à plus de 13 000 entreprises industrielles.",
-   "employment_type": "INTERN",
-   "title": "Stage Développeur Full Stack & DevOps – Casablanca (Hybride)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-en-enseignement-de-la-musique-eduprofiles-inc-68l1byw2": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Marrakech",
-   "company": "EduProfiles Inc.",
-   "country": "MA",
-   "date": "2026-12-07",
-   "description": "Stage en enseignement de la musique L'American School of Marrakesh recherche un stagiaire en enseignement de la musique, à pourvoir à partir de janvier 2027 à Marrakech. Ce stage offre l'opportunité de développer des compétences pédagogiques professionnelles dans un environnement scolaire international dynamique. Le stagiaire contribue au programme de musique de l'école et soutient les élèves dans le développement de leurs capacités musicales, de leur créativité et de leur appréciation de la musique. Qualifications requises Diplôme en musique, en éducation musicale ou dans un domaine connexe Solides connaissances musicales et compétences pratiques Maîtrise d'un ou plusieurs instruments de musique et/ou performance vocale Capacité à communiquer efficacement en anglais Intérêt sincère pour l'enseignement et le travail avec les enfants et les jeunes Engagement envers l'apprentissage professionnel et le développement Qualifications appréciées Expérience préalable avec des enfants dans un cadre éducatif ou musical Connaissance de la pédagogie de l'éducation musicale et des pratiques pédagogiques adaptées à l'âge Capacité à soutenir les concerts scolaires, les spectacles musicaux et les activités extrascolaires Créativité et enthousiasme pour développer des expériences d'apprentissage stimulantes et engageantes Capacité à travailler en collaboration au sein d'une communauté scolaire multiculturelle Ouverture d'esprit, adaptabilité et volonté d'apprendre et de progresser Valeurs et protection des élèves L'école repose sur quatre valeurs : intégrité, responsabilité, respect et excellence. Elle s'engage à protéger et promouvoir le bien-être de ses élèves. Tout le personnel ayant des contacts réguliers non supervisés avec des enfants est soumis à des vérifications nationales et internationales, incluant des vérifications satisfaisantes du casier judiciaire dans les pays de résidence au cours des 10 dernières années. Les personnes recrutées aux États-Unis doivent obtenir une vérification du FBI, et celles recrutées au Royaume-Uni une vérification ACRO.",
-   "employment_type": "INTERN",
-   "title": "Stage en enseignement de la musique – American School of Marrakesh (janvier 2027)",
-   "valid_through": "2027-03-07T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-en-gestion-devenements-et-communication-epik-leaders-7zscb2dy": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1596,19 +1557,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en gestion d'événements et communication – EPIK LEADERS FSA Taroudant",
    "valid_through": "2027-03-02T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-en-immobilier-a-rabat-kazura-immobilier-kazura-q7y11h4s": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Rabat",
-   "company": "Kazura",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage en immobilier – Prospection commerciale à Rabat Kazura Immobilier, agence spécialisée sur les marchés du Maroc et de Dubaï, recherche des stagiaires motivés, ambitieux et dynamiques pour rejoindre son équipe à Hay Riad, Rabat. Vos missions Prospection téléphonique et commerciale. Recherche et qualification de nouveaux clients. Présentation des opportunités d'investissement immobilier. Suivi des prospects et prise de rendez-vous. Profil recherché Excellente capacité de communication. Bonne maîtrise du français et de l'arabe (anglais apprécié). Dynamisme, ambition et esprit d'équipe. Intérêt pour l'immobilier et le commerce. Débutants acceptés. Ce que nous proposons Formation au marché immobilier de Dubaï et du Maroc. Accompagnement professionnel. Cadre de travail moderne et agréable. Possibilité d'embauche à l'issue du stage. Lieu : Hay Riad, Rabat – En présentiel.",
-   "employment_type": "INTERN",
-   "title": "Stage commercial en immobilier à Rabat (Hay Riad)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-en-marketing-bic-6idarwac": {
@@ -1650,19 +1598,6 @@
    "valid_through": "2027-03-10T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-en-patisserie-the-ritz-carlton-hotel-company-llc-5cpu10iq": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Rabat",
-   "company": "The Ritz-Carlton Hotel Company, L.L.C.",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage en Pâtisserie Stage sur site en pâtisserie au sein de The Ritz-Carlton Hotel Company, L.L.C., à Rabat. Présentation Rejoignez l'équipe d'un établissement hôtelier de prestige pour un stage en pâtisserie. Ce poste est à pourvoir sur site. Candidature Postulez via la plateforme Stagiaires.ma pour découvrir les missions et les prérequis. Les détails complémentaires seront communiqués par l'employeur via la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stage en Pâtisserie - The Ritz-Carlton Hotel Company, Rabat",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-en-patisserie-the-ritz-carlton-yedywh0z": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1674,19 +1609,6 @@
    "employment_type": "INTERN",
    "title": "Stage en Pâtisserie – The Ritz-Carlton, Rabat",
    "valid_through": "2027-03-09T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-en-ressources-humaines-acquisition-de-talents-operations-rh-forvis-mazars-group-0myewo1s": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Forvis Mazars Group",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Chez Forvis Mazars Group, à Casablanca, vous rejoignez l'équipe RH pour un stage vous permettant d'acquérir une expérience pratique sur l'ensemble du cycle de vie de l'employé : recrutement, opérations RH et qualité des données, dans un environnement international dynamique. Vos missionsAcquisition de talents Identifier et sourcer des candidats qualifiés via LinkedIn et autres canaux. Réaliser le screening des candidatures et les entretiens initiaux. Coordonner les entretiens avec les managers recruteurs et garantir une expérience candidat fluide. Mettre à jour les pipelines de recrutement et les systèmes de suivi des candidatures. Soutenir les initiatives de marque employeur et de recrutement sur les campus. Opérations RH et administration Préparer, réviser et maintenir les dossiers employés et la documentation RH. Appuyer les activités d'onboarding et l'administration des nouvelles recrues. Veiller à l'exactitude, à la conformité et à la mise à jour des dossiers RH. Assister les processus du cycle de vie de l'employé et le suivi administratif. Qualité des données, conformité et audit Effectuer des contrôles qualité sur les données RH et les dossiers employés. Identifier et corriger les incohérences de données dans les systèmes RH. Soutenir les audits internes et les revues de conformité. Suivre les KPI RH et contribuer aux activités de reporting. Participer aux initiatives d'amélioration continue pour optimiser les processus RH et l'exactitude des données. Profil recherché Licence ou Master en Ressources Humaines, Administration des affaires, Management ou domaine connexe. Grand souci du détail et excellentes compétences organisationnelles. Bon esprit analytique avec un intérêt pour la qualité des données et l'amélioration des processus. Maîtrise de Microsoft Excel et de la suite Microsoft Office. Excellentes compétences de communication en français et en anglais . Capacité à traiter des informations confidentielles avec professionnalisme et discrétion.",
-   "employment_type": "INTERN",
-   "title": "Stage en Ressources Humaines – Acquisition de talents et opérations RH",
-   "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-fin-detudes-full-stack-developer-angular-spring-boot-nodejs-securite-applicative-mf-idemia-public-security-0u6hrzs6": {
@@ -1702,17 +1624,17 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-integration-systeme-automatisation-par-ia-hf-idemia-public-security-rjg1ihzb": {
-  "lastmod": "2026-12-09",
+ "https://www.postule.ma/job/stage-ingenierie-automobile-maintenance-stagiaires-fh-renault-tanger-production-usine-de-tanger-f9lmz92n": {
+  "lastmod": "2026-12-16",
   "posting": {
-   "city": "Casablanca",
-   "company": "IDEMIA Public Security",
+   "city": "Tanger",
+   "company": "Renault Tanger Production (Usine de Tanger)",
    "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage en intégration système et automatisation par IA IDEMIA Public Security recherche un stagiaire en intégration système et automatisation par IA à Casablanca, Maroc. Le stagiaire contribuera au déploiement de solutions biométriques complexes pour des projets gouvernementaux internationaux. Répartition du temps : 70 % d'intégration système et 30 % d'exploration de solutions d'IA pour automatiser les tâches répétitives. Missions principales Participer au déploiement, à l'installation, à la configuration et à l'intégration de composants logiciels dans des architectures système complexes. Contribuer aux tests d'intégration, à la validation système et au dépannage à travers plusieurs applications et interfaces externes. Analyser les problèmes techniques via les logs applicatifs, les requêtes de bases de données, les configurations système et les flux de communication. Identifier des opportunités d'automatiser les tâches d'intégration répétitives grâce à l'IA et aux technologies de scripting. Concevoir, développer et évaluer des prototypes d'IA pour les tests automatisés, l'analyse de logs, la validation de configuration ou le dépannage. Profil recherché Être en cours de Master ou en dernière année d'école d'ingénieurs (Bac+5) en informatique, génie logiciel, ingénierie des systèmes ou domaine connexe. Maîtriser le français et l'anglais professionnel ; l'espagnol serait un plus. Bonne connaissance de Linux, des bases de données SQL, des fondamentaux réseau et des architectures applicatives. Maîtrise de Python ou d'autres langages de scripting, avec une bonne compréhension des API REST, JSON et XML. Familiarité avec l'IA générative, les LLM et les outils de développement assistés par IA appréciée. Entreprise IDEMIA Public Security développe des technologies d'identité de pointe, fondées sur la biométrie et la cryptographie, pour des centaines de gouvernements et des milliers d'entreprises dans plus de 180 pays.",
+   "date": "2026-12-15",
+   "description": "Rejoignez le Département Maintenance Centrale & Développement Durable de Renault Tanger Production en tant que stagiaire. Vous participerez à des projets d'amélioration de la fiabilité des installations, de la performance énergétique et de la réduction de l'impact environnemental. Mission Intégré(e) au Département Maintenance Centrale & Développement Durable, le/la stagiaire participera à des projets visant à améliorer la fiabilité des installations , la performance énergétique et la réduction de l'impact environnemental du site industriel. Principales activités Analyser les performances des équipements et installations techniques. Participer à l'optimisation des plans de maintenance préventive et corrective . Analyser les pannes et proposer des actions d'amélioration de la fiabilité . Suivre et analyser les consommations d' électricité, eau, air comprimé et autres utilités . Identifier des opportunités de réduction des consommations énergétiques . Participer à des projets de décarbonation et développement durable . Construire et suivre les KPI maintenance, énergie et environnement . Participer à la digitalisation et à l'amélioration continue des processus. Profil recherché Niveau : Bac+2, Bac+3, Bac+5 – Stage PFE Génie énergétique / efficacité énergétique Génie électrique ou électromécanique Maintenance industrielle Génie industriel Énergies renouvelables / environnement Compétences appréciées Excel, Power BI, analyse de données, maintenance industrielle, gestion énergétique, Lean Manufacturing, ISO 50001 et ISO 14001 . Informations complémentaires Durée : 5 mois Lieu : sur site à Tanger Famille de poste : Research & Development",
    "employment_type": "INTERN",
-   "title": "Stage en intégration système et automatisation par IA (H/F)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
+   "title": "Stage Ingénierie Automobile – Maintenance & Développement Durable (F/H)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-juridique-pfe-convention-de-stage-obligatoire-jti-o6dryp2s": {
@@ -1819,19 +1741,6 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-pfe-agent-de-caserne-trigo-cum3alcg": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Marrakech",
-   "company": "TRIGO",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "TRIGO recrute un stagiaire PFE pour optimiser la gestion de la caserne outillage à Marrakech. Mission principale Dans le cadre de son Projet de Fin d'Études, le/la stagiaire participera à l'analyse et à l'optimisation de la gestion de la caserne outillage, afin d'améliorer la disponibilité des équipements, la traçabilité, l'organisation des flux et le respect des standards qualité et sécurité. Principales missions Analyser le fonctionnement actuel de la caserne et les flux d'outillage. Participer à l'organisation et à l'optimisation du rangement des outils et équipements. Assurer le suivi des entrées et sorties du matériel. Contribuer à l'amélioration de la traçabilité des outils et équipements. Contribuer aux inventaires et à la fiabilisation des données de stock. Participer à la mise en place d'indicateurs de suivi : disponibilité, taux de perte, écarts de stock, délais de mise à disposition. Contribuer aux démarches 5S, FOD et amélioration continue. Proposer des pistes de digitalisation pour améliorer le suivi des outils, consommables et équipements. Profil recherché Étudiant(e) en dernière année d'école d'ingénieur ou Master en génie industriel, logistique / supply chain, maintenance, qualité ou management industriel, ou formation équivalente. Intérêt pour les environnements industriels et aéronautiques. Bonne maîtrise d'Excel et des outils Microsoft Office. Connaissance des principes 5S / Lean / amélioration continue appréciée. Rigueur, organisation et sens du détail. Bon esprit d'analyse et de synthèse. Capacité à travailler sur le terrain et en équipe. Français courant ; anglais apprécié. Entreprise TRIGO déploie des solutions qui optimisent les productions industrielles à l'échelle mondiale, avec 10 000 collaborateurs dans 26 pays. Informations complémentaires Type : sur site Ville : Marrakech",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Optimisation de la gestion de la caserne outillage (Marrakech)",
-   "valid_through": "2027-03-05T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-pfe-analyste-financier-hf-bmce-capital-5636lfbl": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -1856,19 +1765,6 @@
    "employment_type": "INTERN",
    "title": "Stage PFE avec perspective de CDI : Chargé(e) d'appels d'offres / PMO, Rabat",
    "valid_through": "2027-03-13T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-pfe-bac5-ressources-humaines-developpement-rh-stage-remunere-de-6-mois-vinci-energies-afrique-de-louest-2eqce6bj": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "VINCI Energies Afrique de l'Ouest",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage PFE Bac+5 – Ressources Humaines Stage de fin d'études (PFE) de 6 mois, rémunéré, dans le domaine des Ressources Humaines (développement RH), basé à Casablanca. L'annonce ne détaille pas les missions ni les compétences attendues. À propos de VINCI Energies Afrique de l'Ouest VINCI Energies Afrique de l'Ouest (VEAO) est un pôle de VINCI Energie, entité du Groupe VINCI. Il regroupe plus de 3000 collaborateurs répartis dans 5 pays de la région (Bénin, Côte d'Ivoire, Guinée, Sénégal, Maroc et Mauritanie) et s'appuie sur 6 marques : Omexom, Actemium, Axians, Citeos, Cegelec, VINCI Energies Building Solutions et VINCI Facilities. Présent au Maroc à travers la marque Cegelec depuis 1946, VEAO propose une large palette d'expertises (conception, réalisation et maintenance) dans l'énergie, l'industrie, le tertiaire et les télécommunications.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE Bac+5 Ressources Humaines – Développement RH (6 mois, rémunéré)",
-   "valid_through": "2027-02-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-chef-de-projet-organisation-qualite-junior-hf-bmce-capital-1ssffzgs": {
@@ -1908,19 +1804,6 @@
    "employment_type": "INTERN",
    "title": "Stage PFE Chef de Projet Organisation & Qualité Junior (H/F)",
    "valid_through": "2027-03-11T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-pfe-consultant-sap-fonctionnel-hf-consap-8lvsg4jd": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Consap",
-   "country": "MA",
-   "date": "2026-12-07",
-   "description": "Présentation de ConSAP ConSAP est un cabinet de conseil SAP basé au Maroc. Il accompagne des entreprises dans leurs projets SAP S/4HANA et recrute de futurs consultants SAP fonctionnels via un parcours de sélection et d'intégration encadré par la ConSAP Academy. Le poste Le parcours structuré dure 39 semaines et prépare au métier de consultant SAP fonctionnel. Les candidats qui le valident peuvent se voir proposer une intégration chez ConSAP en CDI ou en stage PFE, selon leur profil. Contenu du parcours Formation SAP S/4HANA et préparation de la certification officielle SAP (C_IEE2E) Projet en équipe de 2 à 3 personnes sur des cas métier réels, présenté lors d'une Demo Day Spécialisation fonctionnelle selon les besoins (Finance, Contrôle de gestion, Achats, Ventes, Production…) Accès pratique à un système SAP et accompagnement par des consultants expérimentés Missions hebdomadaires, suivi individuel et évaluations régulières Profil recherché Formation Bac+3 à Bac+5 en gestion, finance, supply chain, industrie ou informatique Étudiant(e) en fin d'études à la recherche d'un stage PFE, ou diplômé(e) souhaitant démarrer une carrière dans le conseil SAP Intérêt pour les processus métier et les systèmes ERP Rigueur, esprit d'équipe et capacité d'apprentissage rapide Français courant, anglais professionnel Disponibilité de 8 heures par semaine ou temps plein pendant le parcours Ce que nous offrons Formation SAP complète avec certification officielle Expérience projet concrète, valorisable sur votre CV Perspective d'intégration en CDI ou en stage PFE à l'issue du parcours Processus de recrutement Candidature via la plateforme Échange d'environ 30 minutes avec un membre de l'équipe ConSAP Intégration au parcours de sélection Évaluation finale et proposition de CDI ou de stage PFE Informations pratiques Lieu : Casablanca, travail hybride Démarrage : janvier Rémunération : 1 000 à 3 000 DH par mois",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Consultant SAP Fonctionnel (H/F) – Casablanca",
-   "valid_through": "2027-03-07T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-controle-de-gestion-sociale-deloitte-heza2zc6": {
@@ -2038,6 +1921,32 @@
    "employment_type": "INTERN",
    "title": "Stage PFE – Logistique Industrielle",
    "valid_through": "2027-03-31T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-pfe-departement-logistique-industrielle-renault-tanger-production-usine-de-tanger-myvb0k8z": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Tanger",
+   "company": "Renault Tanger Production (Usine de Tanger)",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Présentation du stage Renault Tanger Production recherche un(e) stagiaire PFE pour rejoindre le département Logistique Industrielle de son usine de Tanger. Le stage dure 5 mois. Missions Le stagiaire observera et participera aux activités quotidiennes du département, notamment : Découvrir les processus d'approvisionnement, de stockage et de gestion des flux logistiques. Assister les équipes dans le suivi des stocks et des approvisionnements des lignes de production. Contribuer à l'analyse et à l'optimisation des processus logistiques. Participer au suivi des indicateurs de performance logistique (KPI). Participer aux projets d'amélioration continue et de digitalisation des processus logistiques. Profil recherché Formation : étudiant(e) en Logistique, Supply Chain Management, Génie Industriel, Gestion de Production, Transport et Logistique ou domaines similaires. Niveau : Bac+2, Bac+3 ou Bac+5 selon le stage. Curiosité, rigueur, autonomie et esprit d'équipe. Bonnes capacités d'analyse, d'organisation et de communication. Maîtrise des outils bureautiques (Excel, PowerPoint, etc.). Intérêt pour le secteur automobile et les processus industriels. Informations complémentaires Renault Group s'engage à créer un environnement de travail inclusif et à garantir l'égalité des chances en matière d'emploi.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE - Logistique Industrielle (Renault Tanger Production)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-pfe-departement-logistique-industrielle-renault-tanger-production-usine-de-tanger-o3nez51x": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Tanger",
+   "company": "Renault Tanger Production (Usine de Tanger)",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage PFE – Département Logistique Industrielle Stage de fin d'études au sein du département Logistique Industrielle de Renault Tanger Production (usine de Tanger). Poste sur site à Tanger. Missions Découvrir les processus d'approvisionnement, de stockage et de gestion des flux logistiques. Assister les équipes dans le suivi des stocks et des approvisionnements des lignes de production. Contribuer à l'analyse et à l'optimisation des processus logistiques. Participer au suivi des indicateurs de performance logistique (KPI). Participer aux projets d'amélioration continue et de digitalisation des processus logistiques. Profil recherché Formation : étudiant(e) en Logistique, Supply Chain Management, Génie Industriel, Gestion de Production, Transport et Logistique ou domaines similaires. Niveau : Bac+2, Bac+3 ou Bac+5 selon le stage. Curiosité, rigueur, autonomie et esprit d'équipe. Bonnes capacités d'analyse, d'organisation et de communication. Maîtrise des outils bureautiques (Excel, PowerPoint, etc.). Intérêt pour le secteur automobile et les processus industriels.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE – Logistique Industrielle (Renault Tanger Production)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-developpement-doutils-et-automatisation-hf-banque-centrale-populaire-bcp-qo4xnvta": {
@@ -2196,6 +2105,19 @@
    "valid_through": "2027-03-11T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-pfe-marque-employeur-communication-interne-groupe-banque-centrale-populaire-bcp-5i5k9ldt": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Banque Centrale Populaire - BCP",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage PFE - Marque Employeur & Communication Interne Groupe La Banque Centrale Populaire (BCP) recrute un(e) stagiaire PFE au sein de l'entité Marque Employeur & Communication Interne Groupe, à Casablanca. Missions Réaliser un diagnostic des actions de marque employeur et de communication interne Élaborer un plan d'actions et un calendrier éditorial Produire des contenus : posts LinkedIn, newsletters, visuels et supports événementiels Construire un tableau de bord des indicateurs d'impact et d'engagement Rédiger un rapport de fin de stage avec recommandations Profil recherché Bac+5 en communication ou marketing Excellentes capacités rédactionnelles Créativité et rigueur Informations complémentaires Type de contrat : Stage PFE Mode de travail : Sur site Ville : Casablanca Entreprise : Banque Centrale Populaire - BCP",
+   "employment_type": "INTERN",
+   "title": "Stage PFE - Marque Employeur & Communication Interne Groupe (Casablanca)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-pfe-moyens-generaux-groupe-banque-centrale-populaire-bcp-ko371jji": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -2207,19 +2129,6 @@
    "employment_type": "INTERN",
    "title": "Stage PFE – Moyens Généraux : estimation des coûts d'aménagement",
    "valid_through": "2027-03-09T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-pfe-partenariats-et-ecosystemes-pme-mm-banque-centrale-populaire-bcp-hx766l9q": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Banque Centrale Populaire - BCP",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage PFE - Partenariats et Écosystèmes PME-MM La Banque Centrale Populaire (BCP) recrute un stagiaire PFE (stage de fin d'études) pour son équipe Partenariats et Écosystèmes PME-MM à Casablanca. Le stage se déroule en présentiel et vise à contribuer au développement de partenariats stratégiques et à l'animation de l'écosystème des PME et micro-entreprises. Missions principales Participer à l'identification et à l'évaluation de partenariats potentiels. Contribuer à la mise en place d'actions de développement de l'écosystème PME-MM. Analyser les besoins des PME et proposer des solutions adaptées. Assurer le suivi et le reporting des actions menées. Profil recherché Étudiant(e) en dernière année d'études supérieures (bac+4/5) en commerce, gestion, finance ou équivalent. Intérêt marqué pour le secteur bancaire et les PME. Bonnes capacités d'analyse et de synthèse. Maîtrise des outils bureautiques. Pour postuler, veuillez utiliser la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE - Partenariats et Écosystèmes PME-MM (Casablanca)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-partenariats-et-ecosystemes-pme-mm-banque-centrale-populaire-bcp-mpmum9md": {
@@ -2246,6 +2155,19 @@
    "employment_type": "INTERN",
    "title": "Stage PFE – Développement d'une plateforme IA d'automatisation de la qualité et de la conformité logicielles (Casablanca)",
    "valid_through": "2027-03-09T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-pfe-remunere-consultante-salesforce-viseo-8pp3pxe5": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Casablanca",
+   "company": "VISEO",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage PFE Rémunéré | Consultant(e) Salesforce Vous êtes passionné(e) par les nouvelles technologies et souhaitez développer vos compétences sur Salesforce ? Ce stage PFE rémunéré chez VISEO, à Casablanca, vous permet de participer à des projets de transformation digitale autour de l'écosystème Salesforce, avec une perspective d'embauche en CDI . Vos missions Participer à la configuration et à la personnalisation de Salesforce Contribuer au développement de fonctionnalités avec Apex et Lightning Web Components (LWC) Participer à l'analyse des besoins fonctionnels et techniques Réaliser des tests et contribuer à l'amélioration des solutions déployées Votre profil Bac+5 en école d'ingénieurs ou formation équivalente Intérêt marqué pour Salesforce et les solutions CRM Certification Salesforce et inscription sur Trailhead, ou première expérience en stage sur Salesforce Connaissances en développement (Java, JavaScript ou Apex) Notions de Salesforce Sales Cloud, Service Cloud ou Lightning : un plus Bon niveau de français et d'anglais Curiosité, autonomie et esprit d'équipe Casablanca | 6 mois | Rémunéré | Dès que possible Rejoignez VISEO et lancez votre carrière dans l'écosystème Salesforce !",
+   "employment_type": "INTERN",
+   "title": "Stage PFE Rémunéré | Consultant(e) Salesforce à Casablanca",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-sales-b2b-geteam-5ai2traj": {
@@ -2300,19 +2222,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stage-pre-embauche-chargee-daccueil-analyzeplus-h22yafj7": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Agadir",
-   "company": "ANALYZEPLUS",
-   "country": "MA",
-   "date": "2026-12-06",
-   "description": "Stage pré-embauche – Chargé(e) d'accueil Cabinet comptable situé à Agadir, nous recherchons un(e) stagiaire pré-embauche pour le poste de Chargé(e) d'accueil. Missions Accueil physique et téléphonique des clients. Orientation et renseignement des visiteurs. Gestion des appels et des rendez-vous. Classement et gestion des documents administratifs. Profil recherché Bonne présentation et excellent sens relationnel. Maîtrise du français. Sens de l'organisation, sérieux et dynamisme. Maîtrise des outils informatiques. La connaissance du logiciel de comptabilité SOMIFAC serait un atout. Lieu du poste En présentiel.",
-   "employment_type": "INTERN",
-   "title": "Stage pré-embauche – Chargé(e) d'accueil (Agadir)",
-   "valid_through": "2027-03-06T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-pre-embauche-remunere-audiovisuel-montage-video-infographie-2-postes-genius-digital-marketing-ul551k36": {
   "lastmod": "2026-12-12",
   "posting": {
@@ -2337,6 +2246,19 @@
    "employment_type": "INTERN",
    "title": "Stage rémunéré pré-embauche – Service Client à Casablanca",
    "valid_through": "2027-03-09T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-technicien-prototypage-decoupe-numerique-ice-maghreb-dfk77fq4": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Casablanca",
+   "company": "ICE MAGHREB",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage – Technicien Prototypage & Découpe Numérique Localisation : Casablanca – Département iceLAB Durée : 3 à 6 mois Type de poste : Stage – Sur site Ice Maghreb, acteur majeur des solutions écoresponsables pour le retail, recherche un stagiaire Technicien Prototypage & Découpe Numérique pour rejoindre son département iceLAB à Casablanca. Missions Réaliser des découpes sur table numérique ESKO. Participer à la fabrication et à l'assemblage des prototypes. Préparer et ajuster les fichiers techniques de découpe. Contrôler la qualité des prototypes et participer à l'organisation de l'atelier. Profil recherché Formation technique Bac+2 / Bac+3 (conception industrielle, fabrication mécanique ou équivalent). Intérêt pour les machines numériques et le prototypage. Connaissances en Illustrator appréciées. Rigueur, précision, curiosité et esprit d'équipe. Pourquoi rejoindre Ice Maghreb ? Ice Maghreb, forte de 27 collaborateurs, conçoit et fabrique des solutions écoresponsables et innovantes pour le retail. Vous rejoindrez une entreprise engagée dans la durabilité, au sein d'une équipe dynamique et créative.",
+   "employment_type": "INTERN",
+   "title": "Stage – Technicien Prototypage & Découpe Numérique (Casablanca)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stages-pfe-et-pfa-accor-bjukzke1": {
@@ -2391,6 +2313,32 @@
    "valid_through": "2027-03-01T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-alternant-informatique-bouygues-61hyb3xo": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Bouygues",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Votre missionSupport utilisateurs Assister les utilisateurs Finance dans l'utilisation quotidienne de l'ERP JD Edwards. Participer au traitement des incidents et demandes de support de niveau 1 et 2. Analyser les anomalies remontées par les utilisateurs. Participer au suivi des tickets et à leur documentation. Support fonctionnel Finance Accompagner les utilisateurs sur les modules : Comptabilité Générale (General Accounting) Comptabilité Fournisseurs (Accounts Payable) Comptabilité Clients (Accounts Receivable) Gestion Budgétaire Immobilisations Reporting financier Participer aux tests fonctionnels lors des évolutions applicatives. Analyse de données et SQL Réaliser des contrôles de cohérence de données. Exécuter des requêtes SQL pour l'analyse des incidents. Participer aux investigations liées aux interfaces et flux de données. Documentation et amélioration continue Rédiger des procédures utilisateurs. Mettre à jour la documentation fonctionnelle. Participer à l'amélioration des processus de support. Votre profil Bac+5 ou ingénieur(e) en : Informatique de gestion Systèmes d'information MIAGE Finance École d'ingénieur ou universitaire équivalente",
+   "employment_type": "INTERN",
+   "title": "Stagiaire / Alternant Informatique – Support Fonctionnel ERP Finance (JD Edwards)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-alternant-informatique-colas-limited-gq7935pa": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Colas Limited",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Votre missionSupport utilisateurs Assister les utilisateurs Finance dans l'utilisation quotidienne de l'ERP JD Edwards. Participer au traitement des incidents et demandes de support de niveau 1 et 2. Analyser les anomalies remontées par les utilisateurs. Participer au suivi des tickets et à leur documentation. Support fonctionnel Finance Accompagner les utilisateurs sur les modules : Comptabilité Générale (General Accounting), Comptabilité Fournisseurs (Accounts Payable), Comptabilité Clients (Accounts Receivable), Gestion Budgétaire, Immobilisations et Reporting financier. Participer aux tests fonctionnels lors des évolutions applicatives. Analyse de données et SQL Réaliser des contrôles de cohérence de données. Exécuter des requêtes SQL pour l'analyse des incidents. Participer aux investigations liées aux interfaces et flux de données. Documentation et amélioration continue Rédiger des procédures utilisateurs. Mettre à jour la documentation fonctionnelle. Participer à l'amélioration des processus de support. Votre profil Bac+5 ou Ingénieure en : Informatique de gestion Systèmes d'information MIAGE Finance École d'ingénieur ou universitaire équivalente",
+   "employment_type": "INTERN",
+   "title": "Stagiaire / Alternant Informatique – Support ERP Finance JD Edwards",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/stagiaire-assistante-a-bouskoura-pains-et-cie-xi6no9qz": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -2443,19 +2391,6 @@
    "valid_through": "2027-03-09T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-communication-stage-pre-embauche-remunere-cnexia-3q26q1np": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Rabat",
-   "company": "Cnexia",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stagiaire Communication – Stage pré-embauche rémunéré Cnexia propose un stage de communication rémunéré, pensé comme une étape pré-embauche, basé à Rabat. À propos de Cnexia Filiale marocaine exclusive de l'opérateur télécom historique du Canada, Cnexia compte plus de 1 300 employés, principalement basés à Fès, et a récemment inauguré un nouveau site à Rabat. L'entreprise développe des solutions innovantes et crée du contenu média multiplateforme original, afin de transformer la façon dont les Canadiens communiquent sur le web et interagissent via des applications mobiles. Ce que nous offrons Un projet qui valorise l'innovation et le développement continu des compétences De multiples opportunités d'accomplissement de carrière dans un environnement multiculturel de classe mondiale Profil recherché Des personnes créatives et ambitieuses, intéressées par le domaine des hautes technologies et désireuses de réaliser leurs objectifs professionnels. Égalité des chances Cnexia offre des opportunités égales à tous, sans distinction de race, couleur, origine, religion, sexe, nationalité, âge, citoyenneté, statut matrimonial ou handicap.",
-   "employment_type": "FULL_TIME TEMPORARY",
-   "title": "Stagiaire Communication – Stage pré-embauche rémunéré",
-   "valid_through": "2027-02-08T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stagiaire-conseiller-immobilier-de-prestige-hf-horus-immobilier-maroc-cq9tyrbb": {
   "lastmod": "2026-12-11",
   "posting": {
@@ -2469,17 +2404,17 @@
    "valid_through": "2027-03-10T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-content-manager-hf-regmant-f22zo85x": {
-  "lastmod": "2026-12-09",
+ "https://www.postule.ma/job/stagiaire-data-engineer-hf-a-distance-agh-data-agency-holding-sa-x1q25h9z": {
+  "lastmod": "2026-12-16",
   "posting": {
-   "city": "Casablanca",
-   "company": "Regmant",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stagiaire Content Manager (H/F) – Marketing et Communication Regmant recherche un(e) stagiaire Content Manager créatif(ve) pour son département Marketing et Communication, à Casablanca (Oulfa). Le stage se déroule en présentiel. Le/la stagiaire participera à la conception, la préparation et la réalisation de contenus visuels et audiovisuels destinés à promouvoir l'image de l'entreprise et ses produits, notamment les produits GTV. Missions principales Participer à la recherche et à la proposition d'idées de contenu. Contribuer à l'élaboration du calendrier éditorial. Participer à la rédaction de scripts et de scénarios pour les vidéos. Préparer les concepts des vidéos promotionnelles. Participer à l'organisation des séances de tournage. Collaborer avec les modèles et les créateurs de contenu. Participer à la création de Reels, TikTok, Stories et vidéos promotionnelles. Réaliser des montages vidéo simples. Participer à la création de visuels et de supports de communication. Effectuer une veille sur les tendances des réseaux sociaux. Proposer de nouvelles idées pour améliorer la qualité et l'attractivité des contenus. Profil recherché Étudiant(e) en marketing, communication, audiovisuel ou domaine similaire. Débutant(e) accepté(e). Intérêt pour la création de contenu et le marketing digital. Créativité, imagination et sens artistique. Bonne capacité rédactionnelle. Sens de l'organisation, esprit d'équipe et bon relationnel. Dynamisme, curiosité et motivation à apprendre. Compétences souhaitées Bonne maîtrise de Canva. Connaissances de base en CapCut ou logiciels de montage. Connaissance des formats Instagram, TikTok et Facebook. Notions de photographie et de vidéographie. Intérêt pour les outils d'intelligence artificielle. Objectifs du stage À la fin du stage, le/la stagiaire devra être capable de : Participer à la conception d'une stratégie de contenu. Proposer des concepts créatifs adaptés à une marque. Rédiger des scripts et préparer des tournages. Contribuer à la réalisation de contenus professionnels. Comprendre le processus de création de contenu de A à Z. Lieu du poste : En présentiel",
+   "city": "",
+   "company": "AGH. DATA AGENCY HOLDING SA",
+   "country": "",
+   "date": "2026-12-15",
+   "description": "Stagiaire Data Engineer (H/F) - Télétravail AGH Data Agency Holding SA recrute un(e) Stagiaire Data Engineer pour rejoindre son équipe et participer à la conception, au développement et à l'optimisation de ses infrastructures de données. Missions principales Développer et optimiser les pipelines de données ETL/ELT. Assurer la collecte, le traitement et le stockage des données. Gérer et structurer les bases de données relationnelles et non relationnelles. Participer à la mise en place d'architectures Big Data. Automatiser les processus de traitement des données. Garantir la qualité, la fiabilité et la disponibilité des données. Profil recherché Diplômé(e) en Computer Science, Data Engineering ou domaine équivalent. Bonne maîtrise de Python et SQL. Connaissances des outils ETL et des technologies Big Data. Familiarité avec les systèmes de gestion de bases de données. Esprit d'analyse, rigueur et autonomie. Capacité à résoudre des problèmes techniques. Conditions du stage Durée : 1 à 3 mois. Disponibilité : du lundi au samedi. Horaires : 10h00-13h00 / 14h00-18h00. Lieu du poste : télétravail. Perspectives Attestation de stage ou possibilité d'évolution vers un poste de Data Engineer Junior selon les performances et les besoins de l'entreprise. Candidature Envoyez votre CV via la plateforme.",
    "employment_type": "INTERN",
-   "title": "Stagiaire Content Manager (H/F) – Marketing et Communication, Casablanca",
-   "valid_through": "2027-03-08T00:00:00.000Z"
+   "title": "Stagiaire Data Engineer (H/F) - Télétravail",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-en-commerce-international-import-export-et-logistique-rutaso-6zli19fa": {
@@ -2508,19 +2443,6 @@
    "valid_through": "2027-03-11T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-en-comptabilite-fh-deloitte-rbnywjgv": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "DELOITTE",
-   "country": "MA",
-   "date": "2026-12-09",
-   "description": "Stagiaire en Comptabilité F/H Périmètre : Congo – RDC Missions En tant que Stagiaire en Comptabilité, vous participez à la gestion des tâches comptables opérationnelles afin de garantir une tenue comptable rigoureuse, un reporting fiable et des processus financiers efficaces. À ce titre, vous : Traitez et enregistrez les transactions comptables entrantes (factures fournisseurs, factures clients, relevés bancaires…). Contribuez à l'optimisation du BFR sur les cycles Order-to-Cash et Purchase-to-Pay : analyse des balances âgées clients/fournisseurs et préparation des campagnes de règlement. Participez au suivi des rapprochements de comptes et à la résolution des écarts identifiés (lettrages, écritures d'inventaire…). Apportez un support opérationnel lors des clôtures mensuelles et annuelles, notamment dans la préparation des documents comptables requis. Collaborez avec les équipes internes et externes pour assurer le respect des normes comptables en vigueur, des politiques financières établies et des standards de qualité internationaux du cabinet. Proposez des pistes d'amélioration des processus comptables et financiers. Environnement de travail Vous évoluez au sein d'une équipe où se mêlent pluridisciplinarité, expertise pointue, esprit d'entreprendre et forte cohésion. Vous développez vos compétences grâce aux programmes de formations proposés et pouvez contribuer à la vie du cabinet (recrutement des équipes, animation de formation, développement commercial, manager RH…). Profil recherché Vous êtes étudiant(e) en dernière année d'une école de commerce ou d'une université. Vous maîtrisez les outils informatiques et bureautiques, en particulier Excel. Vous savez allier le sens de l'analyse et de la synthèse. Vous avez un bon sens de la communication et vous aimez travailler en équipe. Vous maîtrisez le français à l'oral et à l'écrit ; la connaissance de l'anglais serait un plus. Informations pratiques Stage long (6 mois) à pourvoir dès que possible. Poste basé à Casablanca. ALLIN : tous les candidats ont leur place chez Deloitte sans aucune distinction, nous croyons en un environnement inclusif.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en Comptabilité (F/H) – Casablanca",
-   "valid_through": ""
-  }
- },
  "https://www.postule.ma/job/stagiaire-en-comptabilite-hf-deloitte-hqbn2kj5": {
   "lastmod": "2026-12-12",
   "posting": {
@@ -2532,19 +2454,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en Comptabilité (H/F) – Casablanca",
    "valid_through": "2027-03-11T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-en-conseil-en-management-aura-skills-consulting-yyxnzp1y": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Safi",
-   "company": "AURA SKILLS CONSULTING",
-   "country": "MA",
-   "date": "2026-12-05",
-   "description": "Stagiaire en conseil en management – Safi Aura Skills Consulting, cabinet de conseil en management à portée internationale, recherche un·e stagiaire à temps plein et sur site à Safi pour appuyer les équipes projet. Missions Collecte et analyse d'informations (documents internes, données de marché, entretiens). Préparation de supports de présentation pour les client·e·s. Recherches sectorielles et synthèse de recommandations. Participation à des réunions internes ou externes et structuration des livrables avec les consultant·e·s. Profil recherché Formation de niveau Bac+3 à Bac+5 (école de commerce, école d'ingénieur, université ou équivalent), avec intérêt pour le conseil en management. Excellentes capacités d'analyse et de synthèse, aisance avec Excel, PowerPoint et Word. Communication écrite et orale claire en français, idéalement en anglais. Esprit d'équipe, sens de l'initiative, fiabilité et rigueur. Curiosité intellectuelle, envie d'apprendre et ouverture à des environnements multiculturels. Le stage Un cadre formateur pour découvrir le métier du conseil et développer des compétences analytiques et relationnelles.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en conseil en management – Safi",
-   "valid_through": "2027-03-05T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-en-genie-civil-hf-quarawain-tech-advisory-k1vt88w5": {
@@ -2571,19 +2480,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en Marketing Digital, Community Management & Création de Contenu (H/F) – Tanger",
    "valid_through": "2027-03-09T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-en-recrutement-sixiemehomme-742csijr": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Casablanca",
-   "company": "SixièmeHomme",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "SixièmeHomme recherche un stagiaire en recrutement à Casablanca. Vous assisterez l'équipe dans la rédaction d'offres, le tri des candidatures et l'organisation d'entretiens. Missions Assister dans la rédaction et la diffusion des offres d'emploi Participer au tri et à la présélection des candidatures Organiser et planifier les entretiens Contribuer à l'amélioration de l'expérience candidat Profil recherché Formation en ressources humaines, gestion ou domaine équivalent Bon sens de l'organisation et rigueur Excellente communication écrite et orale Maîtrise des outils bureautiques Bon relationnel Conditions Stage sur site à Casablanca Durée et gratification à discuter Pour postuler, veuillez utiliser la plateforme Stagiaires.ma.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire en recrutement à Casablanca (sur site)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-en-recrutement-sixiemehomme-jq4eq1zh": {
@@ -2638,6 +2534,19 @@
    "valid_through": "2027-03-04T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-genie-industriel-informatique-renault-group-66xlqv7y": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "",
+   "company": "Renault Group",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Mission principale Au sein du Département Industry Excellence System, le/la stagiaire contribuera à la digitalisation des activités de pilotage de la performance et à l'amélioration des outils de suivi. Activités principales Développer et améliorer des outils de reporting et de suivi de performance. Participer à la collecte, l'exploitation et la fiabilisation des données terrain. Automatiser les reportings journaliers et les indicateurs de suivi. Mettre en place des tableaux de bord de pilotage. Contribuer au suivi des écarts et à leur visualisation. Participer au management documentaire des LUP. Accompagner les équipes Organisation Industrielle dans les projets de digitalisation. Apporter un support technique lors des chantiers de mesure de temps et d'amélioration de la performance. Profil recherché Élève ingénieur en Informatique, Data, Systèmes d'Information ou équivalent. Maîtrise d'Excel avancé, Power BI, VBA, SQL ou Python appréciée. Esprit analytique et goût pour le traitement des données. Capacité à travailler en équipe et à interagir avec les métiers industriels. Compétences développées Analyse et amélioration de la performance industrielle. Gestion et exploitation de données opérationnelles. Méthodes d'amélioration continue. Pilotage de projets terrain. Travail en environnement industriel automobile. Informations complémentaires Entreprise : Renault Tanger Exploit Durée du contrat : 5 mois Domaine : Manufacturing",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Génie Industriel / Informatique – Pilotage de la performance industrielle",
+   "valid_through": "2027-03-31T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stagiaire-infographiste-hf-regmant-zjpfuygg": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -2677,19 +2586,6 @@
    "valid_through": "2027-03-13T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-marketing-digital-action-commerciale-et-communication-genius-digital-marketing-x7mt83bl": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Agadir",
-   "company": "Genius Digital Marketing",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Présentation de l'offre Genius Digital Marketing, agence spécialisée en marketing digital et communication à Agadir, recrute 2 à 3 stagiaires pour renforcer son équipe. Le poste se déroule en présentiel et permet de travailler sur de vrais projets clients. Postes proposés1. Stagiaire Marketing Digital Gérer et animer les réseaux sociaux Contribuer à l'élaboration des stratégies digitales Préparer et suivre les campagnes publicitaires Analyser les performances digitales 2. Stagiaire Marketing et Action Commerciale Participer à la prospection commerciale Rechercher et identifier de nouveaux prospects Présenter les services de l'agence Assurer le suivi commercial et la relation client 3. Stagiaire Marketing et Communication Participer à l'élaboration des stratégies de communication Créer des contenus et supports de communication Contribuer au développement de l'image de marque Prendre part aux projets marketing et événementiels Profil recherché Étudiant(e) en Master ou diplômé(e) Bac+5 en marketing digital, marketing et action commerciale, ou marketing et communication Excellente communication et aisance rédactionnelle Créatif(ve), dynamique et à l'aise en équipe Sérieux(se), motivé(e) et curieux(se) d'apprendre Conditions Contrat : convention de stage Postes : 3 stagiaires Lieu : Agadir Évolution : possibilité de pré-embauche selon les performances et les besoins de l'agence Rejoignez une équipe jeune, créative et ambitieuse, et développez vos compétences avec Genius Digital Marketing.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire Marketing Digital, Action Commerciale et Communication (Agadir)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stagiaire-marketing-hf-stage-de-3-a-6-mois-shipowise-ahh41np7": {
   "lastmod": "2026-12-14",
   "posting": {
@@ -2701,19 +2597,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire Marketing (H/F) – Stage de 3 à 6 mois à Rabat",
    "valid_through": "2027-03-12T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-onboarding-partenariats-em300-nz5x8ct5": {
-  "lastmod": "2026-12-09",
-  "posting": {
-   "city": "Marrakech",
-   "company": "EM300",
-   "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stagiaire Onboarding & Partenariats EM300 recherche un(e) stagiaire Onboarding & Partenariats à Marrakech pour contribuer au développement de l'écosystème de ses plateformes digitales, en identifiant et en accompagnant de nouveaux partenaires. Missions Identifier et prospecter de nouveaux partenaires susceptibles de rejoindre les plateformes. Présenter les plateformes, leurs fonctionnalités et leur proposition de valeur aux partenaires potentiels. Assurer l'onboarding des nouveaux partenaires et leur prise en main des plateformes. Entretenir une relation régulière avec les partenaires intégrés et veiller à leur satisfaction. Identifier les besoins et les difficultés rencontrées par les partenaires. Participer aux actions de communication et de marketing, ainsi qu'à l'animation de la communauté de partenaires. Profil recherché Étudiant(e) en commerce, marketing, communication, gestion ou domaine similaire. Bonnes capacités relationnelles et aisance dans les échanges professionnels. Sens de l'organisation, autonomie et esprit d'initiative. Intérêt pour les startups, les plateformes digitales et les nouvelles technologies. Bonne capacité de communication écrite et orale. Ce que nous proposons Une expérience concrète au sein d'un environnement startup. Une immersion dans le développement de plateformes digitales. Une participation directe à la construction et au développement d'un réseau de partenaires. Un cadre de travail dynamique offrant une réelle autonomie et des responsabilités. Informations pratiques Stage de 4 à 6 mois, non rémunéré, sur site.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire Onboarding & Partenariats (Marrakech)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-pfe-2027-somaca-renault-group-renault-tanger-production-usine-de-tanger-lfuge9mi": {
@@ -2729,30 +2612,56 @@
    "valid_through": "2027-03-12T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-pfe-cabinet-dexpertise-comptable-et-finance-academ-sciences-3ypb1yon": {
-  "lastmod": "2026-12-09",
+ "https://www.postule.ma/job/stagiaire-pfe-equipe-de-developpement-successfactors-bouygues-rmp8kqnw": {
+  "lastmod": "2026-12-15",
   "posting": {
    "city": "Casablanca",
-   "company": "ACADEM SCIENCES",
+   "company": "Bouygues",
    "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stage PFE : Expertise comptable et finance Stage de fin d'études (PFE) au sein du cabinet EOS PARTNERS, cabinet d'expertise comptable, audit et finance situé à Casablanca. Durée : 4 à 6 mois. Poste en présentiel. Le cabinet accompagne des entreprises marocaines et internationales, des petites entreprises aux grandes corporations, dans leur pilotage financier, leur gestion comptable et la mise en place de processus efficaces. Missions Traitement comptable : saisie, rapprochement des comptes, gestion de TVA, préparation des déclarations et reporting Contribution à la création de tableaux de bord et reportings financiers Aide à la construction de business plans, budgets et prévisions de trésorerie Participation à la mise en place d'outils et de processus financiers Collaboration sur des projets clients réels, au Maroc et à l'international Profil recherché Étudiant(e) en finance, comptabilité, gestion ou audit (Bac+5) Connaissance de base en comptabilité Bonne maîtrise d'Excel et des outils IA Curiosité, rigueur et capacité d'adaptation Avantages Formation complète sur les outils et pratiques du métier Expérience concrète et encadrée, avec un encadrement direct par un expert-comptable Perspectives d'embauche à l'issue du stage selon les résultats",
+   "date": "2026-12-15",
+   "description": "Votre mission Dans le cadre de ce stage PFE, vous participerez au développement et à l’intégration de modules SAP SuccessFactors avec des systèmes tiers via SAP Integration Suite (CPI), à l’automatisation des processus RH, à la résolution des anomalies techniques, ainsi qu’aux tests et à la documentation des développements. Votre profil Étudiant(e) en dernière année d’école d’ingénieur ou formation supérieure en informatique, systèmes d’information ou développement logiciel. Intérêt pour les projets de transformation digitale et les solutions RH. Une première connaissance des solutions SIRH (SAP SuccessFactors) serait un atout.",
    "employment_type": "INTERN",
-   "title": "Stage PFE – Expertise comptable et finance (Casablanca)",
-   "valid_through": "2027-03-08T00:00:00.000Z"
+   "title": "Stagiaire PFE – Développement SAP SuccessFactors",
+   "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stagiaire-pfe-data-rh-banque-centrale-populaire-bcp-jdwkc9l4": {
-  "lastmod": "2026-12-09",
+ "https://www.postule.ma/job/stagiaire-pfe-equipe-de-developpement-successfactors-colas-limited-wy0pjex5": {
+  "lastmod": "2026-12-15",
   "posting": {
    "city": "Casablanca",
-   "company": "Banque Centrale Populaire - BCP",
+   "company": "Colas Limited",
    "country": "MA",
-   "date": "2026-12-08",
-   "description": "Stagiaire PFE - Data RH La Banque Centrale Populaire recrute un(e) stagiaire PFE au sein de l'entité Capital Humain Groupe, à Casablanca. Missions principales Collecte et consolidation des données Analyse et nettoyage des données Harmonisation de la donnée Contrôle qualité et reporting Compétences recherchées Formation en data analytics, statistiques, informatique décisionnelle ou gestion des données Maîtrise avancée d'Excel ; Power Query et Power BI appréciés Rigueur, esprit d'analyse et capacité à traiter des volumes importants de données Une connaissance des processus RH constitue un atout",
+   "date": "2026-12-15",
+   "description": "Votre mission Dans le cadre de ce stage PFE, vous participerez au développement et à l'intégration de modules SAP SuccessFactors avec des systèmes tiers via SAP Integration Suite (CPI), à l'automatisation des processus RH, à la résolution des anomalies techniques, ainsi qu'aux tests et à la documentation des développements. Votre profil Étudiant(e) en dernière année d'école d'ingénieur ou formation supérieure en informatique, systèmes d'information ou développement logiciel. Intérêt pour les projets de transformation digitale et les solutions RH. Une première connaissance des solutions SIRH (SAP SuccessFactors) serait un atout.",
    "employment_type": "INTERN",
-   "title": "Stagiaire PFE Data RH – Capital Humain Groupe",
-   "valid_through": "2027-03-08T00:00:00.000Z"
+   "title": "Stagiaire PFE – Développement SAP SuccessFactors",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-pfe-support-fonctionnel-sirh-successfactorshraccess-bouygues-yd2xh26m": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Bouygues",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Votre mission Dans le cadre d'un PFE, vous serez amené(e) à accompagner l'équipe SIRH dans le support fonctionnel et opérationnel des solutions de gestion des ressources humaines. Vous participerez au traitement des demandes utilisateurs, à l'analyse des incidents et à l'amélioration continue des processus et outils RH, tout en contribuant à la qualité de service et à la satisfaction des utilisateurs. Votre profil Étudiant(e) en dernière année d'école de commerce ou de formation universitaire en gestion ou ressources humaines. Une première connaissance des outils SIRH est un plus.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire PFE – Support fonctionnel SIRH (SuccessFactors / HRACCESS)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-pfe-support-fonctionnel-sirh-successfactorshraccess-colas-limited-a78c7qnu": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Colas Limited",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Votre mission Dans le cadre d'un PFE, vous accompagnerez l'équipe SIRH dans le support fonctionnel et opérationnel des solutions de gestion des ressources humaines. Vous participerez au traitement des demandes des utilisateurs, à l'analyse des incidents et à l'amélioration continue des processus et outils RH, tout en contribuant à la qualité de service et à la satisfaction des utilisateurs. Votre profil Étudiant(e) en dernière année d'école de commerce ou de formation universitaire en gestion ou en ressources humaines. Une première connaissance des outils SIRH est un plus.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire PFE – Support fonctionnel SIRH (SuccessFactors / HRACCESS)",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/stagiaire-qa-testeur-llm-validateur-de-modeles-dia-hf-agh-data-agency-holding-sa-pamesiqu": {
@@ -2779,6 +2688,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en ressources humaines (RH) – Casablanca",
    "valid_through": "2027-03-11T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-rh-hf-beausejour-armonia-vofbycx0": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Armonia",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stagiaire en Ressources Humaines (H/F) Notre client recrute un(e) stagiaire en Ressources Humaines à Casablanca (Beauséjour), dans le cadre du renforcement de son équipe. Missions principales Sourcing et présélection des candidatures. Réalisation des entretiens téléphoniques. Planification et suivi des entretiens. Mise à jour des tableaux de suivi du recrutement. Participation aux tâches administratives RH. Profil recherché Bac+2 à Bac+5 en Ressources Humaines ou Gestion. Bonne maîtrise du français et des outils bureautiques. Sens de l'organisation, rigueur et dynamisme. Informations complémentaires Indemnité de stage : 2 500 DH/mois Disponibilité : immédiate Lieu : Casablanca / Beauséjour Lieu du poste : en présentiel",
+   "employment_type": "INTERN",
+   "title": "Stagiaire en Ressources Humaines (H/F) - Casablanca (Beauséjour)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-rh-hf-sochpress-5sk8qh3p": {
@@ -2820,6 +2742,32 @@
    "valid_through": "2027-03-03T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-support-fonctionnel-data-erp-jd-edwards-bouygues-pnrk1at6": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Bouygues",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage chez Bouygues, basé à Casablanca, sur le support fonctionnel et la data de l'ERP Oracle JD Edwards. Votre mission Participer aux projets de migration et de reprise des données ERP. Assurer l'analyse, le nettoyage et le contrôle de la qualité des données. Contribuer à l'exploitation fonctionnelle de l'ERP Oracle JD Edwards. Participer au support fonctionnel et au traitement des demandes utilisateurs. Réaliser des analyses de données et développer des requêtes SQL/PL-SQL. Concevoir des tableaux de bord et des rapports d'aide à la décision. Contribuer à l'amélioration continue des processus métier. Vos responsabilités Analyser et préparer les données sources avant leur migration. Vérifier la cohérence et la fiabilité des données avant et après leur chargement. Assister l'équipe support dans l'analyse des incidents fonctionnels. Participer aux tests et recettes fonctionnelles de l'ERP. Automatiser les traitements de données à l'aide de Power Query. Produire des rapports d'analyse et assurer le suivi des indicateurs. Documenter les traitements réalisés et les procédures associées. Votre profilFormation Bac+5 en Informatique, avec spécialité Finance/Informatique. École d'ingénieurs ou université. Compétences techniques SQL et PL/SQL Power Query, Excel Avancé Connaissance des processus métiers Finance, Achats ou Logistique ERP : (JD Edwards, SAP, Oracle, Microsoft Dynamics, etc.) Qualités personnelles Esprit analytique et rigueur. Curiosité et volonté d'apprendre. Bonne capacité de communication. Autonomie et sens de l'organisation. Esprit d'équipe.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Support Fonctionnel & Data ERP (JD Edwards)",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-support-fonctionnel-data-erp-jd-edwards-colas-limited-c9mami4p": {
+  "lastmod": "2026-12-15",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Colas Limited",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Stage de support fonctionnel et de data sur l'ERP Oracle JD Edwards, basé à Casablanca. Votre mission Participer aux projets de migration et de reprise des données ERP. Assurer l'analyse, le nettoyage et le contrôle de la qualité des données. Contribuer à l'exploitation fonctionnelle de l'ERP Oracle JD Edwards. Participer au support fonctionnel et au traitement des demandes utilisateurs. Réaliser des analyses de données et développer des requêtes SQL/PL-SQL. Concevoir des tableaux de bord et des rapports d'aide à la décision. Contribuer à l'amélioration continue des processus métier. Vos responsabilités Analyser et préparer les données sources avant leur migration. Vérifier la cohérence et la fiabilité des données avant et après leur chargement. Assister l'équipe support dans l'analyse des incidents fonctionnels. Participer aux tests et recettes fonctionnelles de l'ERP. Automatiser les traitements de données à l'aide de Power Query. Produire des rapports d'analyse et assurer le suivi des indicateurs. Documenter les traitements réalisés et les procédures associées. Votre profilFormation Bac+5 en Informatique, avec spécialité Finance/Informatique. École d'ingénieurs ou université. Compétences techniques SQL et PL/SQL Power Query, Excel Avancé Connaissance des processus métiers Finance, Achats ou Logistique ERP : (JD Edwards, SAP, Oracle, Microsoft Dynamics, etc.) Qualités personnelles Esprit analytique et rigueur. Curiosité et volonté d'apprendre. Bonne capacité de communication. Autonomie et sens de l'organisation. Esprit d'équipe.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Support Fonctionnel et Data ERP (JD Edwards)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/stagiaire-technicien-en-electronique-mecatronique-companiamed-1mzlpvz4": {
   "lastmod": "2026-12-10",
   "posting": {
@@ -2857,6 +2805,19 @@
    "employment_type": "FULL_TIME",
    "title": "Tech Lead Data Engineering (H/F) – Casablanca",
    "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/testeur-testeuse-de-facturation-stage-maya-group-swqiq5fq": {
+  "lastmod": "2026-12-16",
+  "posting": {
+   "city": "Marrakech",
+   "company": "Maya Group",
+   "country": "MA",
+   "date": "2026-12-15",
+   "description": "Présentation du stage Maya Group propose un stage de 2 mois à Marrakech. Le ou la stagiaire testera le processus de facturation, vérifiera l'exactitude des factures et des montants, détectera les erreurs et anomalies et contrôlera la conformité des informations. Missions Tester le processus de facturation. Vérifier l'exactitude des factures et des montants. Détecter les erreurs et les anomalies de facturation. Contrôler la conformité des informations. Signaler les problèmes constatés et proposer des améliorations. Conditions Durée du stage : 2 mois. Stage sur site à Marrakech. Stage pouvant être rémunéré ou non, selon le profil et les conditions convenues. Possibilité d'évolution selon les résultats du stage.",
+   "employment_type": "INTERN",
+   "title": "Stage – Testeur / Testeuse de facturation (Marrakech)",
+   "valid_through": "2027-03-15T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/videaste-monteurse-video-ai-stage-pre-embauche-tactical-tactics-d8v3fm7g": {

@@ -1610,6 +1610,166 @@
    ],
    "status": "empty"
   },
+  "generali|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-16T06:26:07+00:00",
+   "company": "Generali",
+   "country": "France",
+   "last_attempt_at": "2026-12-16T06:26:07+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-06T06:26:07+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Generali",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://www.generali.com/sustainability/Generali-people-strategy/best_practices/How-we-support-employment-for-young-people-and-for-the-differently-able",
+     "excerpt": "Community Academy (a network of HR managers",
+     "id": "fb4e1b2b19d7",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Community Academy",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "a network of HR managers",
+     "verified_at": "2026-12-16T06:26:07+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Generali",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://talogy.com/en-gb/case-studies/generali-france-x-talogy-case-study",
+     "excerpt": "We were looking for a solution that was innovative, quick, user friendly and insightful. P.A.P.I. 3+ completely fits with these requirements. Congrats Talogy! · Guillaume Lesage · Talent Acquisition Manager, Generali France",
+     "id": "883331123f3c",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Guillaume Lesage",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Talent Acquisition Manager, Generali France",
+     "verified_at": "2026-12-16T06:26:07+00:00"
+    }
+   ],
+   "queries": [
+    "Generali recrutement stage France",
+    "Generali talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Community Academy (a network of HR managers",
+      "name": "Community Academy",
+      "title": "a network of HR managers",
+      "url": "https://www.generali.com/sustainability/Generali-people-strategy/best_practices/How-we-support-employment-for-young-people-and-for-the-differently-able"
+     },
+     {
+      "confidence": "high",
+      "excerpt": "We were looking for a solution that was innovative, quick, user friendly and insightful. P.A.P.I. 3+ completely fits with these requirements. Congrats Talogy! · Guillaume Lesage · Talent Acquisition Manager, Generali France",
+      "name": "Guillaume Lesage",
+      "title": "Talent Acquisition Manager, Generali France",
+      "url": "https://talogy.com/en-gb/case-studies/generali-france-x-talogy-case-study"
+     }
+    ],
+    "company": "Generali",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85454042.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/74479614.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://hellowork.com/fr-fr/emplois/74479632.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86005230.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/74479667.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.hellowork.com/fr-fr/emplois/74479611.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.hellowork.com/fr-fr/emplois/74479616.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.engagement-jeunes.com/fr/company/79/generali-france/actus/62342/campagne-de-recrutement-stages-2025.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.generali.com/sustainability/Generali-people-strategy/best_practices/How-we-support-employment-for-young-people-and-for-the-differently-able"
+     },
+     {
+      "status": "ok",
+      "url": "https://talogy.com/en-gb/case-studies/generali-france-x-talogy-case-study"
+     },
+     {
+      "status": "ok",
+      "url": "https://talogy.com/en-gb/why-talogy/case-studies/generali-france-x-talogy-case-study"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/77336486.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/78521547.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://presse.generali.fr/actualites/generali-france-obtient-la-certification-top-employer-2026-59b23-a5035.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://hellowork.com/fr-fr/emplois/77926846.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/76607495.html"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Generali recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Generali talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "poste puis nom",
+      "name": "Generali France",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Talent Acquisition Manager",
+      "url": "https://talogy.com/en-gb/case-studies/generali-france-x-talogy-case-study"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Generali France",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Talent Acquisition Manager",
+      "url": "https://talogy.com/en-gb/why-talogy/case-studies/generali-france-x-talogy-case-study"
+     }
+    ]
+   }
+  },
   "kersia|france": {
    "attempts": 0,
    "career_site": {
@@ -1948,6 +2108,109 @@
      },
      {
       "query": "Natixis Corporate & Investment Banking talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "naval|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.naval-group.com/fr/talents/offer/2026-54519",
+    "verified_at": "2026-12-16T06:26:07+00:00"
+   },
+   "checked_at": "2026-12-16T06:26:07+00:00",
+   "company": "NAVAL GROUP",
+   "country": "France",
+   "last_attempt_at": "2026-12-16T06:26:07+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-21T06:26:07+00:00",
+   "people": [],
+   "queries": [
+    "NAVAL GROUP recrutement stage France",
+    "NAVAL GROUP talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "NAVAL GROUP",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://tekkit.io/ent/naval-group/offres"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.naval-group.com/fr/talents/offer/2026-54519"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.naval-group.com/fr/talents/offer/2026-54393"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.naval-group.com/en/candidates"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.naval-group.com/fr/publications/processus-de-recrutement-pour-les-stagiaires-et-alternants"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.naval-group.com/fr/candidat"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobteaser.com/en/companies/naval-group/job-offers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/naval-group-1209.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://heynatively.com/companies/naval-group"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.naval-group.com/fr/talents/offer/P2026-000213-1"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.naval-group.com/en/talents/offer/P2027-000240-1"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.wizbii.com/company/naval-group/job/alternance-talent-acquisition-business-partner-h-f-6"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.mpgtalentsolutions.com/-/media/project/talentsolutions/france/success_story_naval_group_msp_rpo_depuis_20213.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/76785824.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://leadbay.ai/company/naval-group.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.top-employers.com/employer/0012000000AQAF5AAP"
+     }
+    ],
+    "queries": [
+     {
+      "query": "NAVAL GROUP recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "NAVAL GROUP talent acquisition France",
       "status": "8 résultats"
      }
     ],
@@ -2749,19 +3012,23 @@
   },
   "siemens|france": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-12-11T06:10:29+00:00",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.siemens.com/en-us/company/jobs/campus-recruiting",
+    "verified_at": "2026-12-16T06:26:07+00:00"
+   },
+   "checked_at": "2026-12-16T06:26:07+00:00",
    "company": "Siemens France",
    "country": "France",
-   "last_attempt_at": "2026-12-11T06:10:29+00:00",
+   "last_attempt_at": "2026-12-16T06:26:07+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-16T06:10:29+00:00",
+   "next_check_at": "2026-12-21T06:26:07+00:00",
    "people": [],
    "queries": [
-    "Siemens France recrutement stage France",
-    "Siemens France talent acquisition France"
+    "Siemens France campus recruiter",
+    "Siemens France recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -2769,81 +3036,103 @@
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 410",
-      "url": "https://www.levalloisperret-emplois.com/emplois/73097934.html"
+      "status": "HTTP 403",
+      "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/496324"
      },
      {
       "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/emplois/84439631.html"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://www.hellowork.com/fr-fr/emplois/77788384.html"
+      "url": "https://www.siemens.com/en-us/company/jobs/campus-recruiting"
      },
      {
       "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/emplois/85605390.html"
+      "url": "https://www.youtube.com/watch?v=dZgh6OT5na0"
      },
      {
       "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/emplois/85765982.html"
+      "url": "https://claveprep.com/blog/siemens-hiring-process-guide-2026"
      },
      {
       "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/emplois/83646846.html"
+      "url": "https://www.siemens.com/en-us/company/jobs/early-career-programs"
      },
      {
       "status": "ok",
-      "url": "https://www.parisjob.com/entreprises/siemens-france"
+      "url": "https://www.siemens.com/en-us/company/jobs/university-campus-events"
      },
      {
       "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/emplois/84997279.html"
+      "url": "https://www.siemens.com/zh-tw/company/jobs/early-career-programs"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.instagram.com/p/DbSif3fDtBM"
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:cdb17fb0-91dd-45d7-8eba-0e5011a5a7b0/Siemens-BT-CP-relai-siege-Zug-Decembre-2018.pdf"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.ceo-worldwide.com/france-dequilbec.php"
+      "url": "https://hellowork.com/fr-fr/entreprises/siemens-france-2642/metier_data-analyst.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.youtube.com/watch?v=uQ8lEViA-wc"
+      "url": "https://www.hellowork.com/fr-fr/emplois/76549299.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobs.siemens.com"
+      "url": "https://studyrama.com/formations/alternance-apprentissage/entreprises-recrutent-alternance/siemens-recrute"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://contactscout.io/ic-ra-germany-recruiting-services-team_email_87705716"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/siemens-france-2642/metier_consultant-data-mining.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.siemens.com/en-us/company/jobs"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/siemens-france-2642.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.siemens-healthineers.com/careers"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/siemens-france-2642/metier_commercial-communication.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.repvue.com/companies/SiemensDISW/salaries/countries/FR"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/siemens-france-2642/metier_ingenieur.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/siemens-france-2642/metier_charge-de-developpement-commercial.html"
      }
     ],
     "queries": [
      {
-      "query": "Siemens France recrutement stage France",
+      "query": "Siemens France campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Siemens France talent acquisition France",
+      "query": "Siemens France recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Campus Recruiting",
+      "reason": "mot courant pris pour un nom (« Campus »)",
+      "title": "Campus recruitment officially launched! Transform the everyday with us",
+      "url": "https://www.siemens.com/en-us/company/jobs/campus-recruiting"
+     },
+     {
+      "how": "données structurées",
+      "name": "Manibabu Pippalla",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-Founder & CTO",
+      "url": "https://claveprep.com/blog/siemens-hiring-process-guide-2026"
+     },
+     {
+      "how": "données structurées",
+      "name": "Ramya Balendiran",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CEO",
+      "url": "https://claveprep.com/blog/siemens-hiring-process-guide-2026"
+     }
+    ]
    }
   },
   "sopra steria|france": {
@@ -3336,5 +3625,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-15T10:11:26+00:00"
+ "updated_at": "2026-12-16T06:26:07+00:00"
 }
