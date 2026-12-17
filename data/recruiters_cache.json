@@ -738,19 +738,23 @@
   },
   "cdiscount|france": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-12-12T06:06:12+00:00",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://emploi.cdiscount.com/process-de-recrutement",
+    "verified_at": "2026-12-17T18:03:04+00:00"
+   },
+   "checked_at": "2026-12-17T18:03:04+00:00",
    "company": "Cdiscount",
    "country": "France",
-   "last_attempt_at": "2026-12-12T06:06:12+00:00",
+   "last_attempt_at": "2026-12-17T18:03:04+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-17T06:06:12+00:00",
+   "next_check_at": "2026-12-22T18:03:04+00:00",
    "people": [],
    "queries": [
-    "Cdiscount recrutement stage France",
-    "Cdiscount talent acquisition France"
+    "Cdiscount campus recruiter",
+    "Cdiscount recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -758,87 +762,331 @@
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 403",
-      "url": "https://www.jobteaser.com/en/companies/cdiscount/job-offers"
+      "status": "ok",
+      "url": "https://www.youtube.com/watch?v=pX_C57yRnLg"
      },
      {
       "status": "ok",
-      "url": "https://handi-it.fr/blog/293/Cdiscount-recrute-en-stage-et-en-alternance"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/cdiscount-8652.html"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://www.hellowork.com/fr-fr/emplois/76593076.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/stage/metier_developpeur-informatique.html"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.jobteaser.com/en/companies/cdiscount/job-offers?page=1"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/stage/metier_responsable-marketplace.html"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://www.hellowork.com/fr-fr/emplois/79020055.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://emploi.cdiscount.com"
+      "url": "https://emploi.cdiscount.com/process-de-recrutement"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://eujobs.co/career-guides/cdiscount-career-guide"
-     },
-     {
-      "status": "pas une page HTML",
-      "url": "https://www.cisco.com/c/dam/en_us/about/case-studies-customer-success-stories/cdiscount-case-study.pdf"
+      "url": "https://www.glassdoor.sg/Interview/Cdiscount-Charg%C3%A9e-De-Recrutement-Interview-Questions-EI_IE656886.0,9_KO10,32.htm"
      },
      {
       "status": "ok",
-      "url": "https://www.bruce.work/en/hire-workers"
+      "url": "https://emploi.cdiscount.com/revelons-nous/le-leader-francais-et-engage-du-e-commerce"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.wizbii.com/company/cdiscount/job/stage-charge-de-communication-et-marketing-f-h-40"
+     },
+     {
+      "status": "ok",
+      "url": "https://etudiant.kedge.edu/actualites-etudiant/cdiscount-parraine-la-nouvelle-promotion-du-mastere-specialise-isli"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.cdiscount.com/bagages/r-sac+a+dos+dakine.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://wellfound.com/role/l/talent-acquisition-manager/france"
+      "url": "https://www.cdiscount.com/plan-du-site-recherche-14.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.glassdoor.sg/Reviews/Cdiscount-France-Reviews-EI_IE656886.0,9_IL.10,16_IN86.htm"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cdiscount-8652/metier_data-engineer.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobgether.com"
+      "url": "https://www.eujobs.co/career-guides/cdiscount-career-guide"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://il.fashionnetwork.com/tags/news/cdiscount.html"
+      "url": "https://emploi.cdiscount.com/nos-metiers/tech-data-and-it"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobijoba.com/fr/query?what=Cdiscount"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://emploi.cdiscount.com/politique-de-protection"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://emploi.cdiscount.com/nos-offres-demploi"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cdiscount-8652/metier_business-analyst.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.wizbii.com/company/cdiscount/job/data-analyst-f-h-144"
      }
     ],
     "queries": [
      {
-      "query": "Cdiscount recrutement stage France",
+      "query": "Cdiscount campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Cdiscount talent acquisition France",
+      "query": "Cdiscount recrutement data",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "cerfrance|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://cerfrance-recrutement.fr/etudiant",
+    "verified_at": "2026-12-17T18:03:04+00:00"
+   },
+   "checked_at": "2026-12-17T18:03:04+00:00",
+   "company": "CERFRANCE",
+   "country": "France",
+   "last_attempt_at": "2026-12-17T18:03:04+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-22T18:03:04+00:00",
+   "people": [],
+   "queries": [
+    "CERFRANCE recrutement stage France",
+    "CERFRANCE talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "CERFRANCE",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://cerfrance-recrutement.fr/etudiant"
+     },
+     {
+      "status": "ok",
+      "url": "https://alliance-centre.cerfrance.fr/recrutement/offre-emploi/stagiaire-charge-e-d-etude-marketing-h-f"
+     },
+     {
+      "status": "ok",
+      "url": "https://cerfrancego.nous-recrutons.fr"
+     },
+     {
+      "status": "ok",
+      "url": "https://cerfrance-recrutement.fr/offres"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stage.fr/jobs?state=HAUTS-DE-FRANCE&country=France&company=CERFRANCE+PICARDIE+NORD+DE+SEINE"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stage.fr/jobs?q=apprentissage&state=Hauts-de-France&company=CERFRANCE+PICARDIE+NORD+DE+SEINE"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.rennes-emplois.com/emplois/86059267.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.stage.fr/jobs?city=Venette&state=Hauts-de-France&company=CERFRANCE+PICARDIE+NORD+DE+SEINE"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://hautes-pyrenees.cerfrance.fr/pages/recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://63-horizon.cerfrance.fr/recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://mayenne-sarthe.cerfrance.fr/expertises/conseil-rh-et-management"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.nomado24.de/en/remote-jobs/job/internship-talent-acquisition-mfx-cd56d86da6"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cerfrance.fr/recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cerfrance-gt.nous-recrutons.fr"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://taleez.com/w/temoignages-clients/cerfrance-bfc-2"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cerfrance-champagne-nord-est-idf.nous-recrutons.fr"
+     }
+    ],
+    "queries": [
+     {
+      "query": "CERFRANCE recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "CERFRANCE talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "cma cgm|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433",
+    "verified_at": "2026-12-17T18:03:04+00:00"
+   },
+   "checked_at": "2026-12-17T18:03:04+00:00",
+   "company": "CMA CGM",
+   "country": "France",
+   "last_attempt_at": "2026-12-17T18:03:04+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-22T18:03:04+00:00",
+   "people": [],
+   "queries": [
+    "CMA CGM recrutement stage France",
+    "CMA CGM talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "CMA CGM",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://offres-travail.com/emploi/internship-global-shipping-lines-intern-apprentice-h-f/apt/383324"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85345221.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://bghit-nekhdem.com/cma-cgm-recrutement-france"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.iagora.com/work/en/offer/internship-france-logistics/5813069"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.lehavre-emplois.com/emplois/73622140.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/CMA_CGM_Group/7407"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cma-cgm-8141.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.recruit.net/job/group-talent-acquisition-specialist-jobs/C82EE71435421B66"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Courbevoie-APPRENTICESHIP-Global-Emerging-Talent-Acquisition-&-Development-professional/1383078033"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.lyoncampus.org/cma-cgm-recrutement"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.facebook.com/bunkerindex/posts/cma-cgm-deepens-singapore-ties-with-talent-innovation-and-bunkering-trials-frenc/1678019560467172"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cma-cgm-8141/metier_talent-acquisition-manager.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.repvue.com/companies/CMACGM"
+     }
+    ],
+    "queries": [
+     {
+      "query": "CMA CGM recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "CMA CGM talent acquisition France",
       "status": "8 résultats"
      }
     ],
     "rejected": [
      {
       "how": "bloc HTML",
-      "name": "Ingénieur Cdiscount / Acheteur Cdiscount",
+      "name": "Trainees Programs / Graduate Program",
       "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
-      "title": "Consultant RH Cdiscount",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/cdiscount-8652.html"
+      "title": "Early Careers Programs",
+      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Trainees Programs / Graduate Program",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "Early Careers Programs",
+      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Trainees Programs / Graduate Program",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "Early Careers Programs",
+      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
+     },
+     {
+      "how": "données structurées",
+      "name": "Alexandre Descamps",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "RÃ©dacteur en chef",
+      "url": "https://www.lyoncampus.org/cma-cgm-recrutement"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Trainees Programs / Graduate Program",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "Early Careers Programs",
+      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Trainees Programs / Graduate Program",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "Early Careers Programs",
+      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Trainees Programs / Graduate Program",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "Early Careers Programs",
+      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
      }
     ]
    }
@@ -4283,5 +4531,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-17T06:02:15+00:00"
+ "updated_at": "2026-12-17T18:03:04+00:00"
 }
