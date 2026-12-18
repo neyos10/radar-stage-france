@@ -71,6 +71,97 @@
     "rejected": []
    }
   },
+  "allovoisins|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-18T18:00:45+00:00",
+   "company": "AlloVoisins",
+   "country": "France",
+   "last_attempt_at": "2026-12-18T18:00:45+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-23T18:00:45+00:00",
+   "people": [],
+   "queries": [
+    "AlloVoisins recrutement stage France",
+    "AlloVoisins talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "AlloVoisins",
+    "country": "France",
+    "pages": [
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.ziprecruiter.com/Jobs/Data-Scientist-Ai-Ml/-in-Fairfield,OH"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.allovoisins.com/v/secretariat/rueil-malmaison"
+     },
+     {
+      "status": "ok",
+      "url": "https://gust.com/companies/allovoisin"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.allovoisins.com/p/nathaliec-40"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://tracxn.com/d/accelerator-incubator/startinpost/__SKVNC133L1mftLFpp8NTGL7Ky2_srPFhSPwONIVtnYE"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.allovoisins.com/v/si/apprentissage-de-la-lecture/paris-18e-arrondissement"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.zeliq.com/company/france/technology-information-and-media/computer-networking-products/allovoisins"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.allovoisins.com/v/soutien-scolaire/paris-16e-arrondissement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/numerique-allovoisins-muscle-son-offre-pour-les-professionnels-891296f9-ab46-4dcd-b124-f3c1275c436c"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.allovoisins.com/article/861-nos-membres-ont-du-talent-%E2%9C%A8"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.allovoisins.com/article/1023-nos-membres-ont-du-talent%F0%9F%8E%84"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.allovoisins.com/p/talenttueuze"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://monimmeuble.com/actualite/allovoisins-prestations-de-services-et-location-de-materiel"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://people.equilar.com/bio/org/allovoisins/5564167"
+     }
+    ],
+    "queries": [
+     {
+      "query": "AlloVoisins recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "AlloVoisins talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "asys|france": {
    "attempts": 0,
    "career_site": null,
@@ -1070,6 +1161,109 @@
       "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
      }
     ]
+   }
+  },
+  "cnp assurances|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.cnp.fr/en/the-cnp-assurances-group/newsroom/events-calendar/talent-for-france",
+    "verified_at": "2026-12-18T18:00:45+00:00"
+   },
+   "checked_at": "2026-12-18T18:00:45+00:00",
+   "company": "Cnp Assurances",
+   "country": "France",
+   "last_attempt_at": "2026-12-18T18:00:45+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-23T18:00:45+00:00",
+   "people": [],
+   "queries": [
+    "Cnp Assurances recrutement stage France",
+    "Cnp Assurances talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Cnp Assurances",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://espace-emploi.agefiph.fr/Emploi-Cnp-Assurances"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobintree.com/emplois/85941075.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cnp-assurances-217893/contrat_stage.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://cnp-recrute.talent-soft.com/offre-de-emploi/imprimer-fiche-emploi-stage-6-mois-ressources-humaines-recrutement-h-f_7267.aspx"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://jobkuppler.fr/en/companies/cnp-assurances"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.landed.jobs/companies/cnp-assurances"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85665724.html"
+     },
+     {
+      "status": "pas une page HTML",
+      "url": "https://www.cnp.fr/cnp/content/download/11235/file/CPFilmWHADVF25092023.pdf"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cnp-assurances-217893.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.cnp.fr/le-groupe-cnp-assurances/candidats"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.cnp.fr/en/the-cnp-assurances-group/newsroom/events-calendar/talent-for-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobteaser.com/fr/companies/cnp-assurances"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cnp-recrute.talent-soft.com/offre-de-emploi/emploi-charge-de-partenariats-h-f_7928.aspx"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cnp.fr/le-groupe-cnp-assurances/newsroom/agenda/talent-for-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cnp-recrute.talent-soft.com/offre-de-emploi/imprimer-fiche-emploi-conseiller-commercial-assurances-individuelles-france-entiere-h-f_5088.aspx"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.growthtalent.org/empresas/cnp-assurances"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Cnp Assurances recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Cnp Assurances talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
    }
   },
   "cnr compagnie nationale du rhone|france": {
@@ -4641,7 +4835,152 @@
     "Wavestone recrutement stage"
    ],
    "status": "empty"
+  },
+  "wiremind|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://wiremind-1714146283.teamtailor.com/jobs/8844918-gen-ai-engineer-h-f-stage-paris",
+    "verified_at": "2026-12-18T18:00:45+00:00"
+   },
+   "checked_at": "2026-12-18T18:00:45+00:00",
+   "company": "Wiremind",
+   "country": "France",
+   "last_attempt_at": "2026-12-18T18:00:45+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-08T18:00:45+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Wiremind",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://wiremind-1714146283.teamtailor.com/jobs/8844918-gen-ai-engineer-h-f-stage-paris",
+     "excerpt": "Contact · Yasmine EL OUARDI · Talent Acquisition Specialist",
+     "id": "8ccd9a9c85f7",
+     "justification": "Recrutement de l'entité confirmé par une page officielle.",
+     "name": "Yasmine EL OUARDI",
+     "profile_url": "https://wiremind-1714146283.teamtailor.com/people/3830072-yasmine-el-ouardi",
+     "source_type": "site_officiel",
+     "title": "Talent Acquisition Specialist",
+     "verified_at": "2026-12-18T18:00:45+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Wiremind",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://wiremind-1714146283.teamtailor.com/jobs/8757992-platform-engineer-h-f-stage-paris",
+     "excerpt": "Contact · Anne-Laure HILHORST · Lead Talent Acquisition Manager",
+     "id": "69c3456c736c",
+     "justification": "Recrutement de l'entité confirmé par une page officielle.",
+     "name": "Anne-Laure HILHORST",
+     "profile_url": "https://wiremind-1714146283.teamtailor.com/people/3418911-anne-laure-hilhorst",
+     "source_type": "site_officiel",
+     "title": "Lead Talent Acquisition Manager",
+     "verified_at": "2026-12-18T18:00:45+00:00"
+    }
+   ],
+   "queries": [
+    "Wiremind recrutement stage France",
+    "Wiremind talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "high",
+      "excerpt": "Contact · Yasmine EL OUARDI · Talent Acquisition Specialist",
+      "name": "Yasmine EL OUARDI",
+      "title": "Talent Acquisition Specialist",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8844918-gen-ai-engineer-h-f-stage-paris"
+     },
+     {
+      "confidence": "high",
+      "excerpt": "Contact · Anne-Laure HILHORST · Lead Talent Acquisition Manager",
+      "name": "Anne-Laure HILHORST",
+      "title": "Lead Talent Acquisition Manager",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8757992-platform-engineer-h-f-stage-paris"
+     }
+    ],
+    "company": "Wiremind",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://remoterocketship.com/fr/entreprise/wiremind-io/emplois/business-developer-stage-france-remote"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/de/companies/wiremind/job-offers"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/en/companies/wiremind/job-offers"
+     },
+     {
+      "status": "ok",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8844918-gen-ai-engineer-h-f-stage-paris"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.engineering.jobs/fr/emploi/data-scientist-h-f-stage-paris-7952500"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8743890-software-engineer-h-f-stage-paris"
+     },
+     {
+      "status": "ok",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8757942-ai-engineer-internal-workflows-h-f-stage-paris"
+     },
+     {
+      "status": "ok",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8757992-platform-engineer-h-f-stage-paris"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://profiles.crustdata.com/company/wiremind"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8003913-front-software-engineer-h-f-intern-paris"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8527598-ai-product-owner-m-f-internship-paris"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8527431-software-engineer-m-f-cdi-paris"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.ziprecruiter.fr/jobs/645230504-chief-marketing-officer-m-f-cdi-paris-a-wiremind"
+     },
+     {
+      "status": "ok",
+      "url": "https://wiremind-1714146283.teamtailor.com/jobs/8850868-ai-product-owner-m-f-internship-paris"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://testdevjobs.com/job/wiremind-it-systems-engineer-automation-ai-apprenticeship-23210"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Wiremind recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Wiremind talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
   }
  },
- "updated_at": "2026-12-18T05:28:33+00:00"
+ "updated_at": "2026-12-18T18:00:45+00:00"
 }
