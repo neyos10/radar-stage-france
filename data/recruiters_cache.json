@@ -522,112 +522,93 @@
   },
   "bpce solutions informatiques|france": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-12-13T04:44:37+00:00",
-   "company": "Bpce Solutions Informatiques",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.bpce-si.fr/nous-rejoindre",
+    "verified_at": "2026-12-18T05:28:33+00:00"
+   },
+   "checked_at": "2026-12-18T05:28:33+00:00",
+   "company": "BPCE Solutions informatiques",
    "country": "France",
-   "last_attempt_at": "2026-12-13T04:44:37+00:00",
+   "last_attempt_at": "2026-12-18T05:28:33+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-18T04:44:37+00:00",
+   "next_check_at": "2026-12-23T05:28:33+00:00",
    "people": [],
    "queries": [
-    "Bpce Solutions Informatiques recrutement stage France",
-    "Bpce Solutions Informatiques talent acquisition France"
+    "BPCE Solutions informatiques campus recruiter",
+    "BPCE Solutions informatiques recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
-    "company": "Bpce Solutions Informatiques",
+    "company": "BPCE Solutions informatiques",
     "country": "France",
     "pages": [
      {
-      "status": "ok",
-      "url": "https://getyourjob.pro/companies/bpce-solutions-informatiques?fromJobId=d6627cb0-d557-4fb8-be66-fabda16c00c6&fromJobRole=Chef+de+Projet+SI+%28F%2FH%29+-+Lead+et+Opportunit%C3%A9s"
+      "status": "HTTP 429",
+      "url": "https://www.clustor.app/entreprises/bpce-solutions-informatiques-538592312"
      },
      {
-      "status": "ok",
-      "url": "https://www.jobintree.com/emplois/84631960.html"
-     },
-     {
-      "status": "ok",
+      "status": "HTTP 403",
       "url": "https://www.hellowork.com/fr-fr/entreprises/bpce-solutions-informatiques-108873.html"
      },
      {
       "status": "ok",
-      "url": "https://fr.talent.com/view?id=642441000056915272"
+      "url": "https://www.zeliq.com/company/france/technology-information-and-media/information-technology-services/bpce-solutions-informatiques"
      },
      {
       "status": "ok",
-      "url": "https://www.jobintree.com/emplois/85154837.html"
+      "url": "https://getyourjob.pro/companies/bpce-solutions-informatiques"
      },
      {
       "status": "ok",
+      "url": "https://www.bpce-si.fr/salon-your-future-19-20-janvier-2024"
+     },
+     {
+      "status": "HTTP 429",
       "url": "https://www.clustor.app/jobs/entreprises/bpce-solutions-informatiques"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.clustor.app/entreprises/bpce-solutions-informatiques-538592312"
+      "status": "ok",
+      "url": "https://www.bpce-si.fr/nous-rejoindre"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.hellowork.com/fr-fr/emplois/84194955.html"
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/77494112.html"
      },
      {
-      "status": "non lue (plafond de pages)",
+      "status": "ok",
+      "url": "https://recrutement.bpce.fr/job/business-analyst-data-f-h"
+     },
+     {
+      "status": "HTTP 403",
       "url": "https://profiles.crustdata.com/company/bpce-solutions-informatiques"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.clodura.ai/directory/company/bpce-solutions-informatiques"
+      "status": "ok",
+      "url": "https://www.landed.jobs/companies/bpce-solutions-informatiques"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://prospeo.io/c/bpce-solutions-informatiques"
+      "url": "https://www.bpce-si.fr/donnees-personnelles"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://leadiq.com/c/bpce-solutions-informatiques/624daf081c78b33666fa7248/employee-directory"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://leadiq.com/c/bpce-solutions-informatiques/624daf081c78b33666fa7248"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.groupebpce.com/annuaire/bpce-solutions-informatiques"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.topograph.co/companies/fr/bpce-solutions-informatiques-538592312"
+      "url": "https://match.anthea-rh.com/offre/i_3121cafa8eb22628447f689b7e889a24"
      }
     ],
     "queries": [
      {
-      "query": "Bpce Solutions Informatiques recrutement stage France",
+      "query": "BPCE Solutions informatiques campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Bpce Solutions Informatiques talent acquisition France",
+      "query": "BPCE Solutions informatiques recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": [
-     {
-      "how": "données structurées",
-      "name": "Brieuc Favennec",
-      "reason": "aucune fonction RH, recrutement ou data",
-      "title": "Cofondateur, responsable commercial",
-      "url": "https://www.clustor.app/jobs/entreprises/bpce-solutions-informatiques"
-     },
-     {
-      "how": "données structurées",
-      "name": "Paul Giral",
-      "reason": "aucune fonction RH, recrutement ou data",
-      "title": "Cofondateur, responsable technique",
-      "url": "https://www.clustor.app/jobs/entreprises/bpce-solutions-informatiques"
-     }
-    ]
+    "rejected": []
    }
   },
   "canal|france": {
@@ -2187,68 +2168,203 @@
     "url": "https://careers.loreal.com/fr/internship-apprenticeship",
     "verified_at": "2026-12-13T04:44:37+00:00"
    },
-   "checked_at": "2026-12-13T04:44:37+00:00",
+   "checked_at": "2026-12-18T05:28:33+00:00",
    "company": "L Oreal",
    "country": "France",
-   "last_attempt_at": "2026-12-13T04:44:37+00:00",
+   "last_attempt_at": "2026-12-18T05:28:33+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-18T04:44:37+00:00",
-   "people": [],
-   "queries": [
-    "L Oreal recrutement stage France",
-    "L Oreal talent acquisition France"
+   "next_check_at": "2027-01-08T05:28:33+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "L Oreal",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://www.foundit.sg/job/campus-recruiter-employer-branding-recruitment-marketing-executive-onesg-l-oreal-singapore-68782430",
+     "excerpt": "Campus Recruiter & Employer Branding Recruitment Marketing Executive, OneSG · L'Oreal · Fresher · Not Disclosed · Singapore",
+     "id": "414303cda370",
+     "justification": "Fonction recrutement pour cette entreprise.",
+     "name": "Not Disclosed",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Campus Recruiter & Employer Branding Recruitment Marketing Executive, OneSG",
+     "verified_at": "2026-12-18T05:28:33+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "L Oreal",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://www.wayup.com/guide/community/loreal-2468-interview-tips",
+     "excerpt": "Michael Wehbè, Manager of Talent Acquisition at L’Oréal",
+     "id": "c863f1e78222",
+     "justification": "Fonction recrutement pour cette entreprise.",
+     "name": "Michael Wehbè",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Manager of Talent Acquisition at L’Oréal",
+     "verified_at": "2026-12-18T05:28:33+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "L Oreal campus recruiter",
+    "L Oreal recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Campus Recruiter & Employer Branding Recruitment Marketing Executive, OneSG · L'Oreal · Fresher · Not Disclosed · Singapore",
+      "name": "Not Disclosed",
+      "title": "Campus Recruiter & Employer Branding Recruitment Marketing Executive, OneSG",
+      "url": "https://www.foundit.sg/job/campus-recruiter-employer-branding-recruitment-marketing-executive-onesg-l-oreal-singapore-68782430"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Michael Wehbè, Manager of Talent Acquisition at L’Oréal",
+      "name": "Michael Wehbè",
+      "title": "Manager of Talent Acquisition at L’Oréal",
+      "url": "https://www.wayup.com/guide/community/loreal-2468-interview-tips"
+     }
+    ],
     "company": "L Oreal",
     "country": "France",
     "pages": [
      {
-      "status": "ok",
-      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/L%27Or%C3%A9al/6460"
+      "status": "HTTP 404",
+      "url": "https://careers.loreal.com/en/job/singapore/campus-recruiter-and-employer-branding-recruitment-marketing-executive-onesg/3456/45140283136"
      },
      {
       "status": "ok",
-      "url": "https://jobs.hugodecrypte.com/entreprises/l-oreal"
+      "url": "https://www.foundit.sg/job/campus-recruiter-employer-branding-recruitment-marketing-executive-onesg-l-oreal-singapore-68782430"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.tiktok.com/@guy_jamesmichael/video/7711825668077669662"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.switcherstudio.com/case-studies/loreal"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.loreal.com/zh_TW/jobs/JobDetail/L-OREAL-Taiwan-Retail-HRBP-Recruiter-Aesop/235883"
      },
      {
       "status": "HTTP 403",
-      "url": "https://www.jobteaser.com/fr/companies/loreal/job-offers"
+      "url": "https://events.umich.edu/event/89707"
      },
      {
       "status": "ok",
-      "url": "https://fr.fashionjobs.com/recrutement/l-oreal-group.html"
+      "url": "https://www.wayup.com/guide/community/loreal-2468-interview-tips"
      },
      {
       "status": "ok",
-      "url": "https://careers.loreal.com/fr/internship-apprenticeship"
+      "url": "https://www.societe.com/societe/real-campus-by-l-oreal-824270458.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/l-oreal-160521.html"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.usine-digitale.fr/article/le-numerique-premier-canal-de-recrutement-de-l-oreal.N296835"
      },
      {
       "status": "ok",
-      "url": "https://www.studyrama.com/emploi/stages/recrutements-loreal-alternance-stages"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.jobijoba.com/fr/emploi/L+Oreal"
+      "url": "https://careers.loreal.com/fr/emploi/paris/stage-rh-6-mois-de-janvier-a-juin-2027-region-parisienne-master-1-ou-2-1700-brut-mensuels-nombreuse/3456/36074467072"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://careers.loreal.com/en"
+      "url": "https://www.usinenouvelle.com/article/sncf-safran-l-oreal-leurs-strategies-pour-mieux-recruter.N1777152"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.loreal.com/en/job/montreal/stagiaire-acquisition-de-talents/3456/47003499520"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://us.trabajo.org/company/l-oreal-usa"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.focusrh.com/recrutement/comment-l-oreal-integre-l-ia-dans-son-recrutement-tout-en-preservant-l-humain-36384.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://myrhline.com/type-article/reveal-by-l-oreal-s-apprete-a-denicher-les-hauts-potentiels-partout-sur-la-planete"
      }
     ],
     "queries": [
      {
-      "query": "L Oreal recrutement stage France",
+      "query": "L Oreal campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "L Oreal talent acquisition France",
-      "status": "non lancée (budget du scan atteint)"
+      "query": "L Oreal recrutement data",
+      "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Permanent Job",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Human Resources",
+      "url": "https://www.foundit.sg/job/campus-recruiter-employer-branding-recruitment-marketing-executive-onesg-l-oreal-singapore-68782430"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Project Management / Stakeholder Management / High-Volume Recruitment",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "Employer Branding",
+      "url": "https://www.foundit.sg/job/campus-recruiter-employer-branding-recruitment-marketing-executive-onesg-l-oreal-singapore-68782430"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Campus Recruiter & Employer Branding Recruitment Marketing Executive, OneSG",
+      "url": "https://www.foundit.sg/job/campus-recruiter-employer-branding-recruitment-marketing-executive-onesg-l-oreal-singapore-68782430"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Talent Guidance",
+      "reason": "mot courant pris pour un nom (« Talent »)",
+      "title": "Act as a strategic HRBP and trusted advisor for early-career talents",
+      "url": "https://www.foundit.sg/job/campus-recruiter-employer-branding-recruitment-marketing-executive-onesg-l-oreal-singapore-68782430"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Michael Lake",
+      "reason": "rattachée à une autre organisation (« Global Campus Activation at »)",
+      "title": "Recruitment Manager for Global Campus Activation at L'Oréal",
+      "url": "https://www.switcherstudio.com/case-studies/loreal"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Michael Lake",
+      "reason": "rattachée à une autre organisation (« Global Campus Activation »)",
+      "title": "L’Oréal’s recruitment manager for Global Campus Activation",
+      "url": "https://www.switcherstudio.com/case-studies/loreal"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Michael Lake",
+      "reason": "rattachée à une autre organisation (« Global Campus Activation at »)",
+      "title": "Recruitment Manager for Global Campus Activation at L'Oréal",
+      "url": "https://www.switcherstudio.com/case-studies/loreal"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Michael Lake",
+      "reason": "rattachée à une autre organisation (« Global Campus Activation at »)",
+      "title": "Recruitment Manager for Global Campus Activation at L'Oréal",
+      "url": "https://www.switcherstudio.com/case-studies/loreal"
+     }
+    ]
    }
   },
   "mbda|france": {
@@ -2559,18 +2675,18 @@
     "url": "https://home.cib.natixis.com/careers",
     "verified_at": "2026-12-13T04:44:37+00:00"
    },
-   "checked_at": "2026-12-13T04:44:37+00:00",
+   "checked_at": "2026-12-18T05:28:33+00:00",
    "company": "Natixis Corporate & Investment Banking",
    "country": "France",
-   "last_attempt_at": "2026-12-13T04:44:37+00:00",
+   "last_attempt_at": "2026-12-18T05:28:33+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-18T04:44:37+00:00",
+   "next_check_at": "2026-12-23T05:28:33+00:00",
    "people": [],
    "queries": [
-    "Natixis Corporate & Investment Banking recrutement stage France",
-    "Natixis Corporate & Investment Banking talent acquisition France"
+    "Natixis Corporate & Investment Banking campus recruiter",
+    "Natixis Corporate & Investment Banking recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -2579,23 +2695,7 @@
     "pages": [
      {
       "status": "ok",
-      "url": "https://recrutement.natixis.com/job/low-code-application-developer"
-     },
-     {
-      "status": "HTTP 405",
-      "url": "https://www.efinancialcareers-canada.com/jobs/trainee/at-natixis-corporate-%26-investment-banking"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.efinancialcareers.com/jobs/us/at-natixis-corporate-&-investment-banking/in-france"
-     },
-     {
-      "status": "ok",
-      "url": "https://home.cib.natixis.com/careers"
-     },
-     {
-      "status": "ok",
-      "url": "https://home.cib.natixis.com/shape-your-career"
+      "url": "https://newsroom-en.groupebpce.fr/news/recruitment-and-appointments-at-natixis-corporate-investment-banking-e0f9-53927.html"
      },
      {
       "status": "ok",
@@ -2603,52 +2703,64 @@
      },
      {
       "status": "ok",
+      "url": "https://recrutement.natixis.com"
+     },
+     {
+      "status": "HTTP 405",
+      "url": "https://www.efinancialcareers.com/jobs/at-natixis-corporate-&-investment-banking/in-united-states"
+     },
+     {
+      "status": "HTTP 405",
+      "url": "https://www.efinancialcareers.com/jobs/graduate-program/at-natixis-corporate-&-investment-banking/in-europe"
+     },
+     {
+      "status": "pas une page HTML",
+      "url": "https://portugalhub.natixis.com/media/j1yiqpqb/natixis-em-portugal-abre-150-vagas-com-novo-centro-de-excel%C3%AAncia-em-lisboa.pdf"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DU74eoZCJhY"
+     },
+     {
+      "status": "ok",
+      "url": "https://home.cib.natixis.com/shape-your-career"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.natixis.com/en/sector/corporate-and-investment-banking"
+     },
+     {
+      "status": "ok",
       "url": "https://recrutement.natixis.com/en"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://careers.smartrecruiters.com/NatixisInPortugal"
+      "url": "https://recrutement.natixis.com/en/job/internship-6-months-structuring-securities-financing-f-h"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://profiles.crustdata.com/company/natixis-corporate-investment-banking"
+      "url": "https://recrutement.natixis.com/en/job/human-resources-business-partner-8-month-fixed-contract-term-nim"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://natixis.groupebpce.com/articles/natixis-gains-2021-top-employer-france-accreditation"
+      "url": "https://recrutement.natixis.com/en/job/internship-6-months-data-scientist-in-risk-assessment-f-h"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://newsroom-en.groupebpce.fr/news/recruitment-and-appointments-at-natixis-corporate-investment-banking-e0f9-53927.html"
+      "url": "https://recrutement.natixis.com/job/chef-de-projet-si-patrimoine-f-h"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.tamtam.ai/c/natixis-corporate-and-investment-banking"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.instagram.com/p/DU74eoZCJhY"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.efinancialcareers.co.uk/jobs/client-service-management-trainee/at-natixis-corporate-%26-investment-banking/in-france"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://oceanfrogs.com/search-by-company/natixis"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://devsunite.com/jobs/natixis-corporate-investment-banking-quantitative-research-commodities-intern-london-area-dec2026-0f6261"
+      "url": "https://recrutement.natixis.com/en/job/product-owner-10-month-fixed-term-contract"
      }
     ],
     "queries": [
      {
-      "query": "Natixis Corporate & Investment Banking recrutement stage France",
+      "query": "Natixis Corporate & Investment Banking campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Natixis Corporate & Investment Banking talent acquisition France",
+      "query": "Natixis Corporate & Investment Banking recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -4531,5 +4643,5 @@
    "status": "empty"
   }
  },
- "updated_at": "2026-12-17T18:03:04+00:00"
+ "updated_at": "2026-12-18T05:28:33+00:00"
 }
