@@ -3071,102 +3071,172 @@
     "url": "https://octopus.energy/careers/join-us",
     "verified_at": "2026-12-14T04:01:38+00:00"
    },
-   "checked_at": "2026-12-14T04:01:38+00:00",
+   "checked_at": "2026-12-19T05:06:16+00:00",
    "company": "Octopus Energy",
    "country": "France",
-   "last_attempt_at": "2026-12-14T04:01:38+00:00",
+   "last_attempt_at": "2026-12-19T05:06:16+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-19T04:01:38+00:00",
-   "people": [],
-   "queries": [
-    "Octopus Energy recrutement stage France",
-    "Octopus Energy talent acquisition France"
+   "next_check_at": "2027-01-09T05:06:16+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Octopus Energy",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://huntukvisasponsors.com/job/senior-talent-partner-at-octopus-energy-3mhzqv9w4ag2",
+     "excerpt": "Talent Acquisition Consultant (Technology) - 12 Month FTC · Netcompany UK Limited · · London, England, United Kingdom",
+     "id": "c7444e0f0e50",
+     "justification": "Fonction recrutement pour cette entreprise.",
+     "name": "Netcompany UK Limited",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Talent Acquisition Consultant (Technology) - 12 Month FTC",
+     "verified_at": "2026-12-19T05:06:16+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "Octopus Energy campus recruiter",
+    "Octopus Energy recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Talent Acquisition Consultant (Technology) - 12 Month FTC · Netcompany UK Limited · · London, England, United Kingdom",
+      "name": "Netcompany UK Limited",
+      "title": "Talent Acquisition Consultant (Technology) - 12 Month FTC",
+      "url": "https://huntukvisasponsors.com/job/senior-talent-partner-at-octopus-energy-3mhzqv9w4ag2"
+     }
+    ],
     "company": "Octopus Energy",
     "country": "France",
     "pages": [
      {
+      "status": "ok",
+      "url": "https://huntukvisasponsors.com/job/senior-talent-partner-at-octopus-energy-3mhzqv9w4ag2"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://octopusenergy.de/karriere/mitarbeiter-in-kundenservice"
+     },
+     {
       "status": "HTTP 403",
-      "url": "https://aijobs.app/stage-project-manager-flexibilite-h-f-octopus_energy-7658278"
+      "url": "https://startup.jobs/talent-acquisition-sourcer-octopus_energy-2514598"
      },
      {
       "status": "ok",
-      "url": "https://workingreen.jobs/offers/stagiaire-energy-market-specialist-at-octopus-energy-paris-fr"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://jobs.lever.co/octoenergy/82279013-cc97-4b59-800c-eec88e70e9a9"
+      "url": "https://workingreen.jobs/offers/lead-recruiter-at-octopus-energy-tokyo-jp"
      },
      {
       "status": "ok",
-      "url": "https://jobs.makesense.org/fr/projects/plmnergie-257"
+      "url": "https://ophyai.com/blog/company-guides/octopus-energy-interview-guide"
      },
      {
       "status": "ok",
-      "url": "https://jobs.makesense.org/fr/projects/plmnergie-257/nos-offres"
+      "url": "https://workingreen.jobs/offers/recruitment-co-ordinator-at-octopus-energy-london-uk"
      },
      {
       "status": "ok",
-      "url": "https://octopus.energy/careers/join-us"
+      "url": "https://workingreen.jobs/offers/tech-recruiter-ftc-at-octopus-energy-london-uk"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.terra.do/climate-jobs/job-board/tech-recruiter-ftc-8332356"
      },
      {
       "status": "ok",
-      "url": "https://climatechangejobs.com/jobs/810155930-project-engineer-data-centres-industrials"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.chooseparisregion.org/fr/success-stories/octopus-energy-sancre-en-ile-de-france-pour-accelerer-sa-croissance-en-france-et-en"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.chooseparisregion.org/success-stories/octopus-energy-plugs-paris-region-it-accelerates-its-growth-across-france-and"
-     },
-     {
-      "status": "ok",
-      "url": "https://polesocietes.com/actualites/economie/octopus-energy-france-ouvre-un-nouveau-bureau-a-rennes-et-recrute-30-nouveaux-collaborateurs"
+      "url": "https://www.autobound.ai/companies/octopus-energy/hiring"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.talent.com/view?id=550651488012075596"
+      "url": "https://octopus.energy/careers/join-us/13d1128a-ad67-49dc-afb2-1de1a2d58d8a"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.inclimate.com/climate-jobs/france/heating"
+      "url": "https://dl.iir.edu.ua/iir-news/octopus-energy-data-analyst-jobs-opportunities-and-insights-1767648743"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://offres-travail.com/emplois/talent-acquisition-specialist/hauts-de-france"
+      "url": "https://www.rennes-emplois.com/emplois/83955986.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://up2staff.com/compliance-consultant-electrical-at-octopus-energy"
+      "url": "https://www.lille-emplois.com/emplois/79478521.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://rejobs.org/en/renewable-energy-jobs/102795-commerciale-solaire-btoc-octopus-energy"
+      "url": "https://jobs.lever.co/octoenergy/6e0135a3-1f8b-4569-8bd9-43a5f2716042"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://octopus.energy/careers/join-us/b48a931a-96b2-49cc-9c0f-932d6d415927"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.emploi-environnement.com/news/talents-for-the-planet-emplois-metiers-environnement-evenement-salon-recrutement-energie-verte-octopus-energy-fousse-marianne-dudouet-gerald-934.html"
      }
     ],
     "queries": [
      {
-      "query": "Octopus Energy recrutement stage France",
+      "query": "Octopus Energy campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Octopus Energy talent acquisition France",
+      "query": "Octopus Energy recrutement data",
       "status": "8 résultats"
      }
     ],
     "rejected": [
      {
+      "how": "poste puis nom",
+      "name": "Emerging Initiatives",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Recruiter",
+      "url": "https://huntukvisasponsors.com/job/senior-talent-partner-at-octopus-energy-3mhzqv9w4ag2"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Business Development",
+      "reason": "mot courant pris pour un nom (« Business »)",
+      "title": "Recruiter",
+      "url": "https://huntukvisasponsors.com/job/senior-talent-partner-at-octopus-energy-3mhzqv9w4ag2"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Octopus Energy",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Lead Recruiter",
+      "url": "https://workingreen.jobs/offers/lead-recruiter-at-octopus-energy-tokyo-jp"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Octopus Energy",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "candidate advice : recruiter-supported process and adjustments",
+      "url": "https://ophyai.com/blog/company-guides/octopus-energy-interview-guide"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Octopus Energy",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Tech Recruiter - FTC",
+      "url": "https://workingreen.jobs/offers/tech-recruiter-ftc-at-octopus-energy-london-uk"
+     },
+     {
       "how": "données structurées",
-      "name": "Maud Petitgars",
+      "name": "Kyle Schuster",
       "reason": "aucune fonction RH, recrutement ou data",
-      "title": "Journaliste",
-      "url": "https://polesocietes.com/actualites/economie/octopus-energy-france-ouvre-un-nouveau-bureau-a-rennes-et-recrute-30-nouveaux-collaborateurs"
+      "title": "Co-Founder",
+      "url": "https://www.autobound.ai/companies/octopus-energy/hiring"
+     },
+     {
+      "how": "données structurées",
+      "name": "Daniel Wiener",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CEO",
+      "url": "https://www.autobound.ai/companies/octopus-energy/hiring"
      }
     ]
    }
@@ -3304,6 +3374,93 @@
       "url": "https://www.hellowork.com/fr-fr/stage/metier_charge-de-recrutement-ville_orange-84100.html"
      }
     ]
+   }
+  },
+  "piscines magiline|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/devenir-concessionnaire-pisciniste",
+    "verified_at": "2026-12-19T05:06:16+00:00"
+   },
+   "checked_at": "2026-12-19T05:06:16+00:00",
+   "company": "PISCINES MAGILINE",
+   "country": "France",
+   "last_attempt_at": "2026-12-19T05:06:16+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-24T05:06:16+00:00",
+   "people": [],
+   "queries": [
+    "PISCINES MAGILINE recrutement stage France",
+    "PISCINES MAGILINE talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "PISCINES MAGILINE",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/devenir-concessionnaire-pisciniste"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/piscines-magiline-113741.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/offres-emplois-piscines-magiline"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.trabajo.org/offre-4025-f6a8e004f332476a1f714c188fd1feea"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.glassdoor.com.br/Vaga/fr-piscines-magiline-vagas-SRCH_IL.0,2_IN86_KO3,20.htm"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/offres-emplois-piscines-magiline/les-metiers-de-lindustrie"
+     },
+     {
+      "status": "ok",
+      "url": "https://taleez.com/apply/concessionnaire-piscines-magiline-h-f-departement-du-var-83-draguignan-piscines-magiline"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cent-mille-franchises.com/franchise-piscines-magiline"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.toute-la-franchise.com/news-piscines-magiline-deploiement-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.toute-la-franchise.com/video-temoignage-de-claire-terreil-nouveau-concessionnaire-piscines-magiline-a-ales"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://taleez.com/apply/concessionnaire-piscines-magiline-h-f-departement-du-val-d-oise-95-cergy-piscines-magiline"
+     }
+    ],
+    "queries": [
+     {
+      "query": "PISCINES MAGILINE recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "PISCINES MAGILINE talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
    }
   },
   "post linkedin|maroc": {
@@ -3869,6 +4026,125 @@
     "Safran recrutement stage"
    ],
    "status": "empty"
+  },
+  "saipem|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-19T05:06:16+00:00",
+   "company": "Saipem",
+   "country": "France",
+   "last_attempt_at": "2026-12-19T05:06:16+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-09T05:06:16+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Saipem",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.mondedesgrandesecoles.fr/saipem-un-groupe-leader-capable-de-booster-votre-carriere",
+     "excerpt": "Denis Deguilhen, DRH Organisation et ICT de Saipem",
+     "id": "297167d67114",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Denis Deguilhen",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "DRH Organisation et ICT de Saipem",
+     "verified_at": "2026-12-19T05:06:16+00:00"
+    }
+   ],
+   "queries": [
+    "Saipem recrutement stage France",
+    "Saipem talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Denis Deguilhen, DRH Organisation et ICT de Saipem",
+      "name": "Denis Deguilhen",
+      "title": "DRH Organisation et ICT de Saipem",
+      "url": "https://www.mondedesgrandesecoles.fr/saipem-un-groupe-leader-capable-de-booster-votre-carriere"
+     }
+    ],
+    "company": "Saipem",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/SAIPEM/8680"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobstore.com/fr/job/l35300943/stage-ingenieur-subsea-risers-f-h-25_ris_stg-job"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/en/offer/internship-france-engineering/6505237"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://app.ncoreplat.com/jobposition/812638/stage-ingenieur-e-environnement-f-h-fr/saipem-sa-internship-campaigns"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.devjobsscanner.com/company/saipem"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://app.ncoreplat.com/jobposition/815547/stage-ingenieur-subsea-risers-f-h-25-ris-stg-fr/saipem-sa-internship-campaigns"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4112-7d08b38f06ace4a4f362e2b0ed655acb"
+     },
+     {
+      "status": "ok",
+      "url": "http://forum.aae-ensg.eu/les-entreprises/saipem"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.talent.com/view?id=644899986342217396"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.mondedesgrandesecoles.fr/saipem-un-groupe-leader-capable-de-booster-votre-carriere"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.facebook.com/61576915921212/posts/saipem-offshore-vacancies-france-location-saipem-offshore-projects-atlantic-coas/122160011444897197"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.facebook.com/61576915921212/posts/saipem-offshore-vacancies-france-location-saipem-offshore-projects-atlantic-coas/122160786866897197"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.saipem.com/sites/default/files/static/it/documents/FranceCountrySR_FR.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://app.ncoreplat.com/jobposition/816783/stage-international-hr-talent-acquisition-it/stage-saipem-offshore-construction"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.saipem.com/sites/default/files/static/it/documents/2879FranceCountrySRF..pdf"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Saipem recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Saipem talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
   },
   "salesforce|france": {
    "attempts": 0,
@@ -4982,5 +5258,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T18:00:45+00:00"
+ "updated_at": "2026-12-19T05:06:16+00:00"
 }
