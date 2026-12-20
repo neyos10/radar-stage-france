@@ -371,6 +371,97 @@
     ]
    }
   },
+  "banque centrale populaire bcp|maroc": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-20T17:25:34+00:00",
+   "company": "Banque Centrale Populaire - BCP",
+   "country": "Maroc",
+   "last_attempt_at": "2026-12-20T17:25:34+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-25T17:25:34+00:00",
+   "people": [],
+   "queries": [
+    "Banque Centrale Populaire - BCP recrutement stage Maroc",
+    "Banque Centrale Populaire - BCP talent acquisition Maroc"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Banque Centrale Populaire - BCP",
+    "country": "Maroc",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.alwadifa365.com/2026/12/groupe-bcp-24-stages-et-pfe-casablanca.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stagiaires.ma/stage-emploi-maroc/8676-stage-pfe-partenariats-et-ecosystemes-pme-mm"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobhub.ma/banque-populaire-groupe-bcp-recrutement-24-offres-stages-pfe-cybersecurite-casablanca"
+     },
+     {
+      "status": "ok",
+      "url": "https://offers.ma/offres-emploi-maroc/recrutement-groupe-bcp-recrute-5-profils-en-stages-pfe-et-en-cybersecurite-a-casablanca-of-4757963389"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/stagiaires.ma/posts/opportunit%C3%A9s-de-stage-chez-la-banque-populaire-rejoignez-la-banque-centrale-popu/1037868028382736"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DDhkQShtZ2W"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/groupe-bcp-lance-une-grande-campagne-de-recrutement-de-24-profils-a-casablanca"
+     },
+     {
+      "status": "ok",
+      "url": "https://bcp-cand.talent-soft.com/offre-de-emploi/emploi-candidatures-spontanees-stage-pfe-2027-bac-5-h-f_1672.aspx"
+     },
+     {
+      "status": "ok",
+      "url": "https://joobaz.com/news/banque-centrale-populaire-expands-recruitment-drive-in-casablanca-with-13-new-openings?lang=en"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://alwadifa-club.com/offre-prive/banque-centrale-populaire-recrute-13-profils-a-casablanca/101938"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dreamjob.ma/emploi/banque-centrale-populaire-ouvre-5-postes-a-saisir"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dreamjob.ma/emploi/banque-centrale-populaire-emploi-et-recrutement/page/2"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.interactjob.ma/concours/groupe-banque-populaire-recrutement-d-cadres-bac-5-en-plusie-23354"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://ijob.ma/emploi/6-opportunites-a-saisir-au-sein-du-groupe-bcp"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Banque Centrale Populaire - BCP recrutement stage Maroc",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Banque Centrale Populaire - BCP talent acquisition Maroc",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "betclic|france": {
    "attempts": 0,
    "career_site": null,
@@ -1269,18 +1360,18 @@
   "cnr compagnie nationale du rhone|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-15T10:11:26+00:00",
+   "checked_at": "2026-12-20T17:25:34+00:00",
    "company": "CNR (Compagnie Nationale du Rhône)",
    "country": "France",
-   "last_attempt_at": "2026-12-15T10:11:26+00:00",
+   "last_attempt_at": "2026-12-20T17:25:34+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-20T10:11:26+00:00",
+   "next_check_at": "2026-12-25T17:25:34+00:00",
    "people": [],
    "queries": [
-    "CNR (Compagnie Nationale du Rhône) recrutement stage France",
-    "CNR (Compagnie Nationale du Rhône) talent acquisition France"
+    "CNR (Compagnie Nationale du Rhône) campus recruiter",
+    "CNR (Compagnie Nationale du Rhône) recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -1288,65 +1379,57 @@
     "country": "France",
     "pages": [
      {
-      "status": "ok",
-      "url": "https://www.lyon-emplois.com/entreprises/compagnie-nationale-du-rhone-6532.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.jobijoba.com/fr/emploi/Compagnie+Nationale+Du+Rhone"
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/emplois/73679320.html"
      },
      {
       "status": "HTTP 403",
-      "url": "https://www.jobstore.com/fr/job/l37203498/ingenieur-solutions-stockage-par-batterie-hf-stage-lyon-job"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.cnr.tm.fr/rejoignez-nous"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.energierecrute.com/energie-et-environnement/societe-compagnie-nationale-du-rhone-cnr-301/adresses"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://fr.jooble.org/emploi-compagnie-nationale-du-rh%C3%B4ne-cnr"
-     },
-     {
-      "status": "ok",
       "url": "https://www.hellowork.com/fr-fr/entreprises/compagnie-nationale-du-rhone-6532.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://ontherhone.com/en/cnr-the-compagnie-nationale-du-rhone"
      },
      {
       "status": "ok",
       "url": "https://www.zeliq.com/company/france/utilities/electric-power-generation/cnr-compagnie-nationale-du-rhone"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.energierecrute.com/en/energy-and-environment-company/company-compagnie-nationale-du-rhone-cnr-301/locations"
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://eujobs.co/career-guides/compagnie-nationale-du-rh-ne-career-guide"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://pitchbook.com/profiles/company/66416-59"
+      "status": "ok",
+      "url": "https://www.cnr.tm.fr"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.pappers.fr/entreprise/cnr-compagnie-nationale-du-rhone-957520901"
+      "status": "ok",
+      "url": "https://www.tamtam.ai/c/cnr-compagnie-nationale-du-rhone"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.cnr.tm.fr/en"
+      "status": "HTTP 410",
+      "url": "https://talents.studysmarter.fr/companies/cnr-compagnie-nationale-du-rhone/controleur-de-travaux-genie-civil-166160"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://profiles.crustdata.com/company/cnr-compagnie-nationale-du-rhone"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.tamtam.ai/fr/c/cnr-compagnie-nationale-du-rhone"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobijoba.com/fr/query?what=Compagnie%2BNationale%2BDu%2BRhone&amp%3Bwhere=Port-saint-louis-du-rhone&amp%3Bwhere_type=city&amp%3Bperimeter=0&amp%3Bperiod=7_days"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://fr.jooble.org/emploi-compagnie-nationale-du-rh%C3%B4ne-cnr"
      }
     ],
     "queries": [
      {
-      "query": "CNR (Compagnie Nationale du Rhône) recrutement stage France",
+      "query": "CNR (Compagnie Nationale du Rhône) campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "CNR (Compagnie Nationale du Rhône) talent acquisition France",
+      "query": "CNR (Compagnie Nationale du Rhône) recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -2566,6 +2649,109 @@
       "reason": "reprend le nom de l'entreprise",
       "title": "Talent Acquisition Manager",
       "url": "https://talogy.com/en-gb/why-talogy/case-studies/generali-france-x-talogy-case-study"
+     }
+    ]
+   }
+  },
+  "grdf|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-20T17:25:34+00:00",
+   "company": "GRDF",
+   "country": "France",
+   "last_attempt_at": "2026-12-20T17:25:34+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-25T17:25:34+00:00",
+   "people": [],
+   "queries": [
+    "GRDF recrutement stage France",
+    "GRDF talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "GRDF",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://stage-etudiant.fr/entreprises/grdf"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/75024958.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/grdf-159221/contrat_stage.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.grdf.fr/en/institutional/Recruitment/join-GRDF"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.village-justice.com/annonces/index.php?post_id=422217"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.wizbii.com/company/engie/job/stage-charge-rh-generaliste-h-f-toulouse-31-details-du-poste-engie"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.grdf.fr/institutionnel/recrutement/alternance-stages"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.capcampus.com/les-entreprises-qui-recrutent-1005/grdf-recrute-500-alternants-en-2023-a46398.htm"
+     },
+     {
+      "status": "ok",
+      "url": "https://laminutepositive.com/2026/03/grdf-lance-une-campagne-de-recrutement-de-350-alternants-en-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.studyrama.com/formations/alternance-apprentissage/entreprises-recrutent-alternance/grdf-alternance"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.entreprises-occitanie.com/actualites/occitanie-grdf-lance-sa-campagne-dalternance-2026-avec-33-postes-pourvoir-pour"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.alternance-professionnelle.fr/alternants-recrutement-grdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.lesnouvellesrecrues.fr/cas-clients/grdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://emploi.ouest-france.fr/actualite-emploi/portes-ouvertes-alternance-grdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.francetravail.org/accueil/actualites/patrick-bonneau-directeur-des-re.html?type=article"
+     }
+    ],
+    "queries": [
+     {
+      "query": "GRDF recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "GRDF talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Antoine Garnier",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Fondateur & conseiller en stages",
+      "url": "https://stage-etudiant.fr/entreprises/grdf"
      }
     ]
    }
@@ -5829,5 +6015,5 @@
    }
   }
  },
- "updated_at": "2026-12-20T05:05:36+00:00"
+ "updated_at": "2026-12-20T17:25:34+00:00"
 }
