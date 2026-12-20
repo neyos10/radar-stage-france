@@ -1460,6 +1460,141 @@
     ]
    }
   },
+  "danone|maroc": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-20T05:05:36+00:00",
+   "company": "Danone",
+   "country": "Maroc",
+   "last_attempt_at": "2026-12-20T05:05:36+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-25T05:05:36+00:00",
+   "people": [],
+   "queries": [
+    "Danone recrutement stage Maroc",
+    "Danone talent acquisition Maroc"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Danone",
+    "country": "Maroc",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://yop.l-frii.com/danone-recrute-un-stagiaire-29-novembre-2026"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/en/jobs-and-internships/for-arabic-speakers/morocco"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois/langue-arabe/maroc"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/fr/offre/stage-maroc-ressources-humaines/6642288"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.alwadifa365.com/2024/12/centrale-danone-maroc-recrute-des.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.maroconcours.com/2026/01/recrutement-chez-danone-postes-en-cdi.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.wadifaty.ma/2026/11/centrale-danone-recrute-des-etudiants.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.instagram.com/p/DgX881qm1oR"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dreamjob.ma/emploi/danone-recrute-au-maroc-rh-packaging-finance-decouvrez-les-postes-ouverts"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dreampost.ma/emploi/centrale-danone-recrute-12-profils-dont-9-stagiaires-pfe-a-casablanca-et-el-ja"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dreamjob.ma/emploi/campagne-recrutement-centrale-danone-2023"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dimajadid.com/alwadifa-maroc/35152/recrutement-centrale-danone-27-profils"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talentrecr.com/offers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.danone.com/en-global/jobs/talent-acquisition-employer-branding-manager-27434-en-us.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.danone.com/en-global/jobs/talent-employer-branding-executive-mena-24460-en-us.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.danone.com/en-global/jobs/talent-acquisition-partner-specialised-nutrition-32603-en-us.html"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Danone recrutement stage Maroc",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Danone talent acquisition Maroc",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Responsable RH",
+      "reason": "mot courant pris pour un nom (« Responsable »)",
+      "title": "rédaction des procédures RH",
+      "url": "https://www.iagora.com/work/en/jobs-and-internships/for-arabic-speakers/morocco"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Stage PFE",
+      "reason": "mot courant pris pour un nom (« Stage »)",
+      "title": "Chargé de recrutement H/F",
+      "url": "https://www.iagora.com/work/en/jobs-and-internships/for-arabic-speakers/morocco"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Responsable RH",
+      "reason": "mot courant pris pour un nom (« Responsable »)",
+      "title": "rédaction des procédures RH",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois/langue-arabe/maroc"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Stage PFE",
+      "reason": "mot courant pris pour un nom (« Stage »)",
+      "title": "Chargé de recrutement H/F",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois/langue-arabe/maroc"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Mes Offres Recommandées",
+      "reason": "mot courant pris pour un nom (« Offres »)",
+      "title": "Offres de Ressources humaines",
+      "url": "https://www.iagora.com/work/fr/offre/stage-maroc-ressources-humaines/6642288"
+     }
+    ]
+   }
+  },
   "edf power solutions|france": {
    "attempts": 0,
    "career_site": {
@@ -1829,6 +1964,125 @@
     "rejected": []
    }
   },
+  "equativ|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.equativ.com/press/equativ-hires-global-director-of-talent-acquisition",
+    "verified_at": "2026-12-20T05:05:36+00:00"
+   },
+   "checked_at": "2026-12-20T05:05:36+00:00",
+   "company": "Equativ",
+   "country": "France",
+   "last_attempt_at": "2026-12-20T05:05:36+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-10T05:05:36+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Equativ",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.equativ.com/press/equativ-hires-global-director-of-talent-acquisition",
+     "excerpt": "Antoine Mesuré , Chief Human Resources Officer at Equativ",
+     "id": "97f0bdfa439e",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Antoine Mesuré",
+     "profile_url": "https://www.linkedin.com/in/antoinemesure/?originalSubdomain=fr",
+     "source_type": "site_officiel",
+     "title": "Chief Human Resources Officer at Equativ",
+     "verified_at": "2026-12-20T05:05:36+00:00"
+    }
+   ],
+   "queries": [
+    "Equativ recrutement stage France",
+    "Equativ talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Antoine Mesuré , Chief Human Resources Officer at Equativ",
+      "name": "Antoine Mesuré",
+      "title": "Chief Human Resources Officer at Equativ",
+      "url": "https://www.equativ.com/press/equativ-hires-global-director-of-talent-acquisition"
+     }
+    ],
+    "company": "Equativ",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://la-french-tech.welcomekit.co/companies/smart-adserver"
+     },
+     {
+      "status": "ok",
+      "url": "https://interninsider.me/companies/equativ"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.lever.co/equativ/657e658b-cb5a-4539-8195-7638ee566bd5"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.growthtalent.org/entreprises/equativ"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/83147431.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.fr/nous-decouvrir/nos-actualites/articles-actualites/un-stage-un-bon-moyen-de-decouvrir-un-metier"
+     },
+     {
+      "status": "ok",
+      "url": "https://idealjob.app/early-career-jobs/paris"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://startup.jobs/generative-ai-engineer-intern-internal-automation-6-months-from-february-2027-equativ-8762226"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.equativ.com/press/equativ-hires-global-director-of-talent-acquisition"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.equativ.com/fr/presse/french-tech-120-equativ-confirme-sa-place-dans-la-promotion-2023-du-programme-la-plus-selective-depuis-sa-creation-2"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.equativ.com/fr/presse/french-tech-120-equativ-confirme-sa-place-dans-la-promotion-2023-du-programme-la-plus-selective-depuis-sa-creation"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://assets.equativ.com/documents/Equativ-DEI-Report-2023.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://thefamilyofficestack.com/people/alix-de-carne-carnavalet"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.vd-communication.fr/nomination-equans-france-directeur-talent-acquisition"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Equativ recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Equativ talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "esker|france": {
    "attempts": 0,
    "career_site": {
@@ -2032,6 +2286,129 @@
     "Expleo Group recrutement stage"
    ],
    "status": "empty"
+  },
+  "free|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-20T05:05:36+00:00",
+   "company": "Free",
+   "country": "France",
+   "last_attempt_at": "2026-12-20T05:05:36+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-10T05:05:36+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Free",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://portail.free.fr/mag-free/nouveautes/article",
+     "excerpt": "Frédérique Chémaly, Directrice des Ressources Humaines de Free",
+     "id": "2c58967c5b77",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Frédérique Chémaly",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Directrice des Ressources Humaines de Free",
+     "verified_at": "2026-12-20T05:05:36+00:00"
+    }
+   ],
+   "queries": [
+    "Free recrutement stage France",
+    "Free talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Frédérique Chémaly, Directrice des Ressources Humaines de Free",
+      "name": "Frédérique Chémaly",
+      "title": "Directrice des Ressources Humaines de Free",
+      "url": "https://portail.free.fr/mag-free/nouveautes/article"
+     }
+    ],
+    "company": "Free",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://portail.free.fr/mag-free/nouveautes/article"
+     },
+     {
+      "status": "ok",
+      "url": "https://postule.io/entreprises/free"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://travail-en-france.net/sites-d-offres-de-stage-en-france"
+     },
+     {
+      "status": "erreur réseau (ContentDecodingError)",
+      "url": "https://recrutement.iliad-free.fr/j/stage-data-scientist-paris-h-f-68ee1f26f1c790463ff5e858"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.studentjob.fr/employeurs/publier-offre"
+     },
+     {
+      "status": "ok",
+      "url": "https://meridiane.fr/blog/stage-etudiant-france-remuneration"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.synonyme-du-mot.com/les-articles/ou-trouver-un-stage-rapidement"
+     },
+     {
+      "status": "erreur réseau (ContentDecodingError)",
+      "url": "https://recrutement.iliad-free.fr/j/stage-ingenieur-ml-llm-paris-h-f-68ee1f25f1c790463ff5e857"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://offres-travail.com/emplois/talent-acquisition"
+     },
+     {
+      "status": "ok",
+      "url": "https://revenuebase.ai/companies/talent-acquisition-managers/france"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/210JJRP"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://nextraise.ai/jobs/talent-acquisition-specialist-jobs-in-france"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://offres-travail.com/emplois/talent-acquisition-recruiter"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.naukri.com/talent-acquisition-jobs-in-france"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.9am.works/jobs/talent-acquisition-rpo-f-h-ingenieurs-et-techniciens-energie-job_collective-work_cmwsf1i7hffmg01i26y6w6fgi"
+     },
+     {
+      "status": "ok",
+      "url": "https://revenuebase.ai/companies/talent-acquisition-ai-companies/france"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Free recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Free talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
   },
   "generali|france": {
    "attempts": 0,
@@ -5452,5 +5829,5 @@
    }
   }
  },
- "updated_at": "2026-12-19T17:14:45+00:00"
+ "updated_at": "2026-12-20T05:05:36+00:00"
 }
