@@ -259,6 +259,32 @@
    "valid_through": "2027-03-20T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/campagne-de-stage-assistant-category-management-pfe-2027-labelvie-y94k77yp": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "Casablanca",
+   "company": "LABEL'VIE",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Stagiaire Assistant Category Manager – PFE 2027 Vous souhaitez réaliser un stage PFE stimulant pour découvrir les enjeux du Category Management dans le secteur de la grande distribution ? Cette opportunité est faite pour vous. Dans le cadre de la campagne de recrutement de stagiaires PFE, LabelVie recherche un(e) Stagiaire Assistant Category Manager pour rejoindre ses équipes. Profil recherché Étudiant(e) en Bac+5, issu(e) d'une école de commerce ou équivalent. Spécialisation en Marketing, Commerce ou Management. Bonnes capacités d'analyse et maîtrise d'Excel. Rigueur, curiosité et esprit d'équipe. À propos de l'entreprise Fondé en 1986 par des entrepreneurs marocains, le Groupe LabelVie est le leader marocain du commerce de détail multi-formats. Il exploite des enseignes majeures telles que Carrefour, Carrefour Market, Carrefour Express, Atacadao et Supeco, avec plus de 411 magasins dans plus de 37 villes du Royaume. Coté à la Bourse de Casablanca, le Groupe figure parmi les plus grands employeurs du secteur privé au Maroc, avec plus de 10 300 collaborateurs, dont certains sont devenus actionnaires salariés. Acteur économique engagé, le Groupe déploie sa stratégie de responsabilité sociétale d'entreprise à travers des politiques dédiées en matière sociale, environnementale et de gouvernance.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Assistant Category Manager – PFE 2027",
+   "valid_through": ""
+  }
+ },
+ "https://www.postule.ma/job/campagne-de-stage-pfe-achats-2027-labelvie-d8a82ese": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "Casablanca",
+   "company": "LABEL'VIE",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Stage PFE – Achats 2027 Votre PFE commence peut-être chez LabelVie ! Dans le cadre de sa campagne de recrutement de stagiaires PFE, LabelVie recherche de jeunes talents souhaitant rejoindre sa Direction des Achats . Profil recherché Étudiant(e) en dernière année (Bac+5), en école de commerce ou équivalent. Spécialisation en Achats, Commerce ou Supply Chain. Esprit d’analyse, rigueur et bon relationnel. Curiosité, dynamisme et envie d’apprendre. À propos du Groupe LabelVie Fondé en 1986 par des entrepreneurs marocains, le Groupe LabelVie est le leader marocain du commerce de détail multi-formats. Il exploite des enseignes majeures telles que Carrefour, Carrefour Market, Carrefour Express, Atacadao et Supeco, avec plus de 411 magasins dans plus de 37 villes du Royaume. Coté à la Bourse de Casablanca, le Groupe emploie plus de 10 300 collaborateurs et déploie une stratégie de responsabilité sociétale d’entreprise dans les domaines social, environnemental et de gouvernance.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE – Achats 2027 (Direction des Achats)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/collaborateur-comptable-stage-preembauche-casablanca-synergie-experts-y1k9vzjk": {
   "lastmod": "2026-12-16",
   "posting": {
@@ -454,19 +480,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/data-engineer-orange-e2b74x14": {
-  "lastmod": "2026-12-15",
-  "posting": {
-   "city": "Salé",
-   "company": "Orange",
-   "country": "MA",
-   "date": "2026-12-15",
-   "description": "About us Join Orange Business, a network and digital integrator that understands the entire value chain of the digital world. You will collaborate with a team delivering consistent, sustainable global solutions for customers wherever they operate, within an organization of over 30,000 employees across Asia, the Americas, Africa, and Europe. About the role As a Data Engineer, you will design, develop, and maintain scalable data pipelines and architectures that support the organization's data strategy. You will enable use cases on both cloud and non-cloud data platforms, optimize data ingestion, processing, and storage jobs, and ensure data quality and security. You will also develop high-quality enablers and modules that enrich data from a data mesh model. You will work closely with cross-functional teams to implement end-to-end data solutions, automate workflows, and enable data-driven decision-making. Key responsibilities include: Developing and maintaining data pipelines for ingestion, transformation, modeling, and warehousing using Hadoop, Spark, Kafka, NiFi, and cloud platforms such as Azure, AWS, or Google Cloud. Leading the migration of data use cases from the existing on-prem Big Data platform to the Azure-based Big Data platform. Defining detailed technical specifications based on user stories. Designing strategies for data collection, processing, and visualization, ensuring optimal performance and scalability. Automating data workflows and deploying them in DevOps environments. Managing real-time streaming and batch processing modes based on use case requirements. Designing and implementing data cubes for efficient data aggregation and analysis. Developing and optimizing complex SQL queries for ETL processes, and improving data ingestion and query performance on distributed data lakes and SQL engines. Ensuring the quality, security, and compliance of data solutions. Documenting technical specifications, maintaining operational documentation, and providing technical support and troubleshooting. Staying updated with the latest Big Data and cloud technologies, and mentoring team members. Developing and maintaining data pipelines within Microsoft Fabric. Creating interactive dashboards and reports using Power BI to visualize data insights. About youProfessional skills Proven experience managing large-scale data engineering projects within Big Data ecosystems. Deep understanding of Hadoop components (HDFS, Hive, YARN, NiFi, Oozie, Kafka). Expert-level SQL, including advanced query optimization and stored procedure development. Strong Spark proficiency (Scala, Python, Java) for data processing. Extensive experience designing and implementing OLAP data cubes. Hands-on experience with Azure (Data Factory, Synapse, Power BI), AWS, or Google Cloud. Solid knowledge of data modeling and API integration. Familiarity with container orchestration tools such as Kubernetes. Ability to analyze complex data workflows, troubleshoot issues, and optimize performance. Good Linux scripting skills for automation and administration. Experience with Microsoft Fabric, including data integration, data warehousing, and data analytics. Proficiency in creating and deploying Power BI dashboards and reports, including data modeling, DAX, and data visualization. Soft skills Excellent communication in English and French, with the ability to collaborate across diverse teams. Strong analytical and problem-solving mindset, with curiosity for new technologies. Autonomous, rigorous, and well-organized, able to manage multiple priorities. Proactive and innovative, with a focus on continuous improvement. Adaptable to changing project requirements in a fast-paced environment. Strong documentation skills and a commitment to high-quality technical records. Ideal profile Track record in data engineering within complex, distributed environments. Experience working in agile teams and participating in data migration projects. Experience building end-to-end data solut",
-   "employment_type": "FULL_TIME",
-   "title": "Data Engineer – Big Data, Cloud and Microsoft Fabric",
-   "valid_through": ""
-  }
- },
  "https://www.postule.ma/job/data-scientist-aiml-english-and-french-intetics-byvkyz8u": {
   "lastmod": "2026-12-18",
   "posting": {
@@ -611,7 +624,7 @@
   }
  },
  "https://www.postule.ma/job/mlops-engineer-english-and-french-intetics-upz4aha8": {
-  "lastmod": "2026-12-18",
+  "lastmod": "2026-12-21",
   "posting": {
    "city": "",
    "company": "Intetics",
@@ -740,14 +753,14 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-t9mgodtx": {
-  "lastmod": "2026-12-18",
+ "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-hudfzmni": {
+  "lastmod": "2026-12-21",
   "posting": {
    "city": "Casablanca",
    "company": "Oracle",
    "country": "MA",
-   "date": "2026-12-18",
-   "description": "Research Assistant Internship (PFE 2027) Career level: IC0 Explore the internship program at Oracle Morocco R&D Center and work on groundbreaking technology. The program offers the opportunity to interview early for some of the world's most sought-after tech roles. Work alongside industry experts and experienced professionals, contribute to real Oracle products and services, and build practical skills. Along the way, you will connect with professionals, managers, and executives to grow your network and support your career development. Responsibilities Example activities include: GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Hiring Process Candidates must successfully complete pre-employment screening, including identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Oracle combines data, infrastructure, applications, and expertise, with AI embedded across its products and services. The company offers competitive benefits, including flexible medical, life insurance, and retirement options, along with volunteer programs. Oracle is committed to including people with disabilities at all stages of the employment process and is an Equal Employment Opportunity Employer.",
+   "date": "2026-12-21",
+   "description": "Work on groundbreaking technology through the internship program at Oracle Morocco R&D Center in Casablanca, with the opportunity to interview early for some of the world's most sought-after tech roles. What you will do Work alongside industry experts and experienced professionals, contribute to real Oracle products and services, and build practical skills. Connect with professionals, managers, and executives to grow your network and support your career development. Responsibilities Examples include: GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Hiring process Candidates must successfully complete pre-employment screening, including identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. About Oracle Join Oracle, a global leader in hardware and software innovation. Employees receive competitive benefits, including flexible medical, life insurance, and retirement options, and are encouraged to volunteer in their communities. Oracle is an Equal Employment Opportunity Employer.",
    "employment_type": "INTERN",
    "title": "Research Assistant Internship (PFE 2027) at Oracle Morocco R&D Center",
    "valid_through": ""
@@ -933,6 +946,19 @@
    "employment_type": "INTERN",
    "title": "Stage Ingénierie Automobile – Maintenance & Développement Durable (F/H)",
    "valid_through": "2027-03-15T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-pfa-observation-ou-dinitiation-bac2345-renault-group-cg6reid2": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "",
+   "company": "Renault Group",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Présentation du stage Rejoignez l’équipe de Renault Tanger Exploit pour un stage d’application ou d’observation au sein de Renault Group, acteur reconnu du secteur automobile. Ce stage vous permettra de découvrir le fonctionnement concret de l’organisation et de mettre en pratique vos connaissances théoriques dans un environnement professionnel stimulant. Missions principales Observer et participer aux activités quotidiennes du département Sous-ensemble Assister les équipes dans la réalisation de leurs tâches et projets Contribuer à l’analyse, au suivi ou à l’optimisation de processus selon le domaine Participer aux réunions et restituer vos observations et recommandations Profil recherché Étudiant(e) en industrie, fabrication mécanique, automobile, qualité, environnement, maintenance, informatique, digitalisation ou automatisme, de niveau Bac+2, Bac+3 ou Bac+5 selon le stage Curiosité, rigueur et esprit d’équipe Bonnes capacités d’analyse et de communication Maîtrise des outils bureautiques (Excel, PowerPoint, etc.) Ce que vous gagnerez Une expérience professionnelle concrète et enrichissante L’opportunité de développer vos compétences dans un cadre professionnel Une immersion dans la culture et les valeurs de Renault Maroc Informations complémentaires Durée du contrat : 5 mois Famille de métier : Manufacturing Renault Group s’engage pour un environnement de travail inclusif et l’égalité des chances.",
+   "employment_type": "INTERN",
+   "title": "Stage PFA : observation ou initiation (Bac+2 à Bac+5), Renault Tanger Exploit",
+   "valid_through": "2027-03-31T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-assistant-strategic-planner-klem-group-yxu0rw27": {
@@ -1299,6 +1325,19 @@
    "valid_through": "2027-01-16T00:26:07.671Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-controleur-de-gestion-industriel-renault-group-uubmivk9": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "",
+   "company": "Renault Group",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Stagiaire Contrôleur de Gestion Industriel Stage de 5 mois chez Renault Tanger Exploit (Renault Group). Il s'inscrit dans la famille Finance & Control. Profil recherché Bac+5 en finance, contrôle de gestion ou équivalent. Bonne maîtrise d'Excel et des outils d'analyse de données. Intérêt pour le suivi des coûts industriels et l'analyse de la performance. Rigueur, esprit d'analyse et capacité de synthèse. Motivation et envie d'évoluer dans un environnement industriel. Informations clés Durée : 5 mois Lieu : Tanger-Tétouan-Al Hoceïma, Maroc Poste sur site",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Contrôleur de Gestion Industriel (5 mois)",
+   "valid_through": "2027-03-31T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stagiaire-data-engineer-hf-a-distance-agh-data-agency-holding-sa-x1q25h9z": {
   "lastmod": "2026-12-16",
   "posting": {
@@ -1323,6 +1362,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire en création de contenu (stage de pré-embauche) – Casablanca",
    "valid_through": "2027-03-16T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-en-fiscalite-the-egis-group-983idqg7": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "Rabat",
+   "company": "Egis",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Description de l'entreprise Egis est un acteur international majeur de l’architecture, du conseil, de l’ingénierie de la construction et des services d’exploitation et de mobilité. Le groupe conçoit et exploite des infrastructures et bâtiments intelligents. Ses 20 500 employés opèrent dans plus de 100 pays. Description du poste Préparation du dossier de remboursement de TVA. Analyse et cadrage des déclarations mensuelles de TVA. Analyse et recoupement d’attestations de retenue à la source IS et TVA. Participation à la préparation des déclarations fiscales périodiques. Qualifications Formation en comptabilité, fiscalité ou finance. Bonne connaissance des principes comptables et de la fiscalité marocaine, notamment en matière de TVA. Rigueur, esprit d’analyse, sens du détail et capacité à travailler en équipe. Maîtrise des outils bureautiques (Excel, Word, etc.). Informations supplémentaires Poste basé à Rabat",
+   "employment_type": "INTERN",
+   "title": "Stagiaire en fiscalité – Rabat",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/stagiaire-en-intelligence-artificielle-generative-deepfake-synthetic-media-hf-devalgo-inc-6g3mazfz": {
@@ -1377,6 +1429,19 @@
    "valid_through": "2027-03-17T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-pfe-en-production-hf-bontaz-1k3giqbt": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "El Jadida",
+   "company": "BONTAZ",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Dans le cadre de son projet de fin d'études au sein du département Production de BONTAZ Maroc (El Jadida), le stagiaire analysera et améliorera la performance des lignes de production, en identifiant les sources de pertes et en mettant en place des solutions d'amélioration continue. Principales missions Analyser les performances des lignes à travers les indicateurs clés (TRS/OEE, productivité, taux de rebut, temps d'arrêt). Identifier et analyser les principales sources de pertes de performance. Réaliser des études terrain et observer les processus de production. Identifier les causes racines des dysfonctionnements et des pertes de productivité. Proposer et piloter des plans d'actions visant à améliorer la productivité et l'efficacité des lignes. Participer au déploiement des outils d'amélioration continue (Lean Manufacturing, 5S, Kaizen, résolution de problèmes). Mesurer les résultats des actions mises en œuvre et évaluer les gains obtenus. Formaliser les résultats et élaborer un plan de pérennisation des améliorations. Profil recherché Étudiant en dernière année d'école d'ingénieur (Génie industriel, Génie mécanique ou équivalent). Pourquoi nous rejoindre ? Rejoindre BONTAZ, c'est intégrer un groupe industriel international spécialisé dans les solutions mécatroniques pour l'industrie automobile, reconnu pour son savoir-faire technique, son expertise industrielle et sa capacité d'innovation.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire PFE en Production – Amélioration de la performance des lignes (H/F)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/stagiaire-pfe-equipe-de-developpement-successfactors-bouygues-rmp8kqnw": {
   "lastmod": "2026-12-15",
   "posting": {
@@ -1429,6 +1494,19 @@
    "valid_through": "2027-03-16T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-pfe-finance-controle-de-gestion-hf-bontaz-7uh1j43r": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "El Jadida",
+   "company": "BONTAZ",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Principales activités Dans le cadre de son projet de fin d'études au sein du département Finance de BONTAZ MAROC, le stagiaire analysera et optimisera le processus Order-to-Cash (O2C), en mettant l'accent sur la gestion des créances clients, la fiabilisation des encaissements et l'amélioration du suivi du recouvrement via l'ERP Infor LN. Principales missions Analyser le processus actuel de gestion des créances clients et identifier les axes d'amélioration. Étudier le fonctionnement du processus O2C sous ERP Infor LN, de la facturation jusqu'à l'encaissement. Analyser les retards de paiement et identifier les principales causes des créances échues. Fiabiliser le suivi des encaissements et le lettrage des comptes clients. Identifier les écarts et anomalies dans le rapprochement des règlements clients. Proposer des solutions d'amélioration et d'automatisation du suivi et du recouvrement. Automatiser le reporting financier et développer des tableaux de bord de suivi. Mettre en place des KPI : DSO, balance âgée, taux de recouvrement et encours clients. Évaluer les gains apportés par les améliorations proposées en matière de fiabilité, de délais et d'efficacité opérationnelle. Profil recherché Étudiant en dernière année d'école de commerce, spécialité Finance, Gestion ou Audit. Pourquoi nous rejoindre ? Rejoindre BONTAZ, c'est intégrer un groupe industriel international spécialisé dans les solutions mécatroniques pour l'industrie automobile, reconnu pour son savoir-faire technique, son expertise industrielle et sa capacité d'innovation.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire PFE Finance / Contrôle de gestion (H/F)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/stagiaire-pfe-finance-hf-centrale-danone-qhjf2n8t": {
   "lastmod": "2026-12-21",
   "posting": {
@@ -1468,6 +1546,19 @@
    "valid_through": "2027-03-20T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-pfe-lean-manufacturing-hf-bontaz-d6wxoat9": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "El Jadida",
+   "company": "BONTAZ",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Présentation du poste Dans le cadre de son projet de fin d'études au sein du département Lean Manufacturing de BONTAZ Maroc, le stagiaire aura pour mission d'optimiser et de standardiser les paramètres des procédés d'injection plastique grâce à la méthode DOE (Design of Experiments). L'objectif est d'améliorer la stabilité des processus, de réduire les défauts qualité et d'optimiser la performance industrielle. Principales missions Analyser les procédés d'injection existants et identifier les paramètres influençant la qualité des pièces produites. Étudier les paramètres critiques d'injection (température, pression, vitesse, temps de cycle, refroidissement, etc.). Réaliser des expérimentations selon la méthodologie DOE afin d'évaluer l'influence des différents paramètres. Analyser les résultats des essais et identifier les combinaisons optimales de réglage. Déterminer les paramètres optimaux permettant de garantir la conformité et la répétabilité du processus. Définir des standards de réglage et formaliser les fiches de paramètres d'injection par référence ou famille de produits. Collaborer avec les équipes Production, Qualité et Méthodes pour valider les paramètres retenus. Évaluer les gains obtenus en matière de réduction des rebuts, de stabilité du processus et d'amélioration de la productivité. Profil recherché Étudiant(e) en dernière année d'école d'ingénieur (génie industriel, génie mécanique, matériaux ou équivalent). Pourquoi nous rejoindre ? Rejoindre BONTAZ, c'est intégrer un groupe industriel international spécialisé dans les solutions mécatroniques pour l'industrie automobile, reconnu pour son savoir-faire technique, son expertise industrielle et sa capacité d'innovation.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire PFE Lean Manufacturing : optimisation des procédés d'injection plastique (H/F)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/stagiaire-pfe-marketing-digital-hf-aiceptional-y1283635": {
   "lastmod": "2026-12-17",
   "posting": {
@@ -1479,6 +1570,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire PFE – Marketing Digital (H/F) – Casablanca",
    "valid_through": "2027-03-16T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-pfe-qualite-processus-hf-bontaz-retym3p6": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "El Jadida",
+   "company": "BONTAZ",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Principales activités Dans le cadre de son projet de fin d'études au sein du département Qualité de BONTAZ, le stagiaire contribuera à la digitalisation des processus qualité à travers l'accompagnement du déploiement et du démarrage de la solution MES / BRIKS, afin d'améliorer le suivi, la traçabilité et le pilotage de la performance qualité en production. Principales missions Analyser les processus qualité existants et identifier les opportunités de digitalisation. Participer au démarrage et au déploiement de la solution MES / BRIKS au sein des ateliers de production. Contribuer à la digitalisation des contrôles qualité et des enregistrements de production. Participer à la définition et à la formalisation des besoins fonctionnels avec les équipes Qualité, Production et IT. Assurer le suivi de la remontée et de la fiabilité des données qualité dans le système. Identifier les éventuels dysfonctionnements et contribuer à leur résolution. Participer aux phases de tests, de validation et de mise en production des fonctionnalités. Accompagner les équipes opérationnelles dans l'adoption des nouveaux outils digitaux. Contribuer à la mise en place de tableaux de bord et d'indicateurs de suivi de la performance qualité. Profil recherché Étudiant en dernière année d'école d'ingénieur (Génie industriel, Génie informatique, Qualité ou équivalent). Pourquoi nous rejoindre ? Rejoindre BONTAZ, c'est intégrer un groupe industriel international spécialisé dans les solutions mécatroniques pour l'industrie automobile, reconnu pour son savoir-faire technique, son expertise industrielle et sa capacité d'innovation.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire PFE Qualité Processus (digitalisation MES) H/F",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/stagiaire-pfe-rh-btechnologie-9actc0wa": {
@@ -1518,6 +1622,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire PFE Supply Chain – Outil BI de pilotage des coûts d'entreposage (H/F)",
    "valid_through": "2027-03-20T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-pfe-supply-chain-process-hf-bontaz-klxvoj7m": {
+  "lastmod": "2026-12-21",
+  "posting": {
+   "city": "El Jadida",
+   "company": "BONTAZ",
+   "country": "MA",
+   "date": "2026-12-21",
+   "description": "Principales activités Dans le cadre de son projet de fin d'études au sein du département Supply Chain de BONTAZ, le stagiaire analysera les flux physiques et informationnels internes à l'usine à l'aide de la méthode Value Stream Mapping (VSM), afin d'identifier les sources de gaspillage, les dysfonctionnements et les opportunités d'amélioration. Missions principales Cartographier les flux physiques et informationnels existants (VSM – Current State). Analyser les flux internes entre les zones de stockage, les approvisionnements et les lignes de production. Identifier les gaspillages, les temps d'attente, les déplacements inutiles et les ruptures de flux. Mesurer les indicateurs de performance : temps de cycle, Lead Time, temps de valeur ajoutée et taux de rotation des stocks. Identifier les goulots d'étranglement et les causes de dysfonctionnement. Élaborer une cartographie cible (VSM – Future State) intégrant les pistes d'optimisation. Proposer et piloter des plans d'actions pour fluidifier les flux et réduire les délais internes. Évaluer les gains générés en matière de productivité, de délais et d'optimisation des ressources. Profil recherché Étudiant ingénieur en dernière année d'école d'ingénieur (Génie industriel, Supply Chain ou Logistique). Pourquoi nous rejoindre ? Rejoindre BONTAZ, c'est intégrer un groupe industriel international spécialisé dans les solutions mécatroniques pour l'industrie automobile, reconnu pour son savoir-faire technique, son expertise industrielle et sa capacité d'innovation.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire PFE Supply Chain Process (H/F)",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/stagiaire-pfe-support-fonctionnel-sirh-successfactorshraccess-bouygues-yd2xh26m": {

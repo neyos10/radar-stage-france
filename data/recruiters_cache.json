@@ -71,6 +71,105 @@
     "rejected": []
    }
   },
+  "aew|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-21T21:13:53+00:00",
+   "company": "AEW",
+   "country": "France",
+   "last_attempt_at": "2026-12-21T21:13:53+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-26T21:13:53+00:00",
+   "people": [],
+   "queries": [
+    "AEW recrutement stage France",
+    "AEW talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "AEW",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 410",
+      "url": "https://www.finwiz.fr/offres/aew-stage-6-mois-analyste-marches-immobiliers-f-h-aee27aea-ad02-4092-a481-b0be4ac928a8"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.natixis.com/job/latin-america-real-assets-and-global-trade-syndicator"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efinancialcareers.fr/emploi-France-Paris-Expert_Satisfaction_Client_et_R%C3%A9clamations_FH_-_AEW_-_CDD_6_mois.id23949474"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efinancialcareers.com/jobs-France-Paris-Fund_controller_FH_-_AEW.id23573202"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.natixis.com/job/portfolio-manager-asf-f-h"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efinancialcareers.com/jobs-France-Paris-Stage_-_6_mois_-_Chef_de_Projet_ISR_-_FH.id23844253"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.wizbii.com/company/natixis/job/stage-analyste-financier-immobilier-h-f"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.bpce.fr/job/chef-de-projets-techniques-senior-f-h-aew"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.aew.com/site-assets/documents/news/04022025-PR-AEW_ULLIS-acquisition-France_EN-Final.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://presseagence.fr/paris-immobilier-dentreprise-aew-nomme-philippe-heulin-pour-piloter-sa-strategie-en-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.aew.com/site-assets/images/AEW-Investment-Analyst-Paris-France-OCT-2018.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.costar.com/article/1923683881/near-lyon-aew-pursues-acquisitions-on-behalf-of-its-ullis-fund"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efinancialcareers.com.au/jobs-France-Paris-CFO_France_HF_-_CDD_6_mois.id23726437"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://mediaconnect.com/aew-nomme-philippe-heulin-au-poste-de-deputy-head-of-france?lang=fr"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.aew.com/news/aew-europe-promotes-thierry-locatelli-to-head-of-investments-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://wrestlepurists.com/nxt-reportedly-set-to-have-at-least-one-main-roster-talent-against-aew-grand-slam-france"
+     }
+    ],
+    "queries": [
+     {
+      "query": "AEW recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "AEW talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "allovoisins|france": {
    "attempts": 0,
    "career_site": null,
@@ -3022,6 +3121,109 @@
     ]
    }
   },
+  "heineken company|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-21T21:13:53+00:00",
+   "company": "The HEINEKEN Company",
+   "country": "France",
+   "last_attempt_at": "2026-12-21T21:13:53+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-26T21:13:53+00:00",
+   "people": [],
+   "queries": [
+    "The HEINEKEN Company recrutement stage France",
+    "The HEINEKEN Company talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "The HEINEKEN Company",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://careers.theheinekencompany.com/job/heineken-france/france/stage-marketing-et-communication-digital-bordeaux-hf"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.theheinekencompany.com/job/heineken-france/france/stage-business-analyst-cmi-fh-rueil-malmaison-92"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.theheinekencompany.com/job/heineken-france/france/stage-marketing-et-communication-digital-rennes-hf"
+     },
+     {
+      "status": "ok",
+      "url": "https://stage-etudiant.fr/entreprises/heineken-france"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.theheinekencompany.com/job/heineken-france/france/stage-assistant-category-manager-bieres-spiritueux-soft-chd-hf-rueil-0"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.theheinekencompany.com/France/job/Rueil-Stage-Pilote-de-flux-transport-HF-Rueil-Malmaison-(92)-92500/1366839333"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.theheinekencompany.com/English/HEINEKEN-France"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.theheinekencompany.com/job/heineken-france/france/stage-assistant-chef-de-marque-bieres-blondes-categorie-sans-alcool-hf"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.theheinekencompany.com/Francais/HEINEKEN-France"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobteaser.com/en/companies/heineken-entreprise/newsfeed"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.theheinekencompany.com/job/heineken-france/france/cdi-commercial-chr-fh-angers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.heinekenfrance.fr/nos-actions/heineken-france-renouvelle-son-engagement-avec-lassociation-article-1"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.theheinekencompany.com/France"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.theheinekencompany.com/France/job/Rennes-ATERNANCE-Chargé(e)-de-missions-RH-Rennes-HF-35530/1148793301"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.theheinekencompany.com/France/job/Toulouse-CDI-Commercial-S%C3%A9dentaire-HF-Portet-sur-Garonne-31120/1369255633"
+     }
+    ],
+    "queries": [
+     {
+      "query": "The HEINEKEN Company recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "The HEINEKEN Company talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Antoine Garnier",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Fondateur & conseiller en stages",
+      "url": "https://stage-etudiant.fr/entreprises/heineken-france"
+     }
+    ]
+   }
+  },
   "kersia inventing a food safe world|france": {
    "attempts": 0,
    "career_site": {
@@ -3392,109 +3594,129 @@
   },
   "mbda|france": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-12-16T21:12:14+00:00",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.mbda-systems.com/country-it/careers/italy/inizia-la-tua-carriera-mbda/il-processo-di-selezione",
+    "verified_at": "2026-12-21T21:13:53+00:00"
+   },
+   "checked_at": "2026-12-21T21:13:53+00:00",
    "company": "MBDA",
    "country": "France",
-   "last_attempt_at": "2026-12-16T21:12:14+00:00",
+   "last_attempt_at": "2026-12-21T21:13:53+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-21T21:12:14+00:00",
-   "people": [],
-   "queries": [
-    "MBDA recrutement stage France",
-    "MBDA talent acquisition France"
+   "next_check_at": "2027-01-11T21:13:53+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "MBDA",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://www.journal-aviation.com/actualites-defense-espace/mbda-nous-allons-recruter-plus-de-1-500-personnes-en-france-cette-annee-20240418.html",
+     "excerpt": "Marie-Ange Moëc, responsable du Recrutement MBDA France",
+     "id": "08efaed82dde",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Marie-Ange Moëc",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "responsable du Recrutement MBDA France",
+     "verified_at": "2026-12-21T21:13:53+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "MBDA campus recruiter",
+    "MBDA recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "high",
+      "excerpt": "Marie-Ange Moëc, responsable du Recrutement MBDA France",
+      "name": "Marie-Ange Moëc",
+      "title": "responsable du Recrutement MBDA France",
+      "url": "https://www.journal-aviation.com/actualites-defense-espace/mbda-nous-allons-recruter-plus-de-1-500-personnes-en-france-cette-annee-20240418.html"
+     }
+    ],
     "company": "MBDA",
     "country": "France",
     "pages": [
      {
-      "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/medias/mbda-france-recrute.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://mbda.gestmax.fr/search?vacsearchfront_title=stage&vacsearchfront_etudes%5B%5D=003&submit=Rechercher"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.letudiant.fr/jobsstages/stage-en-entreprise-mbda-lance-sa-nouvelle-campagne-de-recrutement.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/medias/face-crise-mbda-reste-solide-recrute-france-200-postes-cdi-emploi.html"
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://mbda.gov.in/sites/default/files/advertisementbmgf17th-december-2025.pdf"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.instagram.com/mbda_france"
+      "url": "https://mbda.gov.in/sites/default/files/rfpdevelopment-consultant2024.pdf"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://mbda.gov.in/sites/default/files/recruitment-mpower-october-2025.pdf"
      },
      {
       "status": "ok",
-      "url": "https://www.energycoaching.fr/offres-emploi-alternance-mbda"
+      "url": "https://www.mbda-systems.com/country-it/careers/italy/inizia-la-tua-carriera-mbda/il-processo-di-selezione"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://jobs.kxnet.com/jobs/procurement-undergraduate-placement-2026-stevenage-hertfordshire/2534536513-2"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://mbda.gov.in/sites/default/files/rfptorconsultantpublic-communicationaug2024.pdf"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://recruiterawards.co.uk/shortlist-2025"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://recruit.gbuinfo.com/mbda-recruitment-2025-senior-project-fellow"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/mbda-16947/metier_data-analyst.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/mbda-16947/metier_data-manager.html"
      },
      {
       "status": "ok",
-      "url": "https://www.youtube.com/watch?v=4ViLQrpgEKE"
+      "url": "https://www.journal-aviation.com/actualites-defense-espace/mbda-nous-allons-recruter-plus-de-1-500-personnes-en-france-cette-annee-20240418.html"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.stage.fr/job/11308240/apprenti-e-assistant-e-d-%C3%A9quipe-f-h"
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://prod-job.mbda.com"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.hec.edu/en/news-room/how-mbda-partners-hec-paris-executive-education-attract-nurture-and-retain-top-talent"
+      "status": "HTTP 403",
+      "url": "https://www.aerocontact.com/actualite-aeronautique-spatiale/68767-mbda-nous-allons-recruter-plus-de-1-500-personnes-en-france-cette-annee"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.mbda-systems.com/country-fr/nous-sommes-une-entreprise-en-mouvement-entretien-avec-jean-baptiste-ertle-drh-france"
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/medias/face-crise-mbda-reste-solide-recrute-france-200-postes-cdi-emploi.html"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.usine-digitale.fr/cherche-talents-numeriques/offre-emploi/offre-emploi-ergonome-et-ingenieur-facteurs-humains-f-h-o-4296193"
+      "status": "ok",
+      "url": "https://meta-defense.fr/2018/03/29/mbda-va-recruter-1-200-collaborateurs-en-2018"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-charge-des-contrats-publics-f-h-o-4192783"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-responsable-de-planification-de-production-f-h-o-4329794"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.mbda-systems.com/country-fr/careers/responsable-daffaires-simulation-et-entrainement-fh-r35919"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://lafrenchfab.usw.cloud.bpifrance.fr/entreprise/mbda-france"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.mbda-systems.com/country-fr/careers/job-vacancies"
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/mbda-16947.html"
      }
     ],
     "queries": [
      {
-      "query": "MBDA recrutement stage France",
+      "query": "MBDA campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "MBDA talent acquisition France",
+      "query": "MBDA recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": [
-     {
-      "how": "poste puis nom",
-      "name": "Assistant Recrutement",
-      "reason": "mot courant pris pour un nom (« Recrutement »)",
-      "title": "Ressources Humaines",
-      "url": "https://mbda.gestmax.fr/search?vacsearchfront_title=stage&vacsearchfront_etudes%5B%5D=003&submit=Rechercher"
-     }
-    ]
+    "rejected": []
    }
   },
   "mda|france": {
@@ -6380,5 +6602,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T05:36:50+00:00"
+ "updated_at": "2026-12-21T21:13:53+00:00"
 }
