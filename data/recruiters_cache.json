@@ -793,6 +793,169 @@
     "rejected": []
    }
   },
+  "but|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-21T05:36:50+00:00",
+   "company": "BUT",
+   "country": "France",
+   "last_attempt_at": "2026-12-21T05:36:50+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-26T05:36:50+00:00",
+   "people": [],
+   "queries": [
+    "BUT recrutement stage France",
+    "BUT talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "BUT",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.stage.fr/company/38094/but"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stage.fr/job/11170769/stage-charg%C3%A9-de-recrutement-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://recrute.but.fr/etudiants-jeunes-diplomes"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/76106490.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://stage-etudiant.fr/stage-but"
+     },
+     {
+      "status": "ok",
+      "url": "https://butrt.fr/blog/trouver-son-stage"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.wizbii.com/company/stage/job/alternance-charge-de-recrutement-h-f-3649"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://recrute.but.fr/process-recrutement"
+     },
+     {
+      "status": "ok",
+      "url": "https://conseiladmission.ma/bachelor-en-france"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.smartrecruiters.com/resources/article/strategic-talent-acquisition-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://brain-source.com/talent-acquisition-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://builtin.com/job/talent-acquisition-lead/9167936"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talantir.ai/fr/readiness/management-entrepreneurship/talent-acquisition-manager/france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://nextraise.ai/jobs/talent-acquisition-specialist-jobs-in-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://carrhure-executive-search.careers-page.com/jobs/7798fc1a-5a0a-4b21-972a-973f09117110"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.generalcatalyst.com/companies/deliveroo/jobs/43920907-talent-acquisition-specialist-france"
+     }
+    ],
+    "queries": [
+     {
+      "query": "BUT recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "BUT talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Chargé de Recrutement",
+      "reason": "mot courant pris pour un nom (« Chargé »)",
+      "title": "Talent Acquisition H/F",
+      "url": "https://www.stage.fr/job/11170769/stage-charg%C3%A9-de-recrutement-h-f"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Chargé de Recrutement",
+      "reason": "mot courant pris pour un nom (« Chargé »)",
+      "title": "Talent Acquisition H/F",
+      "url": "https://www.stage.fr/job/11170769/stage-charg%C3%A9-de-recrutement-h-f"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Chargé de Recrutement",
+      "reason": "mot courant pris pour un nom (« Chargé »)",
+      "title": "Talent Acquisition H/F",
+      "url": "https://www.stage.fr/job/11170769/stage-charg%C3%A9-de-recrutement-h-f"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Talent Acquisition",
+      "reason": "mot courant pris pour un nom (« Talent »)",
+      "title": "Chargé de Recrutement",
+      "url": "https://www.stage.fr/job/11170769/stage-charg%C3%A9-de-recrutement-h-f"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Talent Acquisition",
+      "reason": "mot courant pris pour un nom (« Talent »)",
+      "title": "Chargé de Recrutement",
+      "url": "https://www.stage.fr/job/11170769/stage-charg%C3%A9-de-recrutement-h-f"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Talent Acquisition",
+      "reason": "mot courant pris pour un nom (« Talent »)",
+      "title": "Chargé de Recrutement",
+      "url": "https://www.stage.fr/job/11170769/stage-charg%C3%A9-de-recrutement-h-f"
+     },
+     {
+      "how": "données structurées",
+      "name": "Antoine Garnier",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Fondateur & conseiller en stages",
+      "url": "https://stage-etudiant.fr/stage-but"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Why Finding Top",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition France",
+      "url": "https://brain-source.com/talent-acquisition-france"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Why Finding Top",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition France",
+      "url": "https://brain-source.com/talent-acquisition-france"
+     }
+    ]
+   }
+  },
   "canal|france": {
    "attempts": 0,
    "career_site": {
@@ -996,6 +1159,109 @@
      },
      {
       "query": "Cdiscount recrutement data",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "cea|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.cea.fr/recrutement/Pages/je-cherche/un-stage.aspx",
+    "verified_at": "2026-12-21T05:36:50+00:00"
+   },
+   "checked_at": "2026-12-21T05:36:50+00:00",
+   "company": "CEA",
+   "country": "France",
+   "last_attempt_at": "2026-12-21T05:36:50+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-26T05:36:50+00:00",
+   "people": [],
+   "queries": [
+    "CEA recrutement stage France",
+    "CEA talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "CEA",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.cea.fr/recrutement/Pages/je-cherche/un-stage.aspx"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-cdi-ingenieur-e-surete-projets-h-f_39028.aspx"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.emploi.cea.fr/accueil.aspx?LCID=1036&NoDossier=10880"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.cea.fr/recrutement/Pages/2024/Étudiants/Étudiants.aspx"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.emploi.cea.fr/job/job-stage-but-instrumentation-h-f_38859.aspx?LCID=2057"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.emploi.cea.fr/job/emploi-developpeur-euse-devops-applications-systemes-h-f_36508.aspx?LCID=2057"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.stageio.fr/entreprises/cea"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.emploi.cea.fr/Pages/Offre/detailoffre.aspx?idOffre=40021&idOrigine=502&LCID=1036&offerReference=2026-40021"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talentimpulse.cea.fr/en/le-cea-parmi-les-employeurs-preferes-des-professionnels-et-etudiants-ingenieurs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talentimpulse.cea.fr/nos-apprentis-repondent-a-vos-questions"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talentimpulse.cea.fr/en/scienceimpulse/challenges/innovate-digital-frugality-with-early-and-coarse-sensor-data-quantization"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cea.fr/recrutement/Pages/2024/Rejoignez-nous/Les-étapes-de-recrutement.aspx"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.grenoble-em.com/en/news/gem-and-the-cea-lauch-europe-s-first-emba-dedicated-to-technology-transfert"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.talenteo.fr/recrutement-cea-handicap-politique"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cea.fr/Pages/actualites/institutionnel/cap-1000-alternants.aspx"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talentimpulse.cea.fr/en/offre-emploi/acquisition-comprimee-pour-la-tomographie-par-ondes-guidees-appliquee-au-shm-de-tuyauterie-h-f"
+     }
+    ],
+    "queries": [
+     {
+      "query": "CEA recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "CEA talent acquisition France",
       "status": "8 résultats"
      }
     ],
@@ -4657,6 +4923,105 @@
    ],
    "status": "empty"
   },
+  "safran seats|france": {
+   "attempts": 1,
+   "career_site": null,
+   "checked_at": "",
+   "company": "Safran Seats",
+   "country": "France",
+   "last_attempt_at": "2026-12-21T05:36:50+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-21T17:36:50+00:00",
+   "people": [],
+   "queries": [
+    "Safran Seats recrutement stage France",
+    "Safran Seats talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "blocked",
+   "trace": {
+    "accepted": [],
+    "company": "Safran Seats",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/jobs/france/issoudun/stage-preprateur-industrialisation-pfe-fh-fh-192948"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/fr/offres/france/saint-crepin-ibouvillers/stage-gestion-competences-formations-habilitations-environnement-industriel-fh-191208"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/jobs/france/issoudun/stage-approvisionneur-approvisionneuse-fh-168686"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/cn/ti-gong/faguo/issoudun/stage-communication-ecole-industrielle-fh-190647"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/fr/offres/france/plaisir/stage-design-visualisation-fh-165434"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/jobs/france/issoudun/stagiaire-informatique-service-industrialisation-fh-168160"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/fr/offres/france/plaisir/stage-commerce-support-ventes-fh-167208"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.aerocontact.com/stage-aeronautique/stage-agent-flux_centre-val-de-loire"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/jobs/france/malakoff/talent-acquisition-business-partner-fh-191822"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/calendar/safran-seats-recruitment-evening"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/jobs/france/malakoff/stage-talent-acquisition-specialist-fh-189319"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.lanouvellerepublique.fr/issoudun/issoudun-80-postes-ouverts-a-safran-seats-france"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/jobs/france/malakoff/talent-acquisition-business-partner-fh-192021"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.aerocontact.com/emploi-aeronautique/emploi-technicien-methodes_hauts-de-france"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.safran-group.com/jobs/france/issoudun/charge-e-formation-fh-193156"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://aerocontact.com/emploi-aeronautique/cheffe-de-projet-digital-achats-fh~1071463.html"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Safran Seats recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Safran Seats talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "safran|france": {
    "attempts": 0,
    "career_site": null,
@@ -6015,5 +6380,5 @@
    }
   }
  },
- "updated_at": "2026-12-20T17:25:34+00:00"
+ "updated_at": "2026-12-21T05:36:50+00:00"
 }
