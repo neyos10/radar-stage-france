@@ -470,6 +470,109 @@
     ]
    }
   },
+  "axa|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://recrutement.axa.fr/entreprise/custom_fields.localcontracttype/stage/3441/5",
+    "verified_at": "2026-12-22T06:51:40+00:00"
+   },
+   "checked_at": "2026-12-22T06:51:40+00:00",
+   "company": "AXA",
+   "country": "France",
+   "last_attempt_at": "2026-12-22T06:51:40+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-27T06:51:40+00:00",
+   "people": [],
+   "queries": [
+    "AXA recrutement stage France",
+    "AXA talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "AXA",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-software-engineer-f-h/3441/46960679360"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/paris/stage-pmo-digital-sovereignty/3441/46594507584"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/nanterre/stagiaire-en-protection-des-donnees-f-h-stage/3441/46451546432"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/paris/stage-health-equity-analyst-and-communication-officer/3441/46484928704"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-charge-de-communication-digitale-et-marketing-client-f-h/3441/46022466688"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/entreprise/custom_fields.localcontracttype/stage/3441/5"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/marseille/charge-d-etudes-actuarielles-f-h-stage/3441/46366061184"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-data-scientist-algorithme-de-recommandation-f-h/3441/47165768896"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careers.axa.com/jobs/12688?lang=en-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/nos-offres-emploi/10135-internship-early-career-talent-acquisition-specialist"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careers.axa.com/careers-home/jobs/6186?lang=en-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/notre-faq"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careers.axa.com/careers-home/jobs/10135?lang=en-us"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://recrutement-axa-france.cdn.axa-contento-118412.eu/recrutement-axa-france/62e72ad1-3bf5-4888-b390-022d6bfe8c81_DP+-+Actuaire+R%C3%A9assurance+IARD.pdf"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careers.axa.com/jobs/6186?lang=en-US"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://jobs.axa.com/careers-home/jobs/6186?lang=fr-fr&previousLocale=fr-FR"
+     }
+    ],
+    "queries": [
+     {
+      "query": "AXA recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "AXA talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "banque centrale populaire bcp|maroc": {
    "attempts": 0,
    "career_site": null,
@@ -3592,6 +3695,113 @@
     ]
    }
   },
+  "lactalis|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-22T06:51:40+00:00",
+   "company": "Lactalis Group",
+   "country": "France",
+   "last_attempt_at": "2026-12-22T06:51:40+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-27T06:51:40+00:00",
+   "people": [],
+   "queries": [
+    "Lactalis Group recrutement stage France",
+    "Lactalis Group talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Lactalis Group",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.stageio.fr/entreprises/groupe-lactalis"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.meteojob.com/jobs/51212449"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.iagora.com/work/en/offer/internship-france-hr/5935055"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/Lactalis/11142"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/emplois/79588583.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stage.fr/job/11109170/stagiaire-ing%C3%A9nieur-qualit%C3%A9-h-f-6-mois-laval-53"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/74888405.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.meteojob.com/jobs/51902239"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.maformation.fr/actualites/le-groupe-lactalis-recrute-ses-futurs-collaborateurs-en-alternance-14565"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bilingualjobs.io/jobs/talent-acquisition-specialist-lactalis-2094c58c95d300e2"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://profiles.crustdata.com/company/lactalis-group"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.lejournaldesentreprises.com/node/2102684"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bilingualjobs.io/jobs/talent-acquisition-specialist-lactalis-ea3736222ee3dbfa"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.lactalis.com/fr/developpement-des-talents"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.lactalis.com/en/develop-our-talents"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.lactalis.com/en/le-groupe-lactalis"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Lactalis Group recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Lactalis Group talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Groupe Talents Handicap",
+      "reason": "mot courant pris pour un nom (« Groupe »)",
+      "title": "Talent Acquisition - Stage",
+      "url": "https://www.meteojob.com/jobs/51902239"
+     }
+    ]
+   }
+  },
   "mbda|france": {
    "attempts": 0,
    "career_site": {
@@ -3726,18 +3936,18 @@
     "url": "https://mda.loire-atlantique.fr/44/la-maison-des-ados-a-nantes/44/le-groupement-d-interet-public-gip/44/offres-d-emplois-et-stages/44/recrutement-accompagnant-e-social-e-ou-intervenant-e-specialise-e-pour-son-equipe-mobile/44/la-maison-des-ados-de-loire-atlantique-recrute/mda_9699",
     "verified_at": "2026-12-16T21:12:14+00:00"
    },
-   "checked_at": "2026-12-16T21:12:14+00:00",
+   "checked_at": "2026-12-22T06:51:40+00:00",
    "company": "MDA",
    "country": "France",
-   "last_attempt_at": "2026-12-16T21:12:14+00:00",
+   "last_attempt_at": "2026-12-22T06:51:40+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-21T21:12:14+00:00",
+   "next_check_at": "2026-12-27T06:51:40+00:00",
    "people": [],
    "queries": [
-    "MDA recrutement stage France",
-    "MDA talent acquisition France"
+    "MDA campus recruiter",
+    "MDA recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -3745,36 +3955,44 @@
     "country": "France",
     "pages": [
      {
-      "status": "ok",
-      "url": "https://mda.loire-atlantique.fr/44/la-maison-des-ados-a-nantes/44/le-groupement-d-interet-public-gip/44/offres-d-emplois-et-stages/44/recrutement-accompagnant-e-social-e-ou-intervenant-e-specialise-e-pour-son-equipe-mobile/44/la-maison-des-ados-de-loire-atlantique-recrute/mda_9699"
+      "status": "HTTP 429",
+      "url": "https://spacecrew.com/space-jobs/mf53diab-mda-student-talent-acquisition-coordinator"
+     },
+     {
+      "status": "pas une page HTML",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/Missile-Defense-Agency-E-mail-from-Recruiter-Oct-1-2010.pdf"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.mda.mil/careers/search_jobs.html"
      },
      {
       "status": "ok",
-      "url": "https://www.mda-electromenager.com/fr/p/recrutement"
+      "url": "https://www.mda-inc.co.jp/recruit/index.php"
      },
      {
       "status": "ok",
-      "url": "https://mda.space/fr/carrieres"
+      "url": "https://view.comms.mdausa.org?qs=82a8802956b7c92bb70a2384a00b5c8c60d5579b82c978f0d92453ad04bd8b023e10242d9592e8a7d5fee33d138e5a6a67df994ca1c662a24242989b5423fafb8afd7819861f906474b9791e7390288e"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=6131bc3b-0f0a-494d-b8c1-6f901b5821de"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupe-mda.fr/recrutement"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.mediamarktsaturn.com/job-invite/101727?locale=en_US"
      },
      {
       "status": "HTTP 403",
-      "url": "https://www.remoterocketship.com/fr/entreprise/groupe-mda/emplois/formateur-en-cybersecurite-france-teletravail"
-     },
-     {
-      "status": "ok",
-      "url": "https://mda.recruitee.com/o/agent-commercial-freelance-dans-la-formation-3"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/mda-146274.html"
      },
      {
       "status": "ok",
       "url": "https://www.xerfi.com/etudes-par-entreprise/mda-recrutement_505260265"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.facebook.com/viedecomptable/posts/d%C3%A9couvrez-nos-offres-demploi-%C3%A0-pourvoir-d%C3%A8s-maintenant-chez-mda-lien-de-loffre-c/1197354222982982"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.mbda-systems.com/country-fr/careers/job-vacancies"
      },
      {
       "status": "ok",
@@ -3782,36 +4000,47 @@
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobgether.com/offer/698598a79242569942766134-senior-talent-acquisition-partner"
+      "url": "https://groupe-mda.fr/conseil/conseil-en-recrutement-talent-management"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://mda-conseils.fr"
+      "url": "https://www.mda-electromenager.com/fr/p/recrutement"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://spacecrew.com/space-jobs/m0dii93u-mda-talent-acquisition-advisor"
+      "url": "https://www.bloomberg.com/profile/company/0641821D:FP"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://fr.ca.sercanto.com/detail/a/specialiste-intermediaire-en-acquisition-de-talents-bilingue_sainte-anne-de-bellevue_172845934"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://groupe-mda.fr/groupe"
+      "url": "https://www.pappers.fr/entreprise/mda-recrutement-505260265"
      }
     ],
     "queries": [
      {
-      "query": "MDA recrutement stage France",
+      "query": "MDA campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "MDA talent acquisition France",
+      "query": "MDA recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "poste puis nom",
+      "name": "Veronika Meier",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Recruiter",
+      "url": "https://careers.mediamarktsaturn.com/job-invite/101727?locale=en_US"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Veronika Meier",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Recruiter",
+      "url": "https://careers.mediamarktsaturn.com/job-invite/101727?locale=en_US"
+     }
+    ]
    }
   },
   "mercure it|maroc": {
@@ -6602,5 +6831,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T21:13:53+00:00"
+ "updated_at": "2026-12-22T06:51:40+00:00"
 }
