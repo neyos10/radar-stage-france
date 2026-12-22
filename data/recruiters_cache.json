@@ -1580,18 +1580,18 @@
     "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433",
     "verified_at": "2026-12-17T18:03:04+00:00"
    },
-   "checked_at": "2026-12-17T18:03:04+00:00",
+   "checked_at": "2026-12-22T19:34:08+00:00",
    "company": "CMA CGM",
    "country": "France",
-   "last_attempt_at": "2026-12-17T18:03:04+00:00",
+   "last_attempt_at": "2026-12-22T19:34:08+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-22T18:03:04+00:00",
+   "next_check_at": "2026-12-27T19:34:08+00:00",
    "people": [],
    "queries": [
-    "CMA CGM recrutement stage France",
-    "CMA CGM talent acquisition France"
+    "CMA CGM campus recruiter",
+    "CMA CGM recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -1599,73 +1599,73 @@
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 403",
-      "url": "https://offres-travail.com/emploi/internship-global-shipping-lines-intern-apprentice-h-f/apt/383324"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/emplois/85345221.html"
-     },
-     {
       "status": "ok",
-      "url": "https://bghit-nekhdem.com/cma-cgm-recrutement-france"
+      "url": "https://campus.niuqizp.com/job-vws5ZtZMZ.html"
      },
      {
       "status": "HTTP 410",
-      "url": "https://www.iagora.com/work/en/offer/internship-france-logistics/5813069"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://www.lehavre-emplois.com/emplois/73622140.html"
+      "url": "https://www.tealhq.com/job/recruiter-i_7ea1a80b2d127d5f0cc17a5b87d687aad2f33"
      },
      {
       "status": "ok",
-      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/CMA_CGM_Group/7407"
+      "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Sr_-Recruiter-TX-77001/1443458133"
      },
      {
-      "status": "HTTP 403",
+      "status": "ok",
+      "url": "https://jobs.cmacgm-group.com/content/CMA-CGM-Recruitment-Process?locale=en_GB"
+     },
+     {
+      "status": "ok",
+      "url": "https://claveprep.com/blog/cma-cgm-hiring-process-guide-2026"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://talents.studysmarter.de/companies/cma-cgm/senior-talent-acquisition-specialist-m-w-d-3465820"
+     },
+     {
+      "status": "ok",
+      "url": "https://heynatively.com/companies/cma-cgm"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.lycee-maritime-nantes.fr/cma-cgm"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobspipe.dev/hiring/cma-cgm.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://www.hellowork.com/fr-fr/entreprises/cma-cgm-8141.html"
      },
      {
-      "status": "ok",
-      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.recruit.net/job/group-talent-acquisition-specialist-jobs/C82EE71435421B66"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Courbevoie-APPRENTICESHIP-Global-Emerging-Talent-Acquisition-&-Development-professional/1383078033"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.lyoncampus.org/cma-cgm-recrutement"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Analyste-de-donn%C3%A9es/1290537101"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.facebook.com/bunkerindex/posts/cma-cgm-deepens-singapore-ties-with-talent-innovation-and-bunkering-trials-frenc/1678019560467172"
+      "url": "https://www.marseille-emplois.com/emplois/86520522.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/cma-cgm-8141/metier_talent-acquisition-manager.html"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/cma-cgm-8141/metier_data-analyst.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.repvue.com/companies/CMACGM"
+      "url": "https://www.mon-emploi-data-et-ia.fr/emplois/84649327.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.cmacgm-group.com/search?q=&sortColumn=referencedate&sortDirection=desc&startrow=50&locale=fr_FR"
      }
     ],
     "queries": [
      {
-      "query": "CMA CGM recrutement stage France",
+      "query": "CMA CGM campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "CMA CGM talent acquisition France",
+      "query": "CMA CGM recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -1675,49 +1675,42 @@
       "name": "Trainees Programs / Graduate Program",
       "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
       "title": "Early Careers Programs",
-      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
+      "url": "https://jobs.cmacgm-group.com/content/CMA-CGM-Recruitment-Process?locale=en_GB"
      },
      {
       "how": "bloc HTML",
       "name": "Trainees Programs / Graduate Program",
       "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
       "title": "Early Careers Programs",
-      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
+      "url": "https://jobs.cmacgm-group.com/content/CMA-CGM-Recruitment-Process?locale=en_GB"
      },
      {
       "how": "bloc HTML",
       "name": "Trainees Programs / Graduate Program",
       "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
       "title": "Early Careers Programs",
-      "url": "https://jobs.cmacgm-group.com/job/Marseille-Stage-Stagiaire-Fleet-Officer/1446401433"
+      "url": "https://jobs.cmacgm-group.com/content/CMA-CGM-Recruitment-Process?locale=en_GB"
      },
      {
       "how": "données structurées",
-      "name": "Alexandre Descamps",
+      "name": "Manibabu Pippalla",
       "reason": "aucune fonction RH, recrutement ou data",
-      "title": "RÃ©dacteur en chef",
-      "url": "https://www.lyoncampus.org/cma-cgm-recrutement"
+      "title": "Co-Founder & CTO",
+      "url": "https://claveprep.com/blog/cma-cgm-hiring-process-guide-2026"
      },
      {
-      "how": "bloc HTML",
-      "name": "Trainees Programs / Graduate Program",
-      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
-      "title": "Early Careers Programs",
-      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
+      "how": "données structurées",
+      "name": "Ramya Balendiran",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CEO",
+      "url": "https://claveprep.com/blog/cma-cgm-hiring-process-guide-2026"
      },
      {
-      "how": "bloc HTML",
-      "name": "Trainees Programs / Graduate Program",
-      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
-      "title": "Early Careers Programs",
-      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Trainees Programs / Graduate Program",
-      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
-      "title": "Early Careers Programs",
-      "url": "https://jobs.cmacgm-group.com/job/Norfolk-Va-Talent-Acquisition-Business-Partner-VA-23501/1243828901"
+      "how": "données structurées",
+      "name": "Evin John",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Founder",
+      "url": "https://heynatively.com/companies/cma-cgm"
      }
     ]
    }
@@ -4656,6 +4649,101 @@
     ]
    }
   },
+  "outsight|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-22T19:34:08+00:00",
+   "company": "Outsight",
+   "country": "France",
+   "last_attempt_at": "2026-12-22T19:34:08+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-27T19:34:08+00:00",
+   "people": [],
+   "queries": [
+    "Outsight recrutement stage France",
+    "Outsight talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Outsight",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.landed.jobs/companies/outsight"
+     },
+     {
+      "status": "ok",
+      "url": "https://devjobsscanner.com/company/outsight"
+     },
+     {
+      "status": "ok",
+      "url": "https://okkojobs.com/engineering-jobs"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.tamtam.ai/c/outsight"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.outsight.nl/over-ons/vacatures/content-marketing-stagiaire"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://meetfrank.com/jobs/outsight/unity-software-engineer-2"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://startupmap.one/jobs/outsight_fr"
+     },
+     {
+      "status": "ok",
+      "url": "https://sleephire.dev/tech-jobs/france/paris"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.outsight.ai/insights/dibotics-becomes-outsight"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.clustor.app/entreprises/outsight-845115963"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://research.crustdata.com/company/outsight"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.lever.co/outsight/552e966a-4382-45e9-8928-ed86f70724ed"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://insights.outsight.ai/outsight-partners-with-nus-university"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://6figr.com/company/outsight"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.zeliq.com/company/france/technology-information-and-media/software-development/outsight"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Outsight recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Outsight talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "piscines magiline|france": {
    "attempts": 0,
    "career_site": {
@@ -5183,6 +5271,105 @@
      },
      {
       "query": "Réseau de Transport d'Électricité talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "rocher|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Corporate-Finance-HFX-GROUPE-ROCHER/1379364133",
+    "verified_at": "2026-12-22T19:34:08+00:00"
+   },
+   "checked_at": "2026-12-22T19:34:08+00:00",
+   "company": "Groupe Rocher",
+   "country": "France",
+   "last_attempt_at": "2026-12-22T19:34:08+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-27T19:34:08+00:00",
+   "people": [],
+   "queries": [
+    "Groupe Rocher recrutement stage France",
+    "Groupe Rocher talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Groupe Rocher",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 410",
+      "url": "https://www.iagora.com/work/fr/offre/stage-france-culture/6021710"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Corporate-Finance-HFX-GROUPE-ROCHER/1379364133"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com/job/Rieux-Stage-Performance-industrielle-&-Ordonnancement-(HFX)-Groupe-Rocher/1374681433"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com/job/La-Gacilly-Stage-Charg%C3%A9-de-missions-RH-(HFX)-Groupe-Rocher/1393977133"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Assistant-commercial-MEA-HFX-YVES-ROCHER/1393292233"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Assistant_e-E-retail-&-Marketplaces-HFX-DR-PIERRE-RICAUD/1381234233"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Assistant_e-Chef-de-projet-BtoB-HFX-DR-PIERRE-RICAUD/1381234233"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/Yves_Rocher/10419"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.groupe-rocher.com/go/Specialized-Comestic-Brands/4035301"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cleverconnect.com/fr/success-stories/petit-bateau-40-postes-mois-1-recruteur-entretien-video-differe"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.fashionjobs.com/entreprise/yves-rocher,158112,84456.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Alternance-%E2%80%AF-Assistant_e-Trafic-Manager-&-Acquisition-Digitale-France-HFX-DR-PIERRE-RICAUD/1384113333"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.groupe-rocher.com/job/La-Gacilly-Alternance-Ergonome-(HFX)-Groupe-Rocher/1388174833"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.tamtam.ai/c/groupe-rocher"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.groupe-rocher.com/metiers/ressources-humaines"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Groupe Rocher recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Groupe Rocher talent acquisition France",
       "status": "8 résultats"
      }
     ],
@@ -6831,5 +7018,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T06:51:40+00:00"
+ "updated_at": "2026-12-22T19:34:08+00:00"
 }
