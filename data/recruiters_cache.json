@@ -1477,96 +1477,142 @@
     "url": "https://cerfrance-recrutement.fr/etudiant",
     "verified_at": "2026-12-17T18:03:04+00:00"
    },
-   "checked_at": "2026-12-17T18:03:04+00:00",
+   "checked_at": "2026-12-23T06:06:41+00:00",
    "company": "CERFRANCE",
    "country": "France",
-   "last_attempt_at": "2026-12-17T18:03:04+00:00",
+   "last_attempt_at": "2026-12-23T06:06:41+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-22T18:03:04+00:00",
-   "people": [],
-   "queries": [
-    "CERFRANCE recrutement stage France",
-    "CERFRANCE talent acquisition France"
+   "next_check_at": "2027-01-13T06:06:41+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "CERFRANCE",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://gazette-du-midi.fr/au-sommaire/entreprises/les-cerfrance-d-occitanie-prevoient-250-recrutements-en-2023",
+     "excerpt": "Laure Serrano, responsable RH",
+     "id": "748ed374d66a",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Laure Serrano",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "responsable RH",
+     "verified_at": "2026-12-23T06:06:41+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "CERFRANCE",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://gazette-du-midi.fr/au-sommaire/entreprises/les-cerfrance-d-occitanie-prevoient-250-recrutements-en-2023",
+     "excerpt": "Alexandra Floutard, assistante RH au Cerfrance Garonne et Tarn",
+     "id": "300e60aa120e",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Alexandra Floutard",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "assistante RH au Cerfrance Garonne et Tarn",
+     "verified_at": "2026-12-23T06:06:41+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "CERFRANCE campus recruiter",
+    "CERFRANCE recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Laure Serrano, responsable RH",
+      "name": "Laure Serrano",
+      "title": "responsable RH",
+      "url": "https://gazette-du-midi.fr/au-sommaire/entreprises/les-cerfrance-d-occitanie-prevoient-250-recrutements-en-2023"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Alexandra Floutard, assistante RH au Cerfrance Garonne et Tarn",
+      "name": "Alexandra Floutard",
+      "title": "assistante RH au Cerfrance Garonne et Tarn",
+      "url": "https://gazette-du-midi.fr/au-sommaire/entreprises/les-cerfrance-d-occitanie-prevoient-250-recrutements-en-2023"
+     }
+    ],
     "company": "CERFRANCE",
     "country": "France",
     "pages": [
+     {
+      "status": "ok",
+      "url": "https://cerfrance-recrutement.fr/qui-sommes-nous/ecole-broceliande"
+     },
      {
       "status": "ok",
       "url": "https://cerfrance-recrutement.fr/etudiant"
      },
      {
       "status": "ok",
-      "url": "https://alliance-centre.cerfrance.fr/recrutement/offre-emploi/stagiaire-charge-e-d-etude-marketing-h-f"
+      "url": "https://cerfrance-champagne-nord-est-idf.nous-recrutons.fr"
      },
      {
       "status": "ok",
-      "url": "https://cerfrancego.nous-recrutons.fr"
-     },
-     {
-      "status": "ok",
-      "url": "https://cerfrance-recrutement.fr/offres"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.stage.fr/jobs?state=HAUTS-DE-FRANCE&country=France&company=CERFRANCE+PICARDIE+NORD+DE+SEINE"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.stage.fr/jobs?q=apprentissage&state=Hauts-de-France&company=CERFRANCE+PICARDIE+NORD+DE+SEINE"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.rennes-emplois.com/emplois/86059267.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.stage.fr/jobs?city=Venette&state=Hauts-de-France&company=CERFRANCE+PICARDIE+NORD+DE+SEINE"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://hautes-pyrenees.cerfrance.fr/pages/recrutement"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://63-horizon.cerfrance.fr/recrutement"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://mayenne-sarthe.cerfrance.fr/expertises/conseil-rh-et-management"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.nomado24.de/en/remote-jobs/job/internship-talent-acquisition-mfx-cd56d86da6"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.cerfrance.fr/recrutement"
-     },
-     {
-      "status": "non lue (plafond de pages)",
       "url": "https://cerfrance-gt.nous-recrutons.fr"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://taleez.com/w/temoignages-clients/cerfrance-bfc-2"
+      "status": "ok",
+      "url": "https://gazette-du-midi.fr/au-sommaire/entreprises/les-cerfrance-d-occitanie-prevoient-250-recrutements-en-2023"
+     },
+     {
+      "status": "ok",
+      "url": "https://cerfrance-recrutement.fr"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://cerfrance-champagne-nord-est-idf.nous-recrutons.fr"
+      "url": "https://region-occitanie.cerfrance.fr/upload/files/document/6310724f47e8b5.46786388_58c7f458d28f7_cp_congres_cerfrance.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://val-de-loire.cerfrance.fr/pages/faites-decoller-votre-carriere-au-cerfrance-val-de-loire"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cerfrance.fr/recrutement?z=Is%C3%A8re+%2838%29"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cerfrance.fr/espace-recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cerfrance-recrutement.fr/processus-de-recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cerfrance-recrutement.fr/confirme-et-senior"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cotes-darmor.cerfrance.fr/recrutement/offre-emploi/alternant-e-vie-associative-h-f"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cerfrancevaldeloire.nous-recrutons.fr/rgpd"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cerfrance-recrutement.fr/jeune-diplome"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cerfrance-recrutement.fr/integration-nouveaux-collaborateurs"
      }
     ],
     "queries": [
      {
-      "query": "CERFRANCE recrutement stage France",
+      "query": "CERFRANCE campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "CERFRANCE talent acquisition France",
+      "query": "CERFRANCE recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -3327,18 +3373,18 @@
     "url": "https://jobs.kersia-group.com/en",
     "verified_at": "2026-12-17T06:02:15+00:00"
    },
-   "checked_at": "2026-12-17T06:02:15+00:00",
+   "checked_at": "2026-12-23T06:06:41+00:00",
    "company": "Kersia, inventing a food safe world",
    "country": "France",
-   "last_attempt_at": "2026-12-17T06:02:15+00:00",
+   "last_attempt_at": "2026-12-23T06:06:41+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-22T06:02:15+00:00",
+   "next_check_at": "2026-12-28T06:06:41+00:00",
    "people": [],
    "queries": [
-    "Kersia, inventing a food safe world recrutement stage France",
-    "Kersia, inventing a food safe world talent acquisition France"
+    "Kersia, inventing a food safe world campus recruiter",
+    "Kersia, inventing a food safe world recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -3347,68 +3393,101 @@
     "pages": [
      {
       "status": "ok",
+      "url": "https://jobs.kersia-group.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://talents.vaia.com/companies/kersia-inventing-a-food-safe-world/graphic-designer-123042537"
+     },
+     {
+      "status": "ok",
       "url": "https://talents.studysmarter.fr/companies/kersia-inventing-a-food-safe-world/cdi-ingenieur-rd-nutrition-animale-h-f-347392"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.xing.com/profile/Anna_Hellfeuer"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.xing.com/profile/Bernhard_Pfister3"
+     },
+     {
+      "status": "délai dépassé",
+      "url": "https://www.foodanddrinktechnology.com/topic/food-safety/feed"
+     },
+     {
+      "status": "délai dépassé",
+      "url": "https://www.foodanddrinktechnology.com?p=64787"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.xing.com/profile/EvaMaria_Kahle"
      },
      {
       "status": "ok",
       "url": "https://www.tamtam.ai/c/kersia-inventing-a-food-safe-world"
      },
      {
-      "status": "ok",
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.youtube.com/watch?v=JbC2fQ5N8UA"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://data-surfer.com/company/hypred-becomes-kersia-2477151"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://www.jobs.ca/kersia-inventing-a-food-safe-world"
      },
      {
-      "status": "ok",
-      "url": "https://jobs.kersia-group.com/en"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.kersia-group.com/careers"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/kersia-7613.html"
+      "status": "non lue (plafond de pages)",
+      "url": "https://leadiq.com/c/kersia-inventing-a-food-safe-world/5d639b80408f0cc3d9e77bf2/employee-directory"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://leadiq.com/c/kersia-inventing-a-food-safe-world/5d639b80408f0cc3d9e77bf2/employee-directory?page=4"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://leadiq.com/c/kersia-inventing-a-food-safe-world/5d639b80408f0cc3d9e77bf2/email-format"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://fr.trabajo.org/offre-2958-286b33a8ba797a1e042e673178f7c125"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://fr.trabajo.org/offre-2260-286b33a8ba797a1e042e673178f7c125"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://leadiq.com/c/kersia-inventing-a-food-safe-world/5d639b80408f0cc3d9e77bf2"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.ziprecruiter.com/Jobs/Sk-Food-Group/-in-Columbus,OH"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://worldsafetyday.kersia-group.com"
+      "url": "https://www.clodura.ai/directory/company/kersia-inventing-a-food-safe-world"
      }
     ],
     "queries": [
      {
-      "query": "Kersia, inventing a food safe world recrutement stage France",
+      "query": "Kersia, inventing a food safe world campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Kersia, inventing a food safe world talent acquisition France",
+      "query": "Kersia, inventing a food safe world recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Remote Jobs",
+      "reason": "mot courant pris pour un nom (« Jobs »)",
+      "title": "Envelope Stuffer ($13-$19/HR)",
+      "url": "https://talents.vaia.com/companies/kersia-inventing-a-food-safe-world/graphic-designer-123042537"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Envelope Stuffer",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "$13-$19/HR",
+      "url": "https://talents.vaia.com/companies/kersia-inventing-a-food-safe-world/graphic-designer-123042537"
+     },
+     {
+      "how": "données structurées",
+      "name": "Anna Hellfeuer",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Customer Service Representative",
+      "url": "https://www.xing.com/profile/Anna_Hellfeuer"
+     },
+     {
+      "how": "données structurées",
+      "name": "Dr. Bernhard Pfister",
+      "reason": "nom partiel (initiale)",
+      "title": "Werksleiter",
+      "url": "https://www.xing.com/profile/Bernhard_Pfister3"
+     }
+    ]
    }
   },
   "kersia|france": {
@@ -6545,6 +6624,93 @@
     ]
    }
   },
+  "stmicroelectronics|maroc": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-23T06:06:41+00:00",
+   "company": "STMicroelectronics",
+   "country": "Maroc",
+   "last_attempt_at": "2026-12-23T06:06:41+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-28T06:06:41+00:00",
+   "people": [],
+   "queries": [
+    "STMicroelectronics recrutement stage Maroc",
+    "STMicroelectronics talent acquisition Maroc"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "STMicroelectronics",
+    "country": "Maroc",
+    "pages": [
+     {
+      "status": "HTTP 404",
+      "url": "https://www.iagora.com/work/fr/offre/stage-maroc-ingenierie/6231159"
+     },
+     {
+      "status": "ok",
+      "url": "https://pfedaba.ma/stages/stagiaire-industrial-engineering-ref-12545-stmicroelectronics-casablanca-c9fa04a6"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DaNts_RiQm0"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stagiaires.ma/entreprises/1421732-st-microelectronics-stage-emploi"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DbDyY5sCO1b"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DYxC8TnD_WR"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.challenge.ma/stmicroelectronics-va-recruter-des-centaines-de-personnes-au-maroc-en-2023-254815"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stagiaires.ma/entreprises/stmicroelectronics-stage-emploi"
+     },
+     {
+      "status": "ok",
+      "url": "https://joblia.ma/entreprises/stmicroelectronics-maroc"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/stmicroelectronics-recrute"
+     },
+     {
+      "status": "ok",
+      "url": "https://joblia.ma/offres-emploi/stmicroelectronics-recrute-13-profils-en-production-maintenance-ingenierie-ia-et-finance-a-bouskoura"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://connections.ma/poste/chargee-de-recrutement-talent-acquisition"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.facebook.com/dreamjobofficiel/posts/stmicroelectronics-recrute-des-op%C3%A9rateurs-de-production-pour-son-site-industriel/1454138613414487"
+     }
+    ],
+    "queries": [
+     {
+      "query": "STMicroelectronics recrutement stage Maroc",
+      "status": "8 résultats"
+     },
+     {
+      "query": "STMicroelectronics talent acquisition Maroc",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "talents handicap|france": {
    "attempts": 0,
    "career_site": null,
@@ -7018,5 +7184,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T19:34:08+00:00"
+ "updated_at": "2026-12-23T06:06:41+00:00"
 }
