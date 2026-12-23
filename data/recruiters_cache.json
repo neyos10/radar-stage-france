@@ -173,18 +173,18 @@
   "allovoisins|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-18T18:00:45+00:00",
+   "checked_at": "2026-12-23T19:16:09+00:00",
    "company": "AlloVoisins",
    "country": "France",
-   "last_attempt_at": "2026-12-18T18:00:45+00:00",
+   "last_attempt_at": "2026-12-23T19:16:09+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-23T18:00:45+00:00",
+   "next_check_at": "2026-12-28T19:16:09+00:00",
    "people": [],
    "queries": [
-    "AlloVoisins recrutement stage France",
-    "AlloVoisins talent acquisition France"
+    "AlloVoisins campus recruiter",
+    "AlloVoisins recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -192,69 +192,73 @@
     "country": "France",
     "pages": [
      {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.ziprecruiter.com/Jobs/Data-Scientist-Ai-Ml/-in-Fairfield,OH"
-     },
-     {
       "status": "ok",
-      "url": "https://www.allovoisins.com/v/secretariat/rueil-malmaison"
+      "url": "https://www.zeliq.com/company/france/technology-information-and-media/computer-networking-products/allovoisins"
      },
      {
       "status": "ok",
       "url": "https://gust.com/companies/allovoisin"
      },
      {
+      "status": "HTTP 404",
+      "url": "https://www.allavoine.com/recrutement"
+     },
+     {
       "status": "ok",
+      "url": "https://www.allovoisins.com/v/cours-de-francais/vitry-sur-seine"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.allovoisins.com/v/secretariat/courbevoie"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.allovoisins.com/v/secretariat/le-port-marly"
+     },
+     {
+      "status": "ok",
+      "url": "https://kanteen.fr/allovoisins-la-plateforme-de-services-collaborative-a-connaitre"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://akta.pro/company-profiles/00036ex/allovoisins"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://www.allovoisins.com/p/nathaliec-40"
      },
      {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://tracxn.com/d/accelerator-incubator/startinpost/__SKVNC133L1mftLFpp8NTGL7Ky2_srPFhSPwONIVtnYE"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.allovoisins.com/v/si/apprentissage-de-la-lecture/paris-18e-arrondissement"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.zeliq.com/company/france/technology-information-and-media/computer-networking-products/allovoisins"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.allovoisins.com/v/soutien-scolaire/paris-16e-arrondissement"
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.allovoisins.com/p/anhminhfourcy"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/numerique-allovoisins-muscle-son-offre-pour-les-professionnels-891296f9-ab46-4dcd-b124-f3c1275c436c"
+      "url": "https://www.allovoisins.com/v/secretariat/villeneuve-la-garenne"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.allovoisins.com/article/861-nos-membres-ont-du-talent-%E2%9C%A8"
+      "url": "https://www.allovoisins.com/v/garde-chien/clichy/page/2"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.allovoisins.com/article/1023-nos-membres-ont-du-talent%F0%9F%8E%84"
+      "url": "https://www.allovoisins.com/v/secretariat/nanterre"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.allovoisins.com/p/talenttueuze"
+      "url": "https://www.allovoisins.com/v/secretariat/rueil-malmaison"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://monimmeuble.com/actualite/allovoisins-prestations-de-services-et-location-de-materiel"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://people.equilar.com/bio/org/allovoisins/5564167"
+      "url": "https://www.allovoisins.com/v/secretariat/epinay-sur-seine"
      }
     ],
     "queries": [
      {
-      "query": "AlloVoisins recrutement stage France",
+      "query": "AlloVoisins campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "AlloVoisins talent acquisition France",
+      "query": "AlloVoisins recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -2552,6 +2556,166 @@
      }
     ],
     "rejected": []
+   }
+  },
+  "equans|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-23T19:16:09+00:00",
+   "company": "Equans France",
+   "country": "France",
+   "last_attempt_at": "2026-12-23T19:16:09+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-13T19:16:09+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Equans France",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.vd-communication.fr/nomination-equans-france-directeur-talent-acquisition",
+     "excerpt": "Carol Denoyer, DESS Ressources humaines – Université de Lyon",
+     "id": "e66b67606bdd",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Carol Denoyer",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "DESS Ressources humaines – Université de Lyon",
+     "verified_at": "2026-12-23T19:16:09+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Equans France",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.francetravail.org/accueil/actualites/2023/equans-fait-face-a-un-enjeu-de-recrutement-et-de-fidelisation-tres-fort.html?type=article",
+     "excerpt": "Stéphane Vallée, Directeur des ressources humaines du groupe qui recrute en France 6 000 person",
+     "id": "93b82a3fd464",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Stéphane Vallée",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Directeur des ressources humaines du groupe qui recrute en France 6 000 person",
+     "verified_at": "2026-12-23T19:16:09+00:00"
+    }
+   ],
+   "queries": [
+    "Equans France recrutement stage France",
+    "Equans France talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Carol Denoyer, DESS Ressources humaines – Université de Lyon",
+      "name": "Carol Denoyer",
+      "title": "DESS Ressources humaines – Université de Lyon",
+      "url": "https://www.vd-communication.fr/nomination-equans-france-directeur-talent-acquisition"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Stéphane Vallée, Directeur des ressources humaines du groupe qui recrute en France 6 000 person",
+      "name": "Stéphane Vallée",
+      "title": "Directeur des ressources humaines du groupe qui recrute en France 6 000 person",
+      "url": "https://www.francetravail.org/accueil/actualites/2023/equans-fait-face-a-un-enjeu-de-recrutement-et-de-fidelisation-tres-fort.html?type=article"
+     }
+    ],
+    "company": "Equans France",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.fr/nous-decouvrir/nos-actualites/articles-actualites/un-stage-un-bon-moyen-de-decouvrir-un-metier"
+     },
+     {
+      "status": "ok",
+      "url": "https://emploi.sudouest.fr/offre/i_f93cb48ad8ff974ff8e448f7ee7a71fd"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.fr/jobs/93330-stage-assistante-responsable-daffaires-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/emplois/75257203.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.com/jobs/85300-stagiaire-ingenieur-travaux-stage-de-6-mois-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/86325857.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/equans/job-offers"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/81052405.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "http://www.equans.com/career/young-talent"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.fr/en/about-us/news/news-articles/esigelec-equans-partnership"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.vd-communication.fr/nomination-equans-france-directeur-talent-acquisition"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.fr/en/discover-us/news-media-press-releases/press-releases/equans-france-and-icam-sign-partnership-train"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.com/jobs/90796-assistant-ingenieur-detudes-cvc-f-h-en-stage"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/medias/raisons-rejoins-equans-france-services-ingenierie.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.francetravail.org/accueil/actualites/2023/equans-fait-face-a-un-enjeu-de-recrutement-et-de-fidelisation-tres-fort.html?type=article"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.equans.com/jobs/92381-frigoriste-h-f"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Equans France recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Equans France talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Nomination Equans France",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Directeur Talent Acquisition",
+      "url": "https://www.vd-communication.fr/nomination-equans-france-directeur-talent-acquisition"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Université de Lyon",
+      "reason": "mot courant pris pour un nom (« Université »)",
+      "title": "Ressources humaines",
+      "url": "https://www.vd-communication.fr/nomination-equans-france-directeur-talent-acquisition"
+     }
+    ]
    }
   },
   "equativ|france": {
@@ -6924,18 +7088,18 @@
     "url": "https://umusiccareers.com/france",
     "verified_at": "2026-12-05T20:39:48+00:00"
    },
-   "checked_at": "2026-12-05T20:39:48+00:00",
+   "checked_at": "2026-12-23T19:16:09+00:00",
    "company": "Universal Music France",
    "country": "France",
-   "last_attempt_at": "2026-12-05T20:39:48+00:00",
+   "last_attempt_at": "2026-12-23T19:16:09+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-10T20:39:48+00:00",
+   "next_check_at": "2026-12-28T19:16:09+00:00",
    "people": [],
    "queries": [
-    "Universal Music France recrutement stage France",
-    "Universal Music France talent acquisition France"
+    "Universal Music France campus recruiter",
+    "Universal Music France recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -6944,72 +7108,60 @@
     "pages": [
      {
       "status": "ok",
-      "url": "https://www.universalmusic.fr/contact"
+      "url": "https://umusic.wd5.myworkdayjobs.com/en-US/UMGFRA/job/ALTERNANCE---ASSISTANTES-MARKETING-DIGITAL---LABELS---F-H_UMG-26222"
      },
      {
-      "status": "HTTP 403",
-      "url": "https://fr.jooble.org/emploi-universal-music"
+      "status": "ok",
+      "url": "https://www.growthtalent.org/entreprises/universal-music-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.umusiccareers.com/france"
+     },
+     {
+      "status": "ok",
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/recruteurs_lba/41494518800053/directeur-directrice-artistique-spectacle?romes=L1305&radius=30&job_name=Directeur+%2F+Directrice+artistique+spectacle&activeItems=lba%253A41494518800053"
+     },
+     {
+      "status": "ok",
+      "url": "https://musicinafrica.net/fr/magazine/avis-de-recrutement-stagiaire-service-promotion-chez-universal-music-france"
      },
      {
       "status": "ok",
       "url": "https://www.jobijoba.com/fr/emploi/Universal+Music/Paris"
      },
      {
-      "status": "HTTP 429",
-      "url": "https://umusic.wd5.myworkdayjobs.com/UMGFRA"
-     },
-     {
-      "status": "ok",
-      "url": "https://umusiccareers.com/france"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.universalmusic.com/careers"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.sonymusic.fr/nous-rejoindre"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.wmg.com/careers"
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.wizbii.com/company/universal-music-france/job/assistant-rh-h-f-contrat-d-alternance"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://bebee.com/gb/jobs/talent-acquisition-test-uk-universal-music-france-london--techmap_gb_639528686361248081"
+      "url": "https://fr.jooble.org/emploi-universal-music"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.umusiccareers.com"
+      "url": "https://musicinafrica.net/tags/universal-music-france-0"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://variety.com/2026/music/news/universal-music-libby-bush-global-brands-1236878574"
+      "url": "https://www.jobijoba.com/fr/emploi/Universal+Music"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.recordoftheday.com/news-and-press/universal-music-france-and-binetou-sylla-founder-of-leading-independent-label-wr-wr-music-partner-to-lead-def-jam-africa-across-french-speaking-africa"
+      "url": "https://jobbridge.io/blog/salary-guide/Universal-Music-Group/france"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://en.wikipedia.org/wiki/Universal_Music_Group"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.universalmusic.com/contact-us"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.universalmusic.com/about"
+      "url": "https://www.the-inroad.com/companies/universal-music-group"
      }
     ],
     "queries": [
      {
-      "query": "Universal Music France recrutement stage France",
+      "query": "Universal Music France campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Universal Music France talent acquisition France",
+      "query": "Universal Music France recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -7184,5 +7336,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T06:06:41+00:00"
+ "updated_at": "2026-12-23T19:16:09+00:00"
 }
