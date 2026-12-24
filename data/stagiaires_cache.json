@@ -1,17 +1,4 @@
 {
- "https://www.stagiaires.ma/stage-emploi-maroc/8860-technicien-developpeur-front-end-react-js-typescript": {
-  "lastmod": "2026-12-17T03:32:40+00:00",
-  "posting": {
-   "city": "Béni Mellal",
-   "company": "Groupe OCP",
-   "country": "MA",
-   "date": "2026-12-17T03:32:40.366Z",
-   "description": "Groupe OCP recrute un Technicien Développeur Front-End à Bani Mallal. Vous développerez des interfaces web avec React.js et TypeScript, intégrerez des API REST/GraphQL et rédigerez des tests unitaires (Jest). Vous évoluerez dans un environnement agile, collaboratif et stimulant, au sein d'une équipe jeune et dynamique. Avantages : télétravail partiel, mutuelle, tickets restaurant, équipement fourni et formation continue. Poste sur site. Candidature via la plateforme Stagiaires.ma. Missions et responsabilités principales Développement d'interfaces web modernes avec React.js et TypeScript Intégration d'API REST et GraphQL Rédaction et maintenance de tests unitaires (Jest) Participation aux revues de code et au versioning (Git / CI-CD) Compétences techniques requises React.js / TypeScript HTML5 / CSS3 / Sass REST APIs / GraphQL Tests unitaires (Jest) Git / CI-CD Environnement de travail et équipe Environnement agile et collaboratif Projets innovants et stimulants Culture d'apprentissage continu Équipe jeune et dynamique Avantages et perspectives d'évolution Télétravail partiel / flexible Mutuelle entreprise Tickets restaurant Équipement fourni Formation continue Type de poste : Sur site — Ville : Bani Mallal — Entreprise : Groupe OCP",
-   "employment_type": "FULL_TIME",
-   "title": "Technicien Développeur Front-End (React.js / TypeScript)",
-   "valid_through": "2027-01-16T03:32:40.366Z"
-  }
- },
  "https://www.stagiaires.ma/stage-emploi-maroc/8862-stage-a-mi-temps-assistante-mode": {
   "lastmod": "2026-12-17T07:04:20+00:00",
   "posting": {
@@ -1388,6 +1375,19 @@
    "employment_type": "INTERN",
    "title": "Brand Performance Intern - PFE",
    "valid_through": "2027-01-22T07:08:00.952Z"
+  }
+ },
+ "https://www.stagiaires.ma/stage-emploi-maroc/9020-stagiaire-comptable-h-f": {
+  "lastmod": "2026-12-23T07:08:18+00:00",
+  "posting": {
+   "city": "Rabat",
+   "company": "Asafar Conseil",
+   "country": "MA",
+   "date": "2026-12-23T07:08:18.118Z",
+   "description": "Cabinet de comptabilité agréé à Rabat recherche un stagiaire comptable (Bac+2 en économie ou comptabilité). Missions : enregistrement des opérations comptables, préparation et dépôt des déclarations fiscales et sociales, établissement des états de synthèse, veille réglementaire et édition des paies. Maîtrise du français et de Microsoft Office requise. Poste en présentiel à Rabat, contrat de stage. Finalité de l'emploi Fiduciaire et cabinet de comptabilité agréée à Rabat cherche à accueillir un titulaire apte à effectuer des tâches liées au secteur économique et juridique, à faire partie d'une équipe de professionnels du domaine, à communiquer de façon claire avec ses collaborateurs et à savoir être en veille face aux aléas du secteur tout en respectant ses obligations. Principales responsabilités du comptable Enregistre les opérations comptables quotidiennes. Prépare et dépose les déclarations fiscales et sociales et effectue leurs paiements. Établit et dépose les états de synthèse. S'informe et applique les évolutions fiscales, sociales ou juridiques. Édite les paies dans le respect de la législation sociale et contractuelle. Respecte les consignes liées aux activités comptables et juridiques. Qualités requises pour le poste Bac +2 en économie, comptabilité ou équivalent. Maîtrise de la langue française parlée et écrite. Connaissance des logiciels de la suite Microsoft Office (Word, Excel, Outlook). Région : Rabat Contrat : Stage Adresse du cabinet : 25 Rue Congo, Appt 1 Rdc, Diour Jamaa, Rabat Rémunération : à partir de 0,01 DH par mois Lieu du poste : En présentiel",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Comptable (H/F)",
+   "valid_through": "2027-01-22T07:08:18.118Z"
   }
  },
  "https://www.stagiaires.ma/stage-emploi-maroc/9021-stage-en-data-engineering": {

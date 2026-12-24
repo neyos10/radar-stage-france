@@ -2419,6 +2419,101 @@
     ]
    }
   },
+  "efficy|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://jobs.efficy.com",
+    "verified_at": "2026-12-24T06:10:15+00:00"
+   },
+   "checked_at": "2026-12-24T06:10:15+00:00",
+   "company": "efficy Group",
+   "country": "France",
+   "last_attempt_at": "2026-12-24T06:10:15+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-29T06:10:15+00:00",
+   "people": [],
+   "queries": [
+    "efficy Group recrutement stage France",
+    "efficy Group talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "efficy Group",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 410",
+      "url": "https://jobs.efficy.com/jobs/7962569-graphic-design-intern-french-speaker"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://jobs.efficy.com/jobs/7768590-email-marketing-event-intern"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efficy.com/fr/actualites/efficy-recrute-revendeurs"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.lejournaldesentreprises.com/breve/efficy-recrute-paris-lyon-toulouse-et-linternational-2059142"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://jobs.efficy.com/jobs/7160932-business-ai-applications-manager"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efficy.com/fr/demande-demo-crm-efficy"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://jobs.efficy.com/jobs/6880214-junior-sales-account-executive"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.efficy.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.relationclientmag.fr/Thematique/gouvernance-1253/nomination-2144/Breves/efficy-pierre-thauron-renforcer-reseau-france-481246.htm"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://jobs.efficy.com/jobs/8265734-talent-acquisition-intern-dutch-speaker"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.channelbiz.fr/2025/05/21/crm-et-martech-efficy-nomme-pierre-thauron-responsable-partenaires-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.talent.com/view?id=614671236315941145"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.efficy.com/jobs/5689235-talent-acquisition-intern"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.efficy.com/jobs/8265734-talent-acquisition-intern"
+     }
+    ],
+    "queries": [
+     {
+      "query": "efficy Group recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "efficy Group talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "eos|france": {
    "attempts": 0,
    "career_site": {
@@ -4994,32 +5089,24 @@
     "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/devenir-concessionnaire-pisciniste",
     "verified_at": "2026-12-19T05:06:16+00:00"
    },
-   "checked_at": "2026-12-19T05:06:16+00:00",
+   "checked_at": "2026-12-24T06:10:15+00:00",
    "company": "PISCINES MAGILINE",
    "country": "France",
-   "last_attempt_at": "2026-12-19T05:06:16+00:00",
+   "last_attempt_at": "2026-12-24T06:10:15+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-24T05:06:16+00:00",
+   "next_check_at": "2026-12-29T06:10:15+00:00",
    "people": [],
    "queries": [
-    "PISCINES MAGILINE recrutement stage France",
-    "PISCINES MAGILINE talent acquisition France"
+    "PISCINES MAGILINE campus recruiter",
+    "PISCINES MAGILINE recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
     "company": "PISCINES MAGILINE",
     "country": "France",
     "pages": [
-     {
-      "status": "ok",
-      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/devenir-concessionnaire-pisciniste"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/piscines-magiline-113741.html"
-     },
      {
       "status": "ok",
       "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/offres-emplois-piscines-magiline"
@@ -5030,44 +5117,48 @@
      },
      {
       "status": "ok",
-      "url": "https://fr.trabajo.org/offre-4025-f6a8e004f332476a1f714c188fd1feea"
+      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/devenir-concessionnaire-pisciniste"
      },
      {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.glassdoor.com.br/Vaga/fr-piscines-magiline-vagas-SRCH_IL.0,2_IN86_KO3,20.htm"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/offres-emplois-piscines-magiline/les-metiers-de-lindustrie"
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/piscines-magiline-113741.html"
      },
      {
       "status": "ok",
       "url": "https://taleez.com/apply/concessionnaire-piscines-magiline-h-f-departement-du-var-83-draguignan-piscines-magiline"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.cent-mille-franchises.com/franchise-piscines-magiline"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.toute-la-franchise.com/news-piscines-magiline-deploiement-france"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.toute-la-franchise.com/video-temoignage-de-claire-terreil-nouveau-concessionnaire-piscines-magiline-a-ales"
-     },
-     {
-      "status": "non lue (plafond de pages)",
+      "status": "ok",
       "url": "https://taleez.com/apply/concessionnaire-piscines-magiline-h-f-departement-du-val-d-oise-95-cergy-piscines-magiline"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.magiline.ch/recrutement-magiline-rejoignez-nous"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.piscines-magiline.fr/recrutement-magiline-rejoignez-nous/offres-emplois-piscines-magiline/les-metiers-de-lindustrie"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.arbo-concept.com/recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.trabajo.org/offre-4025-8fb12203e66fbdf5f8b0edc85f98b5cb"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.glassdoor.com.br/Vaga/fr-piscines-magiline-vagas-SRCH_IL.0,2_IN86_KO3,20.htm"
      }
     ],
     "queries": [
      {
-      "query": "PISCINES MAGILINE recrutement stage France",
+      "query": "PISCINES MAGILINE campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "PISCINES MAGILINE talent acquisition France",
+      "query": "PISCINES MAGILINE recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -7081,6 +7172,101 @@
     "rejected": []
    }
   },
+  "tribe crm|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-24T06:10:15+00:00",
+   "company": "Tribe CRM",
+   "country": "France",
+   "last_attempt_at": "2026-12-24T06:10:15+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-29T06:10:15+00:00",
+   "people": [],
+   "queries": [
+    "Tribe CRM recrutement stage France",
+    "Tribe CRM talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Tribe CRM",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.efficy.com/fr/actualites/efficy-recrute-revendeurs"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.maif.fr/offre-de-emploi/emploi-product-owner-squad-ctc-tribu-crm-f-h_11289.aspx"
+     },
+     {
+      "status": "ok",
+      "url": "https://tribecrm.fr"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://talentis.grpleg.com/jobs.cfm?_4x1F8B08000000000000FF75CFBB0E83201886E1BB7134FC1C3C0C0C14DAC60B7036A8A4A14520808377DFC5A183DD9FEF4DBE453B67D2BEDB95F71D5046FA098012C2804E30C2840037A8CA1F733C8D5787BF52EC54211A2F627476D1C506CFA1FAD7EDCF454C6131390FC56C3C8654B4ABDF618E2117EB5FF51B08AB52D0ABDFB7D9A4AB103E43D6DB328E83BA32F4E70497A26940B10EDFEE2D5084056E712B412A269112ECF105F03172D410010000="
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://jobs-fr.loccitane.com/jobs/7538898-stage-charge-e-de-campagnes-crm"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.accor.com/fr/fr/job/stage-sales-event-6-mois-debut-2027-jan-mars-in-tribe-paris-clichy-clichy-france-jid-115285"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/74496820.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.francetelevisions.fr/go/Nos-offres-d'emploi/8993455"
+     },
+     {
+      "status": "ok",
+      "url": "https://tribecrm.fr/blog/meilleur-crm-entreprises-en-croissance"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://tribecrm.eu/fr/blog/quels-sont-les-meilleurs-outils-crm-pour-les-entreprises-en-france-en-2026"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://tribecrm.fr/demo"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.smartrecruiters.com/resources/article/strategic-talent-acquisition-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://tribecrm.fr/blog/quels-sont-les-meilleurs-outils-crm-pour-les-entreprises-en-france-en-2026"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://tribecrm.fr/free-trial"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.ismartrecruit.com/list/most-used-talent-acquisition-software-france"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Tribe CRM recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Tribe CRM talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "universal music|france": {
    "attempts": 0,
    "career_site": {
@@ -7336,5 +7522,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T19:16:09+00:00"
+ "updated_at": "2026-12-24T06:10:15+00:00"
 }
