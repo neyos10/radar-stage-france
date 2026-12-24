@@ -265,6 +265,120 @@
     "rejected": []
    }
   },
+  "artefact|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-24T18:54:42+00:00",
+   "company": "Artefact",
+   "country": "France",
+   "last_attempt_at": "2026-12-24T18:54:42+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-29T18:54:42+00:00",
+   "people": [],
+   "queries": [
+    "Artefact recrutement stage France",
+    "Artefact talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Artefact",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 429",
+      "url": "https://www.artefact.com/job/recruteur-euse-tech-stage-paris"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.artefact.com/job/stagiaire-consultant-sma-h-f-paris"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.artefact.com/job/stage-software-engineer-paris-h-f-x"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.artefact.com/job/stage-software-engineer-paris"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.artefact.com/job/data-project-management-stage-paris"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/emplois/77112402.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobera.com/job/artefactlinkedin-recruteur-euse-tech-stage-paris-84710650"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.artefact.com/job/stage-data-consultant-paris"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.grizzlypeaksoftware.com/jobs/cdi-senior-talent-acquisition-specialist-strategy-consulting-paris-artefactjobs--8913a6"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.guaqai.me/jobs/france/talent-acquisition-recruiting"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.landearly.com/companies/artefact"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://meetfrank.ee/jobs/artefact/talent-acquisition-specialist-tech-hf-cdi-paris"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://meetfrank.com/jobs/artefact/talent-acquisition-partner-contract"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.ziprecruiter.com/Jobs/Talent-Acquisition/-in-Roswell,GA"
+     },
+     {
+      "status": "HTTP 202",
+      "url": "https://www.landed.jobs/companies/artefact"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/C2-RvM0NzGt"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Artefact recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Artefact talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Short Term Assignment",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Talent Acquisition Manager",
+      "url": "https://jobs.guaqai.me/jobs/france/talent-acquisition-recruiting"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Apply Alternance",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Talent Acquisition Specialist",
+      "url": "https://www.landearly.com/companies/artefact"
+     }
+    ]
+   }
+  },
   "asys|france": {
    "attempts": 0,
    "career_site": null,
@@ -2415,6 +2529,97 @@
       "reason": "mot courant pris pour un nom (« North »)",
       "title": "please contact Human Resources at 866-952-1085 or US-TA-Accommodations@edf",
       "url": "https://www.edf-re.com/careers/our-people"
+     }
+    ]
+   }
+  },
+  "efficy crm|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-24T18:54:42+00:00",
+   "company": "Efficy CRM",
+   "country": "France",
+   "last_attempt_at": "2026-12-24T18:54:42+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-29T18:54:42+00:00",
+   "people": [],
+   "queries": [
+    "Efficy CRM recrutement stage France",
+    "Efficy CRM talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Efficy CRM",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.efficy.com/fr/actualites/efficy-recrute-revendeurs"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.9am.works/jobs/efficy-crm-developer-job_collective-work_cmwnmh82f393801e2gis2f5t8"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.communetic.fr/offres-demplois-et-stages/consultant-efficy-crm-hf"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.lejournaldesentreprises.com/breve/efficy-recrute-paris-lyon-toulouse-et-linternational-2059142"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.optedif-formation.fr/formation/formation-efficy-crm-entreprise,a-saintgall_9000"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.cgi.com/france/fr-fr/careers-search?country_id=217&city=Clermont-Ferrand&keywords=administrateur"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.altaroc.pe/societes/efficy"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efficy.com/fr/reussite-commerciale"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talent.fortinocapital.com/companies/efficy-crm/jobs/40097652-hr-business-partner"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efficy.com/crm-for-human-resources-management-firms"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobspipe.dev/hiring/efficy.com/locations"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.efficy.com/jobs/8265734-talent-acquisition-intern"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Efficy CRM recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Efficy CRM talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Formation Management",
+      "reason": "mot courant pris pour un nom (« Formation »)",
+      "title": "Direction - Ressources humaines",
+      "url": "https://fr.optedif-formation.fr/formation/formation-efficy-crm-entreprise,a-saintgall_9000"
      }
     ]
    }
@@ -5168,18 +5373,18 @@
   "post linkedin|maroc": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-19T17:14:45+00:00",
+   "checked_at": "2026-12-24T18:54:42+00:00",
    "company": "Post LinkedIn",
    "country": "Maroc",
-   "last_attempt_at": "2026-12-19T17:14:45+00:00",
+   "last_attempt_at": "2026-12-24T18:54:42+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-24T17:14:45+00:00",
+   "next_check_at": "2026-12-29T18:54:42+00:00",
    "people": [],
    "queries": [
-    "Post LinkedIn responsable recrutement",
-    "Post LinkedIn data engineering manager Maroc"
+    "Post LinkedIn recrutement stage Maroc",
+    "Post LinkedIn talent acquisition Maroc"
    ],
-   "query_index": 0,
+   "query_index": 2,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -5187,131 +5392,81 @@
     "country": "Maroc",
     "pages": [
      {
-      "status": "HTTP 410",
-      "url": "https://www.randstad.com/jobs/charge-de-recrutement-fh_chalons-en-champagne_45569914"
+      "status": "ok",
+      "url": "https://www.jobsquare.ma/blog/blog/trouver-emploi-linkedin-maroc"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/emplois/77871090.html"
      },
      {
       "status": "ok",
-      "url": "https://www.sebastiencastelli.com/blog-article/recrutement-linkedin-recruter-emploi"
+      "url": "https://www.jobsquare.ma/job/36088/stagiaire-agent-e-de-recrutement-it-h-f-sourcing-linkedin-100-%C3%A0-distance-4-mois-r%C3%A9mun%C3%A9r%C3%A9-%C3%A0-la-commission-casablanca"
      },
      {
       "status": "ok",
-      "url": "https://brandyze.fr/templates/linkedin/post-recrutement"
+      "url": "https://www.jobsquare.ma/blog/profil-linkedin-parfait-maroc"
      },
      {
       "status": "ok",
-      "url": "https://www.assessfirst.com/fr/blog/conseils-post-de-recrutement-linkedin"
+      "url": "https://www.stagiaires.ma/articles/96-trouver-un-stage-rapidement"
      },
      {
       "status": "ok",
-      "url": "https://www.socialfind.com/fr/blog/post-linkedin-qui-obtient-des-reponses"
+      "url": "https://www.stagiaires.ma/articles/724121-comment-utiliser-linkedin-pour-decrocher-un-stage-de-reve"
      },
      {
       "status": "ok",
-      "url": "https://careers.adeccogroup.com/en/job/le-vaudreuil/responsable-recrutement-h-f/26094/95977522928"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.adeccogroup.com/en/job/creil/responsable-recrutement-h-f/26094/104175883040"
+      "url": "https://itsad-stagiaire.com/siam-maroc-stage"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.waalaxy.com/fr/blog/tout-savoir-sur-linkedin/recrutement-post-linkedin"
+      "url": "https://t.me/s/recrutee/5453?q=%23pfe"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://essadikine.com/blog/data-engineer-morocco-role-salary-roadmap"
+      "url": "https://www.jobsquare.ma/blog/blog/cabinets-recrutement-chasseurs-tetes-talent-acquisition-maroc"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.aijobs.com/jobs/802207646-manager-data-engineer-casablanca"
+      "url": "https://leytonglobal-morocco.teamtailor.com/jobs/8491268-talent-acquisition-specialist"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobs.lever.co/theodo/0b55719d-fade-4ae2-9556-bf25fb7dfb4e"
+      "url": "https://jobgether.com/offer/6a88b55f1de6f4542a4d63ee-talent-acquisition-french-fluency-morocco"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/7458143002"
+      "url": "https://app.favikon.com/public/ranking/creators/hr-workplace_talent-acquisition-recruiting_linkedin_morocco"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/7026647002"
+      "url": "https://www.africawork.com/recruitment-agency/morocco/talent-acquisition-manager"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://leytonglobal-morocco.teamtailor.com/jobs/8368369-senior-data-engineer"
+      "url": "https://remotive.com/remote/jobs/human-resources/talent-acquisition-consultant-6800482"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://job-boards.greenhouse.io/getyourguide/jobs/7602318"
+      "url": "https://minthr.com/ma/blog/meilleurs-outils-de-sourcing-candidats-au-maroc"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://hrmco.ma/metier/data-engineer"
+      "url": "https://www.emploi.ma/offre-emploi-maroc/talent-acquisition-specialist-7411466"
      }
     ],
     "queries": [
      {
-      "query": "Post LinkedIn responsable recrutement",
+      "query": "Post LinkedIn recrutement stage Maroc",
       "status": "8 résultats"
      },
      {
-      "query": "Post LinkedIn data engineering manager Maroc",
+      "query": "Post LinkedIn talent acquisition Maroc",
       "status": "8 résultats"
      }
     ],
-    "rejected": [
-     {
-      "how": "nom puis poste",
-      "name": "Adecco Group",
-      "reason": "mot courant pris pour un nom (« Group »)",
-      "title": "Global leader in HR solutions",
-      "url": "https://careers.adeccogroup.com/en/job/le-vaudreuil/responsable-recrutement-h-f/26094/95977522928"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Profit Gestion de Projet",
-      "reason": "mot courant pris pour un nom (« Projet »)",
-      "title": "Delivery Gestion/Finance/Comptabilite Human Resources Human Resources HR ICT Information Technolog",
-      "url": "https://careers.adeccogroup.com/en/job/le-vaudreuil/responsable-recrutement-h-f/26094/95977522928"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Recrutement Ressources Humaines",
-      "reason": "mot courant pris pour un nom (« Recrutement »)",
-      "title": "Human Resources Ressources Humaines / RSE Risk Management Qu",
-      "url": "https://careers.adeccogroup.com/en/job/le-vaudreuil/responsable-recrutement-h-f/26094/95977522928"
-     },
-     {
-      "how": "poste puis nom",
-      "name": "Human Resources Ressources",
-      "reason": "mot courant pris pour un nom (« Human »)",
-      "title": "Ressources Humaines",
-      "url": "https://careers.adeccogroup.com/en/job/le-vaudreuil/responsable-recrutement-h-f/26094/95977522928"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Profit Gestion de Projet",
-      "reason": "mot courant pris pour un nom (« Projet »)",
-      "title": "Delivery Gestion/Finance/Comptabilite Human Resources Human Resources HR ICT Information Technolog",
-      "url": "https://careers.adeccogroup.com/en/job/creil/responsable-recrutement-h-f/26094/104175883040"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Recrutement Ressources Humaines",
-      "reason": "mot courant pris pour un nom (« Recrutement »)",
-      "title": "Human Resources Ressources Humaines / RSE Risk Management Qu",
-      "url": "https://careers.adeccogroup.com/en/job/creil/responsable-recrutement-h-f/26094/104175883040"
-     },
-     {
-      "how": "poste puis nom",
-      "name": "Human Resources Ressources",
-      "reason": "mot courant pris pour un nom (« Human »)",
-      "title": "Ressources Humaines",
-      "url": "https://careers.adeccogroup.com/en/job/creil/responsable-recrutement-h-f/26094/104175883040"
-     }
-    ]
+    "rejected": []
    }
   },
   "ratp dev|france": {
@@ -7522,5 +7677,5 @@
    }
   }
  },
- "updated_at": "2026-12-24T06:10:15+00:00"
+ "updated_at": "2026-12-24T18:54:42+00:00"
 }
