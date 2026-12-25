@@ -782,6 +782,229 @@
     "rejected": []
    }
   },
+  "bel|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US",
+    "verified_at": "2026-12-25T18:57:06+00:00"
+   },
+   "checked_at": "2026-12-25T18:57:06+00:00",
+   "company": "Bel",
+   "country": "France",
+   "last_attempt_at": "2026-12-25T18:57:06+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-30T18:57:06+00:00",
+   "people": [],
+   "queries": [
+    "Bel recrutement stage France",
+    "Bel talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Bel",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/entreprises/bel-103481/contrat_stage.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/79111778.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/79040617.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
+     },
+     {
+      "status": "ok",
+      "url": "https://fr.trabajo.org/offre-4025-026a75bdd585b1680a219b472878b3ad"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://builtin.com/job/talent-acquisition-manager-france-belgium-luxembourg/4096193"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.appsruntheworld.com/customers-database/customers/view/bel-france-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/79111801.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://brain-source.com/talent-acquisition-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.groupe-bel.com/job/Little-Chute-HR-Business-Partner-WI-WI-54140/53740-en_US"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://offres-travail.com/emplois/talent-acquisition/montrouge"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://nextraise.ai/jobs/talent-acquisition-specialist-jobs-in-france"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Bel recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Bel talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Acquisition du Groupe Bel",
+      "reason": "mot courant pris pour un nom (« Acquisition »)",
+      "title": "vous serez sous la responsabilité du Talent Acquisition Partner des fonctions IT/Finance/RSE/Qualité ou Supp",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Apply Now",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Early Careers",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Acquisition du Groupe Bel",
+      "reason": "mot courant pris pour un nom (« Acquisition »)",
+      "title": "vous serez sous la responsabilité du Talent Acquisition Partner des fonctions IT/Finance/RSE/Qualité ou Supp",
+      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
+     }
+    ]
+   }
+  },
   "betclic|france": {
    "attempts": 0,
    "career_site": null,
@@ -2344,6 +2567,133 @@
       "url": "https://leadiq.com/c/cve-changing-visions-of-energy/5a1d9e392300005e008e4bc5/employee-directory?page=4"
      }
     ]
+   }
+  },
+  "danone|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers.danone.com/en-global/jobs/stage-charge-e-de-recrutement-projets-rh-janvier-2027-h-f-37622-fr-fr.html",
+    "verified_at": "2026-12-25T18:57:06+00:00"
+   },
+   "checked_at": "2026-12-25T18:57:06+00:00",
+   "company": "Danone",
+   "country": "France",
+   "last_attempt_at": "2026-12-25T18:57:06+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-15T18:57:06+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Danone",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://careers.danone.com/en-global/jobs/stage-charge-e-de-recrutement-projets-rh-janvier-2027-h-f-37622-fr-fr.html",
+     "excerpt": "Human Resources · STAGE - Chargé(e) de recrutement & projets RH - Janvier 2027 - (H/F) · France · RUEIL MALMAISON · On-site · Temporary Full-Time · Posted: 10 Dec 2026",
+     "id": "a0fa5575db97",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Temporary Full-Time",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Human Resources",
+     "verified_at": "2026-12-25T18:57:06+00:00"
+    }
+   ],
+   "queries": [
+    "Danone recrutement stage France",
+    "Danone talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Human Resources · STAGE - Chargé(e) de recrutement & projets RH - Janvier 2027 - (H/F) · France · RUEIL MALMAISON · On-site · Temporary Full-Time · Posted: 10 Dec 2026",
+      "name": "Temporary Full-Time",
+      "title": "Human Resources",
+      "url": "https://careers.danone.com/en-global/jobs/stage-charge-e-de-recrutement-projets-rh-janvier-2027-h-f-37622-fr-fr.html"
+     }
+    ],
+    "company": "Danone",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://careers.danone.com/en-global/jobs/stage-charge-e-de-recrutement-projets-rh-janvier-2027-h-f-37622-fr-fr.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.danone.com/en-global/jobs/stage-r-i-france-nutrition-fevrier-mars-2027-36398-fr-fr.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/benelux/fr/jobs/stage-key-account-manager-pharmacie-mars-2026-h-f-20622-fr-fr.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/en-global/jobs/stage-ingenieur-procedes-fermentaires-fevrier-mars-h-f-28540-fr-fr.html"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.iagora.com/work/en/offer/internship-france-hr/5840617"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.danone.com/en-global/jobs/stage-affaires-medicales-laits-et-allergies-nutrition-infantile-septembre-2026-h-f-23020-fr-fr.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/id/id/jobs/stage-assistant-developpement-durable-clients-janvier-2027-h-f-27840-fr-fr.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/ca/fr/jobs/stage-stage-r-i-formulation-boissons-fevrier-h-f-29323-fr-fr.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/id/en/jobs/internship-global-operations-talent-january-2026-w-m-22229-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/nordics-baltics/en/jobs/alternance-talent-development-september-2025-h-f-17892-fr-fr.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/us/en/jobs/apprenticeship-global-talent-operations-october-2025-w-m-16957-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/us/en/jobs/internship-global-operations-talent-january-2026-w-m-22229-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/en-global/jobs/internship-global-operations-talent-january-2026-w-m-22229-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/jp/en/jobs/internship-global-operations-talent-january-2026-w-m-22229-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/uki/en/jobs/internship-global-operations-talent-january-2026-w-m-22229-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/id/id/jobs/internship-human-resources-talent-acquisition-and-employer-branding-23090-en-us.html"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Danone recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Danone talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
    }
   },
   "danone|maroc": {
@@ -7029,6 +7379,101 @@
     ]
    }
   },
+  "sofrecom|maroc": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-25T18:57:06+00:00",
+   "company": "Sofrecom Maroc",
+   "country": "Maroc",
+   "last_attempt_at": "2026-12-25T18:57:06+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-30T18:57:06+00:00",
+   "people": [],
+   "queries": [
+    "Sofrecom Maroc recrutement stage Maroc",
+    "Sofrecom Maroc talent acquisition Maroc"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Sofrecom Maroc",
+    "country": "Maroc",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://pfedaba.ma/stages/stagiaire-en-recrutement-f-h-rabat-maroc-sofrecom-maroc-casablanca-e51c003b"
+     },
+     {
+      "status": "ok",
+      "url": "https://joblia.ma/offres-emploi/sofrecom-maroc-recrute-21-stagiaires-pfe-2027"
+     },
+     {
+      "status": "ok",
+      "url": "https://offers.ma/offres-emploi-maroc/recrutement-sofrecom-maroc-lance-sa-campagne-de-stages-de-fin-detudes-2027-a-casablanca-of-7552690902"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/100064974390423/posts/-sofrecom-maroc-recrute-des-stagiaires-pfe-2027-%C3%A0-rabat-et-casablanca-vous-%C3%AAtes-/1557562529752879"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.toutaumaroc.com/100-offres-de-stages-remuneres-maroc-pfe-2025"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.offresexclusives.org/2026/11/sofrecom-maroc-lance-sa-campagne-de.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://drh.ma/poste/stagiaire-en-recrutement-it-f-h-stage-sofrecom-maroc-casablanca"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.stagiaires.ma/entreprise/sofrecom-maroc"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.sofrecom.com/news-insights/sofrecom-poursuit-son-developpement-au-maroc.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.sofrecom.com/en/news-insights/the-sofrecom-academy-is-opening-its-doors-in-morocco-2.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://joblia.ma/offres-emploi/sofrecom-maroc-recrute-64-nouveaux-talents-en-it-telecom-et-digital-a-rabat-et-casablanca"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dreamjob.ma/emploi/sofrecom-maroc-recrute-a-rabat-et-casablanca-plusieurs-profils-it-recherches"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.sofrecom.com/news-insights/sofrecom-services-maroc-s-engage-pour-le-recrutement-des-jeunes-diplomes.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.sofrecom.com/news-insights/sofrecom-fete-ses-50-ans-etape-2-maroc.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://cio-mag.com/maroc-sofrecom-maroc-contribue-a-lacceleration-de-la-transformation-numerique-sur-le-continent"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Sofrecom Maroc recrutement stage Maroc",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Sofrecom Maroc talent acquisition Maroc",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "sopra steria|france": {
    "attempts": 0,
    "career_site": {
@@ -7834,5 +8279,5 @@
    }
   }
  },
- "updated_at": "2026-12-25T06:03:47+00:00"
+ "updated_at": "2026-12-25T18:57:06+00:00"
 }
