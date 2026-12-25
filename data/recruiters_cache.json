@@ -1113,6 +1113,89 @@
     "rejected": []
    }
   },
+  "bradery|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-25T06:03:47+00:00",
+   "company": "The Bradery",
+   "country": "France",
+   "last_attempt_at": "2026-12-25T06:03:47+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-30T06:03:47+00:00",
+   "people": [],
+   "queries": [
+    "The Bradery recrutement stage France",
+    "The Bradery talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "The Bradery",
+    "country": "France",
+    "pages": [
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://easyapply.jobs/r/eLk63Me27JwhUedh5sQ"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4112-4333fd60cd9d6ae7c777eec70bda725b"
+     },
+     {
+      "status": "HTTP 202",
+      "url": "https://www.landed.jobs/companies/the-bradery"
+     },
+     {
+      "status": "ok",
+      "url": "https://thebradery.welcomekit.co"
+     },
+     {
+      "status": "ok",
+      "url": "https://aramente.github.io/eu-tech-jobs/companies/wttj-the-bradery"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.growthtalent.org/entreprises/the-bradery"
+     },
+     {
+      "status": "ok",
+      "url": "https://thegoodgoods.kessel.media/posts/pst_aeafe9bc67914745bc5632b534cae61c/un-entretien-privilegie-avec-the-bradery?source_type=homepage"
+     },
+     {
+      "status": "ok",
+      "url": "https://talantir.ai/companies/the-bradery"
+     },
+     {
+      "status": "ok",
+      "url": "https://leadiq.com/c/the-bradery/5dde70d294535a8f04335c38/employee-directory?page=1"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.collective.work/profile/gabrielle-francey"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.ecommercemag.fr/Thematique/retail-1220/strategie-retail-2163/Breves/Showroomprive-acquiert-The-Bradery-371181.htm"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://leadiq.com/c/the-bradery/5dde70d294535a8f04335c38/employee-directory?page=2"
+     }
+    ],
+    "queries": [
+     {
+      "query": "The Bradery recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "The Bradery talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "but|france": {
    "attempts": 0,
    "career_site": null,
@@ -2061,6 +2144,101 @@
     "rejected": []
    }
   },
+  "credit agricole personal finance mobility|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-25T06:03:47+00:00",
+   "company": "Crédit Agricole Personal Finance & Mobility",
+   "country": "France",
+   "last_attempt_at": "2026-12-25T06:03:47+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-30T06:03:47+00:00",
+   "people": [],
+   "queries": [
+    "Crédit Agricole Personal Finance & Mobility recrutement stage France",
+    "Crédit Agricole Personal Finance & Mobility talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Crédit Agricole Personal Finance & Mobility",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://cacf.talentview.io"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4112-eee339964f259dce6408165230e92c2b"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4112-27ada349e78c77e5478433af4ee70418"
+     },
+     {
+      "status": "ok",
+      "url": "https://cacf.talentview.io/jobs/xp9sy8"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4112-bd7b899ed42f5b1a95f8b1629451d6a9"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/ca_personalfinancemobility"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4025-034d7b8652cc5239983a3a0abe3b50fc"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.efinancialcareers.com/jobs-France-Roubaix-Stage_2027_Prospection_commerciale_et_technologique_HF.id25096272"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://jobspipe.dev/hiring/ca-personalfinancemobility.com"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.ca-personalfinancemobility.com/Espaces/espace-candidats"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.ca-personalfinancemobility.com/en/Espaces/candidate-area"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "http://www.ca-personalfinancemobility.com/credit-agricole-personal-finance-mobility"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupecreditagricole.jobs/en/our-jobs-offer/577-170468-138-responsable-acquisition-digitale-et-growth-marketing-international-hf-reference--2026-115089--"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://fr.talent.com/view?id=649079869643697025"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://ca-consumerfinance.com"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Crédit Agricole Personal Finance & Mobility recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Crédit Agricole Personal Finance & Mobility talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "cve changing visions of energy|france": {
    "attempts": 0,
    "career_site": null,
@@ -2171,18 +2349,18 @@
   "danone|maroc": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-20T05:05:36+00:00",
+   "checked_at": "2026-12-25T06:03:47+00:00",
    "company": "Danone",
    "country": "Maroc",
-   "last_attempt_at": "2026-12-20T05:05:36+00:00",
+   "last_attempt_at": "2026-12-25T06:03:47+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-25T05:05:36+00:00",
+   "next_check_at": "2026-12-30T06:03:47+00:00",
    "people": [],
    "queries": [
-    "Danone recrutement stage Maroc",
-    "Danone talent acquisition Maroc"
+    "Danone campus recruiter",
+    "Danone recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -2191,114 +2369,93 @@
     "pages": [
      {
       "status": "ok",
-      "url": "https://yop.l-frii.com/danone-recrute-un-stagiaire-29-novembre-2026"
+      "url": "https://www.moseeker.com/ai/customer-stories/danone-en"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/benelux/en/jobs/global-marketing-intern-25496-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/es-global/jobs/internship-campus-recruitment-employer-branding-29000-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/en-global/jobs/internship-campus-recruitment-dutch-speaker-29000-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/en-global/jobs/eu-control-tower-project-intern-28057-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/es-global/jobs/internship-campus-recruitment-dutch-speaker-29000-nl-nl.html"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careersite.danone.com.cn/zh_CN/careers/Campus/index.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/us/en/jobs/internship-hr-campus-recruitment-and-employer-branding-27436-en-us.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/danone-88779.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/danone-88779/metier_data-engineer.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/es-global/jobs/cdi-data-digital-ai-governance-senior-manager-for-reseach-and-innovation-h-f-23602-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/en-global/jobs/master-data-specialist-25251-en-us.html"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.danone.com/sea/en/jobs/data-manager-28214-es-mx.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/danone-88779/metier_data-manager.html"
      },
      {
       "status": "ok",
-      "url": "https://www.iagora.com/work/en/jobs-and-internships/for-arabic-speakers/morocco"
+      "url": "https://bghit-nekhdem.com/danone-recrutement-france-2026"
      },
      {
       "status": "ok",
-      "url": "https://www.iagora.com/work/fr/stages-et-emplois/langue-arabe/maroc"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.iagora.com/work/fr/offre/stage-maroc-ressources-humaines/6642288"
-     },
-     {
-      "status": "HTTP 429",
-      "url": "https://www.alwadifa365.com/2024/12/centrale-danone-maroc-recrute-des.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.maroconcours.com/2026/01/recrutement-chez-danone-postes-en-cdi.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.wadifaty.ma/2026/11/centrale-danone-recrute-des-etudiants.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.instagram.com/p/DgX881qm1oR"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.dreamjob.ma/emploi/danone-recrute-au-maroc-rh-packaging-finance-decouvrez-les-postes-ouverts"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.dreampost.ma/emploi/centrale-danone-recrute-12-profils-dont-9-stagiaires-pfe-a-casablanca-et-el-ja"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.dreamjob.ma/emploi/campagne-recrutement-centrale-danone-2023"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.dimajadid.com/alwadifa-maroc/35152/recrutement-centrale-danone-27-profils"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://talentrecr.com/offers"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.danone.com/en-global/jobs/talent-acquisition-employer-branding-manager-27434-en-us.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.danone.com/en-global/jobs/talent-employer-branding-executive-mena-24460-en-us.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.danone.com/en-global/jobs/talent-acquisition-partner-specialised-nutrition-32603-en-us.html"
+      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/Groupe_DANONE/6458"
      }
     ],
     "queries": [
      {
-      "query": "Danone recrutement stage Maroc",
+      "query": "Danone campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Danone talent acquisition Maroc",
+      "query": "Danone recrutement data",
       "status": "8 résultats"
      }
     ],
     "rejected": [
      {
-      "how": "nom puis poste",
-      "name": "Responsable RH",
-      "reason": "mot courant pris pour un nom (« Responsable »)",
-      "title": "rédaction des procédures RH",
-      "url": "https://www.iagora.com/work/en/jobs-and-internships/for-arabic-speakers/morocco"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Stage PFE",
-      "reason": "mot courant pris pour un nom (« Stage »)",
-      "title": "Chargé de recrutement H/F",
-      "url": "https://www.iagora.com/work/en/jobs-and-internships/for-arabic-speakers/morocco"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Responsable RH",
-      "reason": "mot courant pris pour un nom (« Responsable »)",
-      "title": "rédaction des procédures RH",
-      "url": "https://www.iagora.com/work/fr/stages-et-emplois/langue-arabe/maroc"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Stage PFE",
-      "reason": "mot courant pris pour un nom (« Stage »)",
-      "title": "Chargé de recrutement H/F",
-      "url": "https://www.iagora.com/work/fr/stages-et-emplois/langue-arabe/maroc"
-     },
-     {
       "how": "bloc HTML",
-      "name": "Mes Offres Recommandées",
-      "reason": "mot courant pris pour un nom (« Offres »)",
-      "title": "Offres de Ressources humaines",
-      "url": "https://www.iagora.com/work/fr/offre/stage-maroc-ressources-humaines/6642288"
+      "name": "Social Recruitment",
+      "reason": "mot courant pris pour un nom (« Recruitment »)",
+      "title": "Campus Recruitment",
+      "url": "https://www.moseeker.com/ai/customer-stories/danone-en"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Interview Management Pressure",
+      "reason": "mot courant pris pour un nom (« Interview »)",
+      "title": "During campus recruitment",
+      "url": "https://www.moseeker.com/ai/customer-stories/danone-en"
      }
     ]
    }
@@ -7677,5 +7834,5 @@
    }
   }
  },
- "updated_at": "2026-12-24T18:54:42+00:00"
+ "updated_at": "2026-12-25T06:03:47+00:00"
 }
