@@ -588,6 +588,133 @@
     ]
    }
   },
+  "axa en|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://recrutement.axa.fr/emploi/marly-le-roi/assistant-en-support-commercial-et-client-f-h-stage/3441/46562825216",
+    "verified_at": "2026-12-26T17:51:13+00:00"
+   },
+   "checked_at": "2026-12-26T17:51:13+00:00",
+   "company": "AXA en France",
+   "country": "France",
+   "last_attempt_at": "2026-12-26T17:51:13+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-16T17:51:13+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "AXA en France",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.studyrama.com/formations/alternance-apprentissage/trouver-son-entreprise-d-accueil/axa-en-france-1-300-alternants-et-500-stagiaires-109470",
+     "excerpt": "Amélie Watelet, Directrice des ressources humaines au sein d'AXA France",
+     "id": "2d19068269b3",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Amélie Watelet",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Directrice des ressources humaines au sein d'AXA France",
+     "verified_at": "2026-12-26T17:51:13+00:00"
+    }
+   ],
+   "queries": [
+    "AXA en France recrutement stage France",
+    "AXA en France talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Amélie Watelet, Directrice des ressources humaines au sein d'AXA France",
+      "name": "Amélie Watelet",
+      "title": "Directrice des ressources humaines au sein d'AXA France",
+      "url": "https://www.studyrama.com/formations/alternance-apprentissage/trouver-son-entreprise-d-accueil/axa-en-france-1-300-alternants-et-500-stagiaires-109470"
+     }
+    ],
+    "company": "AXA en France",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-6-mois-juillet-2027-juriste-contrats-f-h/3441/47405652416"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/paris/stage-pmo-digital-sovereignty/3441/46594507584"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-software-engineer-f-h/3441/46960679360"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/paris/stage-health-equity-analyst-and-communication-officer/3441/46484928704"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/nanterre/stagiaire-en-protection-des-donnees-f-h-stage/3441/46451546432"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-data-scientist-algorithme-de-recommandation-f-h/3441/47165768896"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://recrutement.axa.fr/fr/emploi/paris/stage-analyste-des-risques-en-assurance-vie/3441/47401829888"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/emploi/marly-le-roi/assistant-en-support-commercial-et-client-f-h-stage/3441/46562825216"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careers.axa.com/careers-home/jobs/12688?lang=en-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/nos-offres-emploi/10135-internship-early-career-talent-acquisition-specialist"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careers.axa.com/careers-home/jobs/6186?lang=en-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.studyrama.com/formations/alternance-apprentissage/trouver-son-entreprise-d-accueil/axa-en-france-1-300-alternants-et-500-stagiaires-109470"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://careers.axa.com/careers-home/jobs/10135?lang=en-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/notre-faq"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://jobs.axa.com/careers-home/jobs/6186?lang=en-US"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://jobs.axa.com/careers-home/jobs/6186?lang=fr-fr&previousLocale=fr-FR"
+     }
+    ],
+    "queries": [
+     {
+      "query": "AXA en France recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "AXA en France talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "axa|france": {
    "attempts": 0,
    "career_site": {
@@ -1791,6 +1918,117 @@
       "reason": "aucune fonction RH, recrutement ou data",
       "title": "Founder & CEO",
       "url": "https://scoutify.com/companies/canal-group"
+     }
+    ]
+   }
+  },
+  "capgemini|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers.capgemini.com/job/Issy-les-Moulineaux-Consultante-Consultant-Data%2C-Risque-&-Conformit%C3%A9-Stage/1263459701",
+    "verified_at": "2026-12-26T17:51:13+00:00"
+   },
+   "checked_at": "2026-12-26T17:51:13+00:00",
+   "company": "Capgemini",
+   "country": "France",
+   "last_attempt_at": "2026-12-26T17:51:13+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-31T17:51:13+00:00",
+   "people": [],
+   "queries": [
+    "Capgemini recrutement stage France",
+    "Capgemini talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Capgemini",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://careers.capgemini.com/job/Issy-les-Moulineaux-Consultante-Consultant-Data%2C-Risque-&-Conformit%C3%A9-Stage/1263459701"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.stage.fr/company/127130/capgemini-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jeunesseenaction.fr/offres-de-stage/capgemini?secteur=conseil-gestion-de-projet"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.capgemini.com/job/Issy-les-Moulineaux-Consultante-Consultant-CIO-Advisory-Stage/1266247401"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.capgemini.com/job/Issy-les-Moulineaux-Invent_Stage-Consultant-Workforce-&-Organization-FH/1257998501"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/medias/capgemini-des-opportunites-nombreuses-pour-les-jeunes-diplomes.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.capgemini.com/job/Blagnac-Ing%C3%A9nieure-Ing%C3%A9nieur-Qualit%C3%A9-industrielle-et-digitalisation-Stage/1449313433"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://matchaa.fr/candidature/capgemini"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://youthworkshub.org/40738"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.makipeople.com/customers/capgemini"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.ziprecruiter.com/Jobs/Talent-Acquisition/-in-Des-Moines,IA"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.blog-rh.com/recrutement-capgemini"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.capgemini.com/job/Issy-les-Moulineaux-Senior-Talent-Acquisition-Business-Partner-IA%2C-Data-&-Innivation/1379553133"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bebee.com/fr/jobs/talent-acquisition-alternance-1-administration-des-rh-capgemini-bordeaux--techmap_fr_2819301"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.sap.com/norway/asset/dynamic/2025/02/7c7b8203-f47e-0010-bca6-c68f7e60039b.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.capgemini.com/job/Cairo-Senior-Talent-Acquisition-Partner/1449825333"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Capgemini recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Capgemini talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Talent Acquisition",
+      "reason": "mot courant pris pour un nom (« Talent »)",
+      "title": "recrutement et marque employeur Cesson-SÃ©vignÃ©",
+      "url": "https://www.jeunesseenaction.fr/offres-de-stage/capgemini?secteur=conseil-gestion-de-projet"
      }
     ]
    }
@@ -7846,6 +8084,133 @@
     ]
    }
   },
+  "stellantis|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://careers.stellantis.com/fr-ca/job-fr-ca/23941944",
+    "verified_at": "2026-12-26T17:51:13+00:00"
+   },
+   "checked_at": "2026-12-26T17:51:13+00:00",
+   "company": "Stellantis",
+   "country": "France",
+   "last_attempt_at": "2026-12-26T17:51:13+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-16T17:51:13+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Stellantis",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-prevoit-de-recruter-1-200-salaries-en-france-en-2023",
+     "excerpt": "Xavier Chéreau, Directeur des Ressources Humaines et de la Transformation de Stellantis",
+     "id": "d2e41f5cc6f6",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Xavier Chéreau",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Directeur des Ressources Humaines et de la Transformation de Stellantis",
+     "verified_at": "2026-12-26T17:51:13+00:00"
+    }
+   ],
+   "queries": [
+    "Stellantis recrutement stage France",
+    "Stellantis talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Xavier Chéreau, Directeur des Ressources Humaines et de la Transformation de Stellantis",
+      "name": "Xavier Chéreau",
+      "title": "Directeur des Ressources Humaines et de la Transformation de Stellantis",
+      "url": "https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-prevoit-de-recruter-1-200-salaries-en-france-en-2023"
+     }
+    ],
+    "company": "Stellantis",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://careers.stellantis.com/fr-ca/job-fr-ca/23941944"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.stellantis.com/fr-ca/job-fr-ca/23997513/stage-support-technique-aux-essais-pr-paration-suivi-reporting-et-am-lioration-continue-poissy-fr"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.stellantis.com/job/23997500/stage-assistant-e-business-accelerator-innovation-poissy-fr"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.stellantis.com/fr-ca/job-fr-ca/23960090/stage-am-lioration-process-recrutement-mulhouse-fr"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.stellantis.com/job/23941915/stage-junior-buyer-syst-mes-avanc-s-d-aide-la-conduite-adas-poissy-fr"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.stellantis.com/job/23925821/stage-suivi-validation-fournisseur-et-expertise-des-machines-lectriques-poissy-fr"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.stellantis.com/job/23925837/stage-ia-pour-automatiser-l-analyse-des-validations-mil-poissy-fr"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.stellantis.com/job/23925796/stage-pr-paration-de-v-hicules-d-essais-hybrides-lectriques-et-thermiques-poissy-fr"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-prevoit-de-recruter-1-200-salaries-en-france-en-2023"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://careers.stellantis.com/pt-br/job-pt-br/22624647/senior-talent-acquisition-partner-poissy-fr"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.groupe-psa.com/job/job-junior-talent-acquisition-partner-_17991.aspx"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.groupe-psa.com/job/emploi-senior-talent-acquisition-partner_17992.aspx?LCID=2057"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.ouest-france.fr/economie/entreprises/psa/stellantis-recrute-en-cdi-a-rennes-et-dans-dautres-usines-francaises-7bf501a8-def6-11ef-810a-106aa4bdccb7"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.l4m.fr/emag/info/actualite-emploi-1/stellantis-1-400-recrutements-prevus-france-2026-19391"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.stellantis.com/es/job-es/22624647/senior-talent-acquisition-partner-poissy-fr"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.stellantis.com/fr-ca/job-fr-ca/22624647/senior-talent-acquisition-partner-poissy-fr"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Stellantis recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Stellantis talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "stmicroelectronics|maroc": {
    "attempts": 0,
    "career_site": null,
@@ -8596,5 +8961,5 @@
    }
   }
  },
- "updated_at": "2026-12-26T05:55:57+00:00"
+ "updated_at": "2026-12-26T17:51:13+00:00"
 }
