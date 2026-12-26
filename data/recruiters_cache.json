@@ -1245,6 +1245,113 @@
     ]
    }
   },
+  "bnp paribas|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-26T05:55:57+00:00",
+   "company": "BNP Paribas",
+   "country": "France",
+   "last_attempt_at": "2026-12-26T05:55:57+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-31T05:55:57+00:00",
+   "people": [],
+   "queries": [
+    "BNP Paribas recrutement stage France",
+    "BNP Paribas talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "BNP Paribas",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-charge-de-recrutement-campus-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-conseil-small-cap-media-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/en/careers/job-offer/stagiaire-rh-recrutement-h-f-1"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/en/careers/job-offer/stage-charge-de-recrutement-et-de-formation-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stagiaire-rh-recrutement-h-f-1"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/campus-specialist-intern-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-developpeur-power-platform-sharepoint-digital-workplace-h-f-6-mois"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/en/careers/job-offer/stage-client-service-intern-h-f"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/en/newsroom/press-release/ace-manager-fourth-set-on-line-contest-offered-bnp-paribas-fourth-consecutive-year"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.bloomberg.com/news/articles/2022-05-31/bnp-paribas-aims-to-hire-7-000-people-in-france-in-2022-l3tvs8qo"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.retailbankerinternational.com/news/bnp-paribas-hiring-in-france"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.makipeople.com/customers/bnp-paribas"
+     },
+     {
+      "status": "ok",
+      "url": "https://myrhline.com/type-article/recrutement-bnp-paribas"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.blog-rh.com/recrutement-bnp-paribas"
+     },
+     {
+      "status": "ok",
+      "url": "https://business-cool.com/entreprises/banque/bnp-paribas-recrutement-salaire"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://group.bnpparibas/en/careers/job-offer/hr-talent-acquisition-fluent-in-french-all-genders-lisbon-or-porto-open-ended-contract-hybrid"
+     }
+    ],
+    "queries": [
+     {
+      "query": "BNP Paribas recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "BNP Paribas talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Fabienne Arata-Camps",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "« Pas d’influence RH sans expertise ni confiance »",
+      "url": "https://myrhline.com/type-article/recrutement-bnp-paribas"
+     }
+    ]
+   }
+  },
   "bpce solutions informatiques|france": {
    "attempts": 0,
    "career_site": {
@@ -7254,6 +7361,109 @@
     ]
    }
   },
+  "servier|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://jobs.servier.com/job/GIF-SUR-YVETTE-STAGE-Data-Science-Recherche-%28HF%29-91190/1375568255",
+    "verified_at": "2026-12-26T05:55:57+00:00"
+   },
+   "checked_at": "2026-12-26T05:55:57+00:00",
+   "company": "Servier",
+   "country": "France",
+   "last_attempt_at": "2026-12-26T05:55:57+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-31T05:55:57+00:00",
+   "people": [],
+   "queries": [
+    "Servier recrutement stage France",
+    "Servier talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Servier",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://jobs.servier.com/job/GIF-SUR-YVETTE-STAGE-Data-Science-Recherche-%28HF%29-91190/1375568255"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/de/companies/servier/job-offers"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.servier.com/job/GIDY-Stage-Charg%C3%A9-d'excellence-op%C3%A9rationnelle-%28HF%29-45520/1374719355"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.servier.com/job/Gif-sur-Yvette-STAGE-Biostatisticien-Junior-%28HF%29-91190/1375415955"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.servier.com/job/GIF-SUR-YVETTE-STAGE-Data-Scientist-AI-driven-Drug-Discovery-%28HF%29-91190/1374756355"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/75438074.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.screeningpass.ai/entreprises/servier"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/stage/domaine_informatique-ville_paris-75000.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://servier.com/en/annual-report/iar/recruiting-and-retaining-talent"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://servier.com/rapport-annuel/rai/recruter-et-fideliser-les-talents"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://servier.fr/carrieres/jeunes-talents"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.growthtalent.org/entreprises/servier-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://hellowork.com/fr-fr/emplois/77465506.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://servier.fr/carrieres"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://servier.com/newsroom/attraction-talents-enjeu-secteur-mutation"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/emplois/77465202.html"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Servier recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Servier talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "siemens|france": {
    "attempts": 0,
    "career_site": {
@@ -8119,6 +8329,113 @@
     ]
    }
   },
+  "vylor|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-26T05:55:57+00:00",
+   "company": "Vylor",
+   "country": "France",
+   "last_attempt_at": "2026-12-26T05:55:57+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2026-12-31T05:55:57+00:00",
+   "people": [],
+   "queries": [
+    "Vylor recrutement stage France",
+    "Vylor talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Vylor",
+    "country": "France",
+    "pages": [
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.ziprecruiter.com/c/Kornferry-Honeywell/Job/Data-Analyst-Supply-Chain/-in-Houston,TX?jid=3772e4a0f2d3ea9d"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.ciadeestagios.com.br/vagas/vylor"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.estagiotrainee.com/post/programa-estagio-vylor-2027"
+     },
+     {
+      "status": "ok",
+      "url": "https://boca.com.br/brasil/vylor-abre-inscricoes-programa-estagio-2027"
+     },
+     {
+      "status": "ok",
+      "url": "https://notify.careers/postings/bc369f63-4ef2-404e-b473-d9daad7dd30f"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.agcareers.com/vylor-company-451810.cfm"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.bbmbolsa.com.br/noticias/vylor-abre-inscricoes-para-seu-primeiro-programa-de-estagio-voltado-ao-agronegocio-e-areas-corporativas"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://interninsider.me/companies/vylor"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://apply.vylor.com/careers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.vylor.com/en/our-story/our-leadership/audrey-grimm"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://apply.vylor.com/careers/job/1443154359215-production-technician-lethbridge-county-alberta-canada"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bebee.com/br/jobs/talent-acquisition-partner-corteva-agriscience-sao-paulo--techmap_br_AF2D5C82B5B0487090F6D555B7DD9A20?premiumApply=1&click_id=1041ae38-f10c-4844-b04d-1af3a4971239"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bebee.com/br/jobs/talent-acquisition-partner-corteva-agriscience-sao-paulo--techmap_br_AF2D5C82B5B0487090F6D555B7DD9A20"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://apply.vylor.com/careers/job/1443153625599?domain=vylor.com&hl=en"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://bebee.com/ar/jobs/talent-acquisition-associate-remote-work-bairesdev-santa-fe--talent-642435239492584921"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://people.equilar.com/bio/org/vylor-inc/25899347"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Vylor recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Vylor talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "People Team Intern",
+      "reason": "mot courant pris pour un nom (« People »)",
+      "title": "HR / Talent Acquisition",
+      "url": "https://www.agcareers.com/vylor-company-451810.cfm"
+     }
+    ]
+   }
+  },
   "wavestone|france": {
    "attempts": 0,
    "career_site": null,
@@ -8279,5 +8596,5 @@
    }
   }
  },
- "updated_at": "2026-12-25T18:57:06+00:00"
+ "updated_at": "2026-12-26T05:55:57+00:00"
 }
