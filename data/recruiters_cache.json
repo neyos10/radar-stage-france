@@ -726,96 +726,96 @@
     "url": "https://recrutement.axa.fr/entreprise/custom_fields.localcontracttype/stage/3441/5",
     "verified_at": "2026-12-22T06:51:40+00:00"
    },
-   "checked_at": "2026-12-22T06:51:40+00:00",
-   "company": "AXA",
+   "checked_at": "2026-12-27T18:10:15+00:00",
+   "company": "Axa",
    "country": "France",
-   "last_attempt_at": "2026-12-22T06:51:40+00:00",
+   "last_attempt_at": "2026-12-27T18:10:15+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-27T06:51:40+00:00",
+   "next_check_at": "2027-01-01T18:10:15+00:00",
    "people": [],
    "queries": [
-    "AXA recrutement stage France",
-    "AXA talent acquisition France"
+    "Axa campus recruiter",
+    "Axa recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
-    "company": "AXA",
+    "company": "Axa",
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 404",
-      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-software-engineer-f-h/3441/46960679360"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://recrutement.axa.fr/emploi/paris/stage-pmo-digital-sovereignty/3441/46594507584"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://recrutement.axa.fr/emploi/nanterre/stagiaire-en-protection-des-donnees-f-h-stage/3441/46451546432"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://recrutement.axa.fr/emploi/paris/stage-health-equity-analyst-and-communication-officer/3441/46484928704"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-charge-de-communication-digitale-et-marketing-client-f-h/3441/46022466688"
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/etudiants"
      },
      {
       "status": "ok",
-      "url": "https://recrutement.axa.fr/entreprise/custom_fields.localcontracttype/stage/3441/5"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://recrutement.axa.fr/emploi/marseille/charge-d-etudes-actuarielles-f-h-stage/3441/46366061184"
-     },
-     {
-      "status": "HTTP 404",
-      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-data-scientist-algorithme-de-recommandation-f-h/3441/47165768896"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://careers.axa.com/jobs/12688?lang=en-us"
+      "url": "https://recrutement.axa.fr/conseils/poser-question-a-un-pro"
      },
      {
       "status": "ok",
-      "url": "https://recrutement.axa.fr/nos-offres-emploi/10135-internship-early-career-talent-acquisition-specialist"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://careers.axa.com/careers-home/jobs/6186?lang=en-us"
+      "url": "https://recrutement.axa.fr/etudiants-rencontres-campus"
      },
      {
       "status": "ok",
-      "url": "https://recrutement.axa.fr/notre-faq"
+      "url": "https://www.efinancialcareers.de/en/jobs-France-Puteaux-Stage_-_Charg%C3%A9_de_recrutement_Campus_hf.id23366135"
+     },
+     {
+      "status": "ok",
+      "url": "http://www.axa.de/karriere"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://careers.axa.com/careers-home/jobs/10135?lang=en-us"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://recrutement-axa-france.cdn.axa-contento-118412.eu/recrutement-axa-france/62e72ad1-3bf5-4888-b390-022d6bfe8c81_DP+-+Actuaire+R%C3%A9assurance+IARD.pdf"
+      "url": "https://axa.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=177307"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://careers.axa.com/jobs/6186?lang=en-US"
+      "url": "https://careers.axa.com/careers-home/jobs/6885?lang=en-us"
      },
      {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://jobs.axa.com/careers-home/jobs/6186?lang=fr-fr&previousLocale=fr-FR"
+      "status": "ok",
+      "url": "https://recrutement.axa.fr/etudiants-jobs-saisonniers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/head-of-data-and-ai-product-management-f-h/3441/46958168768"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/data-analyst-confirme-voix-du-client-f-h/3441/46022470272"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/cat%C3%A9gorie/offresdemploi-tech-data-and-ia/3441/32379008/1"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/data-scientist-ml-engineer-equipe-prime-commerciale-f-h/3441/47085635328"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/nos-offres-emploi/26590?src=JB-BB-12100&at_medium=affiliate&at_type=partner&at_identifier=welcometothejungle&at_campaign=Jobboards&iis=WELCOMETOTHEJUNGLE&source=Welcome+to+the+jungle"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/emploi/suresnes/stage-mars-2027-data-analyst-f-h/3441/46707224960"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/nos-offres-emploi/27892-senior-data-analyst-f-h"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://recrutement.axa.fr/nos-metiers-data-engineer"
      }
     ],
     "queries": [
      {
-      "query": "AXA recrutement stage France",
+      "query": "Axa campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "AXA talent acquisition France",
+      "query": "Axa recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -1138,240 +1138,156 @@
   },
   "betclic|france": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-12-15T10:11:26+00:00",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.betclicgroup.com/careers",
+    "verified_at": "2026-12-27T18:10:15+00:00"
+   },
+   "checked_at": "2026-12-27T18:10:15+00:00",
    "company": "Betclic",
    "country": "France",
-   "last_attempt_at": "2026-12-15T10:11:26+00:00",
+   "last_attempt_at": "2026-12-27T18:10:15+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-20T10:11:26+00:00",
-   "people": [],
-   "queries": [
-    "Betclic campus recruiter",
-    "Betclic recrutement data"
+   "next_check_at": "2027-01-17T18:10:15+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Betclic",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.placeco.fr/gironde/strategie/article/jeux-et-paris-en-ligne-mouvements-a-la-rh-et-a-la-com-de-betclic-9018",
+     "excerpt": "Mathieu Moura, qui œuvrera aux côtés du DRH Group Xavier Guéry",
+     "id": "07305aa42a3a",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Mathieu Moura",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "qui œuvrera aux côtés du DRH Group Xavier Guéry",
+     "verified_at": "2026-12-27T18:10:15+00:00"
+    }
    ],
-   "query_index": 4,
-   "status": "empty",
+   "queries": [
+    "Betclic responsable recrutement",
+    "Betclic data engineering manager France"
+   ],
+   "query_index": 0,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Mathieu Moura, qui œuvrera aux côtés du DRH Group Xavier Guéry",
+      "name": "Mathieu Moura",
+      "title": "qui œuvrera aux côtés du DRH Group Xavier Guéry",
+      "url": "https://www.placeco.fr/gironde/strategie/article/jeux-et-paris-en-ligne-mouvements-a-la-rh-et-a-la-com-de-betclic-9018"
+     }
+    ],
     "company": "Betclic",
     "country": "France",
     "pages": [
      {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128/metier_responsable-fusion-acquisition.html"
+     },
+     {
       "status": "ok",
-      "url": "https://betclicgroup.com/en/people"
+      "url": "https://www.placeco.fr/gironde/strategie/article/jeux-et-paris-en-ligne-mouvements-a-la-rh-et-a-la-com-de-betclic-9018"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128/metier_responsable-fiscal.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://viadeo.journaldunet.com/p/camille-pereda-1464484"
+     },
+     {
+      "status": "délai dépassé",
+      "url": "https://www.zeliq.com/company/france/technology-information-and-media/technology-information-and-internet/betclic-group"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://myrhline.com/tag/drh"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128/metier_responsable-performance-industrielle.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.betclicgroup.com/careers"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.remoterocketship.com/company/betclicgroup/jobs/technical-product-manager-data-engineering-bordeaux-hybrid"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://quantmemo.com/jobs/j/data-platform-engineering-manager-at-betclic-group-jtdlojhlcm"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://hireft.com/jobs/betclic-group-technical-product-manager-data-engineering-f-m-hybrid-03db5201-1c22-44a1-875e-0965e51216d3"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobstore.com/fr/jobs/q-data-engineer-fresh-grad-l-bordeaux-jobs.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.remoterocketship.com/fr/entreprise/betclicgroup/emplois/staff-data-engineer-france-remote"
+     },
+     {
+      "status": "ok",
+      "url": "https://bandana.com/jobs/d1244fa1-7b06-4086-9f17-545e664779bb"
      },
      {
       "status": "ok",
       "url": "https://betclic-group.breezy.hr"
      },
      {
-      "status": "HTTP 403",
-      "url": "https://weloveproduct.co/companies/betclic-group"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.facebook.com/BetclicGroup/posts/betclic-group-invites-you-to-meet-on-18th-and-19th-november-at-the-job-connect-o/4778745118851837"
-     },
-     {
       "status": "ok",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
-     },
-     {
-      "status": "ok",
-      "url": "https://bettsrecruiting.com"
-     },
-     {
-      "status": "ok",
-      "url": "https://universityrecruiters.com"
-     },
-     {
-      "status": "ok",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128/metier_data-analyst.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.bordeaux-emplois.com/emplois/83755214.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://alion.io/company/betclic-group/jobs"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://infonet.fr/actualite/levees-de-fonds/betclic-bordeaux-1200-salaries-2026"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.screeningpass.ai/entreprises/betclic-group"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/betclic-group-97128/ville_bordeaux-33000.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.bordeaux-emplois.com/emplois/83755406.html"
+      "url": "https://jobortunity.ai/nl/vacatures/data-engineering/bordeaux"
      }
     ],
     "queries": [
      {
-      "query": "Betclic campus recruiter",
+      "query": "Betclic responsable recrutement",
       "status": "8 résultats"
      },
      {
-      "query": "Betclic recrutement data",
+      "query": "Betclic data engineering manager France",
       "status": "8 résultats"
      }
     ],
     "rejected": [
      {
-      "how": "données structurées",
-      "name": "Romain Pichou",
-      "reason": "aucune fonction RH, recrutement ou data",
-      "title": "Co-CEO",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Mistral AI",
+      "how": "nom puis poste",
+      "name": "Céline Lallier",
       "reason": "entreprise non associée à la personne dans la page",
-      "title": "Talent Acquisition Specialist, Early Careers - EMEA",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
+      "title": "DRH Groupe",
+      "url": "https://www.placeco.fr/gironde/strategie/article/jeux-et-paris-en-ligne-mouvements-a-la-rh-et-a-la-com-de-betclic-9018"
      },
      {
-      "how": "bloc HTML",
-      "name": "Romain Pichou",
+      "how": "nom puis poste",
+      "name": "Céline Lallier",
       "reason": "entreprise non associée à la personne dans la page",
-      "title": "Campus manager",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
+      "title": "directrice des ressources humaines de Cap Ingelec depuis 2024",
+      "url": "https://www.placeco.fr/gironde/strategie/article/jeux-et-paris-en-ligne-mouvements-a-la-rh-et-a-la-com-de-betclic-9018"
      },
      {
-      "how": "nom puis poste",
-      "name": "In France",
-      "reason": "mot courant pris pour un nom (« France »)",
-      "title": "a campus manager",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Business Partner",
-      "reason": "mot courant pris pour un nom (« Business »)",
-      "title": "HRBP",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Mistral AI",
+      "how": "bloc HTML",
+      "name": "Catherine PEREDA",
       "reason": "entreprise non associée à la personne dans la page",
-      "title": "Talent Acquisition Specialist",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Talent Acquisition",
-      "reason": "mot courant pris pour un nom (« Talent »)",
-      "title": "recruiter",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
-     },
-     {
-      "how": "poste puis nom",
-      "name": "Early Careers",
-      "reason": "mot courant pris pour un nom (« Careers »)",
-      "title": "Talent Acquisition Specialist",
-      "url": "https://www.getpro.co/en/jobs/campus-manager"
+      "title": "profil professionnel | Chantelle - Drh",
+      "url": "https://viadeo.journaldunet.com/p/camille-pereda-1464484"
      },
      {
       "how": "bloc HTML",
-      "name": "Cyber Security",
-      "reason": "entreprise absente de la page",
-      "title": "HR / Legal Tech",
-      "url": "https://bettsrecruiting.com"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Madeleine Larsen",
-      "reason": "entreprise absente de la page",
-      "title": "Recruiter, Attentive",
-      "url": "https://bettsrecruiting.com"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Learn More",
-      "reason": "entreprise absente de la page",
-      "title": "The Betts Recruiting subscription model with unlimited hires and full recruiter support",
-      "url": "https://bettsrecruiting.com"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Senior Corporate Recruiter",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Executive Recruiter",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Recruitment Specialist",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Senior Corporate Recruiter",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Talent Acquisition Manager",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Recruiter",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Senior Corporate Recruiter",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Talent Acquisition Manager",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Position Title",
-      "reason": "entreprise absente de la page",
-      "title": ": Campus Recruiter",
-      "url": "https://hicounselor.com/fortune500/university-recruiters"
+      "name": "Marceau Innovation",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "- Lead Talent Manager",
+      "url": "https://viadeo.journaldunet.com/p/camille-pereda-1464484"
      }
     ]
    }
@@ -5143,106 +5059,267 @@
   "lactalis|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-22T06:51:40+00:00",
+   "checked_at": "2026-12-27T18:10:15+00:00",
    "company": "Lactalis Group",
    "country": "France",
-   "last_attempt_at": "2026-12-22T06:51:40+00:00",
+   "last_attempt_at": "2026-12-27T18:10:15+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-27T06:51:40+00:00",
-   "people": [],
-   "queries": [
-    "Lactalis Group recrutement stage France",
-    "Lactalis Group talent acquisition France"
+   "next_check_at": "2027-01-17T18:10:15+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Lactalis Group",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.laprovence.com/article/france-monde/77156003602839/lactalis-mise-sur-la-formation-interne-pour-ses-besoins-en-recrutement",
+     "excerpt": "Jean-Yves Rémond, directeur général des ressources humaines du groupe",
+     "id": "c4a2913b90ad",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Jean-Yves Rémond",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "directeur général des ressources humaines du groupe",
+     "verified_at": "2026-12-27T18:10:15+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Lactalis Group",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://builtin.com/job/sr-talent-acquisition-specialist/10399844",
+     "excerpt": "HKS, Inc. · Talent Acquisition Specialist · Real Estate",
+     "id": "461cfc8e8fe9",
+     "justification": "Fonction recrutement pour cette entreprise.",
+     "name": "Real Estate",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Talent Acquisition Specialist",
+     "verified_at": "2026-12-27T18:10:15+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Lactalis Group",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca",
+     "excerpt": "Canadian Nuclear Laboratories · Student Program- HR/Payroll Assistant Student",
+     "id": "9592038e9a80",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Canadian Nuclear Laboratories",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Student Program- HR/Payroll Assistant Student",
+     "verified_at": "2026-12-27T18:10:15+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Lactalis Group",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca",
+     "excerpt": "Strategy Hospitality, Events & Tourism Human Resources Marketing Operations & Supply Chain",
+     "id": "952bc445ebbf",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Strategy Hospitality",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Events & Tourism Human Resources Marketing Operations & Supply Chain",
+     "verified_at": "2026-12-27T18:10:15+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "Lactalis Group",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca",
+     "excerpt": "Temporary Student Support - Human Resources WK Kellogg Co · Memphis",
+     "id": "db9ad832ae05",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Temporary Student Support",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "Human Resources WK Kellogg Co · Memphis",
+     "verified_at": "2026-12-27T18:10:15+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "Lactalis Group campus recruiter",
+    "Lactalis Group recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Jean-Yves Rémond, directeur général des ressources humaines du groupe",
+      "name": "Jean-Yves Rémond",
+      "title": "directeur général des ressources humaines du groupe",
+      "url": "https://www.laprovence.com/article/france-monde/77156003602839/lactalis-mise-sur-la-formation-interne-pour-ses-besoins-en-recrutement"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "HKS, Inc. · Talent Acquisition Specialist · Real Estate",
+      "name": "Real Estate",
+      "title": "Talent Acquisition Specialist",
+      "url": "https://builtin.com/job/sr-talent-acquisition-specialist/10399844"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Canadian Nuclear Laboratories · Student Program- HR/Payroll Assistant Student",
+      "name": "Canadian Nuclear Laboratories",
+      "title": "Student Program- HR/Payroll Assistant Student",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Strategy Hospitality, Events & Tourism Human Resources Marketing Operations & Supply Chain",
+      "name": "Strategy Hospitality",
+      "title": "Events & Tourism Human Resources Marketing Operations & Supply Chain",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Temporary Student Support - Human Resources WK Kellogg Co · Memphis",
+      "name": "Temporary Student Support",
+      "title": "Human Resources WK Kellogg Co · Memphis",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
+     }
+    ],
     "company": "Lactalis Group",
     "country": "France",
     "pages": [
      {
       "status": "ok",
-      "url": "https://www.stageio.fr/entreprises/groupe-lactalis"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.meteojob.com/jobs/51212449"
+      "url": "https://bilingualjobs.io/jobs/intern-lactalis-f949d8db42e39fae"
      },
      {
       "status": "HTTP 410",
-      "url": "https://www.iagora.com/work/en/offer/internship-france-hr/5935055"
+      "url": "https://bebee.com/us/jobs/talent-acquisition-intern-campus-sourcing-hr-projects-lactalis-lag-buffalo--lensa-7428_a610a2692b0d3fb903a16328e588013598a9f7f16129ae2845e1f5e3bbff5291"
      },
      {
       "status": "ok",
-      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/Lactalis/11142"
+      "url": "https://www.laprovence.com/article/france-monde/77156003602839/lactalis-mise-sur-la-formation-interne-pour-ses-besoins-en-recrutement"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://x.com/groupe_lactalis/status/1914717807717101943"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.lafranceagricole.fr/lactalis/article/871679/lactalis-mise-sur-la-formation-interne-pour-le-recrutement"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.ouest-france.fr/formation/a-laval-lactalis-inaugure-son-propre-campus-pour-former-ses-futurs-collaborateurs-aa1aa8e8-6f6c-11ef-bf8c-5742d8eb2cd3"
+     },
+     {
+      "status": "ok",
+      "url": "https://builtin.com/job/sr-talent-acquisition-specialist/10399844"
+     },
+     {
+      "status": "ok",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
      },
      {
       "status": "HTTP 403",
-      "url": "https://hellowork.com/fr-fr/emplois/79588583.html"
+      "url": "https://www.hellowork.com/fr-fr/entreprises/lactalis-1294.html"
      },
      {
       "status": "ok",
-      "url": "https://www.stage.fr/job/11109170/stagiaire-ing%C3%A9nieur-qualit%C3%A9-h-f-6-mois-laval-53"
+      "url": "https://www.laval-emplois.com/emploi/domaine_data-et-ia.html"
      },
      {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/emplois/74888405.html"
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/lactalis-1294/metier_chef-projet-data.html"
      },
      {
-      "status": "ok",
-      "url": "https://www.meteojob.com/jobs/51902239"
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/lactalis-1294/metier_data-analyst.html"
      },
      {
-      "status": "ok",
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/lactalis-1294/metier_data-scientist.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://www.maformation.fr/actualites/le-groupe-lactalis-recrute-ses-futurs-collaborateurs-en-alternance-14565"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://bilingualjobs.io/jobs/talent-acquisition-specialist-lactalis-2094c58c95d300e2"
+      "url": "https://www.jobever.fr/entreprise/groupe-lactalis"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://profiles.crustdata.com/company/lactalis-group"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.lejournaldesentreprises.com/node/2102684"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://bilingualjobs.io/jobs/talent-acquisition-specialist-lactalis-ea3736222ee3dbfa"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.lactalis.com/fr/developpement-des-talents"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.lactalis.com/en/develop-our-talents"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.lactalis.com/en/le-groupe-lactalis"
+      "url": "https://www.laval-emplois.com/entreprises/lactalis-1294.html"
      }
     ],
     "queries": [
      {
-      "query": "Lactalis Group recrutement stage France",
+      "query": "Lactalis Group campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Lactalis Group talent acquisition France",
+      "query": "Lactalis Group recrutement data",
       "status": "8 résultats"
      }
     ],
     "rejected": [
      {
+      "how": "nom puis poste",
+      "name": "Hiring An Intern",
+      "reason": "mot courant pris pour un nom (« Hiring »)",
+      "title": "Campus Recruitment",
+      "url": "https://bilingualjobs.io/jobs/intern-lactalis-f949d8db42e39fae"
+     },
+     {
       "how": "bloc HTML",
-      "name": "Groupe Talents Handicap",
-      "reason": "mot courant pris pour un nom (« Groupe »)",
-      "title": "Talent Acquisition - Stage",
-      "url": "https://www.meteojob.com/jobs/51902239"
+      "name": "Lactalis American Group",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Sr. Talent Acquisition Specialist",
+      "url": "https://builtin.com/job/sr-talent-acquisition-specialist/10399844"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Lactalis American Group",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Sr. Talent Acquisition Specialist",
+      "url": "https://builtin.com/job/sr-talent-acquisition-specialist/10399844"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "At Lactalis Group",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Human Resources",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Lactalis Group",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Intern - Campus Recruitment Intern",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Lactalis Group",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Intern - Campus Recruitment Intern",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Laboratories Student Program",
+      "reason": "mot courant pris pour un nom (« Program »)",
+      "title": "HR/Payroll Assistant Student › McMaster Univers",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Lactalis Group Intern",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Campus Recruitment Intern",
+      "url": "https://interninsider.me/internships/lactalis-group/intern-campus-recruitment-intern-8ecc83df-5830-4043-9929-dc1dd78de0ca"
      }
     ]
    }
@@ -9113,5 +9190,5 @@
    }
   }
  },
- "updated_at": "2026-12-27T05:43:40+00:00"
+ "updated_at": "2026-12-27T18:10:15+00:00"
 }
