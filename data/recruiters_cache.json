@@ -6181,18 +6181,18 @@
   "outsight|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-22T19:34:08+00:00",
+   "checked_at": "2026-12-28T06:20:57+00:00",
    "company": "Outsight",
    "country": "France",
-   "last_attempt_at": "2026-12-22T19:34:08+00:00",
+   "last_attempt_at": "2026-12-28T06:20:57+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-27T19:34:08+00:00",
+   "next_check_at": "2027-01-02T06:20:57+00:00",
    "people": [],
    "queries": [
-    "Outsight recrutement stage France",
-    "Outsight talent acquisition France"
+    "Outsight campus recruiter",
+    "Outsight recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -6201,76 +6201,87 @@
     "pages": [
      {
       "status": "ok",
+      "url": "https://devsunite.com/companies/outsight"
+     },
+     {
+      "status": "HTTP 503",
+      "url": "https://www.zeliq.com/company/france/technology-information-and-media/software-development/outsight"
+     },
+     {
+      "status": "ok",
+      "url": "https://6figr.com/company/outsight/jobs"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.lever.co/outsight/14083967-fc44-4564-ab71-da8cd2378ea2"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.theantijobboard.com/startups/companies/outsight"
+     },
+     {
+      "status": "HTTP 202",
       "url": "https://www.landed.jobs/companies/outsight"
      },
      {
-      "status": "ok",
-      "url": "https://devjobsscanner.com/company/outsight"
+      "status": "HTTP 429",
+      "url": "https://www.jobmentis.com/en/interviews/outsight"
      },
      {
       "status": "ok",
-      "url": "https://okkojobs.com/engineering-jobs"
+      "url": "https://www.builtinsf.com/company/outsight/jobs"
      },
      {
       "status": "ok",
       "url": "https://www.tamtam.ai/c/outsight"
      },
      {
-      "status": "ok",
-      "url": "https://www.outsight.nl/over-ons/vacatures/content-marketing-stagiaire"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://meetfrank.com/jobs/outsight/unity-software-engineer-2"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://startupmap.one/jobs/outsight_fr"
-     },
-     {
-      "status": "ok",
-      "url": "https://sleephire.dev/tech-jobs/france/paris"
+      "status": "non lue (plafond de pages)",
+      "url": "https://maxx-app.com/companies/outsight"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.outsight.ai/insights/dibotics-becomes-outsight"
+      "url": "https://careercatalysthq.com/jobs/senior-data-engineer-outsight-is176559"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.clustor.app/entreprises/outsight-845115963"
+      "url": "https://jobs.lever.co/outsight/0ea5cc3b-3be9-4095-8582-5f067c9595df"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://research.crustdata.com/company/outsight"
+      "url": "https://jobs.lever.co/outsight?commitment="
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobs.lever.co/outsight/552e966a-4382-45e9-8928-ed86f70724ed"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://insights.outsight.ai/outsight-partners-with-nus-university"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://6figr.com/company/outsight"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.zeliq.com/company/france/technology-information-and-media/software-development/outsight"
+      "url": "https://www.grizzlypeaksoftware.com/jobs/data-analyst-intern-outsight-arbeitnow-bac385"
      }
     ],
     "queries": [
      {
-      "query": "Outsight recrutement stage France",
+      "query": "Outsight campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Outsight talent acquisition France",
+      "query": "Outsight recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Harshit Asthana",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-founder",
+      "url": "https://devsunite.com/companies/outsight"
+     },
+     {
+      "how": "données structurées",
+      "name": "Nikhil Tomar",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-founder",
+      "url": "https://devsunite.com/companies/outsight"
+     }
+    ]
    }
   },
   "piscines magiline|france": {
@@ -6759,18 +6770,18 @@
     "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Corporate-Finance-HFX-GROUPE-ROCHER/1379364133",
     "verified_at": "2026-12-22T19:34:08+00:00"
    },
-   "checked_at": "2026-12-22T19:34:08+00:00",
+   "checked_at": "2026-12-28T06:20:57+00:00",
    "company": "Groupe Rocher",
    "country": "France",
-   "last_attempt_at": "2026-12-22T19:34:08+00:00",
+   "last_attempt_at": "2026-12-28T06:20:57+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-27T19:34:08+00:00",
+   "next_check_at": "2027-01-02T06:20:57+00:00",
    "people": [],
    "queries": [
-    "Groupe Rocher recrutement stage France",
-    "Groupe Rocher talent acquisition France"
+    "Groupe Rocher campus recruiter",
+    "Groupe Rocher recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -6778,77 +6789,98 @@
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 410",
-      "url": "https://www.iagora.com/work/fr/offre/stage-france-culture/6021710"
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/74345052.html"
      },
      {
       "status": "ok",
-      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Corporate-Finance-HFX-GROUPE-ROCHER/1379364133"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.groupe-rocher.com/job/Rieux-Stage-Performance-industrielle-&-Ordonnancement-(HFX)-Groupe-Rocher/1374681433"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.groupe-rocher.com/job/La-Gacilly-Stage-Charg%C3%A9-de-missions-RH-(HFX)-Groupe-Rocher/1393977133"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Assistant-commercial-MEA-HFX-YVES-ROCHER/1393292233"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Assistant_e-E-retail-&-Marketplaces-HFX-DR-PIERRE-RICAUD/1381234233"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Assistant_e-Chef-de-projet-BtoB-HFX-DR-PIERRE-RICAUD/1381234233"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.iagora.com/work/fr/stages-et-emplois-chez/Yves_Rocher/10419"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.groupe-rocher.com/go/Specialized-Comestic-Brands/4035301"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.cleverconnect.com/fr/success-stories/petit-bateau-40-postes-mois-1-recruteur-entretien-video-differe"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://fr.fashionjobs.com/entreprise/yves-rocher,158112,84456.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Alternance-%E2%80%AF-Assistant_e-Trafic-Manager-&-Acquisition-Digitale-France-HFX-DR-PIERRE-RICAUD/1384113333"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://careers.groupe-rocher.com/job/La-Gacilly-Alternance-Ergonome-(HFX)-Groupe-Rocher/1388174833"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.tamtam.ai/c/groupe-rocher"
-     },
-     {
-      "status": "non lue (plafond de pages)",
       "url": "https://www.groupe-rocher.com/metiers/ressources-humaines"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Alternance-Charg%C3%A9_e-Administration-RH-et-Recrutement-HFX-GROUPE-ROCHER/1292930101"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.lejournaldesentreprises.com/breve/le-groupe-rocher-recrute-dans-ses-usines-morbihannaises-2140099"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.screeningpass.fr/entreprises/groupe-rocher"
+     },
+     {
+      "status": "ok",
+      "url": "https://careers.groupe-rocher.com"
+     },
+     {
+      "status": "HTTP 202",
+      "url": "https://www.landed.jobs/companies/groupe-rocher"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.clustor.app/jobs/entreprises/groupe-rocher"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/groupe-rocher-98394.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupe-rocher.com/en/jobs/data"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.groupe-rocher.com/job/Issy-les-Moulineaux-Stage-Juriste-Donn%C3%A9es-Personnelles-HFNon-Binaire-GROUPE-ROCHER-1/1374505033"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://careers.groupe-rocher.com/go/Yves-Rocher/4035801"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.the-inroad.com/companies/groupe-rocher"
      }
     ],
     "queries": [
      {
-      "query": "Groupe Rocher recrutement stage France",
+      "query": "Groupe Rocher campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Groupe Rocher talent acquisition France",
+      "query": "Groupe Rocher recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Campus Manager",
+      "reason": "mot courant pris pour un nom (« Campus »)",
+      "title": "Directeur ou Responsable des Ressources Humaines",
+      "url": "https://www.groupe-rocher.com/metiers/ressources-humaines"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Chargé de Formation",
+      "reason": "mot courant pris pour un nom (« Chargé »)",
+      "title": "Chargé des Systèmes d’Informations RH",
+      "url": "https://www.groupe-rocher.com/metiers/ressources-humaines"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Campus Manager",
+      "reason": "mot courant pris pour un nom (« Campus »)",
+      "title": "Chargé de recrutement et de développement RH",
+      "url": "https://www.groupe-rocher.com/metiers/ressources-humaines"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Chargé de Formation",
+      "reason": "mot courant pris pour un nom (« Chargé »)",
+      "title": "Responsable des Ressources Humaines",
+      "url": "https://www.groupe-rocher.com/metiers/ressources-humaines"
+     }
+    ]
    }
   },
   "rsm|france": {
@@ -8348,88 +8380,242 @@
   "stmicroelectronics|maroc": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-23T06:06:41+00:00",
+   "checked_at": "2026-12-28T06:20:57+00:00",
    "company": "STMicroelectronics",
    "country": "Maroc",
-   "last_attempt_at": "2026-12-23T06:06:41+00:00",
+   "last_attempt_at": "2026-12-28T06:20:57+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-28T06:06:41+00:00",
-   "people": [],
-   "queries": [
-    "STMicroelectronics recrutement stage Maroc",
-    "STMicroelectronics talent acquisition Maroc"
+   "next_check_at": "2027-01-18T06:20:57+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "STMicroelectronics",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://www.freshersnow.com/stmicroelectronics-off-campus",
+     "excerpt": "To Apply for STMicroelectronics Off-Campus Recruitment 2026 · Click Here",
+     "id": "a6898eb6af54",
+     "justification": "Fonction recrutement pour cette entreprise.",
+     "name": "Click Here",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "To Apply for STMicroelectronics Off-Campus Recruitment 2026",
+     "verified_at": "2026-12-28T06:20:57+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "STMicroelectronics",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics",
+     "excerpt": "Resume ATS Checker · HR Interview",
+     "id": "4f382047693c",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Resume ATS Checker",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "HR Interview",
+     "verified_at": "2026-12-28T06:20:57+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "STMicroelectronics",
+     "confidence": "medium",
+     "entity": "",
+     "evidence_url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics",
+     "excerpt": "HR Interview · Tell Me About Yourself · Expected CTC",
+     "id": "4d391123cdff",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Expected CTC",
+     "profile_url": "",
+     "source_type": "web",
+     "title": "HR Interview",
+     "verified_at": "2026-12-28T06:20:57+00:00"
+    }
    ],
-   "query_index": 2,
-   "status": "empty",
+   "queries": [
+    "STMicroelectronics campus recruiter",
+    "STMicroelectronics recrutement data"
+   ],
+   "query_index": 4,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "To Apply for STMicroelectronics Off-Campus Recruitment 2026 · Click Here",
+      "name": "Click Here",
+      "title": "To Apply for STMicroelectronics Off-Campus Recruitment 2026",
+      "url": "https://www.freshersnow.com/stmicroelectronics-off-campus"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Resume ATS Checker · HR Interview",
+      "name": "Resume ATS Checker",
+      "title": "HR Interview",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "HR Interview · Tell Me About Yourself · Expected CTC",
+      "name": "Expected CTC",
+      "title": "HR Interview",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     }
+    ],
     "company": "STMicroelectronics",
     "country": "Maroc",
     "pages": [
      {
-      "status": "HTTP 404",
-      "url": "https://www.iagora.com/work/fr/offre/stage-maroc-ingenierie/6231159"
+      "status": "ok",
+      "url": "https://www.jiit.ac.in/blog/top-companies-that-recruit-from-jiit-noida-amazon-microsoft-google-atlassian-and-more"
      },
      {
       "status": "ok",
-      "url": "https://pfedaba.ma/stages/stagiaire-industrial-engineering-ref-12545-stmicroelectronics-casablanca-c9fa04a6"
+      "url": "https://claveprep.com/blog/stmicroelectronics-hiring-process-guide-2026"
      },
      {
       "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.instagram.com/p/DaNts_RiQm0"
+      "url": "https://stmicroelectronics.eightfold.ai/events/candidate?plannedEventId=1ZK8Q4MOQR"
      },
      {
       "status": "ok",
-      "url": "https://www.stagiaires.ma/entreprises/1421732-st-microelectronics-stage-emploi"
+      "url": "https://www.freshersnow.com/stmicroelectronics-off-campus"
      },
      {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.instagram.com/p/DbDyY5sCO1b"
+      "status": "ok",
+      "url": "https://www.wondercv.com/xiaozhao/stmicroelectronics-2027-campus-recruitment-18179-0748b2"
      },
      {
-      "status": "refusée (robots.txt ou domaine exclu)",
+      "status": "pas une page HTML",
+      "url": "https://www.st.com/content/dam/aboutus/security-and-privacy-portal/privacy-notices/st-recruting-privacy-terms/pdf/st-recruiting-privacy-terms-fr.pdf"
+     },
+     {
+      "status": "ok",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "status": "HTTP 429",
+      "url": "https://www.youtube.com/watch?v=xSW6ii0kA2U"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.growthtalent.org/entreprises/stmicroelectronics"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://www.instagram.com/p/DYxC8TnD_WR"
      },
      {
-      "status": "ok",
-      "url": "https://www.challenge.ma/stmicroelectronics-va-recruter-des-centaines-de-personnes-au-maroc-en-2023-254815"
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.thejobsmap.com/company/stmicroelectronics-n-v.md"
      },
      {
-      "status": "ok",
-      "url": "https://www.stagiaires.ma/entreprises/stmicroelectronics-stage-emploi"
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.glassdoor.ch/Emplois/STMicroelectronics-Emplois-E3815.htm"
      },
      {
-      "status": "ok",
+      "status": "non lue (plafond de pages)",
       "url": "https://joblia.ma/entreprises/stmicroelectronics-maroc"
      },
      {
-      "status": "HTTP 403",
-      "url": "https://www.dreamjob.ma/emploi/stmicroelectronics-recrute"
-     },
-     {
-      "status": "ok",
-      "url": "https://joblia.ma/offres-emploi/stmicroelectronics-recrute-13-profils-en-production-maintenance-ingenierie-ia-et-finance-a-bouskoura"
+      "status": "non lue (plafond de pages)",
+      "url": "https://mesinfos.fr/auvergne-rhone-alpes/stmicroelectronics-en-isere-350-postes-a-pourvoir-113239.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://connections.ma/poste/chargee-de-recrutement-talent-acquisition"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.facebook.com/dreamjobofficiel/posts/stmicroelectronics-recrute-des-op%C3%A9rateurs-de-production-pour-son-site-industriel/1454138613414487"
+      "url": "https://newsroom.st.com/media-center/press-item.html/5515efebd10847ae4c88190c7062d840.html"
      }
     ],
     "queries": [
      {
-      "query": "STMicroelectronics recrutement stage Maroc",
+      "query": "STMicroelectronics campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "STMicroelectronics talent acquisition Maroc",
+      "query": "STMicroelectronics recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Delhi NCR",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "the consistency of the recruiter list",
+      "url": "https://www.jiit.ac.in/blog/top-companies-that-recruit-from-jiit-noida-amazon-microsoft-google-atlassian-and-more"
+     },
+     {
+      "how": "données structurées",
+      "name": "Manibabu Pippalla",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-Founder & CTO",
+      "url": "https://claveprep.com/blog/stmicroelectronics-hiring-process-guide-2026"
+     },
+     {
+      "how": "données structurées",
+      "name": "Ramya Balendiran",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CEO",
+      "url": "https://claveprep.com/blog/stmicroelectronics-hiring-process-guide-2026"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Batch Freshers",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "STMicroelectronics recruiters are planning to hire desired aspirants for",
+      "url": "https://www.freshersnow.com/stmicroelectronics-off-campus"
+     },
+     {
+      "how": "données structurées",
+      "name": "Surya N",
+      "reason": "nom partiel (initiale)",
+      "title": "CTO & Co-founder",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "how": "données structurées",
+      "name": "Adithyan RK",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CEO & Co-founder",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "how": "données structurées",
+      "name": "Adithyan RK",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CEO & Co-founder",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Finance Manager / Compliance Officer",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "HR Interview",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Operations Manager / Quality Manager",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "engineering, project, operations, quality, procurement, finance, or HR discussion",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Expected CTC / Notice Period / Salary Negotiation",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "HR and final offer",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Recruitment Automation / Hiring Analytics / Applicant Tracking",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "HR Technology",
+      "url": "https://hyring.com/jobseeker-toolkit/interview-questions/company/stmicroelectronics"
+     }
+    ]
    }
   },
   "talents handicap|france": {
@@ -9190,5 +9376,5 @@
    }
   }
  },
- "updated_at": "2026-12-27T18:10:15+00:00"
+ "updated_at": "2026-12-28T06:20:57+00:00"
 }
