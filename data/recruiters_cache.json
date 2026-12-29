@@ -2752,6 +2752,105 @@
     "rejected": []
    }
   },
+  "crma aero repair|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://crmaaerorepair.teamtailor.com/jobs/8941132-stage-bac-5-ingenieur-data-performance-industrielle",
+    "verified_at": "2026-12-29T07:13:22+00:00"
+   },
+   "checked_at": "2026-12-29T07:13:22+00:00",
+   "company": "CRMA Aero repair",
+   "country": "France",
+   "last_attempt_at": "2026-12-29T07:13:22+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-03T07:13:22+00:00",
+   "people": [],
+   "queries": [
+    "CRMA Aero repair recrutement stage France",
+    "CRMA Aero repair talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "CRMA Aero repair",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://crmaaerorepair.teamtailor.com/jobs/8941132-stage-bac-5-ingenieur-data-performance-industrielle"
+     },
+     {
+      "status": "ok",
+      "url": "https://crmaaerorepair.teamtailor.com/jobs/8809178-stage-bac-5-ingenieur-performance-et-fiabilite-des-infrastructures-energetiques"
+     },
+     {
+      "status": "ok",
+      "url": "https://crmaaerorepair.teamtailor.com/departments/stage"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/stage/ville_rambouillet-78120.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/crma-182912.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://crmaaerorepair.teamtailor.com"
+     },
+     {
+      "status": "ok",
+      "url": "https://crmaaerorepair.teamtailor.com/locations/elancourt-78"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/84536645.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://oui-emploi.fr/fiche-entreprise/6aad37b51e874f759c7e67c0"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.polysparks.com/explore?company=crma-aero-repair&field=engineering-general"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://crmaaerorepair.teamtailor.com/jobs"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobintree.com/emplois/80952573.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobassist.com/companies/crma-aero-repair"
+     }
+    ],
+    "queries": [
+     {
+      "query": "CRMA Aero repair recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "CRMA Aero repair talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Guide Candidat",
+      "reason": "mot courant pris pour un nom (« Guide »)",
+      "title": "Recruteur",
+      "url": "https://oui-emploi.fr/fiche-entreprise/6aad37b51e874f759c7e67c0"
+     }
+    ]
+   }
+  },
   "cve changing visions of energy|france": {
    "attempts": 0,
    "career_site": null,
@@ -3428,18 +3527,18 @@
     "url": "https://jobs.efficy.com",
     "verified_at": "2026-12-24T06:10:15+00:00"
    },
-   "checked_at": "2026-12-24T06:10:15+00:00",
+   "checked_at": "2026-12-29T07:13:22+00:00",
    "company": "efficy Group",
    "country": "France",
-   "last_attempt_at": "2026-12-24T06:10:15+00:00",
+   "last_attempt_at": "2026-12-29T07:13:22+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-29T06:10:15+00:00",
+   "next_check_at": "2027-01-03T07:13:22+00:00",
    "people": [],
    "queries": [
-    "efficy Group recrutement stage France",
-    "efficy Group talent acquisition France"
+    "efficy Group campus recruiter",
+    "efficy Group recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -3448,39 +3547,27 @@
     "pages": [
      {
       "status": "HTTP 410",
-      "url": "https://jobs.efficy.com/jobs/7962569-graphic-design-intern-french-speaker"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://jobs.efficy.com/jobs/7768590-email-marketing-event-intern"
+      "url": "https://jobs.efficy.com/jobs/8265734-talent-acquisition-intern"
      },
      {
       "status": "ok",
-      "url": "https://www.efficy.com/fr/actualites/efficy-recrute-revendeurs"
+      "url": "https://jobs.efficy.com/pages/students-universities"
      },
      {
       "status": "ok",
-      "url": "https://www.lejournaldesentreprises.com/breve/efficy-recrute-paris-lyon-toulouse-et-linternational-2059142"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://jobs.efficy.com/jobs/7160932-business-ai-applications-manager"
+      "url": "https://builtin.com/job/talent-acquisition-intern-dutch-speaker/10848261"
      },
      {
       "status": "ok",
-      "url": "https://www.efficy.com/fr/demande-demo-crm-efficy"
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://jobs.efficy.com/jobs/6880214-junior-sales-account-executive"
+      "url": "https://jobs.efficy.com/locations"
      },
      {
       "status": "ok",
-      "url": "https://jobs.efficy.com"
+      "url": "https://talent.fortinocapital.com/companies/efficy-crm/jobs/98315123-talent-acquisition-intern"
      },
      {
       "status": "ok",
-      "url": "https://www.relationclientmag.fr/Thematique/gouvernance-1253/nomination-2144/Breves/efficy-pierre-thauron-renforcer-reseau-france-481246.htm"
+      "url": "https://jobs.efficy.com/connect"
      },
      {
       "status": "HTTP 410",
@@ -3488,32 +3575,63 @@
      },
      {
       "status": "ok",
-      "url": "https://www.channelbiz.fr/2025/05/21/crm-et-martech-efficy-nomme-pierre-thauron-responsable-partenaires-france"
+      "url": "https://jobs.efficy.com/sitemap"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://fr.talent.com/view?id=614671236315941145"
+      "url": "https://jobs.efficy.com/jobs/7762890-data-engineering-intern"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobs.efficy.com/jobs/5689235-talent-acquisition-intern"
+      "url": "https://jobs.efficy.com/data_request"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobs.efficy.com/jobs/8265734-talent-acquisition-intern"
+      "url": "https://www.lejournaldesentreprises.com/breve/efficy-recrute-paris-lyon-toulouse-et-linternational-2059142"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.relationclientmag.fr/Thematique/strategies-1255/veille-internationale-2140/Breves/sales-hub-efficy-utrecht-levier-croissance-recrutement-francophone-484886.htm"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.efficy.com/jobs/7762890-data-engineering-intern/applications/new"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.efficy.com/jobs/7733243-sales-development-representative-ai-saas-dutch-market"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efficy.com/fr/actualites/efficy-recrute-revendeurs"
      }
     ],
     "queries": [
      {
-      "query": "efficy Group recrutement stage France",
+      "query": "efficy Group campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "efficy Group talent acquisition France",
+      "query": "efficy Group recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Business Development Representative",
+      "reason": "mot courant pris pour un nom (« Business »)",
+      "title": "HR Tech • Information Technology • Professional Services • Sales • Software",
+      "url": "https://builtin.com/job/talent-acquisition-intern-dutch-speaker/10848261"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Efficy CRM",
+      "reason": "reprend le nom de l'entreprise",
+      "title": "Talent Acquisition Intern",
+      "url": "https://talent.fortinocapital.com/companies/efficy-crm/jobs/98315123-talent-acquisition-intern"
+     }
+    ]
    }
   },
   "eos|france": {
@@ -9029,18 +9147,18 @@
   "tribe crm|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-24T06:10:15+00:00",
+   "checked_at": "2026-12-29T07:13:22+00:00",
    "company": "Tribe CRM",
    "country": "France",
-   "last_attempt_at": "2026-12-24T06:10:15+00:00",
+   "last_attempt_at": "2026-12-29T07:13:22+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-29T06:10:15+00:00",
+   "next_check_at": "2027-01-03T07:13:22+00:00",
    "people": [],
    "queries": [
-    "Tribe CRM recrutement stage France",
-    "Tribe CRM talent acquisition France"
+    "Tribe CRM campus recruiter",
+    "Tribe CRM recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -9048,77 +9166,187 @@
     "country": "France",
     "pages": [
      {
-      "status": "ok",
-      "url": "https://www.efficy.com/fr/actualites/efficy-recrute-revendeurs"
-     },
-     {
-      "status": "ok",
-      "url": "https://recrutement.maif.fr/offre-de-emploi/emploi-product-owner-squad-ctc-tribu-crm-f-h_11289.aspx"
-     },
-     {
-      "status": "ok",
-      "url": "https://tribecrm.fr"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://talentis.grpleg.com/jobs.cfm?_4x1F8B08000000000000FF75CFBB0E83201886E1BB7134FC1C3C0C0C14DAC60B7036A8A4A14520808377DFC5A183DD9FEF4DBE453B67D2BEDB95F71D5046FA098012C2804E30C2840037A8CA1F733C8D5787BF52EC54211A2F627476D1C506CFA1FAD7EDCF454C6131390FC56C3C8654B4ABDF618E2117EB5FF51B08AB52D0ABDFB7D9A4AB103E43D6DB328E83BA32F4E70497A26940B10EDFEE2D5084056E712B412A269112ECF105F03172D410010000="
-     },
-     {
-      "status": "HTTP 410",
-      "url": "https://jobs-fr.loccitane.com/jobs/7538898-stage-charge-e-de-campagnes-crm"
-     },
-     {
-      "status": "ok",
-      "url": "https://careers.accor.com/fr/fr/job/stage-sales-event-6-mois-debut-2027-jan-mars-in-tribe-paris-clichy-clichy-france-jid-115285"
+      "status": "HTTP 403",
+      "url": "https://tribecrm.eu/industry/education"
      },
      {
       "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/emplois/74496820.html"
+      "url": "https://careers.myeyedr.com/jobs/17187446-campus-recruiter"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.tribegroup.com/tribe-recruit/job-seekers/what-we-recruit/customer-service-contact-centre"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.southbendtribune.com/press-release/story/16326/65-faster-hiring-the-recruitment-model-europes-scale-ups-are-switching-to"
      },
      {
       "status": "ok",
-      "url": "https://recrutement.francetelevisions.fr/go/Nos-offres-d'emploi/8993455"
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
      },
      {
       "status": "ok",
-      "url": "https://tribecrm.fr/blog/meilleur-crm-entreprises-en-croissance"
+      "url": "https://campushire.io"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://tribecrm.eu/fr/blog/quels-sont-les-meilleurs-outils-crm-pour-les-entreprises-en-france-en-2026"
+      "status": "ok",
+      "url": "https://www.appsruntheworld.com/customers-database/products/view/tribe-crm"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://tribecrm.fr/demo"
+      "status": "HTTP 403",
+      "url": "https://www.jobleads.com/us/job/campus-recruiter--pittsburgh--e4648f33702a3313c85290d4d164377c6"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.smartrecruiters.com/resources/article/strategic-talent-acquisition-france"
+      "status": "HTTP 403",
+      "url": "https://tribecrm.eu/privacy-policy"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://tribecrm.fr/blog/quels-sont-les-meilleurs-outils-crm-pour-les-entreprises-en-france-en-2026"
+      "status": "HTTP 403",
+      "url": "https://www.efficy.com/fr/actualites/efficy-recrute-revendeurs"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://tribecrm.fr/free-trial"
+      "status": "HTTP 404",
+      "url": "https://www.tribu-recruitment.com/en"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.ismartrecruit.com/list/most-used-talent-acquisition-software-france"
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://tribecrm.fr/integrations-ventes-et-marketing-avec-tribe-crm"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://tribecrm.fr/team-management"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://tribecrm.fr"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://tribecrm.eu/fr/integrations"
+     },
+     {
+      "status": "ok",
+      "url": "https://help.tribecrm.eu/en/articles/9569415-how-do-i-understand-the-data-structure-in-tribe-crm"
      }
     ],
     "queries": [
      {
-      "query": "Tribe CRM recrutement stage France",
+      "query": "Tribe CRM campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Tribe CRM talent acquisition France",
+      "query": "Tribe CRM recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "University Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "University Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "University Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "University Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "University Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "University Recruiter",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "University Recruiter",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "For Employers",
+      "reason": "entreprise absente de la page",
+      "title": "Employer Branding",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "Talent Acquisition",
+      "reason": "mot courant pris pour un nom (« Talent »)",
+      "title": "Human Resources",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Human Resources",
+      "reason": "mot courant pris pour un nom (« Human »)",
+      "title": "Talent Acquisition",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Business Administration",
+      "reason": "mot courant pris pour un nom (« Business »)",
+      "title": "Human Resources",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Business Administration",
+      "reason": "mot courant pris pour un nom (« Business »)",
+      "title": "Human Resources",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Business Administration",
+      "reason": "mot courant pris pour un nom (« Business »)",
+      "title": "Human Resources",
+      "url": "https://www.velvetjobs.com/job-descriptions/university-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Engage Employers",
+      "reason": "entreprise absente de la page",
+      "title": "A recruiter CRM and campus hiring campaigns connect your college with verified employers.",
+      "url": "https://campushire.io"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Employer Feedback",
+      "reason": "entreprise absente de la page",
+      "title": "Capture recruiter ratings and hiring feedback to strengthen industry partnerships.",
+      "url": "https://campushire.io"
+     }
+    ]
    }
   },
   "universal music|france": {
@@ -9586,5 +9814,5 @@
    }
   }
  },
- "updated_at": "2026-12-28T22:33:15+00:00"
+ "updated_at": "2026-12-29T07:13:22+00:00"
 }
