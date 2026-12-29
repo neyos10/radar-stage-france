@@ -71,6 +71,113 @@
     "rejected": []
    }
   },
+  "adp|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://groupeadp-recrute.talent-soft.com/offre-de-emploi/emploi-stage-analyste-participations-france-f-h_4978.aspx",
+    "verified_at": "2026-12-29T20:12:36+00:00"
+   },
+   "checked_at": "2026-12-29T20:12:36+00:00",
+   "company": "Groupe ADP",
+   "country": "France",
+   "last_attempt_at": "2026-12-29T20:12:36+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-03T20:12:36+00:00",
+   "people": [],
+   "queries": [
+    "Groupe ADP recrutement stage France",
+    "Groupe ADP talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Groupe ADP",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://groupeadp-recrute.talent-soft.com/offre-de-emploi/emploi-stage-analyste-participations-france-f-h_4978.aspx"
+     },
+     {
+      "status": "ok",
+      "url": "https://stage-etudiant.fr/entreprises/groupe-adp"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupeadp-recrute.talent-soft.com/offre-de-emploi/emploi-stage-ingenieur-exploitation-aeroportuaire-f-h_4574.aspx"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/groupe-adp/job-offers"
+     },
+     {
+      "status": "ok",
+      "url": "https://stagios.fr/stages/entreprise/groupe-adp"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.meteojob.com/Emploi-Groupe-Adp"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/groupe-adp-16932/contrat_stage.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupeadp-recrute.talent-soft.com/offre-de-emploi/emploi-stage-charge-de-projets-developpement-rh-f-h_4582.aspx"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.fr.adp.com/a-propos-adp/communiques-de-presse/15-12-21-adp-recrute-plus-de-100-collaborateurs-en-cdi.aspx"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://presse.groupeadp.fr/le-groupe-adp-et-france-travail-sassocient-pour-faciliter-lacces-des-demandeurs-demplois-aux-metiers-aeroportuaires-35807"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.appsruntheworld.com/customers-database/customers/view/groupe-adp-france-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.fr.adp.com/a-propos-adp/communiques-de-presse/obstacles-et-freins-de-la-progression-de-carriere.aspx"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.adp.com"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.appsruntheworld.com/customers-database/customers/view/aeroports-de-paris-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.adp.com/en/jobs/6013129810122026/talent-acquisition-business-partner-hf"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Groupe ADP recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Groupe ADP talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Antoine Garnier",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Fondateur & conseiller en stages",
+      "url": "https://stage-etudiant.fr/entreprises/groupe-adp"
+     }
+    ]
+   }
+  },
   "aew|france": {
    "attempts": 0,
    "career_site": {
@@ -590,6 +697,184 @@
       "url": "https://www.dialectica.io/origin/industry/hr-and-payroll-software"
      }
     ]
+   }
+  },
+  "atmb autoroutes et tunnel du mont blanc|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-29T20:12:36+00:00",
+   "company": "ATMB - Autoroutes et Tunnel du Mont Blanc",
+   "country": "France",
+   "last_attempt_at": "2026-12-29T20:12:36+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-03T20:12:36+00:00",
+   "people": [],
+   "queries": [
+    "ATMB - Autoroutes et Tunnel du Mont Blanc recrutement stage France",
+    "ATMB - Autoroutes et Tunnel du Mont Blanc talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "ATMB - Autoroutes et Tunnel du Mont Blanc",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.atmb.com?p=3502919"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.atmb.com/rejoindre-atmb/offres-emploi-alternance-stage"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.tamtam.ai/c/atmb-autoroutes-et-tunnel-du-mont-blanc"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.atmb.com/candidature"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.atmb.com/charte-de-protection-de-vos-donnees-personnelles/vos-donnees-de-recrutement"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.atmb.com?p=3500001"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/atmb-101489.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.zeliq.com/company/france/transportation-logistics-supply-chain-and-storage/truck-transportation/atmb-autoroutes-et-tunnel-du-mont-blanc"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.atmb.com/rejoindre-atmb/candidature"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.atmb.com/carte-des-autoroutes-de-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.atmb.com/job_offer/chef-de-projets-equipements-f-h-2"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.atmb.com/connaitre-atmb/qui-est-atmb/atmb-ceux-qui-nous-relient"
+     }
+    ],
+    "queries": [
+     {
+      "query": "ATMB - Autoroutes et Tunnel du Mont Blanc recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "ATMB - Autoroutes et Tunnel du Mont Blanc talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
+  "atmb|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://recrutement.atmb.com/cdd",
+    "verified_at": "2026-12-29T20:12:36+00:00"
+   },
+   "checked_at": "2026-12-29T20:12:36+00:00",
+   "company": "ATMB",
+   "country": "France",
+   "last_attempt_at": "2026-12-29T20:12:36+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-03T20:12:36+00:00",
+   "people": [],
+   "queries": [
+    "ATMB recrutement stage France",
+    "ATMB talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "ATMB",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://recrutement.atmb.com/cdd"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.atmb.com/o/candidatures-spontanees"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.tamtam.ai/c/atmb-autoroutes-et-tunnel-du-mont-blanc"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.atmb.com/alternance-stage"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.atmb.com/rejoindre-atmb/offres-emploi-alternance-stage"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.atmb.com/cdi"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://atmb.recruitee.com/alternance-stage"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.atmb.com/rejoindre-atmb/atmb-et-alternance-academie"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/atmb-101489.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.zeliq.com/company/france/transportation-logistics-supply-chain-and-storage/truck-transportation/atmb-autoroutes-et-tunnel-du-mont-blanc"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://offres-travail.com/emploi/charge-de-recrutement-et-formation-f-h-h-f/bonneville/397425"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.developmentaid.org/organizations/view/599650/autoroutes-et-tunnel-du-mont-blanc-atmb"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.atmb.com/rejoindre-atmb"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "http://www.atmb.com"
+     }
+    ],
+    "queries": [
+     {
+      "query": "ATMB recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "ATMB talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
    }
   },
   "axa en|france": {
@@ -9814,5 +10099,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T07:13:22+00:00"
+ "updated_at": "2026-12-29T20:12:36+00:00"
 }

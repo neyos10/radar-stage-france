@@ -441,6 +441,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/lead-embedded-software-engineer-harmattan-ai-7elumrw1": {
+  "lastmod": "2026-12-29",
+  "posting": {
+   "city": "Rabat",
+   "company": "Harmattan AI",
+   "country": "MA",
+   "date": "2026-12-29",
+   "description": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following a $200M Series B that values the company at $1.4 billion, it is expanding its teams and capabilities to deliver mission-critical systems to allied forces. The company is guided by real-world impact, excellence, ambitious goals, and taking on the hardest technical challenges. It operates in a demanding environment where rigor, ownership, and execution are expected. About the Role As Module Lead – Embedded Software, you will build and lead the embedded software team in Rabat. You own the embedded software running on the flight computer, from low-level drivers and integration to tested, released versions. You set the technical direction and stay hands-on, splitting your time between engineering, design and code reviews, hiring, and coordination with other teams. As the Rabat site grows, the role opens a path toward broader engineering leadership. Responsibilities Build and lead the embedded software team in Rabat, owning hiring, the technical bar and people growth. Own the embedded software module roadmap and its delivery. Set the technical direction and lead design and code reviews across the team. Develop and integrate embedded software on the flight computer, including low-level drivers. Own the build, test and release process for embedded software versions. Work closely with GNC, electrical engineering, systems engineering and flight test teams. Stay hands-on, balancing engineering work with team leadership and cross-team coordination. Candidate Requirements Experience leading an engineering team or a technical project. Degree in computer science, electrical engineering, robotics or a related field, or equivalent practical experience. Strong C/C++ skills, with hands-on low-level work on microcontrollers and Embedded Linux. Proven experience writing and integrating device drivers on embedded targets. Track record of taking embedded software from development to a product in use, ideally on a vehicle or robot. Ability to own a technical subject end to end with limited support. We look forward to hearing how you can help shape the future of autonomous defense systems at Harmattan AI.",
+   "employment_type": "FULL_TIME",
+   "title": "Module Lead – Embedded Software (Rabat)",
+   "valid_through": ""
+  }
+ },
  "https://www.postule.ma/job/lead-gnc-harmattan-ai-po8kjx3l": {
   "lastmod": "2026-12-23",
   "posting": {
@@ -701,14 +714,14 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-jpagk7p1": {
-  "lastmod": "2026-12-25",
+ "https://www.postule.ma/job/research-assistant-pfe-2027-oracle-cusgqmhf": {
+  "lastmod": "2026-12-29",
   "posting": {
    "city": "Casablanca",
    "company": "Oracle",
    "country": "MA",
-   "date": "2026-12-25",
-   "description": "Research Assistant Internship (PFE 2027) at Oracle Morocco R&D Center Explore an internship program at Oracle Morocco R&D Center. The program offers hands-on experience with cutting-edge technology and the opportunity to interview early for some of the world's most sought-after tech roles. What you will do Work alongside industry experts and experienced professionals. Contribute to real Oracle products and services. Build practical skills through a rewarding learning experience. Connect with professionals, managers, and executives to grow your network and support your career development. Responsibilities and examples GenO program in LATAM run by Talent Acquisition. Student hiring in Morocco and India in partnership with Talent Acquisition. About Oracle Oracle is a global leader in hardware and software innovation, with AI embedded across its products and services and a focus on cloud solutions. The company offers competitive benefits, including flexible medical, life insurance, and retirement options, and encourages employees to give back through volunteer programs. As part of the hiring process, candidates must successfully complete pre-employment screening. This includes identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. Oracle is an Equal Employment Opportunity Employer and is committed to including people with disabilities at all stages of the employment process.",
+   "date": "2026-12-29",
+   "description": "Research Assistant Internship (PFE 2027) Work on groundbreaking technology and get a head start on an interview for some of the world's most sought-after tech roles through the internship program at Oracle Morocco R&D Center in Casablanca. Your Learning Experience Join Oracle, a global leader in hardware and software innovation, for a rewarding learning experience. You will work alongside industry experts and experienced professionals, contribute to real Oracle products and services, and build practical skills. Along the way, you can connect with professionals, managers, and executives to grow your network and support your career development. Responsibilities Example(s): GenO program in LATAM run by Talent Acquisition Student hiring in Morocco and India in partnership with Talent Acquisition Hiring Process Candidates must successfully complete pre-employment screening, including identity and employment verification, professional reference checks, education verification, and verification of relevant professional qualifications and memberships, where applicable. Career Level: IC0 Equal Opportunity Oracle is an Equal Employment Opportunity Employer and is committed to including people with disabilities at all stages of the employment process.",
    "employment_type": "INTERN",
    "title": "Research Assistant Internship (PFE 2027) - Oracle Morocco R&D Center",
    "valid_through": ""
@@ -725,6 +738,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire Sales and Operations à Temara",
    "valid_through": "2027-03-20T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/senior-ai-agent-engineer-multi-agent-systems-100-remote-powerprozesse-vz8fb1ec": {
+  "lastmod": "2026-12-29",
+  "posting": {
+   "city": "Rabat",
+   "company": "Powerprozesse",
+   "country": "MA",
+   "date": "2026-12-29",
+   "description": "Senior AI Agent Engineer, Multi-Agent Systems (100% Remote) We are looking for a Senior AI Agent Engineer for our fully remote team. You will be responsible for hundreds of billions of AI tokens per month, and more as we grow, making sure they are spent sensibly so the agents do real work and the whole system stays economical and efficient. You take a business process, split it into steps and let an agent swarm run it: one agent plans, many others work in parallel, and another checks the result. You will build whole workflow pipelines that handle real traffic and scale, with thousands of agents working in parallel, and you will also set up and run the servers these agents work on. This role is for someone who likes hard problems that nobody has solved before, such as migrating a company's data out of an old ERP system, with millions of records that all need to match precisely. About Us Hausverwalter.ai is an all-in-one platform for property management companies, with features such as Inbox, CRM, Documents, Telephony, Video Calls, Team Chat and AI Agents. The goal is to automate as much of a property manager's daily work as possible. What you'll do Build agents for whole processes: agents that take over a complete process, from the first message to the finished result, and know when a human has to step in. Orchestrate agent swarms: build workflow pipelines that handle real traffic and scale, managing each agent's context window, agent access rights, run progress and results. Solve hard problems with agents: for example ERP migrations with millions of records that must match precisely. Find a way to get every record right and prove it. Keep it economical: pick the right model for each job, cut waste and make sure the system stays efficient and pays off. Make agents reliable: design the tools, prompts and skills they use, and measure with evals whether a change really makes them better. Set up and run servers: provisioning, deployments, monitoring, backups and access rights for the systems your agents run on. Own hard problems end to end: when something breaks, find the root cause and fix it, not only the symptom. Tech stack Everything is TypeScript, from the database schema to the frontend. Backend: Convex (database and serverless functions). Frontend: Next.js, React, Tailwind, shadcn/ui. Almost all code is written with coding agents such as Claude Code or Codex. Salary and employment $2,500 to $5,000 per month before taxes, with room for growth and promotion Permanent employment contract in your country of residence through partner Deel (EOR) Full-time, permanent position. No freelance or contractor setup. Benefits 100% remote work Allianz Gold health insurance with great coverage Flexible hours As many AI tokens as you need Self-funded and profitable, small team with real ownership: what you build actually goes live Quick decisions, no pointless meetings and no layers of approval Health program Private hospital room and worldwide coverage, with free choice of doctors and specialists No health check; pre-existing conditions do not matter. Partner and kids are covered as well Surgery, cancer care, MRI/CT/PET scans and diagnostics fully covered; dental treatment and surgery covered at 90% $675 per year for physio, osteopathy, chiropractic and acupuncture $100 per night in-patient cash benefit, up to 20 nights Prescription drugs, vaccinations, glasses/contacts, home nursing and ambulance covered Core principles Speed of implementation: a first version goes live early and improves with customer feedback Radical honesty: say openly what is true, within the team and to customers, especially when it is uncomfortable High standards for our own work and each other's Requirements Fluent English Senior developer who has owned production systems in a startup, as founder, lead or only developer Has built AI agents or complex AI automations that run in production Nice to have Hands-on DevOps experience: Linux servers, Docker, CI/CD and monit",
+   "employment_type": "FULL_TIME",
+   "title": "Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/stage-business-developer-b2b-commerce-inventiv-it-k1fxgm1l": {
@@ -1830,6 +1856,19 @@
    "employment_type": "INTERN",
    "title": "Stagiaire PFE Supply Chain Process H/F (El Jadida)",
    "valid_through": "2027-03-22T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-pfe-systeme-de-management-de-la-qualite-te-connectivity-5g8cqewr": {
+  "lastmod": "2026-12-29",
+  "posting": {
+   "city": "",
+   "company": "TE Connectivity",
+   "country": "MA",
+   "date": "2026-12-29",
+   "description": "Job Overview Support quality management activities, learn about manufacturing and inspection processes, and develop technical and quality assurance skills. Ideal Candidate A motivated final-year student with previous exposure to quality practices, an understanding of basic quality tools and standards, and a strong interest in developing expertise in Quality Management Systems (QMS). Background Requirements Final-year Engineering or Master's student specializing in Quality Management, Industrial Engineering, or a related field Basic understanding of Quality Management Systems (QMS) Familiarity with quality standards, particularly ISO 9001 Basic knowledge of quality tools and methodologies (5 Whys, Ishikawa, PDCA, 8D, etc.) Strong interest in Quality Assurance and continuous improvement Strong analytical and problem-solving skills Detail-oriented, organized, and proactive Good communication and teamwork skills Willingness to learn and develop in an industrial environment Previous internship experience in Quality Assurance, Quality Management, or a related field is a plus Important Notice TE Connectivity never requests payment or fees from job applicants at any stage of the recruitment process. Legitimate job openings are posted only on the official careers website (te.com/careers), and recruitment emails come only from addresses ending in @te.com. Benefits packages are offered across global sites and business units and may vary from site to site.",
+   "employment_type": "INTERN",
+   "title": "Final-Year Intern – Quality Management Systems (QMS)",
+   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/stagiaire-qse-niveau-licence-bac3-bouskoura-mcpharma-w9hkbvca": {
