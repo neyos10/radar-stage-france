@@ -2942,6 +2942,101 @@
     "rejected": []
    }
   },
+  "coface|maroc": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-30T06:18:56+00:00",
+   "company": "Coface",
+   "country": "Maroc",
+   "last_attempt_at": "2026-12-30T06:18:56+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-04T06:18:56+00:00",
+   "people": [],
+   "queries": [
+    "Coface recrutement stage Maroc",
+    "Coface talent acquisition Maroc"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Coface",
+    "country": "Maroc",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.dreamjob.ma/stage/3-stages-a-pourvoir-chez-coficab-maroc-a-tanger"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.dreamjob.ma/emploi/coficab-maroc-recrute/feed"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://l3amal.com/stage-au-maroc-2026"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.wadifa-info.com/fr/offre-emploi-prive?j=eyJ0Ijoic3RhZ2lhaXJlIE1hcmtldGluZyIsImMiOiJDb2ZhY2UiLCJsIjoiQ2FzYWJsYW5jYSIsInMiOiIiLCJkIjoiMjAyNi0xMC0yMiIsIngiOiJkZXMgYW3DqWxpb3JhdGlvbnMuIDIuIENhbXBhZ25lcyBtYXJrZXRpbmcgZXQgTGVhZCBHZW5lcmF0aW9uIFBhcnRpY2lwZXIgYXUgbGFuY2VtZW50IGV0IGF1IHN1aXZpIGRlcyBjYW1wYWduZXMgZGUgTGVhZCBHZW5lcmF0aW9uLi4uIGV0IGZhY3R1cmVzIGVuIGxpZW4gYXZlYyBsZSBkw6lwYXJ0ZW1lbnQgZmluYW5jaWVyLiBBc3N1cmVyIGxlIHN1aXZpIGFkbWluaXN0cmF0aWYgZGVzIHByb2pldHMgbWFya2V0aW5nIC4gUXVhbGlmaWNhdGlvbnMiLCJ1IjoiaHR0cHM6Ly9qb2J2aWV3dHJhY2suY29tL3YyL3dWejA1ckJ2MjYydTRWcFZSQmhPVnc1UjQ5bVdGWjRoSmIwNmRWVXJBUE5ONExkY2hQRl9UUWRkS3N1SUp0cUVQSFRrMlJyOGlLdUJ0cXROTlFuaW9majl2cGFJeDNBZS12Z3RPUHZJeVJGZm9uSDZOZG5xSkw2dXF3M29KendVQ0pOc2hPdGRlcGtONmFlcEQyUGhPaWtfX1hwRGNpYW1GX1AyWURLMGdDdnpZX2l4OUowN09iWVczQUpDVDVCNTZFWFFncGVPRHNZR3RNRzBvYUdVRWJmaWMtNVV3UlF4RkRjdmtpbjQzc1kifQ"
+     },
+     {
+      "status": "ok",
+      "url": "https://joblia.ma/offres-emploi/coface-recrute-des-stagiaires-pfe-datalab-en-pre-embauche-a-casablanca"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://ma.jooble.org/emploi-stage-pr%C3%A9-embauche-d%C3%A9veloppeur-web/Maroc"
+     },
+     {
+      "status": "ok",
+      "url": "https://joblia.ma/entreprises/coface"
+     },
+     {
+      "status": "ok",
+      "url": "https://joblia.ma/offres-emploi/credit-agricole-du-maroc-lance-une-campagne-de-candidatures-spontanees-pour-stages-pfe-et-emplois-au-maroc"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://jobwatch.ma/companies/coface"
+     },
+     {
+      "status": "ok",
+      "url": "https://connections.ma/poste/chargee-de-recrutement-talent-acquisition"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.dreamjob.ma/stage/stages-remuneres-de-3-a-6-mois-chez-coface-marketing-rh-juridique"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.exekutive.biz/fr/offres.html?recruiterId=316899"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talentstaff.ma/en"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.coface.com/fr/content/download/2506/file/8+DEU+2020+-+D%C3%A9claration+de+performance+extra-financi%C3%A8re.pdf"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobsquare.ma/blog/blog/salaire-responsable-formation-developpement-rh-talent-acquisition-maroc"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Coface recrutement stage Maroc",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Coface talent acquisition Maroc",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "credit agricole personal finance mobility|france": {
    "attempts": 0,
    "career_site": null,
@@ -6269,6 +6364,141 @@
     "rejected": []
    }
   },
+  "mobilize financial services|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-30T06:18:56+00:00",
+   "company": "Mobilize Financial Services",
+   "country": "France",
+   "last_attempt_at": "2026-12-30T06:18:56+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-04T06:18:56+00:00",
+   "people": [],
+   "queries": [
+    "Mobilize Financial Services recrutement stage France",
+    "Mobilize Financial Services talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "Mobilize Financial Services",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/mobilize-financial-services/job-offers"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/en/companies/mobilize-financial-services/job-offers"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobleads.com/fr/job/gestion-des-risques-bac-5-stage-h-f--vallee-de-fontenay--ef49cf4fcb7ba0d77fa4cc7b00c13fe79"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.mobilize-fs.com/fr/nous-rejoindre/nos-offres-demploi"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.stage.fr/job/11105146/stage-bac4-5-ing%C3%A9nieur-devops-cloud-h-f"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jeunesseenaction.fr/offres-de-stage/renault-group"
+     },
+     {
+      "status": "ok",
+      "url": "https://devsunite.com/jobs/mobilize-financial-services-stage-bac345-assistant-data-analyst-hf-fontenay-sous-bois-dec2026-21a44d"
+     },
+     {
+      "status": "ok",
+      "url": "https://app.jobseek.fr/job-drops/stage-banque"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/77280298.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/mobilize-financial-services-95627.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.auto-infos.fr/article/mobilize-financial-services-remanie-son-comite-executif.283602"
+     },
+     {
+      "status": "ok",
+      "url": "https://emploi.handicap.fr/job-modelisateur-alm-h-f-14116107"
+     },
+     {
+      "status": "ok",
+      "url": "https://media.renault.com/new-renault-clio-rally5-orders-to-open-imminently?lang=eng"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.glassdoor.co.uk/Location/Mobilize-Financial-Services-Parijs-Location-EI_IE152878.0,27_IL.28,34_IC2881970.htm"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://auto-infos.fr/article/mobilize-financial-services-annonce-une-nomination-cle.284961"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://leadiq.com/c/mobilize-financial-services--france/5e2940ec62be9f43ca6481f0/employee-directory"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Mobilize Financial Services recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Mobilize Financial Services talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "données structurées",
+      "name": "Harshit Asthana",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-founder",
+      "url": "https://devsunite.com/jobs/mobilize-financial-services-stage-bac345-assistant-data-analyst-hf-fontenay-sous-bois-dec2026-21a44d"
+     },
+     {
+      "how": "données structurées",
+      "name": "Nikhil Tomar",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Co-founder",
+      "url": "https://devsunite.com/jobs/mobilize-financial-services-stage-bac345-assistant-data-analyst-hf-fontenay-sous-bois-dec2026-21a44d"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Crédit Agricole Aquitaine",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Stage Master Assistant Ressources Humaines",
+      "url": "https://app.jobseek.fr/job-drops/stage-banque"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Société Générale",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Chargé de Développement RH",
+      "url": "https://app.jobseek.fr/job-drops/stage-banque"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Cofidis Group",
+      "reason": "mot courant pris pour un nom (« Group »)",
+      "title": "Stage Chargé/chargée de recrutement",
+      "url": "https://app.jobseek.fr/job-drops/stage-banque"
+     }
+    ]
+   }
+  },
   "natixis corporate investment banking|france": {
    "attempts": 0,
    "career_site": {
@@ -6975,18 +7205,18 @@
   "post linkedin|maroc": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-24T18:54:42+00:00",
+   "checked_at": "2026-12-30T06:18:56+00:00",
    "company": "Post LinkedIn",
    "country": "Maroc",
-   "last_attempt_at": "2026-12-24T18:54:42+00:00",
+   "last_attempt_at": "2026-12-30T06:18:56+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-29T18:54:42+00:00",
+   "next_check_at": "2027-01-04T06:18:56+00:00",
    "people": [],
    "queries": [
-    "Post LinkedIn recrutement stage Maroc",
-    "Post LinkedIn talent acquisition Maroc"
+    "Post LinkedIn campus recruiter",
+    "Post LinkedIn recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -6995,80 +7225,165 @@
     "pages": [
      {
       "status": "ok",
-      "url": "https://www.jobsquare.ma/blog/blog/trouver-emploi-linkedin-maroc"
+      "url": "https://www.polluxa.com/en/blogs/how-to-message-a-recruiter-on-linkedin"
      },
      {
-      "status": "HTTP 403",
-      "url": "https://hellowork.com/fr-fr/emplois/77871090.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.jobsquare.ma/job/36088/stagiaire-agent-e-de-recrutement-it-h-f-sourcing-linkedin-100-%C3%A0-distance-4-mois-r%C3%A9mun%C3%A9r%C3%A9-%C3%A0-la-commission-casablanca"
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://geekjob.ru/sKE"
      },
      {
       "status": "ok",
-      "url": "https://www.jobsquare.ma/blog/profil-linkedin-parfait-maroc"
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
      },
      {
       "status": "ok",
-      "url": "https://www.stagiaires.ma/articles/96-trouver-un-stage-rapidement"
+      "url": "https://www.youtube.com/watch?v=tD52PcDwRYQ"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.jabil.com/en/job/st-petersburg/campus-recruiter/626/99350153520"
      },
      {
       "status": "ok",
-      "url": "https://www.stagiaires.ma/articles/724121-comment-utiliser-linkedin-pour-decrocher-un-stage-de-reve"
+      "url": "https://www.bestjobsearchapps.com/articles/en/linkedin-and-handshake-events-compared-for-job-seekers"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.jabil.com/en/job/ranjangaon/campus-recruiter/626/89720384960"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.tealhq.com/job/campus-recruiter_7ea1addc3ad1aaa7d0ac8d7d5122ec8eb5cc0"
      },
      {
       "status": "ok",
-      "url": "https://itsad-stagiaire.com/siam-maroc-stage"
+      "url": "https://brightdata.fr/products/datasets/linkedin/jobs"
+     },
+     {
+      "status": "ok",
+      "url": "https://brandyze.fr/templates/linkedin/post-recrutement"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://t.me/s/recrutee/5453?q=%23pfe"
+      "url": "https://www.itespresso.fr/recrutement-data-france-202477.html"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.jobsquare.ma/blog/blog/cabinets-recrutement-chasseurs-tetes-talent-acquisition-maroc"
+      "url": "https://www.linkedhelper.com/fr/blog/prepare-for-your-dream-job-with-a-linkedin-scraping-tool"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://leytonglobal-morocco.teamtailor.com/jobs/8491268-talent-acquisition-specialist"
+      "url": "https://www.itespresso.fr?p=202477"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://jobgether.com/offer/6a88b55f1de6f4542a4d63ee-talent-acquisition-french-fluency-morocco"
+      "url": "https://www.mopnantes.fr/cv-linkedin-mobile-tutoriel"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://app.favikon.com/public/ranking/creators/hr-workplace_talent-acquisition-recruiting_linkedin_morocco"
+      "url": "https://jennifer@brightdata.com/products/datasets/linkedin/jobs"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.africawork.com/recruitment-agency/morocco/talent-acquisition-manager"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://remotive.com/remote/jobs/human-resources/talent-acquisition-consultant-6800482"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://minthr.com/ma/blog/meilleurs-outils-de-sourcing-candidats-au-maroc"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.emploi.ma/offre-emploi-maroc/talent-acquisition-specialist-7411466"
+      "url": "https://www.chasseurdetetes.fr/recrutement-sur-linkedin-guide-et-astuces"
      }
     ],
     "queries": [
      {
-      "query": "Post LinkedIn recrutement stage Maroc",
+      "query": "Post LinkedIn campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Post LinkedIn talent acquisition Maroc",
+      "query": "Post LinkedIn recrutement data",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Job Search",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "How Students and Freshers Can Reach Recruiters",
+      "url": "https://www.polluxa.com/en/blogs/how-to-message-a-recruiter-on-linkedin"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Campus Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Campus Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Campus Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Campus Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description Example",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Campus Recruiter Job Description",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Campus Recruiter",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Job Description",
+      "reason": "mot courant pris pour un nom (« Job »)",
+      "title": "Campus Recruiter",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "For Employers",
+      "reason": "entreprise absente de la page",
+      "title": "Employer Branding",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Business Administration",
+      "reason": "mot courant pris pour un nom (« Business »)",
+      "title": "Human Resources",
+      "url": "https://www.velvetjobs.com/job-descriptions/campus-recruiter"
+     },
+     {
+      "how": "nom puis poste",
+      "name": "The Dual",
+      "reason": "mot courant pris pour un nom (« The »)",
+      "title": "Platform Event Playbook: From RSVP to Recruiter Screen",
+      "url": "https://www.bestjobsearchapps.com/articles/en/linkedin-and-handshake-events-compared-for-job-seekers"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Tap Apply Speed",
+      "reason": "mot courant pris pour un nom (« Apply »)",
+      "title": "Recruiter One",
+      "url": "https://www.bestjobsearchapps.com/articles/en/linkedin-and-handshake-events-compared-for-job-seekers"
+     }
+    ]
    }
   },
   "ratp dev|france": {
@@ -10099,5 +10414,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T20:12:36+00:00"
+ "updated_at": "2026-12-30T06:18:56+00:00"
 }
