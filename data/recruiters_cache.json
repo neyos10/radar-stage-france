@@ -1205,18 +1205,18 @@
     "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US",
     "verified_at": "2026-12-25T18:57:06+00:00"
    },
-   "checked_at": "2026-12-25T18:57:06+00:00",
+   "checked_at": "2026-12-30T19:37:55+00:00",
    "company": "Bel",
    "country": "France",
-   "last_attempt_at": "2026-12-25T18:57:06+00:00",
+   "last_attempt_at": "2026-12-30T19:37:55+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-30T18:57:06+00:00",
+   "next_check_at": "2027-01-04T19:37:55+00:00",
    "people": [],
    "queries": [
-    "Bel recrutement stage France",
-    "Bel talent acquisition France"
+    "Bel campus recruiter",
+    "Bel recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -1224,77 +1224,69 @@
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 403",
-      "url": "https://hellowork.com/fr-fr/entreprises/bel-103481/contrat_stage.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/emplois/79111778.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/emplois/79040617.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
-     },
-     {
-      "status": "ok",
-      "url": "https://fr.trabajo.org/offre-4025-026a75bdd585b1680a219b472878b3ad"
-     },
-     {
       "status": "HTTP 404",
-      "url": "https://builtin.com/job/talent-acquisition-manager-france-belgium-luxembourg/4096193"
+      "url": "https://werkenbijdeloitte.nl/contact/recruiters"
      },
      {
       "status": "ok",
       "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.appsruntheworld.com/customers-database/customers/view/bel-france-france"
-     },
-     {
-      "status": "non lue (plafond de pages)",
+      "status": "HTTP 403",
       "url": "https://www.hellowork.com/fr-fr/emplois/79111801.html"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://brain-source.com/talent-acquisition-france"
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/entreprises/bel-103481/metier_charge-de-recrutement.html"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://jobs.groupe-bel.com/job/Little-Chute-HR-Business-Partner-WI-WI-54140/53740-en_US"
+      "status": "HTTP 403",
+      "url": "https://www.werkenbijrsm.nl/vacatures?vakgebied=tax+accountancy-bedrijfsadvies&werkervaring=junior"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://offres-travail.com/emplois/talent-acquisition/montrouge"
+      "status": "HTTP 403",
+      "url": "https://www.werkenbijrsm.nl/vacatures-assistent-accountant"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://nextraise.ai/jobs/talent-acquisition-specialist-jobs-in-france"
+      "status": "HTTP 405",
+      "url": "https://www.efinancialcareers.com/jobs-Belgium-Saventhem-Campus_Recruiter.id24268775"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.werkenbijrsm.nl/contact"
+     },
+     {
+      "status": "ok",
+      "url": "http://datarecrutement.fr"
+     },
+     {
+      "status": "ok",
+      "url": "https://lity.so/cabinet/data/lille"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.halian.com/fr-be/metiers/donnees-recrutement"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/bel-emploi-recrutement"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobijoba.com/fr/emploi/Bel/Dole"
      }
     ],
     "queries": [
      {
-      "query": "Bel recrutement stage France",
+      "query": "Bel campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Bel talent acquisition France",
+      "query": "Bel recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -1304,97 +1296,6 @@
       "name": "Apply Now",
       "reason": "mot courant pris pour un nom (« Apply »)",
       "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Juriste-Affaires-Sociales-France-%28FHX%29-Janvier-2027/54132-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
-     },
-     {
-      "how": "nom puis poste",
-      "name": "Acquisition du Groupe Bel",
-      "reason": "mot courant pris pour un nom (« Acquisition »)",
-      "title": "vous serez sous la responsabilité du Talent Acquisition Partner des fonctions IT/Finance/RSE/Qualité ou Supp",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9(e)-de-recrutement-et-projets-campus-(HFX)-Janvier-2027/54168-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Transformation-et-Excellence-Supply-Chain-Janvier-2027/54205-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
-      "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9_e-de-mission-empreinte-environnementale-(HFX)-Janvier-2027/54184-en_US"
-     },
-     {
-      "how": "bloc HTML",
-      "name": "Apply Now",
-      "reason": "mot courant pris pour un nom (« Apply »)",
-      "title": "Early Careers",
       "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
      },
      {
@@ -1417,6 +1318,76 @@
       "reason": "mot courant pris pour un nom (« Acquisition »)",
       "title": "vous serez sous la responsabilité du Talent Acquisition Partner des fonctions IT/Finance/RSE/Qualité ou Supp",
       "url": "https://jobs.groupe-bel.com/job/STAGE-Charg%C3%A9%28e%29-de-recrutement-et-projets-campus-%28HFX%29-Janvier-2027/54168-en_US"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Valentin de La Brosse",
+      "reason": "entreprise absente de la page",
+      "title": "Senior Sales & Support Recruiter",
+      "url": "http://datarecrutement.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Sara Van Der Sluis",
+      "reason": "entreprise absente de la page",
+      "title": "Head of Data and AI Recruitment",
+      "url": "https://lity.so/cabinet/data/lille"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Dina Demajo",
+      "reason": "entreprise absente de la page",
+      "title": "Senior Talent Acquisition - Manpower Group",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Edmund Yeo",
+      "reason": "entreprise absente de la page",
+      "title": "Gestionnaire des ressources humaines - Oakwood",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Ngoc-Thinh Tran",
+      "reason": "entreprise absente de la page",
+      "title": "Responsable RH, recherche et acquisition de talents - Suntory PepsiCo Beverage",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Dina Demajo",
+      "reason": "entreprise absente de la page",
+      "title": "Senior Talent Acquisition - Manpower Group",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Edmund Yeo",
+      "reason": "entreprise absente de la page",
+      "title": "Gestionnaire des ressources humaines - Oakwood",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Ngoc-Thinh Tran",
+      "reason": "entreprise absente de la page",
+      "title": "Responsable RH, recherche et acquisition de talents - Suntory PepsiCo Beverage",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Manpower Group",
+      "reason": "mot courant pris pour un nom (« Group »)",
+      "title": "Talent Acquisition",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Manpower Group",
+      "reason": "mot courant pris pour un nom (« Group »)",
+      "title": "Talent Acquisition",
+      "url": "https://www.manatal.com/fr/blog/data-driven-recruitment"
      }
     ]
    }
@@ -8915,19 +8886,23 @@
   },
   "sofrecom|maroc": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-12-25T18:57:06+00:00",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.sofrecom.com/news-insights/sofrecom-services-maroc-s-engage-pour-recrutement-jeunes-diplomes.html",
+    "verified_at": "2026-12-30T19:37:55+00:00"
+   },
+   "checked_at": "2026-12-30T19:37:55+00:00",
    "company": "Sofrecom Maroc",
    "country": "Maroc",
-   "last_attempt_at": "2026-12-25T18:57:06+00:00",
+   "last_attempt_at": "2026-12-30T19:37:55+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-30T18:57:06+00:00",
+   "next_check_at": "2027-01-04T19:37:55+00:00",
    "people": [],
    "queries": [
-    "Sofrecom Maroc recrutement stage Maroc",
-    "Sofrecom Maroc talent acquisition Maroc"
+    "Sofrecom Maroc campus recruiter",
+    "Sofrecom Maroc recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -8936,72 +8911,72 @@
     "pages": [
      {
       "status": "ok",
+      "url": "https://www.sofrecom.com/news-insights/sofrecom-poursuit-son-developpement-au-maroc.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/sofrecom-emploi-recrutement/feed"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.facebook.com/dreamjobofficiel/posts/sofrecom-maroc-recrute-plusieurs-profils-it-et-t%C3%A9l%C3%A9com-%C3%A0-casablanca-et-rabatfili/1408307791330903"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.sofrecom.com/news-insights/sofrecom-services-maroc-s-engage-pour-recrutement-jeunes-diplomes.html"
+     },
+     {
+      "status": "ok",
       "url": "https://pfedaba.ma/stages/stagiaire-en-recrutement-f-h-rabat-maroc-sofrecom-maroc-casablanca-e51c003b"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/sofrecom-maroc-recrute-8-profils-it-a-casablanca"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/12-nouvelles-offres-demploi-chez-sofrecom-maroc-a-rabat-et-casablanca"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DYFP7-RjeBC"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.dreamjob.ma/emploi/sofrecom-maroc-embauche-11-profils-en-developpement-et-data-a-casablanca-et-rabat"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.postule.ma/job/stagiaire-en-data-fh-sofrecom-maroc-o31jboko"
+     },
+     {
+      "status": "refusée (robots.txt ou domaine exclu)",
+      "url": "https://www.instagram.com/p/DYNKOUSDXbp"
      },
      {
       "status": "ok",
       "url": "https://joblia.ma/offres-emploi/sofrecom-maroc-recrute-21-stagiaires-pfe-2027"
      },
      {
+      "status": "HTTP 403",
+      "url": "https://www.bayt.com/en/morocco/jobs/sofrecom-jobs"
+     },
+     {
       "status": "ok",
       "url": "https://offers.ma/offres-emploi-maroc/recrutement-sofrecom-maroc-lance-sa-campagne-de-stages-de-fin-detudes-2027-a-casablanca-of-7552690902"
      },
      {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://www.facebook.com/100064974390423/posts/-sofrecom-maroc-recrute-des-stagiaires-pfe-2027-%C3%A0-rabat-et-casablanca-vous-%C3%AAtes-/1557562529752879"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.toutaumaroc.com/100-offres-de-stages-remuneres-maroc-pfe-2025"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.offresexclusives.org/2026/11/sofrecom-maroc-lance-sa-campagne-de.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://drh.ma/poste/stagiaire-en-recrutement-it-f-h-stage-sofrecom-maroc-casablanca"
-     },
-     {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.stagiaires.ma/entreprise/sofrecom-maroc"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.sofrecom.com/news-insights/sofrecom-poursuit-son-developpement-au-maroc.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.sofrecom.com/en/news-insights/the-sofrecom-academy-is-opening-its-doors-in-morocco-2.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://joblia.ma/offres-emploi/sofrecom-maroc-recrute-64-nouveaux-talents-en-it-telecom-et-digital-a-rabat-et-casablanca"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.dreamjob.ma/emploi/sofrecom-maroc-recrute-a-rabat-et-casablanca-plusieurs-profils-it-recherches"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.sofrecom.com/news-insights/sofrecom-services-maroc-s-engage-pour-le-recrutement-des-jeunes-diplomes.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.sofrecom.com/news-insights/sofrecom-fete-ses-50-ans-etape-2-maroc.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://cio-mag.com/maroc-sofrecom-maroc-contribue-a-lacceleration-de-la-transformation-numerique-sur-le-continent"
+      "url": "https://www.dreamjob.ma/emploi/sofrecom-maroc-recrute-9-postes-ouverts-en-telecom-et-it-a-rabat-et-casablanca"
      }
     ],
     "queries": [
      {
-      "query": "Sofrecom Maroc recrutement stage Maroc",
+      "query": "Sofrecom Maroc campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Sofrecom Maroc talent acquisition Maroc",
+      "query": "Sofrecom Maroc recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -10147,6 +10122,109 @@
     "rejected": []
    }
   },
+  "vinci|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://jobs.vinci.com/fr/emploi/boulogne-billancourt/stage-pfe-2027-assistant-e-ingenieur-e-etudes-de-prix-f-h/1440/43670108864",
+    "verified_at": "2026-12-30T19:37:55+00:00"
+   },
+   "checked_at": "2026-12-30T19:37:55+00:00",
+   "company": "VINCI",
+   "country": "France",
+   "last_attempt_at": "2026-12-30T19:37:55+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-04T19:37:55+00:00",
+   "people": [],
+   "queries": [
+    "VINCI recrutement stage France",
+    "VINCI talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "VINCI",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://jobs.vinci.com/fr/emploi/boulogne-billancourt/stage-pfe-2027-assistant-e-ingenieur-e-etudes-de-prix-f-h/1440/43670108864"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/nanterre/stage-front-office-f-h/1440/37651156800"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.vinci.com/nl/banen/nanterre/data-analyst-2-stages-de-fin-d-etudes-en-pre-embauche-f-h/1440/47202885120"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/nl/banen/rueil-malmaison/stage-traitement-de-donnees-h-f/1440/36599162560"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/chevilly-larue/stage-pfe-2026-assistant-e-conducteur-trice-travaux-f-h/1440/39971534144"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/nanterre/stage-front-office-f-h/1440/37651156800"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/paris/stage-pfe-conducteur-de-travaux-cea-hopital-paris-10eme-f-h/1440/31252910912"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/pt-pt/vaga/nanterre/pmo-infrastructure-1-stage-de-fin-d-etudes-en-pre-embauche-f-h/1440/43867364928"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/nanterre/responsable-recrutement-f-h/1440/35045295296"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/de/stellenbeschreibung/nanterre/responsable-recrutement-f-h/1440/35045295296"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/victoria/talent-acquisition-specialist/1440/31048343424"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.vinci.com/en/job/downtown-commercial-core/lead-talent-acquisition-and-hr-business-partner/1440/46625727616"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/walsrode/talent-acquisition-specialist-recruiter-w-m-d/1440/36474876672"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.vinci.com/search_jobs/gaps/1440/1/1&p=1"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.growthtalent.org/entreprises/vinci"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/hamburg/recruiter-m-w-d-schwerpunkt-early-careers-and-talent-acquisition/1440/45956815424"
+     }
+    ],
+    "queries": [
+     {
+      "query": "VINCI recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "VINCI talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "vylor|france": {
    "attempts": 0,
    "career_site": null,
@@ -10414,5 +10492,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T06:18:56+00:00"
+ "updated_at": "2026-12-30T19:37:55+00:00"
 }
