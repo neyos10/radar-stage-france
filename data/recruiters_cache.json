@@ -1655,6 +1655,97 @@
     ]
    }
   },
+  "bon marche le bon marche rive gauche la grande epicerie de paris et la samaritaine|france": {
+   "attempts": 0,
+   "career_site": null,
+   "checked_at": "2026-12-31T19:57:15+00:00",
+   "company": "GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine",
+   "country": "France",
+   "last_attempt_at": "2026-12-31T19:57:15+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-05T19:57:15+00:00",
+   "people": [],
+   "queries": [
+    "GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine recrutement stage France",
+    "GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://groupebonmarche.com/nous-rejoindre/offre-emploi?nPostingTargetId=1069031"
+     },
+     {
+      "status": "ok",
+      "url": "https://quirecrute.fr/entreprise/groupe-bon-marche"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-4112-285f6817c089601799a23eb285797249"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.lvmh.com/fr/nous-rejoindre/nos-offres/LBM03232"
+     },
+     {
+      "status": "ok",
+      "url": "https://bebee.com/fr/jobs/stage-vente-operation-braderie-samaritaine-groupe-bon-marche-le-bon-marche-rive-gauche-et-la-grande---t7xk-915697183"
+     },
+     {
+      "status": "ok",
+      "url": "https://groupebonmarche.com/evenement/venez-a-la-rencontre-de-nos-equipes"
+     },
+     {
+      "status": "ok",
+      "url": "https://bebee.com/fr/jobs/stage-assistant-performance-commerciale-et-support-operations-samaritaine-groupe-bon-marche-le-bon-m--t7xk-898708914"
+     },
+     {
+      "status": "ok",
+      "url": "https://stagios.fr/stages/entreprise/groupe-bon-marche-le-bon-marche-rive-gauche-la-grande-epicerie-de-paris-et-la-samaritaine"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://groupebonmarche.com/nous-rejoindre/les-etapes-de-recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobleads.com/fr/job/cdi-assistant-e-accueil-collaborateurs-f-h-le-bon-marche--paris--e9e7d311f631225e5178eea3c3d2ba6a0"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.fashionjobs.com/recrutement/le-bon-marche.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM02989"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.lvmh.com/en/join-us/our-job-offers/LBM02985"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.zeliq.com/company/france/retail/retail/groupe-bon-marche-le-bon-marche-rive-gauche-la-grande-epicerie-de-paris-et-la-samaritaine"
+     }
+    ],
+    "queries": [
+     {
+      "query": "GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "GROUPE BON MARCHÉ : Le Bon Marché Rive Gauche, La Grande Epicerie de Paris et la Samaritaine talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "bpce solutions informatiques|france": {
    "attempts": 0,
    "career_site": {
@@ -1662,27 +1753,67 @@
     "url": "https://www.bpce-si.fr/nous-rejoindre",
     "verified_at": "2026-12-18T05:28:33+00:00"
    },
-   "checked_at": "2026-12-18T05:28:33+00:00",
-   "company": "BPCE Solutions informatiques",
+   "checked_at": "2026-12-31T19:57:15+00:00",
+   "company": "Bpce Solutions Informatiques",
    "country": "France",
-   "last_attempt_at": "2026-12-18T05:28:33+00:00",
+   "last_attempt_at": "2026-12-31T19:57:15+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-23T05:28:33+00:00",
-   "people": [],
-   "queries": [
-    "BPCE Solutions informatiques campus recruiter",
-    "BPCE Solutions informatiques recrutement data"
+   "next_check_at": "2027-01-21T19:57:15+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Bpce Solutions Informatiques",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://leadbay.ai/company/bpce-si.fr",
+     "excerpt": "Meriem Meziani · Chef de projet Innovation RH chez BPCE Solutions… · LinkedIn",
+     "id": "a53ec2f8d6c4",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Meriem Meziani",
+     "profile_url": "https://www.linkedin.com/in/meriem-meziani-7a214511b",
+     "source_type": "web",
+     "title": "Chef de projet Innovation RH chez BPCE Solutions…",
+     "verified_at": "2026-12-31T19:57:15+00:00"
+    }
    ],
-   "query_index": 4,
-   "status": "empty",
+   "queries": [
+    "Bpce Solutions Informatiques responsable recrutement",
+    "Bpce Solutions Informatiques data engineering manager France"
+   ],
+   "query_index": 0,
+   "status": "found",
    "trace": {
-    "accepted": [],
-    "company": "BPCE Solutions informatiques",
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Meriem Meziani · Chef de projet Innovation RH chez BPCE Solutions… · LinkedIn",
+      "name": "Meriem Meziani",
+      "title": "Chef de projet Innovation RH chez BPCE Solutions…",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     }
+    ],
+    "company": "Bpce Solutions Informatiques",
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 429",
-      "url": "https://www.clustor.app/entreprises/bpce-solutions-informatiques-538592312"
+      "status": "HTTP 404",
+      "url": "https://fr.talent.com/view?id=648543298227798259"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.bpce.fr/job/responsable-digital-f-h"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.jobijoba.com/fr/emploi/Ressources+humaines_BPCE"
+     },
+     {
+      "status": "ok",
+      "url": "https://recrutement.bpce.fr/job/developpeur-full-stack-f-h"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/77494112.html"
      },
      {
       "status": "HTTP 403",
@@ -1690,60 +1821,141 @@
      },
      {
       "status": "ok",
-      "url": "https://www.zeliq.com/company/france/technology-information-and-media/information-technology-services/bpce-solutions-informatiques"
+      "url": "https://leadbay.ai/company/bpce-si.fr"
      },
      {
       "status": "ok",
-      "url": "https://getyourjob.pro/companies/bpce-solutions-informatiques"
+      "url": "https://recrutement.bpce.fr/job/expert-methode-coach-agile-f-h"
      },
      {
       "status": "ok",
-      "url": "https://www.bpce-si.fr/salon-your-future-19-20-janvier-2024"
-     },
-     {
-      "status": "HTTP 429",
-      "url": "https://www.clustor.app/jobs/entreprises/bpce-solutions-informatiques"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.bpce-si.fr/nous-rejoindre"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/emplois/77494112.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://recrutement.bpce.fr/job/business-analyst-data-f-h"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://profiles.crustdata.com/company/bpce-solutions-informatiques"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.landed.jobs/companies/bpce-solutions-informatiques"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.bpce-si.fr/donnees-personnelles"
-     },
-     {
-      "status": "non lue (plafond de pages)",
       "url": "https://match.anthea-rh.com/offre/i_3121cafa8eb22628447f689b7e889a24"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efinancialcareers.co.uk/jobs-France-Saint-Est%C3%A8ve-Data_engineer_FH_-_Data_Solutions_Analytics.id23828482"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.efinancialcareers.com/jobs-France-Aix-en-Provence-DATA_ENGINEER_FH.id23602698"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://fr.talent.com/view?id=642418063875836832"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobijoba.com/fr/annonce/54/59f56112912e09070911ee52c77cc215"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.jobintree.com/emplois/85751030.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://demploi.fr/data-engineer_aix-en-provence-c224070/2026-12-bpce-solutions-informatiques_i68396325"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://emploi.paris.fr/offres/69382/1/chef-de-projet-si-data-f-h-h-f"
      }
     ],
     "queries": [
      {
-      "query": "BPCE Solutions informatiques campus recruiter",
+      "query": "Bpce Solutions Informatiques responsable recrutement",
       "status": "8 résultats"
      },
      {
-      "query": "BPCE Solutions informatiques recrutement data",
+      "query": "Bpce Solutions Informatiques data engineering manager France",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Banque Populaire",
+      "reason": "mot courant pris pour un nom (« Banque »)",
+      "title": "Chef De Projet Rh - H/F - €50.000 - €60.000 Par An",
+      "url": "https://www.jobijoba.com/fr/emploi/Ressources+humaines_BPCE"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Emploi Michael Page / Emploi Achil",
+      "reason": "plusieurs personnes dans le même bloc : poste non attribuable",
+      "title": "D'autres sociétés peuvent vous intéresser en Ressources humaines",
+      "url": "https://www.jobijoba.com/fr/emploi/Ressources+humaines_BPCE"
+     },
+     {
+      "how": "données structurées",
+      "name": "Jean-Michel Lebastard",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur de projet - CTO",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Sonia Demongivert",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Chief Technology Officer",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Vincent Manoukian",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "CTO Plateforme - Solutions Transverses",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Gwilherm Le Donné",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur général",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Nouamane Cherkaoui",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur général adjoint",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Reynald Loorius",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Chef de projet - Product Owner en FREELANCE certifié…",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Guillaume Forget",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Proxy Product Owner",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Marlène Fernandes",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Product Owner EDI",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Aurélie Saudrais",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Product owner - BPCE Solutions Informatiques",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Philippe Prost",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Product Owner Délégué",
+      "url": "https://leadbay.ai/company/bpce-si.fr"
+     }
+    ]
    }
   },
   "bradery|france": {
@@ -9037,96 +9249,92 @@
     "url": "https://jobs.servier.com/job/GIF-SUR-YVETTE-STAGE-Data-Science-Recherche-%28HF%29-91190/1375568255",
     "verified_at": "2026-12-26T05:55:57+00:00"
    },
-   "checked_at": "2026-12-26T05:55:57+00:00",
-   "company": "Servier",
+   "checked_at": "2026-12-31T19:57:15+00:00",
+   "company": "Servier France",
    "country": "France",
-   "last_attempt_at": "2026-12-26T05:55:57+00:00",
+   "last_attempt_at": "2026-12-31T19:57:15+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-31T05:55:57+00:00",
+   "next_check_at": "2027-01-05T19:57:15+00:00",
    "people": [],
    "queries": [
-    "Servier recrutement stage France",
-    "Servier talent acquisition France"
+    "Servier France campus recruiter",
+    "Servier France recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
-    "company": "Servier",
+    "company": "Servier France",
     "country": "France",
     "pages": [
      {
       "status": "ok",
-      "url": "https://jobs.servier.com/job/GIF-SUR-YVETTE-STAGE-Data-Science-Recherche-%28HF%29-91190/1375568255"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.jobteaser.com/de/companies/servier/job-offers"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.servier.com/job/GIDY-Stage-Charg%C3%A9-d'excellence-op%C3%A9rationnelle-%28HF%29-45520/1374719355"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.servier.com/job/Gif-sur-Yvette-STAGE-Biostatisticien-Junior-%28HF%29-91190/1375415955"
-     },
-     {
-      "status": "ok",
-      "url": "https://jobs.servier.com/job/GIF-SUR-YVETTE-STAGE-Data-Scientist-AI-driven-Drug-Discovery-%28HF%29-91190/1374756355"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/emplois/75438074.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.screeningpass.ai/entreprises/servier"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/stage/domaine_informatique-ville_paris-75000.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://servier.com/en/annual-report/iar/recruiting-and-retaining-talent"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://servier.com/rapport-annuel/rai/recruter-et-fideliser-les-talents"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://servier.fr/carrieres/jeunes-talents"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.growthtalent.org/entreprises/servier-france"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://hellowork.com/fr-fr/emplois/77465506.html"
-     },
-     {
-      "status": "non lue (plafond de pages)",
       "url": "https://servier.fr/carrieres"
      },
      {
-      "status": "non lue (plafond de pages)",
-      "url": "https://servier.com/newsroom/attraction-talents-enjeu-secteur-mutation"
+      "status": "HTTP 403",
+      "url": "https://www.zeliq.com/company/france/manufacturing/pharmaceutical-manufacturing/servier-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://servier.fr/carrieres/jeunes-talents"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.servier.com?locale=en_GB"
+     },
+     {
+      "status": "pas une page HTML",
+      "url": "https://servier.com/wp-content/uploads/2024/05/servier-institut-recherche-developpement-paris-saclay.pdf"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.servier.com/lp/Servier_fr_FR/b1cdfc66fc091731?locale=fr_FR"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://hellowork.com/fr-fr/entreprises/laboratoires-servier-41674/metier_charge-de-recrutement.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/laboratoires-servier-41674/metier_responsable-du-recrutement.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.growthtalent.org/entreprises/servier-france"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/laboratoires-servier-41674/metier_data-scientist.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hirebase.org/company/servier"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/laboratoires-servier-41674/metier_data-analyst.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.servier.com/job/SURESNES-Stage-Data-Scientist-%28H-F%29-Fran-92284/1381907455"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://www.hellowork.com/fr-fr/emplois/77465202.html"
+      "url": "https://www.jobteaser.com/fr/companies/servier/job-offers"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.screeningpass.ai/entreprises/servier"
      }
     ],
     "queries": [
      {
-      "query": "Servier recrutement stage France",
+      "query": "Servier France campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Servier talent acquisition France",
+      "query": "Servier France recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -10993,5 +11201,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T06:22:32+00:00"
+ "updated_at": "2026-12-31T19:57:15+00:00"
 }
