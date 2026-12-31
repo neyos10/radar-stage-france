@@ -38,19 +38,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/ai-automation-engineer-junior-hf-trigo-gyd5oful": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Tanger",
-   "company": "TRIGO",
-   "country": "MA",
-   "date": "2026-12-24",
-   "description": "Description de l'entreprise TRIGO est un leader mondial des solutions qualité, spécialisé dans les secteurs de l'automobile, de l'aérospatial et du transport. Avec plus de 10 000 collaborateurs dans 28 pays, TRIGO fournit des services complets de management de la qualité, afin de garantir les plus hauts standards en matière de performance industrielle et de chaîne d'approvisionnement. Description du poste Rattaché(e) au Responsable Digital France, vous participez activement au développement et au déploiement de solutions d'intelligence artificielle au service des équipes opérationnelles et des fonctions support. En tant qu'AI Automation Engineer Junior, vous contribuez à l'identification des opportunités d'automatisation, à la conception d'agents intelligents et au développement de solutions IA adaptées aux besoins métiers. Vous intervenez sur l'ensemble du cycle de vie des projets, depuis l'analyse des besoins et la définition des solutions jusqu'à leur développement, leur déploiement et leur amélioration continue. Missions principales Participer à la conception, au développement et au déploiement de solutions d'intelligence artificielle et d'automatisation. Analyser les besoins métiers et proposer des solutions innovantes adaptées aux enjeux opérationnels. Contribuer au pilotage et au suivi des projets de transformation digitale et d'IA. Assurer l'intégration, la maintenance et l'amélioration continue des solutions développées. Participer à la définition et à l'application des bonnes pratiques en matière d'IA. Accompagner les équipes dans l'adoption des nouvelles technologies et des outils digitaux. Profil recherché Issu(e) d'une formation supérieure en informatique, intelligence artificielle, développement logiciel ou dans un domaine équivalent, vous êtes jeune diplômé(e) ou disposez d'une première expérience professionnelle, idéalement jusqu'à 2 ans. Vous êtes passionné(e) par les nouvelles technologies, l'intelligence artificielle et l'automatisation des processus. Curieux(se), autonome et rigoureux(se), vous disposez d'un bon esprit d'analyse, d'une capacité à résoudre des problèmes techniques et d'une aisance relationnelle vous permettant de travailler avec différents interlocuteurs. Technologies maîtrisées ou bonnes connaissances Python et développement d'API REST. Microsoft Copilot Studio et Power Automate. Intelligence artificielle générative et modèles de langage (LLM). Prompt Engineering et conception d'agents IA. Manipulation de données, JSON et intégration de services. Technologies appréciées (un plus) Azure AI et Azure OpenAI. Architectures RAG, embeddings et bases vectorielles. Power Apps et SharePoint. Git, CI/CD et outils de déploiement. Développement web et intégration d'applications. MLOps / LLMOps et supervision des solutions IA. Une première expérience académique, personnelle ou professionnelle dans le développement d'agents IA, d'applications intelligentes ou de solutions d'automatisation sera particulièrement appréciée.",
-   "employment_type": "FULL_TIME",
-   "title": "Ingénieur Junior en Automatisation IA (H/F)",
-   "valid_through": ""
-  }
- },
  "https://www.postule.ma/job/ai-driven-automation-of-the-access-network-dashboard-internship-morocco-pfe-nokia-lyvkkju7": {
   "lastmod": "2026-12-26",
   "posting": {
@@ -168,6 +155,19 @@
    "valid_through": "2027-03-27T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/assistante-commerciale-stage-de-pre-embauche-lytron-0mge1zrf": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Lytron",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Assistant(e) commercial(e) en stage de pré-embauche LYTRON, spécialisée dans la distribution de lubrifiants et consommables automobiles à Casablanca, recherche un(e) assistant(e) commercial(e) en stage de pré-embauche. Vous participerez à la prospection téléphonique, à la préparation de devis et au suivi clients B2B aux côtés de notre commerciale. Vos missions Effectuer des actions de prospection téléphonique auprès de nouveaux clients professionnels. Identifier les besoins des prospects et présenter nos produits et services. Répondre aux demandes des clients par téléphone, WhatsApp et e-mail. Préparer, établir et transmettre les devis commerciaux. Assurer les relances commerciales et le suivi des devis envoyés. Participer au traitement et au suivi des commandes clients. Mettre à jour la base de données clients et prospects dans notre logiciel de gestion. Assister la commerciale dans ses missions quotidiennes. Profil recherché Formation en commerce, gestion, marketing ou techniques de vente appréciée. Excellente aisance téléphonique et bon sens du relationnel. Bonne maîtrise du français et de l'arabe à l'oral. Bonne maîtrise des outils informatiques et bureautiques, notamment Excel. Sens de l'organisation, rigueur et ponctualité. Goût du challenge et orientation résultats. Une première expérience en prospection téléphonique, en centre d'appels ou en relation client constitue un atout. Les profils débutants sont également les bienvenus. Ce que nous proposons Un accompagnement au quotidien par notre équipe commerciale. Une découverte du secteur des lubrifiants et des consommables automobiles. Une expérience concrète en prospection, vente et gestion de la relation client B2B. Une réelle perspective d'évolution professionnelle. Perspective d'embauche Ce stage s'inscrit dans une démarche de pré-embauche. L'objectif est d'intégrer durablement à l'équipe une personne ayant démontré son sérieux, son implication, sa capacité d'apprentissage et ses aptitudes commerciales tout au long du stage. Candidature Merci de nous transmettre votre CV via la plateforme, en précisant votre disponibilité. Lieu du poste : en présentiel, à Casablanca (Sidi Maarouf Al Moustaqbal).",
+   "employment_type": "INTERN",
+   "title": "Assistant(e) commercial(e) en stage de pré-embauche – Casablanca",
+   "valid_through": "2027-03-30T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/assistante-comptable-stage-pre-embauche-apes-consulting-vd337h8s": {
   "lastmod": "2026-12-30",
   "posting": {
@@ -179,19 +179,6 @@
    "employment_type": "INTERN",
    "title": "Assistant(e) comptable – Stage pré-embauche",
    "valid_through": "2027-03-29T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/assistante-de-direction-du-ceo-stage-pfe-casablanca-fgmed-vtttopwj": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "FGMED",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE – Assistant(e) du CEO FGMED, distributeur de dispositifs médicaux et de compléments alimentaires basé à Casablanca, recherche un(e) stagiaire Assistant(e) du CEO dans le cadre d'un Projet de Fin d'Études (PFE). Vous travaillerez directement avec le dirigeant au bureau d'Oulfa, en préparant, suivant et faisant avancer ses dossiers. Missions Organiser l'agenda, les priorités et les réunions du CEO Suivre les décisions (qui fait quoi, pour quand) et relancer jusqu'au résultat Préparer les notes, comptes rendus, présentations et tableaux de bord (Excel, Google Sheets) Coordonner les échanges entre les équipes et les partenaires Profil recherché Formation en gestion, management, commerce, ressources humaines ou assistanat de direction Étudiant(e) en PFE, avec convention de stage et assurance Au moins une expérience solide (stage, projet, association ou événement organisé) avec un résultat concret Excel ou Google Sheets, très bonne expression écrite et orale Qualités : organisation, rigueur, discrétion, initiative Français courant ; l'anglais est un plus Conditions Stage rémunéré : 1 000 DH/mois Durée minimum : 3 mois Temps plein, du lundi au vendredi, de 9h à 17h, 100 % sur site à Oulfa (pas de télétravail) Début en janvier ou février 2027 Ce stage est réservé aux PFE. Sans convention de stage, merci de ne pas postuler. Pour postuler Postulez via la plateforme en précisant le poste, votre école, vos dates de début et de fin, votre quartier, et en joignant votre CV. Ajoutez en deux lignes la réalisation dont vous êtes le plus fier ou la plus fière. Poste ouvert à toutes et à tous.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Assistant(e) de Direction du CEO (Casablanca)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/assistante-rh-hf-stage-pre-embauche-remunere-twily-knb71pvc": {
@@ -207,17 +194,17 @@
    "valid_through": "2027-03-27T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/brand-performance-intern-pfe-stellantis-middle-east-africa-9zfv77wo": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/business-development-intern-ngbs-9fzyhsww": {
+  "lastmod": "2026-12-31",
   "posting": {
-   "city": "Casablanca",
-   "company": "STELLANTIS MIDDLE EAST & AFRICA",
+   "city": "Fès",
+   "company": "NGBS",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "À propos du poste Stage PFE de 6 mois chez Stellantis Middle East & Africa, à Casablanca, au sein de l'équipe Brand Performance dédiée à Leapmotor pour la région MEA. Le stagiaire rejoint un rôle structuré de support qui prendra progressivement en charge les activités récurrentes d'analyse et de reporting, afin de libérer l'équipe pour se concentrer sur le pricing et la performance. Une période d'onboarding et de formation structurée d'un mois est prévue, avant la prise en charge progressive du reporting récurrent. L'étape suivante consiste à automatiser et simplifier ces rapports, notamment via Copilot, lorsque cela est possible. Missions principales1. Data & Reporting Maintenir et améliorer les outils de pricing (Excel, PowerPoint, dashboards) Assurer la cohérence et l'exactitude des données Réaliser des analyses ad hoc pour les demandes du management 2. Market & Competitive Intelligence Mener des études de benchmarking sur les stratégies de pricing des concurrents Analyser les tendances du marché (adoption des VE, incitations, fiscalité, évolution des taux de change) Produire des rapports et dashboards réguliers sur le marché 3. Pricing Analysis & Monitoring Assister dans le suivi et la mise à jour des décompositions de prix sur les marchés MEA Suivre le positionnement tarifaire des véhicules par rapport aux concurrents (marchés ICE & EV) Analyser les évolutions de prix et les promotions dans les pays clés Profil recherché Inscrit(e) en Master (ou équivalent) en Business, Marketing, Finance, Ingénierie, Économie ou domaine connexe Solides compétences analytiques et de résolution de problèmes, avec la capacité de transformer les données en recommandations actionnables Bonne maîtrise d'Excel et PowerPoint ; la connaissance de Power BI est un plus Excellentes compétences de communication et de présentation Bon sens de l'organisation, attention aux détails et capacité à gérer plusieurs sujets simultanément Capacité à travailler dans un environnement transversal et multiculturel Maîtrise professionnelle de l'anglais et du français Ce que nous offrons Stage rémunéré de 6 mois au sein d'une entreprise automobile mondiale de premier plan Exposition à des projets de développement commercial, marketing et d'amélioration de la performance Opportunité de travailler sur des projets concrets à impact business direct Environnement multinational et transversal, avec une culture de travail collaborative",
+   "date": "2026-12-30",
+   "description": "Stagiaire Business Development chez NGBS à Fès Dans le cadre du développement de ses activités, NGBS recherche des stagiaires en Business Development. Vous participerez au développement commercial de l'entreprise, de la réalisation d'études de marché à l'identification et au suivi des opportunités commerciales. Missions principales Réaliser des études de marché et une veille concurrentielle. Identifier et prospecter de nouveaux clients potentiels. Identifier et analyser les besoins des prospects. Participer à l'élaboration et au déploiement de la stratégie commerciale. Contribuer à la préparation des offres et des présentations commerciales. Assurer le suivi des prospects et des opportunités commerciales via le CRM. Participer au développement de nouveaux partenariats. Profil recherché Étudiant(e) Bac+5 en commerce, marketing, management ou équivalent. Bonnes capacités de communication et de négociation. Intérêt pour les nouvelles technologies et les solutions digitales. Esprit d'analyse, autonomie, dynamisme et sens de l'initiative. Bon niveau de communication en français et en anglais. Stage sur site.",
    "employment_type": "INTERN",
-   "title": "Stage PFE Brand Performance – Leapmotor MEA (Casablanca)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stagiaire Business Development – NGBS (Fès)",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/business-development-intern-ngbs-wdisv0hk": {
@@ -231,32 +218,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire Business Development – NGBS (Fès)",
    "valid_through": "2027-03-29T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/campagne-de-stage-assistant-category-management-pfe-2027-groupe-labelvie-carrefour-5w4vcoqb": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "",
-   "company": "Groupe Label'Vie - Carrefour",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE en Category Management Stage PFE au sein du secteur de la grande distribution. Vous rejoindrez les équipes en tant que Stagiaire Assistant Category Manager . Vous êtes à la recherche d'un stage PFE stimulant qui vous permettra de découvrir les enjeux du Category Management dans la grande distribution. Profil recherché Étudiant(e) en Bac+5, issu(e) d'une école de commerce ou équivalent. Spécialisation en Marketing, Commerce ou Management. Bonnes capacités d'analyse et maîtrise d'Excel. Rigueur, curiosité et esprit d'équipe. Lieu Poste basé à Casablanca-Settat, sur site.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Assistant Category Manager 2027",
-   "valid_through": "2027-02-28T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/campagne-stagiaires-pfe-achats-groupe-labelvie-carrefour-fd41ulyv": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "",
-   "company": "Groupe Label'Vie - Carrefour",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Campagne de recrutement de stagiaires PFE LabelVie lance sa campagne de recrutement de stagiaires PFE. Rejoignez la Direction des Achats si vous êtes étudiant(e) en dernière année (Bac+5) en école de commerce ou équivalent. Nous recherchons des profils rigoureux, analytiques, curieux et dynamiques, avec un bon relationnel et l'envie d'apprendre. Stage sur site à Casablanca-Settat. Profil recherché Étudiant(e) en dernière année (Bac+5), en école de commerce ou équivalent. Spécialisation en Achats, Commerce ou Supply Chain. Esprit d'analyse, rigueur et bon relationnel. Curiosité, dynamisme et envie d'apprendre.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Direction des Achats",
-   "valid_through": "2027-02-28T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/campagne-stagiaires-pfe-achats-groupe-labelvie-carrefour-nabmo6f1": {
@@ -285,19 +246,6 @@
    "valid_through": "2027-03-24T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/chargee-de-veille-strategique-appels-doffres-stage-hf-maroc-esentive-maroc-r25lqock": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Rabat",
-   "company": "ESENTIVE MAROC",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stagiaire en Veille Stratégique & Appels d'Offres (H/F) ESENTIVE Maroc recrute un(e) stagiaire en veille stratégique et appels d'offres pour une durée de 6 mois, en 100 % télétravail, basé(e) au Maroc. ESENTIVE est une Entreprise de Services du Numérique (ESN) implantée en France et au Maroc, spécialisée dans la cybersécurité, le conseil, l'accompagnement de projets IT et la transformation digitale. Missions Assurer une veille sur les appels d'offres publics et privés au Maroc et identifier les opportunités commerciales. Analyser les cahiers des charges et participer à la préparation des dossiers de candidature. Participer au référencement fournisseurs auprès de grandes entreprises marocaines. Présenter chaque semaine à la direction les opportunités identifiées. Profil recherché Étudiant(e) en Licence ou Master (Bac+3 à Bac+5) en commerce, management, gestion des entreprises, intelligence économique, commerce international ou domaine équivalent. Excellente maîtrise du français à l'écrit et à l'oral. Rigueur, organisation, curiosité intellectuelle et esprit d'initiative. Bonne maîtrise des outils bureautiques (Word, Excel, PowerPoint). Aucune expérience professionnelle préalable n'est exigée. Conditions du stage Durée : 6 mois, en 100 % télétravail, avec déplacements professionnels ponctuels possibles. Stage non rémunéré, avec convention de stage requise. Stage de fin d'études (PFE) accepté. Perspective d'embauche en CDI à l'issue du stage, selon les compétences acquises et les besoins de l'entreprise.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire Veille Stratégique & Appels d'Offres (H/F) - Maroc",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/community-manager-assistant-e-commerce-stage-outipro-feozzyly": {
   "lastmod": "2026-12-26",
   "posting": {
@@ -311,17 +259,17 @@
    "valid_through": "2027-02-27T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/controleur-de-gestion-ingenierie-industrielle-stagiaires-hf-renault-group-nnwx1jep": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/content-creator-stage-secret-sauce-kh83gueh": {
+  "lastmod": "2026-12-31",
   "posting": {
-   "city": "",
-   "company": "Renault Group",
+   "city": "Casablanca",
+   "company": "Secret Sauce",
    "country": "MA",
-   "date": "2026-12-24",
-   "description": "Stagiaire Contrôleur de gestion & ingénierie industrielle (H/F) Stage de 5 mois au sein de Renault Tanger Exploit (Maroc), dans la famille Finance & Contrôle. Poste sur site. Missions Participer au suivi et à l’analyse des indicateurs de performance industrielle et financière. Contribuer à l’analyse des coûts, budgets et écarts entre les objectifs et les résultats réalisés. Développer et améliorer des tableaux de bord et outils de reporting, en exploitant et fiabilisant les données nécessaires au pilotage de l’activité. Participer à l’analyse de la productivité et de l’efficience des processus industriels. Identifier des pistes d’optimisation permettant de réduire les coûts et améliorer la performance. Contribuer à des projets d’amélioration continue et de digitalisation du reporting. Profil recherché Étudiant(e) en Bac+5, école d’ingénieurs ou formation équivalente. Spécialisation en génie industriel, contrôle de gestion industriel, finance industrielle ou performance industrielle. Bonne maîtrise d’Excel et des outils d’analyse de données. La connaissance de Power BI constitue un atout. Bonnes capacités d’analyse et de synthèse. Rigueur, autonomie, esprit d’équipe et capacité à travailler dans un environnement industriel.",
+   "date": "2026-12-29",
+   "description": "Secret Sauce, agence créative nouvelle génération basée à Casablanca, recrute un(e) stagiaire Content Creator pour un stage hybride de 6 mois, de février à juillet 2027. Description du poste Le stagiaire participera à la création de contenus pour les réseaux sociaux et supports digitaux des clients de l'agence, en coordination avec l'équipe créative. Rédaction de contenus en Darija et en anglais Création de formats visuels ou vidéo Adaptation des messages selon chaque plateforme Participation aux brainstormings et veille des tendances social media Profil recherché Capacité rédactionnelle solide en Darija (idéalement en anglais), avec sens du storytelling Compétences de base en création visuelle (Canva, suite Adobe ou équivalents) Bonne compréhension d'Instagram et TikTok Esprit créatif et curiosité pour la culture digitale marocaine Conditions Stage rémunéré de 6 mois (février à juillet 2027) Télétravail : 1 à 2 jours par semaine",
    "employment_type": "INTERN",
-   "title": "Stagiaire Contrôleur de gestion & ingénierie industrielle (H/F)",
-   "valid_through": "2027-03-31T00:00:00.000Z"
+   "title": "Stage Content Creator (6 mois, hybride) à Casablanca",
+   "valid_through": "2027-03-29T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/controleur-de-gestion-ingenierie-industrielle-stagiaires-hf-renault-tanger-production-usine-de-tanger-0oc0kiba": {
@@ -337,30 +285,17 @@
    "valid_through": "2027-03-25T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/createur-de-contenu-digital-stage-pre-embauche-agence-marocaine-de-developpement-academique-erov76kc": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/controleurse-qualite-stage-cooperative-agricole-copag-7g8vs24y": {
+  "lastmod": "2026-12-31",
   "posting": {
-   "city": "Rabat",
-   "company": "Agence Marocaine de Développement Académique",
+   "city": "Agadir",
+   "company": "Coopérative Agricole COPAG",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Notre agence de communication et de marketing digital recherche un(e) Digital Content Creator pour un stage pré-embauche de 4 à 6 mois à Rabat. Missions Concevoir et produire des contenus créatifs pour les réseaux sociaux. Réaliser des shootings photo et des tournages vidéo. Effectuer des montages vidéo dynamiques : Reels, TikTok, interviews, spots publicitaires, capsules et motion design. Participer à l'élaboration de concepts créatifs, de scripts et de storyboards. Assurer la retouche photo et la postproduction vidéo. Assurer une veille sur les tendances digitales, les nouveaux formats et les techniques de création de contenu. Profil recherché Bonne connaissance de la prise de vue photo et vidéo : cadrage, éclairage, composition et prise de son. Connaissance des outils de montage et de création : CapCut, Canva, Photoshop, Premiere Pro, After Effects (un atout). Bonne compréhension des codes et des tendances des réseaux sociaux. Sensibilité artistique, créativité et souci du détail. Autonomie, organisation, curiosité et esprit d'équipe. Connaissance des outils d'intelligence artificielle appliqués à la création de contenu (un plus). Ce que nous offrons Des projets créatifs pour des clients issus de différents secteurs. Une immersion dans l'univers d'une agence marketing. Un environnement stimulant pour expérimenter et développer tes compétences. Une perspective d'embauche à l'issue du stage. Informations pratiques Type de contrat : Stage pré-embauche Durée : 4 à 6 mois Lieu : Rabat Modalité : En présentiel Comment postuler Envoie ton CV, accompagné si possible de ton portfolio ou showreel présentant tes réalisations photo et vidéo.",
+   "date": "2026-12-29",
+   "description": "Stagiaire Contrôleur(se) Qualité La Coopérative Agricole COPAG recherche un(e) stagiaire Contrôleur(se) Qualité pour renforcer son activité de contrôle qualité en environnement agroalimentaire. Vos missions Participer aux contrôles qualité des matières premières, des produits en cours de fabrication et des produits finis. Contribuer au suivi des paramètres de qualité et de conformité des produits. Participer à la réalisation des prélèvements et des analyses physico-chimiques et microbiologiques, selon les procédures applicables. Assurer l'enregistrement et la traçabilité des résultats de contrôle. Contribuer à l'identification et au suivi des non-conformités. Veiller au respect des bonnes pratiques d'hygiène et des procédures qualité. Profil recherché Étudiant(e) ou jeune diplômé(e) de niveau Bac+2/Bac+3 en qualité, agroalimentaire, biologie ou domaine équivalent. Informations pratiques Type de poste : Stage – Sur site Localisation : Agadir, Maroc Entreprise : Coopérative Agricole COPAG Les candidatures se font uniquement via la plateforme Stagiaires.ma.",
    "employment_type": "INTERN",
-   "title": "Créateur de contenu digital (Stage pré-embauche) à Rabat",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/data-analyst-centrale-automobile-cherifienne-cac-095myrdz": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Centrale Automobile Chérifienne (CAC)",
-   "country": "MA",
-   "date": "2026-06-16",
-   "description": "Responsabilités Modéliser et valoriser visuellement les données de l’entreprise pour transformer des flux d’informations complexes en tableaux de bord clairs et intuitifs. Assurer l’extraction, le nettoyage et la structuration des données provenant de différentes sources (ERP, CRM, applications tierces). Concevoir, développer et maintenir des tableaux de bord interactifs destinés aux différentes directions, en étroite collaboration avec les équipes métiers. Croiser les données transactionnelles et commerciales afin de fournir une vision globale à 360° de la performance de l’entreprise. Compétences techniques Maîtrise du langage SQL, des outils de modélisation de données et de data visualisation. Maîtrise de Power BI, Power Query et SSIS. Capacité à appréhender des architectures de données hybrides (Cloud et bases de données en local). Profil recherché Formation Bac+5 en informatique, statistique décisionnelle ou équivalent. Expérience de 2 à 5 ans. Capacité à résoudre des problèmes complexes avec une approche pragmatique. Forte capacité d’analyse, rigueur, esprit d’équipe et créativité. Forte sensibilité business (stock, supply chain, finance).",
-   "employment_type": "FULL_TIME",
-   "title": "Data Analyst – Casablanca",
-   "valid_through": ""
+   "title": "Stagiaire Contrôleur(se) Qualité – Agroalimentaire (Agadir)",
+   "valid_through": "2027-03-29T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/data-analyst-junior-power-bi-et-ia-expleo-group-2wznfo3o": {
@@ -480,17 +415,30 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/localization-community-operations-intern-games-station-commercial-brokers-hxzjy5tx": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "",
+   "company": "Games Station Commercial Brokers",
+   "country": "",
+   "date": "2026-12-29",
+   "description": "À propos du poste Nous recherchons des stagiaires créatifs et proactifs pour rejoindre notre équipe de localisation et d'opérations communautaires. Vous contribuerez à adapter le contenu aux marchés locaux, à engager les utilisateurs, à explorer les tendances des médias sociaux et à proposer des idées pour améliorer l'expérience de notre communauté en ligne. Poste à distance. Responsabilités principales Localisation de la communauté et du contenu : Identifier et engager les utilisateurs cibles pour le projet. Développer des sujets et contenus localisés afin d'augmenter l'activité des utilisateurs, la rétention et l'engagement communautaire. Support et interaction avec les utilisateurs : Répondre aux demandes des utilisateurs, recueillir leurs retours et contribuer à maintenir une communauté en ligne accueillante et active. Analyse du marché et des tendances : Surveiller les tendances locales des médias sociaux, les sujets populaires et les applications concurrentes. Fournir régulièrement des analyses et des suggestions pour améliorer les stratégies de contenu et d'opérations. Collaboration d'équipe : Rapporter régulièrement l'avancement à l'équipe basée en Chine et participer aux séances de brainstorming de contenu, aux formations et à la coordination inter-équipes. Exigences Maîtrise des médias sociaux : Connaissance des principales plateformes sociales et communautaires telles que Snapchat, TikTok, Reddit, Instagram et Facebook. Capacité à identifier les tendances de contenu populaire et à comprendre les communautés en ligne locales. Sens du produit : Intérêt pour les produits de médias sociaux et les communautés en ligne, avec des idées créatives et une volonté d'explorer de nouvelles stratégies de contenu et d'engagement. Compétences en communication : Bonnes compétences en communication, coordination et résolution de problèmes, avec la capacité de travailler de manière autonome dans un environnement à distance.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire en localisation et opérations communautaires",
+   "valid_through": "2027-03-29T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/offre-de-stage-communication-marketing-digital-community-management-aria-9qaafu8m": {
-  "lastmod": "2026-12-30",
+  "lastmod": "2026-12-31",
   "posting": {
    "city": "Casablanca",
    "company": "ARIA",
    "country": "MA",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "description": "Descriptif du poste Dans le cadre du renforcement de notre équipe, nous recherchons un(e) stagiaire en Communication, Marketing Digital & Community Management. Le/la stagiaire participera à la mise en œuvre des actions de communication digitale, à la gestion et à l'animation des réseaux sociaux, ainsi qu'à la création de contenus et de supports de communication. Il/Elle contribuera également au développement de la visibilité de l'entreprise, à la valorisation de son image de marque et au suivi des performances des publications. Ce stage permettra de développer des compétences pratiques en communication, création de contenu et marketing digital. Profil recherché Étudiant(e) en formation Bac+2 à Bac+5 en communication, marketing digital ou domaine équivalent. Premier stage exigé. Bonne maîtrise des réseaux sociaux (LinkedIn, Instagram, Facebook…). Connaissance des outils de création graphique (Canva, Photoshop ou équivalent). Bonnes capacités rédactionnelles et bonne maîtrise du français. Créativité, dynamisme et sens de l'organisation. Esprit d'initiative, autonomie et capacité à travailler en équipe. Intérêt pour la communication digitale, la création de contenu et les nouvelles tendances du digital. Avantages sociaux et autres Intégration au sein d'une équipe dynamique et collaborative. Accompagnement et encadrement tout au long du stage. Opportunité de participer à des projets concrets en communication et marketing digital. Environnement de travail stimulant favorisant l'apprentissage, la créativité et le développement des compétences. Possibilité de mettre en pratique ses connaissances et de développer son autonomie professionnelle. Amplitude horaire Du lundi au vendredi, week-end off. Rémunération Salaire net + primes, à définir.",
    "employment_type": "FULL_TIME TEMPORARY",
    "title": "Stage en communication, marketing digital & community management",
-   "valid_through": "2027-03-01T00:00:00.000Z"
+   "valid_through": "2027-03-02T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/offre-de-stage-marketing-digital-community-management-hf-binaema-bqq64l54": {
@@ -532,17 +480,30 @@
    "valid_through": "2027-03-27T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/offre-de-stage-pre-embauche-digital-content-creator-hf-agence-marocaine-de-developpement-academique-n3sh0d07": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/offre-de-stage-pfe-remunere-plusieurs-departements-rh-finance-marketing-commercial-11055-consulting-zh7dtab8": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Casablanca",
+   "company": "110.55. Consulting",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Stage PFE rémunéré – RH, Finance, Marketing & Commercial Cap Mission recrute des stagiaires PFE rémunérés pour rejoindre ses départements RH, Finance, Marketing et Commercial à Casablanca. Ce stage de fin d'études s'adresse aux étudiants en dernière année (Bac+3 à Bac+5). Départements concernés Ressources Humaines (RH) : recrutement, gestion administrative du personnel et projets RH. Finance : suivi comptable, analyse financière, reporting et suivi budgétaire. Marketing : communication digitale, création de contenu, études de marché et campagnes marketing. Commercial : prospection, suivi clients, développement commercial et analyse des performances. Profil recherché Étudiant(e) en dernière année d'études (Bac+3 à Bac+5). À la recherche d'un stage de fin d'études. Formation en lien avec le département souhaité. Dynamique, organisé(e), autonome et doté(e) d'un bon esprit d'équipe. Pourquoi rejoindre Cap Mission ? Un stage rémunéré. Un environnement dynamique et stimulant. Un accompagnement par des professionnels. Des missions concrètes et enrichissantes. Lieu du poste En présentiel – Casablanca. Postulez via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stage PFE rémunéré – RH, Finance, Marketing & Commercial – Casablanca",
+   "valid_through": "2027-03-30T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/offre-de-stage-pour-un-monteur-video-motion-designer-hf-arcades-it-yvl6tz5n": {
+  "lastmod": "2026-12-31",
   "posting": {
    "city": "Rabat",
-   "company": "Agence Marocaine de Développement Académique",
+   "company": "Arcades IT",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Digital Content Creator (H/F) – Stage pré-embauche Tu as l'œil créatif et tu maîtrises la caméra ? Rejoins notre agence de communication et de marketing digital à Rabat. Dans le cadre de son développement, l'agence recherche un(e) Digital Content Creator pour un stage pré-embauche de 4 à 6 mois. Tes missions Concevoir et produire des contenus créatifs pour les réseaux sociaux. Réaliser des shootings photo et des tournages vidéo. Effectuer des montages vidéo dynamiques et créatifs : Reels, TikTok, interviews, spots publicitaires, capsules et motion design. Participer à l'élaboration de concepts créatifs, de scripts et de storyboards. Assurer la retouche photo et la postproduction vidéo. Participer aux brainstormings et aux projets créatifs de l'agence. Assurer une veille sur les tendances digitales, les nouveaux formats et les techniques de création de contenu. Ton profil Bonne connaissance de la prise de vue photo et vidéo : cadrage, éclairage, composition et prise de son. Connaissance des outils CapCut, Canva, Photoshop, Premiere Pro et After Effects, un atout pour la candidature. Bonne compréhension des codes et des tendances des réseaux sociaux. Sensibilité artistique, créativité et souci du détail. Autonomie, organisation, curiosité et esprit d'équipe. Force de proposition et capacité à transformer un brief en un contenu original. Connaissance des outils d'intelligence artificielle appliqués à la création de contenu, un plus. Ce que nous t'offrons Des projets créatifs pour des clients issus de différents secteurs. Une immersion dans l'univers d'une agence marketing. Un environnement stimulant pour expérimenter et développer tes compétences. Une perspective d'embauche à l'issue du stage. Informations pratiques Type de contrat : Stage pré-embauche Durée : 4 à 6 mois Lieu : Rabat, en présentiel Comment postuler Envoie ton CV, accompagné si possible de ton portfolio ou showreel présentant tes réalisations photo et vidéo.",
+   "date": "2026-12-29",
+   "description": "Arcades IT recherche un(e) stagiaire créatif(ve), passionné(e) par la vidéo et le motion design, pour rejoindre son équipe créative. Le poste est basé à Rabat, en présentiel. Missions Monter et habiller des vidéos pour les réseaux sociaux et les campagnes de communication. Créer des animations graphiques et des contenus en motion design. Réaliser des vidéos courtes, Reels, capsules et formats institutionnels. Intégrer des effets visuels, transitions, titrages et sound design. Participer à la conception créative des contenus audiovisuels. Adapter les vidéos aux différents formats et plateformes digitales. Profil recherché Étudiant(e) en audiovisuel, montage vidéo, design graphique ou communication digitale. Bonne maîtrise d'Adobe Premiere Pro et After Effects. Connaissances sur Photoshop et Illustrator appréciées (un plus). Sensibilité graphique, créativité et souci du détail. Curiosité, réactivité et capacité à travailler en équipe. Connaissance des outils d'IA dédiés à la création vidéo, un atout. Candidature Envoyer votre CV ainsi que votre portfolio ou vos réalisations vidéo via la plateforme.",
    "employment_type": "INTERN",
-   "title": "Digital Content Creator (H/F) – Stage pré-embauche à Rabat",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stage Monteur Vidéo & Motion Designer (H/F) à Rabat",
+   "valid_through": "2027-03-29T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/offre-de-stage-remunere-technicien-informatique-hf-sale-access-computer-68wb9dhi": {
@@ -571,30 +532,30 @@
    "valid_through": "2027-01-06T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/offre-de-stage-service-achats-iqraa-vr2wujz5": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Meknès",
+   "company": "Iqraa",
+   "country": "MA",
+   "date": "2026-12-29",
+   "description": "Stage – Service Achats Le Groupe IQRAE recrute un(e) stagiaire au sein de son service Achats à Meknès. Missions principales Assurer le suivi des commandes fournisseurs. Participer à la consultation et à la comparaison des offres fournisseurs. Contribuer au suivi des livraisons et des réceptions. Assurer le classement et l'archivage des documents du service. Participer aux différentes tâches administratives liées aux achats. Profil recherché Formation en gestion, commerce, logistique ou achats. Bonne maîtrise des outils bureautiques, notamment Excel. Sens de l'organisation et rigueur. Bon relationnel et esprit d'équipe. Motivation et capacité d'apprentissage. Informations complémentaires Lieu : Meknès Lieu du poste : en présentiel Stage rémunéré. Postulez via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire – Service Achats (Meknès)",
+   "valid_through": "2027-03-29T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/offre-de-stage-stagiaire-ressources-humaines-rh-aria-ez5lhoui": {
-  "lastmod": "2026-12-30",
+  "lastmod": "2026-12-31",
   "posting": {
    "city": "Casablanca",
    "company": "ARIA",
    "country": "MA",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "description": "Stagiaire en Ressources Humaines (RH) Dans le cadre du renforcement de notre équipe RH, nous recherchons un(e) stagiaire en Ressources Humaines pour accompagner le service dans la gestion quotidienne de ses activités. Missions Appui aux activités de recrutement et de présélection des candidatures. Suivi administratif des dossiers du personnel. Participation à la gestion des stages et au suivi des stagiaires. Classement et mise à jour des dossiers RH. Contribution à la préparation des documents et supports RH. Participation aux différents projets et actions du service Ressources Humaines. Profil recherché Formation Bac+2 ou Bac+3 en Gestion des Ressources Humaines, Management ou équivalent. Une première expérience en stage dans le domaine des Ressources Humaines est exigée. Bonne maîtrise des outils bureautiques (Word, Excel, Outlook). Bonnes capacités de communication et d'organisation. Rigueur, discrétion et respect de la confidentialité. Esprit d'équipe, dynamisme et capacité d'adaptation. Motivation et intérêt pour les métiers des Ressources Humaines. Avantages sociaux et autres Intégrer un environnement professionnel dynamique et collaboratif. Bénéficier d'un accompagnement et d'un encadrement par une équipe RH expérimentée. Développer ses compétences pratiques et découvrir les différents volets de la fonction RH. Acquérir une expérience enrichissante au sein d'un groupe en pleine évolution. Évoluer dans une culture d'entreprise fondée sur l'esprit d'équipe, l'engagement et le partage des connaissances. Horaires et rémunération Du lundi au vendredi, week-end libre. Salaire net + primes.",
    "employment_type": "FULL_TIME TEMPORARY",
    "title": "Stagiaire en Ressources Humaines (RH)",
-   "valid_through": "2027-03-01T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/offre-de-stage-stagiaire-videaste-hf-salam-group-tqcx3agy": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Marrakech",
-   "company": "SALAM GROUP",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stagiaire Vidéaste (H/F) à Marrakech SALAM GROUP recherche un(e) stagiaire vidéaste créatif(ve) pour contribuer à la réalisation de contenus vidéo destinés à valoriser l'établissement et renforcer sa visibilité sur les réseaux sociaux. Stage en présentiel à Marrakech. Missions Réaliser des vidéos promotionnelles et institutionnelles. Filmer les événements, activités et moments de vie de l'établissement. Assurer le montage vidéo et les retouches nécessaires. Créer des contenus adaptés aux réseaux sociaux (Instagram, TikTok, Facebook, etc.). Proposer des idées créatives pour développer la communication digitale. Participer à la préparation et à la réalisation des shootings et prises de vue. Profil recherché Étudiant(e) en audiovisuel, communication ou dans un domaine similaire. Bonne maîtrise des techniques de prise de vue et de montage vidéo. Connaissance des logiciels tels que Premiere Pro, CapCut ou DaVinci Resolve. Créativité, dynamisme, sens de l'esthétique, esprit d'équipe, autonomie et sens de l'organisation. Un portfolio ou des exemples de réalisations constituent un atout. Candidature Transmettre un CV actualisé, accompagné si possible d'un portfolio ou de quelques exemples de réalisations, via la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire Vidéaste (H/F) – Stage en présentiel à Marrakech",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "valid_through": "2027-03-02T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/pfe-cio-advisory-data-inetum-0j2ksmy9": {
@@ -649,19 +610,6 @@
    "valid_through": "2027-03-26T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/pmo-stage-pfe-inetum-1gaudygx": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Inetum",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE PMO (Project Management Office) à Casablanca Inetum, leader européen des services numériques, recrute un(e) stagiaire PMO pour un stage de fin d'études (PFE) de 6 mois à Casablanca, en mode hybride. Missions Participer au suivi et au pilotage des projets (planning, délais, livrables et jalons). Assurer le suivi des indicateurs de performance (KPI) et contribuer à la production de tableaux de bord. Préparer et mettre à jour les reportings périodiques destinés aux équipes projet et au management. Participer à l'organisation et à la préparation des réunions de suivi de projets. Assurer le suivi des plans d'action, des risques et des points de blocage. Contribuer à l'amélioration continue des outils et processus de gestion de projet. Profil recherché Étudiant(e) en dernière année d'école d'ingénieurs ou de commerce, avec une spécialisation en gestion de projet, management, systèmes d'information ou équivalent. Bonne maîtrise du Pack Office, notamment Excel et PowerPoint. La connaissance des outils de gestion de projet (MS Project, Jira, Power BI...) est un atout. Bonnes capacités d'analyse, de synthèse et de communication. Sens de l'organisation, rigueur et esprit d'équipe. Bon niveau de français et d'anglais. À propos d'Inetum Inetum est un leader européen des services numériques, avec 28 000 consultants et spécialistes, présent dans 19 pays. Tous les postes sont ouverts aux personnes en situation de handicap.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE PMO (Project Management Office) – Casablanca",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/pmo-stage-pfe-inetum-3nwbn8av": {
   "lastmod": "2026-12-30",
   "posting": {
@@ -714,17 +662,17 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stage-chargee-de-suivi-et-de-relation-apprenants-francophone-week-end-off-profficiis-gnkn4iz9": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stage-aide-comptable-digital-accounting-solutions-gx5uesfi": {
+  "lastmod": "2026-12-31",
   "posting": {
-   "city": "Salé",
-   "company": "Profficiis",
+   "city": "Agadir",
+   "company": "Digital Accounting Solutions",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage de chargé(e) de suivi et de relation apprenants Stage chez Profficiis à Salé, en présentiel. Vous assurez le suivi des apprenants avant, pendant et après leur formation : appels sortants, relances, accompagnement administratif, suivi de progression et reporting. Principales missions Assurer le suivi des apprenants avant, pendant et après leur formation. Effectuer des appels sortants auprès des apprenants. Relancer les apprenants n'ayant pas commencé ou terminé leur formation. Accompagner les apprenants dans leurs démarches administratives. Assurer l'envoi des e-mails de confirmation, de rappel et de relance. Suivre la progression des apprenants sur les plateformes de formation. Vérifier la conformité des dossiers administratifs. Créer, alimenter et mettre à jour les tableaux de suivi Excel. Mettre à jour les informations dans le CRM. Participer à l'amélioration de la qualité du service et de la satisfaction des apprenants. Effectuer un reporting régulier de son activité. Profil recherché Excellente maîtrise du français à l'oral et à l'écrit (requis). Aisance téléphonique et sens du service. Maîtrise des outils informatiques et bureautiques. Rigueur, dynamisme et organisation. Capacité d'écoute et de communication. Ce que nous proposons Un accompagnement et une formation à nos outils et procédures. Une expérience professionnalisante dans le secteur de la formation continue. Des missions responsabilisantes et évolutives. L'intégration au sein d'une équipe dynamique. Conditions Rémunération : 500 à 3 000 DH par mois. Lieu du poste : en présentiel à Salé. Capacité à faire le trajet jusqu'à Salé ou à déménager avant la prise de poste (requis). Langue : français (requis).",
+   "date": "2026-12-30",
+   "description": "Stage aide comptable Une fiduciaire située à Hay Essalam, Agadir, recherche un(e) stagiaire aide comptable motivé(e) et rigoureux(se) afin de rejoindre son équipe. Missions Saisie des pièces comptables Rapprochements bancaires Participation aux clôtures mensuelles Assistance dans les déclarations fiscales Profil recherché Diplômé(e) en comptabilité, gestion ou finance Maîtrise des outils informatiques (Excel, logiciels comptables) Sérieux(se) et motivé(e) Conditions Stage rémunéré de 2 mois Possibilité de recrutement à l'issue du stage selon performance Lieu : Hay Essalam, Agadir (poste en présentiel)",
    "employment_type": "INTERN",
-   "title": "Stage – Chargé(e) de suivi et de relation apprenants – Salé (présentiel)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stage aide comptable à Agadir",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-commercial-consultant-remunere-pre-embauche-ma-overseas-consulting-6gx44lf7": {
@@ -740,6 +688,19 @@
    "valid_through": "2027-03-27T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-content-creator-culture-moto-ciidse4r": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Marrakech",
+   "company": "Culture Moto",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Stage Content Creator – Showroom de Marrakech Culture Moto, importateur et distributeur de deux-roues au Maroc (YADEA, KYMCO, GIVI, NOLAN, IPONE), recherche un(e) stagiaire Content Creator pour son showroom de Marrakech. Missions Filmer des vidéos courtes (Reels, TikTok) au showroom : produits, clients, ambiance Monter les vidéos (coupes, textes, musique, sous-titres) Rédiger des légendes courtes en français et en darija Proposer des idées de contenu avec l'équipe marketing Participer à la publication et à l'animation des réseaux sociaux Profil recherché Étudiant(e) ou jeune diplômé(e) en communication, marketing, audiovisuel ou domaine similaire Tu filmes et tu montes déjà, même avec ton téléphone Créatif(ve), curieux(se) et organisé(e) À l'aise en français et en darija La maîtrise de CapCut, Canva ou d'un outil équivalent est un plus Type de stage Stage pré-embauche sur site à Marrakech. Donne-nous envie de te garder. Comment postuler Ne pas envoyer seulement ton CV : envoie le contenu dont tu es le plus fier (vidéo, montage ou publication), avec une phrase pour expliquer pourquoi. Objet de candidature : La chaise",
+   "employment_type": "INTERN",
+   "title": "Stage Content Creator – Showroom Marrakech",
+   "valid_through": "2027-03-30T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-corporate-ma-casablanca-juillet-decembre-2027-hf-baker-mckenzie-8b2crqz2": {
   "lastmod": "2026-12-25",
   "posting": {
@@ -751,19 +712,6 @@
    "employment_type": "INTERN",
    "title": "Stage Corporate M&A – Casablanca (H/F), 6 mois à partir de juillet 2027",
    "valid_through": "2027-03-24T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-de-fin-detudes-genie-mecanique-electrique-industriel-renault-tanger-production-usine-de-tanger-3210mb1u": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Tanger",
-   "company": "Renault Tanger Production (Usine de Tanger)",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage de fin d'études – Génie mécanique / Électrique / Industriel Renault Tanger Production (RTMA) recherche un stagiaire de fin d'études (Bac+5) en génie mécanique, électrique ou industriel. Au sein d'une équipe dynamique, vous participerez à des projets innovants : optimisation de la chaîne d'approvisionnement, gestion de documents techniques, logistique et gestion de projet. Ce stage de 6 mois, sur site à Tanger, offre un mentorat par des professionnels expérimentés et une expérience pratique en environnement industriel stimulant. Responsabilités Participer à l'administration de bureau et au support général de l'équipe. Assister dans l'analyse et l'optimisation de la chaîne d'approvisionnement. Contribuer à la rédaction et à la gestion de documents techniques. Collaborer sur des projets liés à l'emballage et à la logistique. Prendre part à la gestion de projet, du concept à la réalisation. Gérer efficacement son temps et ses priorités pour respecter les délais. Proposer des idées innovantes pour l'amélioration continue des processus. Faire preuve de leadership et d'initiative dans les tâches assignées. Bénéficier du mentorat de professionnels expérimentés et partager ses connaissances. Effectuer des recherches et analyses pour soutenir les décisions stratégiques. Travailler en étroite collaboration avec différentes équipes pour atteindre les objectifs communs. Qualifications requises Étudiant(e) en dernière année d'études supérieures (Bac+5) avec une spécialisation en logistique, gestion de production, gestion de projet, ingénierie industrielle ou domaine similaire. Maîtrise des outils bureautiques (Pack Office). Capacité démontrée en administration de bureau. Compréhension des principes de la chaîne d'approvisionnement. Aisance rédactionnelle pour les documents techniques. Sens de l'organisation et souci du détail pour l'emballage. Bonnes compétences en gestion de projet. Excellente gestion du temps et capacité à travailler sous pression. Esprit d'innovation et proactivité. Potentiel de leadership et capacité à prendre des initiatives. Aptitude au mentorat et à la transmission de connaissances. Capacité à rechercher, analyser et synthétiser des informations. Fort esprit d'équipe et excellentes compétences en communication interpersonnelle. Informations complémentaires Spécialité : Génie mécanique / Génie électrique, électronique et/ou industriel Formation : Bac+5 Durée du contrat : 6 mois Famille de poste : Corporate Management",
-   "employment_type": "INTERN",
-   "title": "Stage de fin d'études (Bac+5) – Génie mécanique / Électrique / Industriel – Tanger",
-   "valid_through": "2027-03-23T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-de-fin-detudes-pfe-en-cabinet-daudit-do-consulting-vta3kuje": {
@@ -779,17 +727,17 @@
    "valid_through": "2027-03-26T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-en-data-engineering-ibm-ma-6rhm2nvv": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stage-en-ingenierie-ia-ibm-ma-psbgy8qz": {
+  "lastmod": "2026-12-31",
   "posting": {
-   "city": "Rabat",
+   "city": "Marrakech",
    "company": "IBM MA",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage en Data Engineering à Rabat IBM Consulting recrute un stagiaire en Data Engineering à Rabat. Vous développerez des applications Big Data et des API, et explorerez les bibliothèques d'analytique et de traitement du langage naturel (NLP). Le poste se déroule dans un environnement hybride, avec un accompagnement par des ingénieurs seniors. Vos principales responsabilités Participer au développement d'applications sur des technologies Big Data, y compris le développement d'API. Explorer les bibliothèques d'analytique, de traitement automatique du langage naturel et de calcul statistique. Observer et apprendre des ingénieurs seniors pour comprendre, concevoir, écrire et déboguer du code complexe. Contribuer au développement et à la maintenance d'applications sur des technologies Big Data. Compétences requises Bases en développement d'applications. Intérêt pour les technologies Big Data et le développement d'API. Compréhension de base des principes de codage. Un plus Connaissance des plateformes cloud, des langages de script comme Python ou R, et des pipelines de données. Culture La curiosité et l'innovation sont valorisées chez IBM Consulting, qui encourage la remise en question des normes et la création de solutions concrètes.",
+   "date": "2026-12-30",
+   "description": "Présentation du stage Rejoignez IBM Consulting à Marrakech en tant que stagiaire en ingénierie IA. Vous participerez à la conception et à la livraison de solutions d'IA de pointe, en vous concentrant sur les modèles de fondation et les grands modèles de langage. Ce stage hybride vise à développer vos compétences en data science, NLP et machine learning au sein d'une équipe internationale. Chez IBM Consulting, vous travaillerez avec des entreprises leaders de divers secteurs pour façonner leurs parcours hybrid cloud et IA, avec le soutien de partenaires stratégiques, de la technologie IBM et de Red Hat. Vos principales responsabilités Assister au développement de solutions d'IA : participer à la conception et à la livraison de solutions d'IA utilisant des technologies de pointe. Explorer les outils et technologies d'IA : utiliser des outils comme GitHub Copilot et Amazon CodeWhisperer pour développer des solutions cognitives. Soutenir le cycle de vie des projets d'IA : contribuer de la recherche et du prototypage au déploiement en production, sous la guidance de membres seniors de l'équipe. Apprendre les frameworks et bibliothèques d'IA : se familiariser avec TensorFlow, PyTorch, Keras, Hugging Face, SciKit Learn, Pandas et Matplotlib. Profil recherché Compréhension de base de la conception et de la livraison de solutions d'IA. Intérêt pour les outils d'IA et exposition aux frameworks d'IA. Compréhension de base de l'ensemble du cycle de vie des projets d'IA. Compréhension de base des langages de programmation, de préférence Python. Compétences appréciées Exposition aux plateformes cloud telles que Kubernetes, AWS, Azure ou GCP. Compréhension de base des bases de données relationnelles et NoSQL (SQL, Postgres, DB2, MongoDB). Intérêt pour les frameworks UI modernes tels que React.js, AngularJS, Bootstrap ou JQuery.",
    "employment_type": "INTERN",
-   "title": "Stage en Data Engineering à Rabat (IBM Consulting)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stage en Ingénierie IA – IBM Consulting, Marrakech (hybride)",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-en-ingenierie-ia-ibm-ma-vmpk84n7": {
@@ -805,30 +753,30 @@
    "valid_through": "2027-03-29T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-en-marketing-digital-communication-seo-intelligence-artificielle-hf-marrakech-orchid-island-real-estate-f02yqdv8": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stage-en-marketing-digital-communication-mobiarchitects-tuxmr0h0": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Casablanca",
+   "company": "MobiArchitects",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Stage Marketing Digital & Communication (H/F) Lieu : Casablanca (Sidi Maarouf), en présentiel Type de contrat : Stage (PFE ou stage conventionné) Vos missions Participer à l'animation des réseaux sociaux (LinkedIn, etc.) et à la création de contenu (visuels, textes, posts corporate). Contribuer à la mise en place de campagnes de communication digitale et d'e-mailing. Assister l'équipe dans l'organisation d'événements professionnels et la préparation de supports commerciaux (présentations, brochures). Réaliser une veille concurrentielle et suivre les indicateurs de performance (KPIs). Profil recherché Étudiant(e) en Bac+3 à Bac+5 en marketing, communication, commerce ou équivalent. Bonne maîtrise des outils bureautiques et des bases de création graphique (Canva ou suite Adobe est un plus). Excellente maîtrise du français à l'écrit comme à l'oral ; l'anglais est un atout. Créatif(ve), autonome, organisé(e) et force de proposition. Pour postuler Envoyez votre CV directement via Indeed ou par e-mail (en précisant l'intitulé du stage en objet).",
+   "employment_type": "INTERN",
+   "title": "Stage Marketing Digital & Communication (H/F) à Casablanca",
+   "valid_through": "2027-03-30T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-en-ressources-humaines-intelligence-artificielle-rh-ia-marrakech-orchid-island-real-estate-asn2ukb8": {
+  "lastmod": "2026-12-31",
   "posting": {
    "city": "Marrakech",
    "company": "Orchid Island Real Estate",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage en Marketing Digital, Communication, SEO et Intelligence Artificielle Orchid Island Real Estate recherche un(e) stagiaire en marketing digital, communication, SEO et intelligence artificielle à Marrakech. Le stage se déroule en présentiel. Missions Participer à la stratégie marketing, à la création de contenus et à la gestion des réseaux sociaux. Contribuer au référencement naturel (SEO) et à la rédaction de contenus optimisés. Explorer et utiliser des outils d'IA générative pour optimiser les activités marketing. Participer au suivi des performances des contenus et des campagnes, notamment via Google Analytics et Google Search Console. Profil recherché Étudiant(e) en marketing, communication, commerce, management, digital ou domaine similaire. Créatif(ve), curieux(se), motivé(e) et intéressé(e) par le digital et l'intelligence artificielle. Bonnes capacités rédactionnelles et de communication. Une première expérience n'est pas obligatoire. Des connaissances de Canva, Google Analytics, Google Search Console, d'outils SEO ou de solutions d'IA générative constituent un atout. Informations sur le stage Lieu : Marrakech, Maroc Type : Stage professionnel / Stage de formation Rémunération : stage non rémunéré Lieu de travail : en présentiel Envoyez votre CV dès maintenant pour rejoindre Orchid Island Real Estate.",
+   "date": "2026-12-30",
+   "description": "Présentation de l'entreprise Orchid Island Real Estate est une agence immobilière et d'investissement de luxe basée à Marrakech, au Maroc, fondée en 2024. Elle se concentre sur la vente, l'acquisition, la location, le conseil et la gestion de biens haut de gamme pour une clientèle marocaine et internationale. Le poste Orchid Island Real Estate recrute un(e) stagiaire RH & Intelligence Artificielle pour une durée de 2 à 3 mois, avec disponibilité immédiate. Le stage vise à développer une double compétence RH + IA, en combinant les fondamentaux des Ressources Humaines et l'exploitation de l'IA pour rendre les processus de recrutement, de gestion et d'organisation plus efficaces. MissionsRessources Humaines & Recrutement Participer à la publication des offres de stage et d'emploi. Rechercher, analyser et présélectionner les candidatures. Contacter les candidats et assurer le suivi des recrutements. Organiser les entretiens et participer à l'intégration des nouveaux collaborateurs. Préparer et gérer les dossiers administratifs des collaborateurs et stagiaires. Mettre à jour les bases de données et les tableaux de suivi RH. Contribuer à l'amélioration des processus internes des Ressources Humaines. Intelligence Artificielle & Innovation RH Découvrir et exploiter des outils d'IA appliqués aux Ressources Humaines. Concevoir et tester des prompts pour faciliter les tâches RH. Utiliser l'IA pour optimiser la rédaction des offres de recrutement et la communication avec les candidats. Explorer les possibilités d'automatisation de certaines tâches administratives et organisationnelles. Expérimenter de nouvelles solutions digitales pour améliorer l'efficacité des processus RH. Profil recherché Étudiant(e) bac+3 à bac+5 en Ressources Humaines, Gestion, Management ou formation similaire. Intérêt marqué pour l'Intelligence Artificielle et les nouvelles technologies. À l'aise avec les outils digitaux, Microsoft Word et Excel. Bonnes capacités de communication et d'organisation. Esprit d'analyse, curiosité et capacité d'adaptation. Bon niveau de français à l'écrit et à l'oral. L'expérience préalable n'est pas obligatoire : la motivation, l'implication et l'envie d'apprendre sont avant tout valorisées. Informations sur le stage Lieu : Marrakech, Maroc Type : Stage Durée : 2 à 3 mois Disponibilité : Immédiate Comment postuler Envoyez votre CV via le bouton « Postuler » sur la plateforme.",
    "employment_type": "INTERN",
-   "title": "Stage en Marketing Digital, Communication, SEO & Intelligence Artificielle (H/F) – Marrakech",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-en-rse-renault-tanger-production-usine-de-tanger-a09h2y39": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Tanger",
-   "company": "Renault Tanger Production (Usine de Tanger)",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage en RSE – Renault Tanger Production (Usine de Tanger) Renault Tanger Production (Usine de Tanger) propose un stage en RSE, sur site à Tanger. Le stagiaire contribuera à la préparation du rapport RSE et à la consolidation des actions de Renault Group Maroc. Missions Contribuer à la préparation du rapport RSE et à la consolidation des actions de Renault Group Maroc. Collecter les données et indicateurs auprès des parties prenantes externes et internes. Consolider les données et indicateurs collectés. Participer à la rédaction du rapport sur les volets environnemental, social et sociétal, en mettant en avant les actions menées et leurs résultats. Profil Bac+5 en RSE ou équivalent, développement durable, management ou équivalent. Les candidats doivent postuler via la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stage en RSE – Renault Tanger Production (Usine de Tanger)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stage Ressources Humaines & Intelligence Artificielle (RH + IA) – Marrakech",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-leader-sport-vendeurse-decathlon-maroc-iu2eytnr": {
@@ -896,19 +844,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stage-pfe-animation-recouvrement-amiable-hf-banque-centrale-populaire-bcp-p5nzo9te": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Banque Centrale Populaire - BCP",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Description du poste La Banque Centrale Populaire recrute un(e) stagiaire de fin d'études (PFE) au sein de l'Entité Animation recouvrement amiable, à Casablanca. Projet Accompagnement au suivi et au pilotage des créances en souffrance, animation des BPR et suivi des plans de recouvrement. Missions Accompagnement à l'animation des BPR Mise en place d'un dispositif industriel d'animation du recouvrement Instauration de routines avec les BPR Profil recherché Étudiant(e) en dernière année, à la recherche d'un PFE Maîtrise d'Excel, sens de l'analyse et de la synthèse, esprit d'équipe et bon relationnel Informations complémentaires Type de contrat : Stage de fin d'études (PFE) Mode de travail : Sur site Localisation : Casablanca",
-   "employment_type": "INTERN",
-   "title": "Stage de fin d'études (PFE) – Animation du recouvrement amiable (H/F)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-pfe-assistante-de-direction-banque-de-financement-et-dinvestissement-casablanca-region-de-casablanca-settat-maroc-societe-generale-o1tshiq1": {
   "lastmod": "2026-12-27",
   "posting": {
@@ -935,17 +870,17 @@
    "valid_through": "2027-03-29T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-pfe-assistante-du-ceo-direction-generale-casablanca-oulfa-fgmed-yf449p0s": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stage-pfe-assistante-developpement-commercial-et-avant-vente-hf-mars-solutions-group-2flayl3a": {
+  "lastmod": "2026-12-31",
   "posting": {
    "city": "Casablanca",
-   "company": "FGMED",
+   "company": "MARS Solutions Group",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "À propos du poste FGMED, société de distribution de dispositifs médicaux et compléments alimentaires basée à Casablanca, recherche un(e) stagiaire Assistant(e) du CEO dans le cadre d'un projet de fin d'études (PFE). Au bureau d'Oulfa, vous travaillez en direct avec le dirigeant : vous préparez, suivez et faites avancer ses dossiers. Ce stage s'adresse à une personne ayant déjà fait ses preuves et souhaitant apprendre rapidement. Vos missions Organiser l'agenda, les priorités et les réunions du CEO Suivre les décisions : qui fait quoi, pour quand, et relancer jusqu'au résultat Préparer les notes, comptes rendus, présentations et tableaux de bord (Excel, Google Sheets) Coordonner les échanges entre les équipes et les partenaires Profil recherché Formation : gestion, management, commerce, ressources humaines ou assistanat de direction (école ou université) Statut : étudiant(e) en PFE, avec convention de stage et assurance Expérience : au moins une expérience solide à présenter (stage, projet, association ou événement organisé), avec un résultat concret Compétences : Excel ou Google Sheets, très bonne expression écrite et orale Qualités : organisation, rigueur, discrétion, initiative Langues : français courant ; l'anglais est un plus Conditions Stage rémunéré : 1 000 DH/mois Durée minimum : 3 mois Temps plein, du lundi au vendredi, de 9h à 17h, 100 % sur site à Oulfa (pas de télétravail) Début en janvier ou février 2027 Pour postuler Postulez via la plateforme en précisant le poste (Stage PFE Assistant(e) du CEO), votre école, vos dates de début et de fin, votre quartier, et en joignant votre CV. Ajoutez en deux lignes la réalisation dont vous êtes le plus fier ou la plus fière. Sans convention de stage, merci de ne pas postuler. Poste ouvert à toutes et à tous.",
+   "date": "2026-12-30",
+   "description": "Stage PFE – Assistant(e) Développement Commercial et Avant-vente MARS IT, intégrateur spécialisé en solutions Oracle, infrastructure et cybersécurité, recherche un(e) stagiaire PFE pour contribuer au développement commercial et à l'avant-vente. Missions Ciblage : rechercher les entreprises et interlocuteurs pertinents, enrichir la base de contacts et documenter les besoins potentiels. Prospection : préparer et exécuter les campagnes validées par e-mail, LinkedIn et téléphone, puis traiter les réponses. Qualification : recueillir les premiers éléments sur les besoins, le contexte, les interlocuteurs et les échéances des prospects. Appui à l'avant-vente : préparer les fiches de compte, contribuer à l'organisation des rendez-vous et démonstrations, puis formaliser les prochaines étapes. Suivi commercial : actualiser le CRM ou le tableau Excel partagé, planifier les relances et préparer une synthèse hebdomadaire. Soutien aux campagnes : adapter les supports existants aux cibles et assurer le suivi des contacts générés. Profil recherché Étudiant(e) en dernière année Bac+4 ou Bac+5 en commerce, marketing, management ou domaine équivalent. Intérêt marqué pour les solutions informatiques et les services IT. Bonnes capacités de communication orale et écrite, et aisance relationnelle. Rigueur, esprit d'initiative et goût du challenge. Maîtrise d'Excel ; la connaissance d'un CRM constitue un atout. Français professionnel et anglais permettant d'exploiter la documentation des partenaires éditeurs. Une première expérience commerciale, en stage ou en job étudiant, est appréciée. Ce que nous proposons Une immersion dans le développement commercial B2B du secteur IT. Un accompagnement personnalisé. Des missions concrètes, en lien avec l'équipe business development et technique. Une gratification mensuelle et une prime liée à l'atteinte des objectifs. Une possibilité d'embauche à l'issue du stage, selon les résultats et les besoins de l'entreprise. Conditions Stage en présentiel à Casablanca. Une convention de stage avec votre établissement de formation est requise. Pour postuler Adressez votre CV et votre lettre de motivation, avec l'objet : « Candidature – Stage Assistant(e) Développement Commercial et Avant-vente ».",
    "employment_type": "INTERN",
-   "title": "Stage PFE – Assistant(e) du CEO (Direction Générale) – Casablanca Oulfa",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stage PFE – Assistant(e) Développement Commercial et Avant-vente (H/F)",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-audit-interne-saham-bank-0mowqs5q": {
@@ -997,19 +932,6 @@
    "description": "Stage PFE – Chargé de recrutement RH Au sein de SG GSCM, vous rejoindrez l'équipe RH et serez encadré(e) sur les missions suivantes : Vos missions au quotidien Recenser les besoins en recrutement des différentes équipes de SG GSCM Publier les annonces de recrutement sur l'outil de SG GSCM et les réseaux sociaux Gérer le processus de cooptation Organiser, coordonner et participer aux entretiens de recrutement avec les différentes parties prenantes Mettre en place différents reportings de suivi des recrutements Participer au processus d'onboarding des nouveaux collaborateurs et aux forums d'entreprises Gérer l'administratif, notamment la remise des contrats de travail et des dossiers de personnel Profil recherché Étudiant(e) en école de commerce ou université avec une spécialisation en ressources humaines Excellent niveau de français et d'anglais, à l'oral et à l'écrit Motivé(e), dynamique, reconnu(e) pour votre rigueur et votre organisation Sens du relationnel, du service et de l'écoute Ce que nous offrons Stage rémunéré d'une durée de 6 mois Un tremplin professionnel au sein d'un environnement international À propos de SG GSC Morocco Né du rapprochement entre SG ABS et SG ATS, Société Générale Global Solution Centre Morocco (SG GSC Morocco) est le hub technologique et opérationnel du Groupe Société Générale en Afrique. Présent au Maroc et à Abidjan, il accompagne les activités de Banque de Financement et d'Investissement à l'international ainsi que la banque de détail en Afrique. Reconnu par le label Feel Good Company, SG GSC Morocco place le capital humain au cœur de son ambition.",
    "employment_type": "INTERN",
    "title": "Stage PFE – Chargé de recrutement RH – Banque de financement et d'investissement – Casablanca",
-   "valid_through": ""
-  }
- },
- "https://www.postule.ma/job/stage-pfe-chargee-rh-scalian-021nytkt": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Scalian",
-   "country": "MA",
-   "date": "2026-12-24",
-   "description": "Description de l'entreprise Dans le TOP 10 des sociétés de conseil en ingénierie en France, le Groupe SCALIAN intervient sur des activités de services en management de projets industriels, supply chain, architecture et développement de systèmes numériques embarqués, applicatifs de systèmes d'information et d'Intelligence artificielle. Ces activités couvrent des secteurs variés, dont l'aéronautique, le spatial, l'automobile, le ferroviaire, les services, le luxe et le retail. Créé en 1989, SCALIAN compte plus de 5 500 collaborateurs répartis dans 11 pays. Le groupe travaille pour de grands groupes du CAC 40 sur des projets en AT ou au forfait, et connaît une croissance de 20 % chaque année. Il est labellisé Great Place to Work. Pourquoi SCALIAN ? Développement de carrière : programme d'onboarding complet sur 1 an avec votre manager et votre RH, formations personnalisées, communautés techniques et événements internes. Qualité de vie au travail : certifications Great Place to Work® et Best Workplaces for Women, prime de cooptation, prime vacances, accord télétravail. Politique RSE : mobilité durable, actions environnementales, accord Handicap et mission handicap avec temps dédié. Description du poste Dans le cadre du renforcement de l'équipe RH, Scalian recherche un(e) stagiaire PFE motivé(e) et dynamique pour accompagner les activités RH et contribuer à l'amélioration des processus internes. Missions principales Administration RH Participer à la gestion administrative des dossiers collaborateurs. Contribuer à la préparation des documents RH. Accompagner le processus d'intégration des nouveaux collaborateurs (onboarding). Assurer le suivi et la mise à jour des bases de données RH. Projets RH et amélioration continue Participer à l'optimisation des processus RH. Contribuer au suivi des indicateurs RH (KPI) et à l'élaboration des reportings. Accompagner l'équipe dans la mise en œuvre de projets RH transverses. Profil recherché Étudiant(e) en Bac+5 , spécialisé(e) en Ressources Humaines, Management ou Gestion. À la recherche d'un stage de fin d'études (PFE). Bonne maîtrise du Pack Office, notamment Excel. Excellentes capacités de communication en français, à l'oral comme à l'écrit. Bon niveau d'anglais apprécié. Intérêt marqué pour les métiers des Ressources Humaines et du recrutement. Qualités personnelles Rigueur, organisation et sens de la confidentialité. Bon relationnel et esprit d'équipe. Proactivité, curiosité et capacité d'adaptation. Autonomie et sens des responsabilités.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Chargé(e) RH (Ressources Humaines)",
    "valid_through": ""
   }
  },
@@ -1065,6 +987,19 @@
    "valid_through": "2027-03-24T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stage-pfe-developpeur-java-hf-percall-group-7eypfh1q": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Rabat",
+   "company": "Percall Group",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Stage PFE – Développeur Java (H/F) PERCALL, spécialiste en intégration de systèmes PLM et IoT, recrute un(e) stagiaire PFE Développeur Java à Rabat pour rejoindre une équipe internationale. Vous participerez au développement et à l'intégration d'une solution PLM dans un contexte agile, pour de grands clients industriels. Rattaché(e) à un Team Manager et sous la responsabilité d'un chef de projet, vous serez notamment amené(e) à : Participer au développement de composants et de fonctionnalités spécifiques en Java Contribuer à la rédaction des spécifications techniques et à la conception des solutions Participer à l'intégration et à l'évolution des applications dans l'environnement PLM Utiliser les outils de gestion de configuration et d'intégration continue (Git, Maven, Jenkins…) Participer aux phases de tests et de validation Produire les livrables techniques et la documentation associée Profil recherché Formation Bac+5 en informatique (école d'ingénieurs, université ou équivalent), spécialité Génie Informatique, Développement Logiciel ou Systèmes d'Information. Connaissances attendues dans plusieurs des technologies suivantes : Développement : Java, JEE, programmation orientée objet Technologies Web : JavaScript, HTML, CSS, Web Services, API REST Bases de données : SQL, Oracle ou équivalent Outils et méthodes : Git, Maven, Jenkins, Docker, méthodes Agile/Scrum Langues : bonne maîtrise de l'anglais, à l'écrit comme à l'oral Informations sur le poste Localisation : Rabat Mode de travail : hybride (flexibilité entre télétravail et présentiel) Démarrage souhaité : fin février / début mars 2027",
+   "employment_type": "INTERN",
+   "title": "Stage PFE – Développeur Java (H/F) à Rabat",
+   "valid_through": "2027-03-30T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stage-pfe-digital-marketing-growth-acquisition-hf-associepro-qwnergzp": {
   "lastmod": "2026-12-30",
   "posting": {
@@ -1091,19 +1026,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stage-pfe-ingenieur-en-genie-mecanique-hf-segula-technologies-7sb7cqr6": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Meknès",
-   "company": "SEGULA TECHNOLOGIES",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE – Ingénieur en génie mécanique (H/F) SEGULA Technologies Maroc recherche des élèves ingénieurs en génie mécanique pour un stage de fin d'études (PFE). Profil recherché En dernière année de cycle ingénieur (Bac+5) en génie mécanique, conception mécanique ou spécialité équivalente. Bonnes bases en conception mécanique, modélisation 3D et lecture de plans. La pratique de CATIA V5 ou V6 est appréciée. Bon niveau de français requis. À propos de SEGULA Technologies Groupe d'ingénierie mondial présent dans plus de 30 pays et 140 sites, avec 15 000 collaborateurs. Le groupe intervient dans l'automobile, l'aérospatiale, l'énergie, le ferroviaire, le naval, les sciences de la vie et les télécommunications, depuis les études initiales jusqu'à l'industrialisation et la production. SEGULA Technologies s'engage pour l'équilibre hommes-femmes et la diversité.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Ingénieur en génie mécanique (H/F) – Meknès",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-pfe-ingenieur-en-genie-mecanique-hf-segula-technologies-a8e0abxz": {
   "lastmod": "2026-12-25",
   "posting": {
@@ -1128,19 +1050,6 @@
    "employment_type": "INTERN",
    "title": "Stage PFE en Management de la Qualité – Casablanca (sur site)",
    "valid_through": "2027-03-27T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-pfe-marketing-digital-communication-b2b-hf-tanger-emea-xpress-morocco-v1mrqj2m": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Tanger",
-   "company": "EMEA XPRESS MOROCCO",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE – Marketing Digital & Communication B2B (H/F) EMEA XPRESS MOROCCO recrute un(e) stagiaire en Marketing & Communication à Tanger, pour contribuer au développement de son image de marque à l'échelle nationale et internationale. Missions Participer à l'élaboration de la stratégie marketing et communication du groupe. Créer des contenus digitaux et des supports de communication. Gérer et animer les pages LinkedIn de l'entreprise. Participer à la mise en place des campagnes marketing B2B. Réaliser des études de marché et une veille concurrentielle. Contribuer à l'optimisation du site web et de son référencement SEO, et participer à la préparation des salons et événements internationaux. Analyser les performances des actions marketing et proposer des axes d'amélioration. Profil recherché Étudiant(e) en Bac+4/5 en Marketing, Communication ou Marketing Digital. Bonne maîtrise du français et de l'anglais. Maîtrise de Canva et des outils de création digitale. Créativité, autonomie, rigueur et esprit d'initiative. Intérêt pour le marketing B2B et l'environnement international. Informations pratiques Localisation : Tanger, Maroc Type de stage : Stage de fin d'études (PFE) Type : Sur site Entreprise internationale spécialisée dans le transport urgent et la logistique Time-Critical, évoluant notamment dans les secteurs automobile et aéronautique. Pour postuler, envoyez votre CV via la plateforme.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Marketing Digital & Communication B2B (H/F) – Tanger",
-   "valid_through": "2027-03-23T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-pfe-marketing-digital-et-ia-automatisation-de-campagnes-meta-google-tiktok-casablanca-fgmed-i7lildqy": {
@@ -1208,32 +1117,6 @@
    "valid_through": "2027-03-24T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-pfe-technicien-en-genie-mecanique-hf-segula-technologies-wf9ncbc5": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Marrakech",
-   "company": "SEGULA TECHNOLOGIES",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage de fin d'études (PFE) – Technicien en génie mécanique SEGULA Technologies Maroc recherche des stagiaires techniciens en génie mécanique (Bac+2/Bac+3) à Marrakech. Compétences requises Dessin industriel. Lecture de plans. Modélisation 3D. La pratique de CATIA V5 ou V6 est appréciée. Bon niveau de français. Profil recherché Être en dernière année d'une formation Bac+2 ou Bac+3 en génie mécanique, conception mécanique ou équivalent. Être à la recherche d'un stage de fin d'études (PFE). Posséder de bonnes bases en dessin industriel, lecture de plans et modélisation 3D. La pratique de CATIA V5 ou V6 est appréciée. Avoir un bon niveau de français. À propos de l'entreprise SEGULA Technologies est un groupe d'ingénierie mondial qui renforce la compétitivité des grands secteurs industriels : automobile, aérospatial, énergie, ferroviaire, naval, sciences de la vie et télécommunications. Présent dans plus de 30 pays et 140 sites, le groupe s'appuie sur l'expertise de ses 15 000 collaborateurs. Il s'engage en faveur de l'équilibre entre les genres et de la diversité.",
-   "employment_type": "INTERN",
-   "title": "Stage de fin d'études (PFE) – Technicien en génie mécanique (H/F) – Marrakech",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stage-pfepfa-process-engineering-bac5-en-preparation-genie-industriel-genie-mecanique-ia-automatisme-renault-tanger-production-usine-de-tanger-aooladsz": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Tanger",
-   "company": "Renault Tanger Production (Usine de Tanger)",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Présentation du stage Stage PFE/PFA en Process Engineering chez Renault Tanger (usine de Tanger). Vous participez à l'optimisation des processus de fabrication automobile, à la digitalisation industrielle et à l'amélioration de la performance. Durée : 5 mois, sur site à Tanger. Missions Selon le projet confié, vous serez amené(e) à : Participer à l'analyse et à l'optimisation des processus de fabrication automobile. Contribuer à l'amélioration de la performance industrielle, de la qualité et de la productivité. Participer aux projets de digitalisation des processus industriels. Analyser les dysfonctionnements et proposer des solutions d'amélioration. Contribuer à la mise en conformité des équipements et des moyens industriels. Participer au développement de solutions Poka-Yoke pour fiabiliser les opérations de production. Élaborer des tableaux de bord et assurer le suivi des indicateurs de performance. Ces missions correspondent notamment aux thématiques identifiées pour Process Engineering Montage dans le recensement PFE 2027. Profil recherché Formation : étudiant(e) en Bac+5, en école d'ingénieurs ou en Master universitaire. Spécialités recherchées : Automotive Engineering Mécanique – Conception et Simulation Numérique Mécatronique, Électromécanique et Robotique Systèmes automatisés Électronique & systèmes embarqués AI Famille de métier Production Engineering",
-   "employment_type": "INTERN",
-   "title": "Stage PFE/PFA Process Engineering (Bac+5) - Renault Tanger",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stage-polyvalente-en-immobilier-tanger-houzii-i35g3dh2": {
   "lastmod": "2026-12-26",
   "posting": {
@@ -1286,17 +1169,30 @@
    "valid_through": "2027-03-24T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stage-pre-embauche-finance-associate-twily-wfhe8pdp": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stage-pre-embauche-en-enseignement-francais-maths-anglais-gsa-alfoursane-kr5ab7vj": {
+  "lastmod": "2026-12-31",
   "posting": {
    "city": "Casablanca",
-   "company": "Twily",
+   "company": "G.S.A. ALFOURSANE",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Customer Obsession recherche un(e) Finance Member pour un stage pré-embauche à Casablanca, en présentiel. Les profils débutants sont acceptés. Missions principales Assurer le suivi des échéances de dépôt des rapports annuels des LLC américaines. Préparer les dossiers nécessaires aux déclarations annuelles et assurer le suivi de leur dépôt. Coordonner les services comptables destinés aux clients LLC. Suivre les paiements, les demandes comptables en attente et les dossiers en cours. Mettre à jour les tableaux de suivi internes concernant les rapports annuels et les opérations comptables. Organiser, vérifier et archiver les documents administratifs et comptables des clients. Assurer le suivi régulier des dossiers afin de garantir le respect des échéances. Communiquer avec les équipes internes et les prestataires concernés pour assurer le bon traitement des demandes. Profil recherché Formation en comptabilité, finance, gestion ou administration, souhaitée. Une première expérience dans le suivi administratif ou comptable est un atout, mais les profils débutants sont acceptés. Connaissances de base en comptabilité et en gestion des documents financiers. Connaissance des obligations annuelles des LLC aux États-Unis, ou volonté de les apprendre. Bonne maîtrise d'Excel et de Google Sheets. Capacité à utiliser des plateformes en ligne et des outils de gestion documentaire. Excellente organisation, rigueur et attention aux détails. Capacité à gérer plusieurs dossiers clients et à respecter les délais. Bonnes compétences en communication et en suivi administratif. Compétences linguistiques Français : bon niveau requis. Arabe : bonne maîtrise requise. Anglais : un atout important pour comprendre les documents, les instructions et les plateformes administratives américaines. Lieu du poste : en présentiel.",
+   "date": "2026-12-29",
+   "description": "Présentation du poste Une école trilingue située à Casablanca (quartier Errahma) recrute des stagiaires dynamiques et passionnés pour intégrer son équipe pédagogique. Profil recherché Formation : Baccalauréat, Licence ou Master, avec au minimum Bac+3 en mathématiques, physique-chimie, français ou anglais. Compétences requises Bonnes compétences en communication écrite et orale en français. Maîtrise parfaite des notions fondamentales des mathématiques. Maîtrise de la langue française. Capacité à enseigner les mathématiques. Aisance dans l'interaction avec les élèves. Capacité à s'adapter rapidement et à travailler avec les élèves. Sens de l'organisation, de la responsabilité et esprit d'équipe. Passion pour le métier d'enseignant et enthousiasme pour un environnement éducatif. L'expérience en enseignement est souhaitable mais non exigée. Lieu du poste Poste en présentiel à Casablanca.",
    "employment_type": "INTERN",
-   "title": "Stage pré-embauche – Finance Associate (Casablanca, présentiel)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stage pré-embauche en enseignement – Français, Mathématiques, Anglais (Casablanca)",
+   "valid_through": "2027-03-29T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-pre-embauche-remunere-videaste-hf-kadiri-media-flow-ypmhtm5n": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Casablanca",
+   "company": "KADIRI MEDIA FLOW",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Vidéaste (H/F) – Stage pré-embauche rémunéré à Casablanca KADIRI MEDIA FLOW, agence spécialisée dans le marketing et la communication, recherche un(e) vidéaste passionné(e) par l'image et la création de contenu pour un stage pré-embauche rémunéré. Vos missions Participer à la préparation et à la réalisation des tournages. Assurer la captation vidéo lors de shootings, interviews et événements. Réaliser le montage et le dérushage des séquences vidéo. Assurer la post-production : étalonnage, habillage, transitions et intégration sonore. Adapter les vidéos aux différents formats et plateformes de communication. Participer à la réflexion créative et proposer de nouvelles idées de contenu. Profil recherché Une bonne maîtrise du montage vidéo. Des compétences en vidéographie et en techniques de prise de vue. Une bonne connaissance d'Adobe Premiere Pro, After Effects ou DaVinci Resolve. Des notions en cadrage, éclairage et prise de son. Une bonne connaissance des formats vidéo pour les réseaux sociaux. Un sens de l'image, de la créativité et le souci du détail. Un portfolio ou des exemples de réalisations, apprécié. Conditions du stage Lieu : Casablanca Type de contrat : stage pré-embauche rémunéré Disponibilité : à convenir Pour postuler, envoyez votre CV accompagné de votre portfolio ou de quelques exemples de vos réalisations via la plateforme.",
+   "employment_type": "INTERN",
+   "title": "Vidéaste (H/F) – Stage pré-embauche rémunéré à Casablanca",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stage-technicienne-de-laboratoire-le-multi-laboratoire-lc2a-5rdawji8": {
@@ -1310,6 +1206,32 @@
    "employment_type": "INTERN",
    "title": "Stage - Technicien(ne) de laboratoire (Chimie / Biologie) - Agadir",
    "valid_through": "2027-03-29T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stage-technique-en-menuiserie-agencement-et-design-dinterieur-hmd-deco-bv1b7qes": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "",
+   "company": "HMD DECO",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "HMD Déco, société spécialisée en aménagement et mobilier sur mesure à Casablanca, recherche des stagiaires en architecture d’intérieur, design 2D/3D, gestion commerciale, marketing digital, administration et suivi de projets. Le stage se déroule sur site à Lissasfa – Riad Sofia. Présentation de l’entreprise HMD Déco conçoit, fabrique et réalise des projets d’aménagement et d’ameublement d’intérieur sur mesure, pour des clients particuliers et professionnels, de la conception jusqu’à la réalisation. Domaines de stage Architecture d’intérieur et design. Conception et dessin technique 2D/3D. Gestion commerciale et relation client. Marketing digital et communication. Gestion administrative et comptabilité. Gestion et suivi des projets. Profil recherché Étudiant ou jeune diplômé. Sérieux, motivé, dynamique et organisé. Esprit d’équipe et sens des responsabilités. Créativité et volonté d’apprendre. Maîtrise des outils informatiques adaptés au domaine de formation. Ce que nous offrons Une expérience professionnelle concrète et enrichissante. Un accompagnement par une équipe professionnelle. Une participation à des projets réels d’aménagement intérieur. Le développement des compétences techniques et professionnelles. Une immersion dans les différentes étapes de réalisation des projets. Lieu du stage : Casablanca – Lissasfa, Riad Sofia.",
+   "employment_type": "INTERN",
+   "title": "Stage technique en menuiserie, agencement et design d’intérieur – Casablanca",
+   "valid_through": "2027-01-29T00:00:00.000Z"
+  }
+ },
+ "https://www.postule.ma/job/stagiaire-assistante-daccueil-et-administrative-cozone-teu81m1u": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Cozone",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Présentation Cozone, écosystème entrepreneurial situé au cœur de Casablanca, rassemble entrepreneurs, startups, investisseurs et entreprises pour favoriser les rencontres, la collaboration et la croissance. Dans le cadre du développement de ses activités, Cozone recherche un(e) stagiaire en accueil et gestion administrative pour accompagner l'équipe dans la gestion quotidienne de ses espaces et assurer une expérience de qualité à ses membres, clients et visiteurs. Missions Assurer l'accueil physique et téléphonique des clients, membres et visiteurs. Informer les prospects sur les différents services, espaces, offres et tarifs de Cozone. Traiter les demandes reçues par téléphone, WhatsApp et e-mail. Participer à la gestion des réservations, des plannings et des disponibilités des espaces. Assurer le suivi administratif et commercial des clients : devis, facturation, paiements et mise à jour des informations clients. Veiller au bon fonctionnement des espaces et à la qualité de l'expérience client. Assister l'équipe dans l'organisation des événements, ateliers et rencontres professionnelles. Profil recherché Formation en administration, relation client, hôtellerie ou dans un domaine similaire. Bonne maîtrise du français et de l'arabe, à l'oral comme à l'écrit. L'anglais serait un atout. Bonne maîtrise des outils bureautiques et aisance avec les outils digitaux. Excellentes qualités relationnelles et sens du service client. Bonne présentation, aisance relationnelle et attitude professionnelle. Sens de l'organisation, rigueur et attention aux détails. Dynamisme, autonomie, esprit d'équipe et capacité à prendre des initiatives. Ponctualité, sérieux et envie d'apprendre. Notre état d'esprit Nous recherchons une personne dynamique, organisée et motivée, qui apprécie le contact humain et souhaite développer ses compétences en gestion administrative, relation client et gestion opérationnelle. Aux côtés de l'équipe, vous découvrirez le fonctionnement quotidien d'un espace entrepreneurial, dans un environnement stimulant, collaboratif et au contact de professionnels issus de différents secteurs.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire en accueil et gestion administrative – Casablanca",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-bac2-en-gestion-des-entreprises-ain-sebaa-remunere-eni-groupe-06yb9t8h": {
@@ -1377,6 +1299,19 @@
    "valid_through": "2027-03-27T00:00:00.000Z"
   }
  },
+ "https://www.postule.ma/job/stagiaire-chef-de-projet-hf-regmant-fnpfsuy0": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Casablanca",
+   "company": "Regmant",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Stagiaire Chef de Projet (H/F) – Casablanca Regmant recrute un stagiaire chef de projet à Casablanca. Le stagiaire assiste l'équipe dans la planification, la coordination et le suivi des différents projets de l'entreprise, afin de contribuer à leur bonne réalisation et au respect des délais et des objectifs fixés. Type de contrat : Stage Lieu : Casablanca (en présentiel) Département : Gestion de projets Missions et responsabilités Participer à la planification et à l'organisation des projets. Assurer le suivi de l'avancement des tâches, des délais et des objectifs. Coordonner les échanges entre les différents départements. Mettre à jour les tableaux de suivi et les plannings, et participer à la préparation des réunions et des comptes rendus. Collecter et analyser les données liées aux projets. Identifier les retards ou difficultés et proposer des solutions. Préparer des rapports de suivi et des présentations. Profil recherché Étudiant(e) en Bac+3, Bac+4 ou Bac+5 en management des entreprises, gestion, commerce, gestion de projets ou équivalent. Bonne maîtrise d'Excel et de PowerPoint. Connaissances en analyse de données et en gestion de projets. Une connaissance des outils Trello, Notion, Asana ou Microsoft Project est appréciée. Bonne maîtrise du français, à l'oral et à l'écrit. Une spécialisation en Business Analytics & Data est un atout. Qualités requises Sens de l'organisation et de la planification. Esprit d'analyse et de synthèse. Bon relationnel et esprit d'équipe. Autonomie et prise d'initiative. Rigueur et capacité à gérer les priorités. Motivation et volonté d'apprendre. Objectifs du stage Développer des compétences pratiques en gestion de projets. Apprendre à coordonner plusieurs tâches et intervenants. Participer au suivi et à l'analyse des performances des projets. Acquérir une expérience professionnelle dans un environnement dynamique.",
+   "employment_type": "INTERN",
+   "title": "Stagiaire Chef de Projet (H/F) – Casablanca",
+   "valid_through": "2027-03-30T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stagiaire-comptabilite-inetum-ephuhgw1": {
   "lastmod": "2026-12-29",
   "posting": {
@@ -1390,17 +1325,17 @@
    "valid_through": "2027-03-28T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-comptable-hf-asafar-conseil-hcggb2yk": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stagiaire-conseillerere-vente-commerce-hf-stage-non-remunere-decathlon-maroc-04ugjxon": {
+  "lastmod": "2026-12-31",
   "posting": {
-   "city": "Rabat",
-   "company": "Asafar Conseil",
+   "city": "Agadir",
+   "company": "DECATHLON MAROC",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stagiaire comptable (H/F) – Rabat Cabinet de comptabilité agréé à Rabat recherche un stagiaire comptable titulaire d'un Bac+2 en économie ou comptabilité. Le poste est à pourvoir en présentiel à Rabat, dans le cadre d'un contrat de stage. Finalité de l'emploi Le stagiaire rejoint une équipe de professionnels du domaine, effectue des tâches liées aux secteurs économique et juridique, communique clairement avec ses collaborateurs et se tient en veille face aux aléas du secteur. Missions Enregistrer les opérations comptables quotidiennes. Préparer et déposer les déclarations fiscales et sociales, et effectuer leurs paiements. Établir et déposer les états de synthèse. S'informer et appliquer les évolutions fiscales, sociales ou juridiques. Éditer les paies dans le respect de la législation sociale et contractuelle. Respecter les consignes liées aux activités comptables et juridiques. Profil recherché Bac+2 en économie, comptabilité ou équivalent. Maîtrise de la langue française parlée et écrite. Connaissance des logiciels de la suite Microsoft Office (Word, Excel, Outlook). Informations complémentaires Région : Rabat. Contrat : stage. Lieu du poste : en présentiel. Rémunération : à partir de 0,01 DH par mois.",
+   "date": "2026-12-30",
+   "description": "Présentation du stage Decathlon Maroc recrute un·e stagiaire Conseiller·ère Vente / Commerce à Agadir. Ce stage vous permet de découvrir le fonctionnement réel du métier au sein de l'équipe. Missions Accueillir, écouter et orienter les clients. Participer à la mise en rayon, au suivi des stocks ou à la préparation des supports. Appuyer l'équipe sur des tâches administratives et de reporting simples. Contribuer à la bonne tenue de l'espace de travail. Modalités Stage non rémunéré, encadré par une convention de stage avec votre établissement d'enseignement. Profil recherché Étudiant·e en cours de formation (commerce, gestion, communication, informatique ou domaine connexe). Curieux·se, ponctuel·le, avec un bon sens du relationnel. Aucune expérience préalable exigée ; l'envie d'apprendre fait la différence.",
    "employment_type": "INTERN",
-   "title": "Stagiaire Comptable (H/F) – Rabat",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stagiaire Conseiller·ère Vente / Commerce (H/F) – Agadir",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-controle-permanent-de-niveau-2-risque-operationnel-corporate-investment-banking-casablanca-region-de-casablanca-settat-morocco-societe-generale-c2j2v3ub": {
@@ -1442,17 +1377,17 @@
    "valid_through": "2027-03-25T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-en-fiscalite-egis-in-africa-mi6wpbqo": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stagiaire-en-infographie-maymana-6o5bry6q": {
+  "lastmod": "2026-12-31",
   "posting": {
    "city": "Rabat",
-   "company": "Egis in Africa",
+   "company": "Maymana",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stagiaire en Fiscalité (Stage de fin d'études) à Rabat Egis, acteur international majeur de l'architecture et de l'ingénierie, recherche un stagiaire en fiscalité basé à Rabat. Ce stage de fin d'études se déroule sur site. Missions Préparer le dossier de remboursement de TVA. Analyser et cadrer les déclarations mensuelles de TVA. Analyser et recouper les attestations de retenue à la source (IS et TVA). Participer à la préparation des déclarations fiscales périodiques. Profil recherché Formation en comptabilité, fiscalité ou finance. Bonne connaissance des principes comptables et de la fiscalité marocaine, notamment en matière de TVA. Rigueur, esprit d'analyse, sens du détail et capacité à travailler en équipe. Maîtrise des outils bureautiques (Excel, Word, etc.). À propos de l'entreprise Egis est un acteur international de l'architecture, du conseil, de l'ingénierie de la construction et des services d'exploitation et de mobilité. Le groupe compte 20 500 employés dans plus de 100 pays. Informations complémentaires Type : stage de fin d'études. Lieu de travail : sur site, à Rabat.",
+   "date": "2026-12-30",
+   "description": "Description du poste Maymana recrute un(e) stagiaire en infographie à Rabat. Passionné(e) par le design graphique et la communication digitale, vous rejoindrez l'équipe marketing. Profil recherché Étudiant(e), jeune diplômé(e) ou autodidacte passionné(e) par le design graphique. Bonne maîtrise des outils de création graphique (Photoshop, Illustrator, InDesign…). Créativité, curiosité et sens du détail. Force de proposition et envie d'expérimenter. Pour postuler Chaque candidature devra être accompagnée d'un CV et d'un portfolio présentant quelques créations graphiques : PLV, visuels pour les réseaux sociaux, étiquetage, packaging ou tout autre projet graphique, qu'il soit personnel, académique ou professionnel.",
    "employment_type": "INTERN",
-   "title": "Stagiaire en Fiscalité (Stage de fin d'études) – Rabat",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stagiaire en infographie – Rabat",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-en-infographie-maymana-kta3t3qo": {
@@ -1520,17 +1455,17 @@
    "valid_through": "2027-03-26T00:00:00.000Z"
   }
  },
- "https://www.postule.ma/job/stagiaire-graphiste-elief-agency-18jhu65t": {
-  "lastmod": "2026-12-24",
+ "https://www.postule.ma/job/stagiaire-en-recrutement-segula-technologies-gfvzkkh1": {
+  "lastmod": "2026-12-31",
   "posting": {
-   "city": "Agadir",
-   "company": "Elief Agency",
+   "city": "Marrakech",
+   "company": "SEGULA TECHNOLOGIES",
    "country": "MA",
-   "date": "2026-12-23",
-   "description": "Elief Agency recrute un stagiaire graphiste à Agadir pour rejoindre son équipe créative. Missions Participer à la création de supports visuels : identités visuelles, logos, visuels pour réseaux sociaux, maquettes web et impression. Travailler sur la retouche d'images, la préparation de fichiers pour production et la déclinaison de chartes graphiques. Compétences recherchées Bases du graphisme, logo design et branding. Retouche d'images. Maîtrise d'Adobe Photoshop et Illustrator (InDesign un plus). Sens du détail, créativité et esprit d'équipe. Profil souhaité Formation en design graphique ou arts visuels appréciée. Portfolio souhaité. Conditions Stage à temps plein, en présentiel.",
+   "date": "2026-12-30",
+   "description": "Stagiaire en Recrutement – Marrakech Rejoignez l'équipe Recrutement de SEGULA Technologies à Marrakech. Vous accompagnerez l'équipe dans ses activités quotidiennes et participerez aux différentes étapes du processus de recrutement. Principales missions Participer au tri et au classement des CV. Contribuer à la recherche et à l'identification des candidats. Assister à la publication des offres d'emploi. Participer à la planification des entretiens. Assurer le suivi et la mise à jour des candidatures. Apporter un soutien administratif à l'équipe RH. Profil recherché Formation Bac+3 ou Bac+5 en Ressources Humaines ou équivalent. Bonne maîtrise du français et de l'anglais, à l'oral comme à l'écrit. Intérêt pour le domaine des Ressources Humaines. Sens de l'organisation et de la communication. Dynamisme, motivation et esprit d'équipe. Discrétion et respect de la confidentialité. Lieu de travail Poste sur site à Marrakech. À propos de l'entreprise SEGULA Technologies est un groupe mondial d'ingénierie qui renforce la compétitivité de tous les grands secteurs industriels. Présent dans plus de 30 pays et 140 sites, le Groupe s'appuie sur l'expertise de ses 15 000 collaborateurs. Il s'engage pour l'équilibre entre les genres et la diversité.",
    "employment_type": "INTERN",
-   "title": "Stagiaire graphiste à Agadir",
-   "valid_through": "2027-03-23T00:00:00.000Z"
+   "title": "Stagiaire en Recrutement – Marrakech",
+   "valid_through": "2027-03-30T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-infographiste-pfe-marbio-v6drplat": {
@@ -1544,19 +1479,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire Infographiste (PFE) – Production de supports visuels",
    "valid_through": "2027-02-25T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-media-intelcia-yxn6u404": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Intelcia",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stagiaire Média – Brand Studio Intelcia, certifiée Top Employer au Maroc, recherche un(e) stagiaire passionné(e) par l'audiovisuel et la création de contenu digital pour son département Brand Studio à Casablanca. Le/la stagiaire participera à la conception, la réalisation et la production de contenus vidéo destinés aux supports de communication internes et externes de l'entreprise. Missions principales Participer à la préparation et à la réalisation de projets de production audiovisuelle. Assurer la captation vidéo lors d'événements, d'interviews, de reportages et de tournages internes. Réaliser le montage et le dérushage des séquences vidéo. Participer à la création de contenus vidéo adaptés aux réseaux sociaux et aux supports de communication. Assurer le traitement et la post-production des vidéos : habillage, transitions, étalonnage et intégration sonore. Collaborer avec l'équipe Brand Studio sur les différents projets créatifs et audiovisuels. Profil recherché Étudiant(e) en audiovisuel, cinéma, communication digitale, multimédia ou domaine équivalent. Bonne maîtrise des logiciels de montage vidéo : Adobe Premiere Pro, After Effects ou logiciels équivalents. Connaissances en techniques de captation vidéo et prise de son. Sensibilité artistique et créativité. Bonne culture digitale et connaissance des formats vidéo adaptés aux réseaux sociaux. Capacité à travailler en équipe, autonomie et esprit d'initiative. Motivation, curiosité et envie d'apprendre. Atouts appréciés Maîtrise de la suite Adobe Creative Cloud. Notions en motion design. Connaissance des techniques de cadrage, d'éclairage et de prise de son. Avantages Stage rémunéré avec transport assuré desservant les principaux quartiers de la ville et environs. Restauration d'entreprise à tarif conventionné. Environnement de travail moderne et confortable, avec animations et événements internes. Possibilité de télétravail selon l'activité.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire Média – Brand Studio (Casablanca)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-pfe-business-developer-developpement-commercial-hf-associepro-9f6w0o98": {
@@ -1585,19 +1507,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stagiaire-pfe-eleve-ingenieur-en-computer-science-data-science-ou-information-systems-ref-16155-stmicroelectronics-uyzwabdv": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Bouskoura",
-   "company": "STMicroelectronics",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stagiaire PFE / Élève ingénieur en Computer Science, Data Science ou Information Systems STMicroelectronics recherche un(e) stagiaire PFE / élève ingénieur à Bouskoura pour un stage hybride au sein d'un Global Top Employer 2026. Votre rôle Vous contribuerez au développement d'un tableau de bord Power BI pour le suivi des activités de qualification PCN/PTN et de second-sourcing, en collaboration avec les parties prenantes du projet et l'équipe IT. Vos missions Définir les indicateurs clés et créer un tableau de bord clair pour suivre le statut de qualification, la progression, les risques et les échéances. Développer une méthode de priorisation basée sur des critères convenus : impact métier, urgence, risque d'approvisionnement et statut de qualification. Extraire, nettoyer, transformer et combiner les données PCN/PTN avec les informations de qualification second-source. Ajouter des filtres interactifs, vues drill-down et alertes pour aider les utilisateurs à identifier les éléments hautement prioritaires. Valider les données et résultats avec les parties prenantes, collaborer avec l'équipe IT pour la connexion aux bases de données et documenter le tableau de bord. Présenter les conclusions et recommandations à l'équipe projet. Vos compétences et expériences En cours de formation dans un diplôme en computer science, data science, information systems ou domaine connexe. Intérêt pour l'analyse de données, la business intelligence et le développement de tableaux de bord. Connaissance de Power BI ; expérience en modélisation de données ou DAX un atout. Maîtrise d'Excel et des bases de données ; connaissance de SQL un atout. Esprit analytique, souci du détail et aisance avec différentes parties prenantes. Maîtrise professionnelle de l'anglais. Littératie en IA adaptée au rôle, incluant l'utilisation efficace et responsable des outils d'IA. À propos de STMicroelectronics STMicroelectronics conçoit et fabrique des technologies à semi-conducteurs de bout en bout. ST est l'une des 17 entreprises certifiées 2026 Global Top Employer et la première et seule entreprise de semi-conducteurs à recevoir cette reconnaissance.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire PFE / Élève ingénieur Data et Power BI (Réf. 16155)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stagiaire-pfe-en-audit-hf-deloitte-j4rrisp3": {
   "lastmod": "2026-12-30",
   "posting": {
@@ -1609,19 +1518,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire PFE en Audit (H/F) - Casablanca",
    "valid_through": "2027-03-29T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-pfe-finance-controle-de-gestion-hf-el-jadida-bontaz-nlwu1ayi": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "El Jadida",
-   "company": "BONTAZ",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE Finance / Contrôle de gestion – El Jadida BONTAZ MAROC recherche un stagiaire PFE en Finance / Contrôle de gestion à El Jadida, au sein du département Finance. Le poste est à temps partiel et sur site. Missions Dans le cadre de son projet de fin d'études, le stagiaire analysera et optimisera le processus Order-to-Cash (O2C) sous ERP Infor LN, en mettant l'accent sur la gestion des créances clients, la fiabilisation des encaissements et l'amélioration du recouvrement. Analyser le processus de gestion des créances clients et identifier les axes d'amélioration. Étudier le processus O2C, de la facturation jusqu'à l'encaissement. Analyser les retards de paiement et identifier les causes des créances échues. Fiabiliser le suivi des encaissements, le lettrage des comptes clients et le rapprochement des règlements. Automatiser le reporting financier et développer des tableaux de bord de suivi. Mettre en place des indicateurs de performance (DSO, balance âgée, taux de recouvrement, encours clients). Profil recherché Étudiant en dernière année d'école de commerce, spécialité Finance, Gestion ou Audit. Niveau d'études minimum : BAC+5. Pourquoi nous rejoindre ? Rejoindre BONTAZ, c'est intégrer un groupe industriel international spécialisé dans les solutions mécatroniques pour l'industrie automobile, reconnu pour son savoir-faire technique, son expertise industrielle et sa capacité d'innovation.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE Finance / Contrôle de gestion (H/F) – El Jadida",
-   "valid_through": "2027-03-23T00:00:00.000Z"
   }
  },
  "https://www.postule.ma/job/stagiaire-pfe-manager-de-rayon-tout-le-maroc-carrefour-h4qn5y10": {
@@ -1663,19 +1559,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stagiaire-pfe-supply-chain-process-hf-bontaz-swcyl7n8": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "El Jadida",
-   "company": "BONTAZ",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stagiaire PFE Supply Chain Process (H/F) – El Jadida BONTAZ, groupe industriel international spécialisé dans les solutions mécatroniques pour l'automobile, recrute un stagiaire PFE Supply Chain Process à El Jadida. Ce stage de fin d'études est à temps complet et rattaché au département Supply Chain. Missions principales Dans le cadre de son projet de fin d'études, le stagiaire analysera les flux physiques et informationnels internes à l'usine via la méthode Value Stream Mapping (VSM), afin d'identifier les sources de gaspillage, les dysfonctionnements et les opportunités d'amélioration. Cartographier les flux physiques et informationnels existants (VSM – Current State). Analyser les flux internes entre les zones de stockage, les approvisionnements et les lignes de production. Identifier les gaspillages, les temps d'attente, les déplacements inutiles et les ruptures de flux. Mesurer les indicateurs de performance : temps de cycle, Lead Time, temps de valeur ajoutée et taux de rotation des stocks. Élaborer une cartographie cible (VSM – Future State) intégrant les pistes d'optimisation. Proposer et piloter des plans d'actions pour fluidifier les flux et réduire les délais internes. Profil recherché Étudiant ingénieur en dernière année d'école d'ingénieur (génie industriel, supply chain ou logistique). Niveau requis Bac+5 (Master, diplôme d'ingénieur). Niveau d'expérience minimum : jeune diplômé. Pourquoi nous rejoindre ? Rejoindre BONTAZ, c'est intégrer un groupe industriel international reconnu pour son savoir-faire technique, son expertise industrielle et sa capacité d'innovation. Lieu : El Jadida, Maroc",
-   "employment_type": "INTERN",
-   "title": "Stagiaire PFE Supply Chain Process (H/F) – El Jadida",
-   "valid_through": "2027-03-23T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stagiaire-pfe-systeme-de-management-de-la-qualite-te-connectivity-5g8cqewr": {
   "lastmod": "2026-12-29",
   "posting": {
@@ -1702,6 +1585,19 @@
    "valid_through": ""
   }
  },
+ "https://www.postule.ma/job/stagiaire-projet-de-fin-detudes-en-mathematiques-appliquees-et-calcul-scientifique-ecole-hassania-des-travaux-publics-ehtp-site-officiel-pnljsei5": {
+  "lastmod": "2026-12-31",
+  "posting": {
+   "city": "Rabat",
+   "company": "Ecole Hassania des Travaux Publics (EHTP), Site Officiel",
+   "country": "MA",
+   "date": "2026-12-30",
+   "description": "Stage de fin d'études en mathématiques appliquées et calcul scientifique Stage académique à temps plein, réalisé sur site à Rabat, au sein de l'École Hassania des Travaux Publics (EHTP). Description du poste Dans le cadre de ce stage, la personne stagiaire contribuera au développement et à l'analyse de modèles mathématiques liés aux travaux de recherche et projets de l'EHTP. Les activités quotidiennes incluent la formulation de problèmes, la mise en œuvre de méthodes numériques, la programmation de simulations, ainsi que la validation et l'interprétation des résultats. La personne stagiaire participera à la rédaction de rapports techniques, à la préparation de présentations scientifiques et à l'échange régulier avec l'équipe pédagogique et les encadrant·e·s. Qualifications Maîtrise des concepts de base en mathématiques appliquées (analyse numérique, optimisation, équations différentielles) et capacité à les utiliser pour modéliser des problèmes concrets. Compétences en calcul scientifique et programmation scientifique (par exemple Python, MATLAB, R ou C/C++), incluant la manipulation de bibliothèques numériques et la gestion de données expérimentales. Aptitude à analyser et interpréter des résultats de simulation, à évaluer la précision des méthodes et à proposer des améliorations méthodologiques. Capacité à travailler de manière autonome et en équipe, à communiquer clairement à l'écrit et à l'oral, et à rédiger des rapports de synthèse structurés. Formation en cours de cycle ingénieur ou master en mathématiques appliquées, génie civil, génie informatique, physique ou discipline apparentée ; une curiosité scientifique et un intérêt pour la recherche appliquée sont vivement appréciés.",
+   "employment_type": "INTERN",
+   "title": "Stage de fin d'études en mathématiques appliquées et calcul scientifique (Rabat)",
+   "valid_through": "2027-03-30T00:00:00.000Z"
+  }
+ },
  "https://www.postule.ma/job/stagiaire-responsable-reseaux-sociaux-hf-casablanca-regmant-hbvzujst": {
   "lastmod": "2026-12-26",
   "posting": {
@@ -1713,19 +1609,6 @@
    "employment_type": "INTERN",
    "title": "Stagiaire Responsable Réseaux Sociaux (H/F) – Casablanca",
    "valid_through": "2027-03-25T00:00:00.000Z"
-  }
- },
- "https://www.postule.ma/job/stagiaire-rh-pfe-chargee-de-recrutement-fh-deloitte-extended-services-w6ddqq7i": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Deloitte Extended Services",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Introduction Rejoindre Deloitte, c'est vivre une expérience qui a du sens, où les rencontres et les missions vous permettent de grandir chaque jour. Un environnement de travail fondé sur la confiance, la transmission et l'intelligence collective, au service de l'avenir de nos clients. Tous nos postes sont ouverts au télétravail. Responsabilités Participer au processus de recrutement, du sourcing à la sélection des candidats. Réaliser les préqualifications téléphoniques. Organiser et coordonner les entretiens. Assurer le suivi des candidatures et contribuer à l'amélioration de l'expérience candidat. Participer aux différents projets RH et événements de recrutement. Qualifications Étudiant(e) en Bac+4/5, spécialisé(e) en Ressources Humaines, Management ou équivalent, avec une convention de stage. Organisé(e), rigoureux(se) et doté(e) d'un excellent relationnel. Dynamisme, curiosité et véritable esprit d'équipe. Maîtrise des outils bureautiques et bonnes capacités de communication.",
-   "employment_type": "INTERN",
-   "title": "Stagiaire RH (PFE) – Chargé(e) de recrutement (F/H)",
-   "valid_through": ""
   }
  },
  "https://www.postule.ma/job/stagiaire-support-administratif-rh-adv-hf-inetum-b5f06imq": {
@@ -1767,19 +1650,6 @@
    "valid_through": ""
   }
  },
- "https://www.postule.ma/job/stagiaires-pfe-audit-interne-groupe-labelvie-carrefour-zgbjoco7": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "",
-   "company": "Groupe Label'Vie - Carrefour",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE – Audit Interne Le Groupe Label'Vie, acteur de la grande distribution au Maroc, recrute des stagiaires PFE au sein de sa Direction Risques, Audit et Contrôle Interne, à Casablanca. Vos missions Rattaché(e) à l'équipe Audit Interne, vous participerez aux missions d'audit, de leur préparation à la restitution : Préparer les missions : collecte documentaire, entretiens, analyse des processus et des risques Réaliser des tests et des contrôles, au siège et sur sites Analyser les données et documenter les constats Contribuer à la rédaction des rapports et au suivi des plans d'action Un sujet de PFE est défini avec votre encadrant dès le démarrage du stage. Votre profil Étudiant(e) en dernière année d'école de commerce, d'école d'ingénieurs ou de master (audit et contrôle de gestion, finance, comptabilité) Bonne maîtrise d'Excel ; la connaissance de Power BI ou de SQL est un plus À l'aise à l'écrit en français, rigoureux(se), curieux(se) et discret(ète) dans le traitement des informations Informations pratiques Début : janvier - février 2027 Durée : 4 à 6 mois, convention de stage obligatoire Lieu : Casablanca",
-   "employment_type": "INTERN",
-   "title": "Stagiaire PFE – Audit Interne (Casablanca)",
-   "valid_through": "2027-01-06T00:00:00.000Z"
-  }
- },
  "https://www.postule.ma/job/stagiaires-pfe-carrefour-market-cg9t27ez": {
   "lastmod": "2026-12-29",
   "posting": {
@@ -1817,19 +1687,6 @@
    "employment_type": "INTERN",
    "title": "Stage PFE – Software Engineer",
    "valid_through": ""
-  }
- },
- "https://www.postule.ma/job/stagiaires-pfe-software-engineer-cash-plus-nptliyhn": {
-  "lastmod": "2026-12-24",
-  "posting": {
-   "city": "Casablanca",
-   "company": "Cash Plus",
-   "country": "MA",
-   "date": "2026-12-23",
-   "description": "Stage PFE – Software Engineer chez Cash Plus Cash Plus, groupe marocain leader des services de paiement avec plus de 21 ans d'expérience et 18 000 points de vente, recherche des stagiaires PFE en Software Engineering pour rejoindre son équipe tech à Casablanca. Vous participerez au développement de nouvelles fonctionnalités, d'API REST et d'interfaces web, tout en contribuant à la qualité du code. Missions principales Participer à la conception et au développement de nouvelles fonctionnalités. Développer des API REST et des interfaces web. Contribuer à la qualité du code (tests, revues de code, bonnes pratiques). Travailler en équipe avec les ingénieurs et les équipes métier. Qualifications requises Étudiant(e) en dernière année de cycle d'ingénieur ou de Master (Bac+5) en informatique ou équivalent. Connaissances en Java et Spring Boot, JavaScript, Angular et/ou React. Connaissances en PostgreSQL et SQL. Familiarité avec Git et les pratiques CI/CD. Connaissances en développement d'API REST. Esprit d'analyse, autonomie, rigueur et capacité à travailler en équipe. Environnement de travail Environnement collaboratif, management de proximité, agilité dans les processus, politique de formation et de développement des compétences, et programmes de mentorat.",
-   "employment_type": "INTERN",
-   "title": "Stage PFE – Software Engineer (Casablanca)",
-   "valid_through": "2027-03-23T00:00:00.000Z"
   }
  }
 }

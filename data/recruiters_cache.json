@@ -2837,55 +2837,121 @@
   "cnr compagnie nationale du rhone|france": {
    "attempts": 0,
    "career_site": null,
-   "checked_at": "2026-12-20T17:25:34+00:00",
+   "checked_at": "2026-12-31T06:22:32+00:00",
    "company": "CNR (Compagnie Nationale du Rhône)",
    "country": "France",
-   "last_attempt_at": "2026-12-20T17:25:34+00:00",
+   "last_attempt_at": "2026-12-31T06:22:32+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2026-12-25T17:25:34+00:00",
-   "people": [],
-   "queries": [
-    "CNR (Compagnie Nationale du Rhône) campus recruiter",
-    "CNR (Compagnie Nationale du Rhône) recrutement data"
+   "next_check_at": "2027-01-21T06:22:32+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "CNR (Compagnie Nationale du Rhône)",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.leadbay.ai/company/cnr.tm.fr",
+     "excerpt": "Lola Bricca · Assistante RH au sein de la Compagnie Nationale du Rhône · LinkedIn",
+     "id": "0c57d151315e",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Lola Bricca",
+     "profile_url": "https://www.linkedin.com/in/lola-bricca-650787200",
+     "source_type": "web",
+     "title": "Assistante RH au sein de la Compagnie Nationale du Rhône",
+     "verified_at": "2026-12-31T06:22:32+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "CNR (Compagnie Nationale du Rhône)",
+     "confidence": "high",
+     "entity": "france",
+     "evidence_url": "https://www.leadbay.ai/company/cnr.tm.fr",
+     "excerpt": "Tamia Salas · Campus Manager chez CNR · LinkedIn",
+     "id": "f55f770fbd62",
+     "justification": "Fonction recrutement pour cette entreprise et ce pays.",
+     "name": "Tamia Salas",
+     "profile_url": "https://www.linkedin.com/in/tamia-salas-054675234",
+     "source_type": "web",
+     "title": "Campus Manager chez CNR",
+     "verified_at": "2026-12-31T06:22:32+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "CNR (Compagnie Nationale du Rhône)",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.leadbay.ai/company/cnr.tm.fr",
+     "excerpt": "Marie-cécile Cardinal · Chargé de mission RH chez CNR (Compagnie Nationale du Rhône) · LinkedIn",
+     "id": "be9b189a97b6",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Marie-cécile Cardinal",
+     "profile_url": "https://www.linkedin.com/in/marie-cécile-cardinal-88105a81",
+     "source_type": "web",
+     "title": "Chargé de mission RH chez CNR (Compagnie Nationale du Rhône)",
+     "verified_at": "2026-12-31T06:22:32+00:00"
+    },
+    {
+     "association": "entreprise",
+     "company": "CNR (Compagnie Nationale du Rhône)",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.leadbay.ai/company/cnr.tm.fr",
+     "excerpt": "Mylène Rome · Talent Manager chez CNR (Compagnie Nationale du Rhône) · LinkedIn",
+     "id": "b520b26146da",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Mylène Rome",
+     "profile_url": "https://www.linkedin.com/in/mylène-rome-64485b120",
+     "source_type": "web",
+     "title": "Talent Manager chez CNR (Compagnie Nationale du Rhône)",
+     "verified_at": "2026-12-31T06:22:32+00:00"
+    }
    ],
-   "query_index": 4,
-   "status": "empty",
+   "queries": [
+    "CNR (Compagnie Nationale du Rhône) responsable recrutement",
+    "CNR (Compagnie Nationale du Rhône) data engineering manager France"
+   ],
+   "query_index": 0,
+   "status": "found",
    "trace": {
-    "accepted": [],
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Lola Bricca · Assistante RH au sein de la Compagnie Nationale du Rhône · LinkedIn",
+      "name": "Lola Bricca",
+      "title": "Assistante RH au sein de la Compagnie Nationale du Rhône",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "confidence": "high",
+      "excerpt": "Tamia Salas · Campus Manager chez CNR · LinkedIn",
+      "name": "Tamia Salas",
+      "title": "Campus Manager chez CNR",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Marie-cécile Cardinal · Chargé de mission RH chez CNR (Compagnie Nationale du Rhône) · LinkedIn",
+      "name": "Marie-cécile Cardinal",
+      "title": "Chargé de mission RH chez CNR (Compagnie Nationale du Rhône)",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "confidence": "medium",
+      "excerpt": "Mylène Rome · Talent Manager chez CNR (Compagnie Nationale du Rhône) · LinkedIn",
+      "name": "Mylène Rome",
+      "title": "Talent Manager chez CNR (Compagnie Nationale du Rhône)",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     }
+    ],
     "company": "CNR (Compagnie Nationale du Rhône)",
     "country": "France",
     "pages": [
      {
-      "status": "HTTP 403",
-      "url": "https://hellowork.com/fr-fr/emplois/73679320.html"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://www.hellowork.com/fr-fr/entreprises/compagnie-nationale-du-rhone-6532.html"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.zeliq.com/company/france/utilities/electric-power-generation/cnr-compagnie-nationale-du-rhone"
-     },
-     {
-      "status": "refusée (robots.txt ou domaine exclu)",
-      "url": "https://eujobs.co/career-guides/compagnie-nationale-du-rh-ne-career-guide"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.cnr.tm.fr"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.tamtam.ai/c/cnr-compagnie-nationale-du-rhone"
+      "status": "HTTP 410",
+      "url": "https://fr.trabajo.org/offre-2958-43b2599a49616edf42cc7b4926fd8e59"
      },
      {
       "status": "HTTP 410",
       "url": "https://talents.studysmarter.fr/companies/cnr-compagnie-nationale-du-rhone/controleur-de-travaux-genie-civil-166160"
-     },
-     {
-      "status": "HTTP 403",
-      "url": "https://profiles.crustdata.com/company/cnr-compagnie-nationale-du-rhone"
      },
      {
       "status": "ok",
@@ -2893,24 +2959,205 @@
      },
      {
       "status": "ok",
+      "url": "https://www.convictionsrh.com/ressources/portrait-de-decideur-26-cecile-baduel-drh-adjointe-pour-la-compagnie-nationale-du-rhone-cnr"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "status": "ok",
       "url": "https://jobijoba.com/fr/query?what=Compagnie%2BNationale%2BDu%2BRhone&amp%3Bwhere=Port-saint-louis-du-rhone&amp%3Bwhere_type=city&amp%3Bperimeter=0&amp%3Bperiod=7_days"
      },
      {
       "status": "HTTP 403",
-      "url": "https://fr.jooble.org/emploi-compagnie-nationale-du-rh%C3%B4ne-cnr"
+      "url": "https://www.zeliq.com/company/france/utilities/electric-power-generation/cnr-compagnie-nationale-du-rhone"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/entreprises/compagnie-nationale-du-rhone-6532.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/77020482.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobleads.com/fr/job/data-scientist-f-h-stage-lyon--lyon--eb051e09d1ee18e76b4846b6c7ee94266"
+     },
+     {
+      "status": "ok",
+      "url": "https://jobs.engie.com/job/Responsable-p%C3%B4le-ERP/68141-fr_FR"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.landed.jobs/companies/cnr"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://devsunite.com/jobs/cnr-compagnie-nationale-du-rhne-data-scientist-fh-stage-lyon-lyon-dec2026-4970c3"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.arraa.org/offre-emploi/ingenieur-reglementaire-projets-hf"
      }
     ],
     "queries": [
      {
-      "query": "CNR (Compagnie Nationale du Rhône) campus recruiter",
+      "query": "CNR (Compagnie Nationale du Rhône) responsable recrutement",
       "status": "8 résultats"
      },
      {
-      "query": "CNR (Compagnie Nationale du Rhône) recrutement data",
+      "query": "CNR (Compagnie Nationale du Rhône) data engineering manager France",
       "status": "8 résultats"
      }
     ],
-    "rejected": []
+    "rejected": [
+     {
+      "how": "nom puis poste",
+      "name": "Cécile Baduel",
+      "reason": "rattachée à une autre organisation (« la Compagnie Nationale du »)",
+      "title": "DRH adjointe pour la Compagnie Nationale du Rhôn",
+      "url": "https://www.convictionsrh.com/ressources/portrait-de-decideur-26-cecile-baduel-drh-adjointe-pour-la-compagnie-nationale-du-rhone-cnr"
+     },
+     {
+      "how": "poste puis nom",
+      "name": "Cécile Baduel",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "RH #26",
+      "url": "https://www.convictionsrh.com/ressources/portrait-de-decideur-26-cecile-baduel-drh-adjointe-pour-la-compagnie-nationale-du-rhone-cnr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Pierre Jean Grangette",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur Exécutif Optimisation et Commercialisation de…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Thomas San Marco",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur exécutif à CNR, Affaires publiques et…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Andéol Bouvarel",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur adjoint à la direction de l'exploitation…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Sylvain Colas",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur de la RSE et de l'Environnement chez CNR…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Philippe Magherini",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur exécutif affaires régulatoires, juridique et…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Bertrand Chalus",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur de Projet",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Hamani M'Hamed",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "AMO, MOE, Directeur de travaux GC, maritimes et fluviales…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Adel Errabai",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Responsable Ressources Humaines chez COMPAGNIE NATIONALE DU…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Marie Desplace",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Gestionnaire RH - Paie chez CNR (Compagnie Nationale du…",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Nadia Boumelki",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Master Mention RH Coaching et Organisation",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "bloc HTML",
+      "name": "Emilie Lefebvre",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Responsable Département DRH / Stratégie Talents",
+      "url": "https://www.leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Pierre Jean Grangette",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur Exécutif Optimisation et Commercialisation de…",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Thomas San Marco",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur exécutif à CNR, Affaires publiques et…",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Andéol Bouvarel",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur adjoint à la direction de l'exploitation…",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Sylvain Colas",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur de la RSE et de l'Environnement chez CNR…",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Philippe Magherini",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur exécutif affaires régulatoires, juridique et…",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Bertrand Chalus",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "Directeur de Projet",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     },
+     {
+      "how": "données structurées",
+      "name": "Hamani M'Hamed",
+      "reason": "aucune fonction RH, recrutement ou data",
+      "title": "AMO, MOE, Directeur de travaux GC, maritimes et fluviales…",
+      "url": "https://leadbay.ai/company/cnr.tm.fr"
+     }
+    ]
    }
   },
   "coface|maroc": {
@@ -3983,6 +4230,133 @@
       "url": "https://talent.fortinocapital.com/companies/efficy-crm/jobs/98315123-talent-acquisition-intern"
      }
     ]
+   }
+  },
+  "enedis|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.enedis.fr/emploi/183367/stage-charge-de-mission-emploi-formation-et-transition-energetique-fh",
+    "verified_at": "2026-12-31T06:22:32+00:00"
+   },
+   "checked_at": "2026-12-31T06:22:32+00:00",
+   "company": "Enedis",
+   "country": "France",
+   "last_attempt_at": "2026-12-31T06:22:32+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-21T06:22:32+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "Enedis",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.enedis.fr/reseaux-davenir/a-lecoute-des-territoires/quand-enedis-recrute-pour-accelerer-la-transition-ecologique",
+     "excerpt": "Nous sommes un service public à l’image de la société. Nous recrutons tous types de profils car nous sommes convaincus que la diversité est un facteur de performance. · Nicolas Marchand · Directeur des ressources humaines, transformation, s",
+     "id": "cf44eeb8560c",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Nicolas Marchand",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": "Directeur des ressources humaines, transformation, santé-sécurité",
+     "verified_at": "2026-12-31T06:22:32+00:00"
+    }
+   ],
+   "queries": [
+    "Enedis recrutement stage France",
+    "Enedis talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Nous sommes un service public à l’image de la société. Nous recrutons tous types de profils car nous sommes convaincus que la diversité est un facteur de performance. · Nicolas Marchand · Directeur des ressources humaines, transformation, s",
+      "name": "Nicolas Marchand",
+      "title": "Directeur des ressources humaines, transformation, santé-sécurité",
+      "url": "https://www.enedis.fr/reseaux-davenir/a-lecoute-des-territoires/quand-enedis-recrute-pour-accelerer-la-transition-ecologique"
+     }
+    ],
+    "company": "Enedis",
+    "country": "France",
+    "pages": [
+     {
+      "status": "ok",
+      "url": "https://www.enedis.fr/magazine/stages-chez-enedis-donnez-de-lenergie-votre-avenir"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.enedis.fr/emploi/183367/stage-charge-de-mission-emploi-formation-et-transition-energetique-fh"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.enedis.fr/emploi/151902/stagiaire-developpeur-lowcodenocode"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.enedis.fr/faq/enedis-recrute/alternance-et-stage/comment-postuler-un-stage"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.enedis.fr/emploi/183452/stage-ingenieur-informatique-industrielle-fh"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.enedis.fr/emploi/154359/stage-charge-de-projet-en-communication-digitale-fh"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.enedis.fr/emploi/183208/stage-chef-de-projet-amelioration-continue-fh"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://www.enedis.fr/emploi/188487/stage-appui-rh-gestion-de-la-campagne-dalternance-et-appui-aux-recrutements-fh"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.enedis.fr/reseaux-davenir/a-lecoute-des-territoires/quand-enedis-recrute-pour-accelerer-la-transition-ecologique"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.enedis.fr/magazine/enedis-acteur-majeur-du-recrutement-en-france"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.enedis.fr/nous-recherchons-en-ce-moment"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "http://www.erdf.fr/magazine/enedis-acteur-majeur-du-recrutement-en-france"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.enedis.fr/presse/emploi-enedis-maintient-un-haut-niveau-de-recrutements-et-prevoit-3-100-embauches-en-2026"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://energierecrute.com/en/energy-environment-news/8575-enedis-continues-its-recruitment-momentum-with-38239100-jobs-planned-by-2026"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.enedis.fr/presse/marque-employeur-enedis-lance-sa-campagne-2025-rejoindre-la-team-france-electrique-denedis"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.enedis.fr/magazine/vous-avez-un-bac-pro-en-electricite-ou-un-bts-electrotechnique-enedis-recrute-plus-de-100"
+     }
+    ],
+    "queries": [
+     {
+      "query": "Enedis recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "Enedis talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
    }
   },
   "eos|france": {
@@ -10122,6 +10496,133 @@
     "rejected": []
    }
   },
+  "vinci autoroutes|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.vinci-autoroutes.com/fr/carrieres",
+    "verified_at": "2026-12-31T06:22:32+00:00"
+   },
+   "checked_at": "2026-12-31T06:22:32+00:00",
+   "company": "VINCI Autoroutes",
+   "country": "France",
+   "last_attempt_at": "2026-12-31T06:22:32+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-21T06:22:32+00:00",
+   "people": [
+    {
+     "association": "entreprise",
+     "company": "VINCI Autoroutes",
+     "confidence": "medium",
+     "entity": "france",
+     "evidence_url": "https://www.vinci-autoroutes.com/fr/carrieres",
+     "excerpt": "Amélia Rung · , Directrice des ressources humaines",
+     "id": "987d7a863f26",
+     "justification": "Fonction RH de l'entreprise, sans lien confirmé avec les stages.",
+     "name": "Amélia Rung",
+     "profile_url": "",
+     "source_type": "site_officiel",
+     "title": ", Directrice des ressources humaines",
+     "verified_at": "2026-12-31T06:22:32+00:00"
+    }
+   ],
+   "queries": [
+    "VINCI Autoroutes recrutement stage France",
+    "VINCI Autoroutes talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "found",
+   "trace": {
+    "accepted": [
+     {
+      "confidence": "medium",
+      "excerpt": "Amélia Rung · , Directrice des ressources humaines",
+      "name": "Amélia Rung",
+      "title": ", Directrice des ressources humaines",
+      "url": "https://www.vinci-autoroutes.com/fr/carrieres"
+     }
+    ],
+    "company": "VINCI Autoroutes",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://www.jobteaser.com/fr/companies/vinci-autoroutes/job-offers"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/mandelieu-la-napoule/stagiaire-decouverte-bureautique-debutant-e-f-h/1440/36339192832"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/vedene/stagiaire-charge-e-de-missions-developpement-f-h/1440/36093397120"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/ponthevrard/stage-charge-de-communication-f-h/1440/32651465280"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/niort/stage-methodes-gmao-f-h/1440/37221988352"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/rueil-malmaison/stage-charge-de-communication-f-h/1440/32658897728"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/rueil-malmaison/stage-charge-de-communication-f-h/1440/32658897728"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/75217207.html"
+     },
+     {
+      "status": "pas une page HTML",
+      "url": "https://www.vinci-autoroutes.com/static/3bf8aa15b4e8e6c36cb264fef5685220/cp-vinci-autoroutes-remise-du-prix-de-linsertion-a-lentreprise-trabet-b.pdf"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/fr/emploi/nanterre/stagiaire-charge-e-d-affaires-concessions-et-m-and-a/1440/38117365696"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.vinci-autoroutes.com/fr/carrieres"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.zeliq.com/company/france/transportation-logistics-supply-chain-and-storage/transportation-trucking-railroad/vinci-autoroutes"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.plan-relance-autoroutier.fr/2025/11/14/quel-est-le-salaire-moyen-dun-agent-vinci-autoroute-en-france"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/la-defense/alternance-assistant-e-droit-public-f-h/1440/36742307392"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/joue-en-charnie/agent-routier-en-contrat-de-professionnalisation-f-h/1440/28866631744"
+     },
+     {
+      "status": "HTTP 404",
+      "url": "https://jobs.vinci.com/en/job/rueil-malmaison/technicien-de-maintenance-f-h/1440/35568553728"
+     }
+    ],
+    "queries": [
+     {
+      "query": "VINCI Autoroutes recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "VINCI Autoroutes talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": []
+   }
+  },
   "vinci|france": {
    "attempts": 0,
    "career_site": {
@@ -10492,5 +10993,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T19:37:55+00:00"
+ "updated_at": "2026-12-31T06:22:32+00:00"
 }
