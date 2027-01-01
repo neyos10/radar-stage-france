@@ -10611,19 +10611,23 @@
   },
   "vallourec|france": {
    "attempts": 0,
-   "career_site": null,
-   "checked_at": "2026-12-27T05:43:40+00:00",
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.vallourec.com/talent-room/join-us",
+    "verified_at": "2027-01-01T06:46:51+00:00"
+   },
+   "checked_at": "2027-01-01T06:46:51+00:00",
    "company": "Vallourec",
    "country": "France",
-   "last_attempt_at": "2026-12-27T05:43:40+00:00",
+   "last_attempt_at": "2027-01-01T06:46:51+00:00",
    "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
-   "next_check_at": "2027-01-01T05:43:40+00:00",
+   "next_check_at": "2027-01-06T06:46:51+00:00",
    "people": [],
    "queries": [
-    "Vallourec recrutement stage France",
-    "Vallourec talent acquisition France"
+    "Vallourec campus recruiter",
+    "Vallourec recrutement data"
    ],
-   "query_index": 2,
+   "query_index": 4,
    "status": "empty",
    "trace": {
     "accepted": [],
@@ -10632,11 +10636,15 @@
     "pages": [
      {
       "status": "ok",
-      "url": "https://france.vallourec.com?p=444"
+      "url": "https://france.vallourec.com/travailler-chez-vallourec"
      },
      {
       "status": "ok",
-      "url": "https://france.vallourec.com/travailler-chez-vallourec"
+      "url": "https://www.vallourec.com/talent-room/join-us"
+     },
+     {
+      "status": "ok",
+      "url": "https://france.vallourec.com/en/join-us"
      },
      {
       "status": "ok",
@@ -10644,60 +10652,52 @@
      },
      {
       "status": "ok",
+      "url": "https://www.vallourec.com/fr?p=3604"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.mondedesgrandesecoles.fr/vallourec-l%E2%80%99esprit-d%E2%80%99entreprise-d%E2%80%99un-leader"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://talents.vaia.com/companies/vallourec/houston/treasury-credit-analyst-244905488"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.vallourec.com/fr/talent-room/rejoignez-nous"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.internships.com/posting/data-analyst-intern-vallourec-1011817487"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.tamtam.ai/c/vallourec"
+     },
+     {
+      "status": "non lue (plafond de pages)",
       "url": "https://www.stage.fr/job/11105068/ing%C3%A9nieur-automatisation-data-stage-h-f"
      },
      {
-      "status": "ok",
-      "url": "https://www.stage.fr/jobs?city=Avesnes-sur-Helpe&state=Hauts-de-France"
-     },
-     {
-      "status": "ok",
-      "url": "https://www.stage.fr/job/11105306/ing%C3%A9nieur-r-d-m%C3%A9thodes-d-analyse-et-tests-stage-h-f"
+      "status": "non lue (plafond de pages)",
+      "url": "https://jobs.portmuskogee.com/companies/vallourec/jobs/48357372-marketing-technology-analyst-new-energies-hydrogen-stage"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://fr.trabajo.org/offre-4112-e82c16d49b24e569ba2a4453dd63e0bd"
+      "url": "https://jobs.portmuskogee.com/companies/vallourec/jobs/49033068-infrastructure-specialiste-alternance-h-f"
      },
      {
       "status": "non lue (plafond de pages)",
-      "url": "https://france.vallourec.com/en"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.vallourec.com/talent-room/join-us"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.ziprecruiter.com/Jobs/Talent-Assistant"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://talents.studysmarter.fr/companies/vallourec"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.vallourec.com/fr?p=3573"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.vallourec.com/fr?p=3587"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.seojobs.com/job/digital-project-manager-h-f"
-     },
-     {
-      "status": "non lue (plafond de pages)",
-      "url": "https://www.vallourec.com/talent-room/the-vallourec-spirit"
+      "url": "https://www.vallourec.com/news/interview-with-marcelo-versiani-r-d-data-scientist"
      }
     ],
     "queries": [
      {
-      "query": "Vallourec recrutement stage France",
+      "query": "Vallourec campus recruiter",
       "status": "8 résultats"
      },
      {
-      "query": "Vallourec talent acquisition France",
+      "query": "Vallourec recrutement data",
       "status": "8 résultats"
      }
     ],
@@ -11201,5 +11201,5 @@
    }
   }
  },
- "updated_at": "2026-12-31T19:57:15+00:00"
+ "updated_at": "2027-01-01T06:46:51+00:00"
 }
