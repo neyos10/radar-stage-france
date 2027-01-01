@@ -281,6 +281,113 @@
     "rejected": []
    }
   },
+  "ag2r la mondiale|france": {
+   "attempts": 0,
+   "career_site": {
+    "label": "Site Carrières officiel",
+    "url": "https://www.ag2rlamondiale.com/recrutement/remuneration-et-avantages",
+    "verified_at": "2027-01-01T19:55:38+00:00"
+   },
+   "checked_at": "2027-01-01T19:55:38+00:00",
+   "company": "AG2R LA MONDIALE",
+   "country": "France",
+   "last_attempt_at": "2027-01-01T19:55:38+00:00",
+   "linkedin": "non consulté : robots.txt LinkedIn interdit la lecture automatique",
+   "next_check_at": "2027-01-06T19:55:38+00:00",
+   "people": [],
+   "queries": [
+    "AG2R LA MONDIALE recrutement stage France",
+    "AG2R LA MONDIALE talent acquisition France"
+   ],
+   "query_index": 2,
+   "status": "empty",
+   "trace": {
+    "accepted": [],
+    "company": "AG2R LA MONDIALE",
+    "country": "France",
+    "pages": [
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/stage/domaine_gestion-ville_croix-59170.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/stage/metier_concepteur-developpeur-informatique.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://stagios.fr/stages/entreprise/ag2r-la-mondiale"
+     },
+     {
+      "status": "HTTP 410",
+      "url": "https://www.lille-emplois.com/emplois/78845558.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.ag2rlamondiale.com/recrutement/remuneration-et-avantages"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85442744.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/stage/metier_chef-de-produit-informatique-ville_paris-75000.html"
+     },
+     {
+      "status": "HTTP 403",
+      "url": "https://www.hellowork.com/fr-fr/stage/metier_technico-commercial-itinerant.html"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.ag2rlamondiale.fr/recrutement/nos-offres-en-alternance"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.ag2rlamondiale.com/recrutement/nos-offres-en-alternance"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.ag2rlamondiale.com/recrutement/nos-engagements-employeur"
+     },
+     {
+      "status": "HTTP 500",
+      "url": "https://www.studyrama-emploi.com/home_breve.php?id=9862"
+     },
+     {
+      "status": "ok",
+      "url": "https://www.focusrh.com/strategie-rh/communication-rh/recrutement-ag2r-la-mondiale-repense-sa-strategie-marque-employeur-35841.html"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.ag2rlamondiale.fr/recrutement"
+     },
+     {
+      "status": "non lue (plafond de pages)",
+      "url": "https://www.cyclingnews.com/news/bissegger-staune-mittet-among-new-decathlon-ag2r-la-mondiale-signings-as-2025-roster-is-finalized"
+     }
+    ],
+    "queries": [
+     {
+      "query": "AG2R LA MONDIALE recrutement stage France",
+      "status": "8 résultats"
+     },
+     {
+      "query": "AG2R LA MONDIALE talent acquisition France",
+      "status": "8 résultats"
+     }
+    ],
+    "rejected": [
+     {
+      "how": "bloc HTML",
+      "name": "Hult EF Insights",
+      "reason": "entreprise non associée à la personne dans la page",
+      "title": "Le DRH",
+      "url": "https://www.focusrh.com/strategie-rh/communication-rh/recrutement-ag2r-la-mondiale-repense-sa-strategie-marque-employeur-35841.html"
+     }
+    ]
+   }
+  },
   "allovoisins|france": {
    "attempts": 0,
    "career_site": null,
@@ -11201,5 +11308,5 @@
    }
   }
  },
- "updated_at": "2027-01-01T06:46:51+00:00"
+ "updated_at": "2027-01-01T19:55:38+00:00"
 }
